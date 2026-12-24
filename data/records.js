@@ -1,0 +1,5127 @@
+const RECORDS = [
+ {
+  "id": "WA-1826-B21",
+  "title": [
+   "לייזר דוד וגובסקי",
+   "Lajzer Dawid Wagowski"
+  ],
+  "type": "B",
+  "number": "21",
+  "event": "1826-12-11",
+  "written": "1826-12-17",
+  "people": [
+   {
+    "person": "ld",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1826B21",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום שבעה עשר בדצמבר שנת אלף שמונה מאות עשרים ושש, בשעה תשע לפני הצהריים. התייצב בן הדת היהודית יעקב וגובסקי, חייט, המתגורר בעיר לודז׳, בן שלושים שנה [קריאה לא ודאית], בנוכחות העדים בני הדת היהודית לייבק הובר (Lewek Hober, קריאה משוערת), סוחר בן חמישים שנה, ואברהם ברונובסקי (Abram Bronowski, קריאה לא ודאית), המנהל הגרלה מסוג הגרלת מחלקות, בן עשרים ושש שנה, שניהם תושבי המקום. הוא הציג בפנינו ילד ממין זכר שנולד כאן בעיר לודז׳ ביום האחד עשר בחודש ובשנה הנוכחיים, בשעה ארבע לפנות בוקר, מאשתו דובריש מבית אברם (z Abramów), בת עשרים ושמונה שנה. לילד זה ניתנו בברית המילה השמות לייזר דוד. מסמך זה הוקרא למצהיר ולעדים, ונחתם על ידינו ועל ידי העדים; האב אינו יודע לכתוב.",
+   "Drawn up in Łódź on 17 December 1826 at 9 a.m. Jakub Wagowski, a Jewish tailor living in Łódź, aged 30 [uncertain], appeared with Jewish witnesses Lewek Hober [tentative], merchant, 50, and Abram Bronowski [uncertain], manager of a class lottery, 26, both local residents. He presented a male child born here on the eleventh of this month and year at 4 a.m. to his wife Dobrys, née Abram (z Abramów), 28. At circumcision the child received the names Lajzer Dawid. This act was read to the declarant and witnesses and signed by us and the witnesses. The father cannot write."
+  ],
+  "signatures": "Lewek Hober (?) · Abram Bronowski (?) · ✒",
+  "notes": [
+   "גיל יעקב ושמות העדים מסופקים. גילי ההורים משתנים בין הרישומים.",
+   "Jakub’s age and witness names are uncertain. Parental ages vary across the acts."
+  ],
+  "related": [
+   "WA-1827-D1",
+   "WA-1828-B11",
+   "WA-1838-B5"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "ld"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1827-D1",
+  "title": [
+   "יעקב וגובסקי (תינוק)",
+   "Jakob Wagowski (infant)"
+  ],
+  "type": "D",
+  "number": "1",
+  "event": "1827-01-05",
+  "written": "1827-01-06",
+  "people": [
+   {
+    "person": "baby",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1827D1",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום שישה בינואר שנת אלף שמונה מאות עשרים ושבע בשעה שבע בבוקר. התייצבו בני הדת היהודית שלמה [שם המשפחה לא פוענח בוודאות, כנראה Łotniewski], בן חמישים ושבע שנים, ולייזר קרבייצקי (Layzer Krawiecki), חייט בן שלושים ושתיים שנה, תושבי המקום, והצהירו כי אתמול בשעה תשע בערב נפטר יעקב וגובסקי בן חודש אחד, בנם של יעקב ודובריש, בני הזוג וגובסקי, המתגוררים בעיר זו. לאחר שנוכחנו במו עינינו בפטירתו של יעקב וגובסקי, הוקרא מסמך זה למצהירים ונחתם על ידינו. שני העדים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on 6 January 1827 at 7 a.m. The Jews Szloma [surname unclear, probably Łotniewski], 57, and Layzer Krawiecki, tailor, 32, residents here, appeared and stated that yesterday at 9 p.m. Jakob Wagowski, one month old, son of Jakub and Dobrys Wagowski, spouses living in this town, died. Having seen for ourselves that Jakob Wagowski was dead, we read this act to the declarants and signed it. Neither witness can write."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "שם האב ושם התינוק זהים. אין ראיה שהתינוק הוא לייזר דוד או אחיו התאום.",
+   "Father and infant share a name. Neither identity with Lajzer Dawid nor twinship is established."
+  ],
+  "related": [
+   "WA-1826-B21"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "baby"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1828-B11",
+  "title": [
+   "מלכה פישלה וגובסקה",
+   "Malka Fiszla Wagowska"
+  ],
+  "type": "B",
+  "number": "11",
+  "event": "1828-03-19",
+  "written": "1828-03-19",
+  "people": [
+   {
+    "person": "mf",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1828B11",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום תשעה עשר במרץ שנת אלף שמונה מאות עשרים ושמונה, בשעה ארבע אחרי הצהריים. התייצב בן הדת היהודית יעקב וגובסקי, תושב המקום, בן שלושים וחמש שנה, חייט, יחד עם בני הדת היהודית שלמה [שם משפחה לא פוענח בוודאות, כנראה Łotniewski], אופה בן חמישים ושבע שנה, ושמול ליטמן (Szmul Litman, קריאה משוערת), אופה בן ארבעים וחמש שנה, תושבי המקום. הוא הציג בפנינו ילדה ממין נקבה שנולדה כאן בלודז׳ ביום הזה בשעה שבע בבוקר, מאשתו דובריש בת עשרים ושבע שנים. לילדה זו ניתנו בעת ההצהרה השמות מלכה פישלה. מסמך זה הוקרא למצהיר ולעדים ונחתם על ידינו בלבד, מהסיבה שאינם יודעים לכתוב.",
+   "Drawn up in Łódź on 19 March 1828 at 4 p.m. Jakub Wagowski, a Jewish local resident, 35, tailor, appeared with the Jews Szloma [surname uncertain, probably Łotniewski], baker, 57, and Szmul Litman [tentative], baker, 45, local residents. He presented a female child born here in Łódź today at 7 a.m. to his wife Dobrys, 27. At declaration she received the names Malka Fiszla. The act was read to the declarant and witnesses and signed by us alone as they cannot write."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "גיל דובריש ירד מ־28 ל־27 בין 1826 ל־1828. אין לגזור ממנו שנת לידה.",
+   "Dobrys’s reported age fell from 28 to 27 between 1826 and 1828. It cannot establish her birth year."
+  ],
+  "related": [
+   "WA-1826-B21"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "mf"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1830-B22",
+  "title": [
+   "חנה וגובסקה",
+   "Hana Wagowska"
+  ],
+  "type": "B",
+  "number": "22",
+  "event": "1830",
+  "written": "1830",
+  "people": [
+   {
+    "person": "hana",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1830B22",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום [יום וחודש לא פוענחו] בשנת אלף שמונה מאות ושלושים בשעה תשע לפני הצהריים [קריאה משוערת]. התייצב בן הדת היהודית יעקב וגובסקי, חייט, תושב המקום, בן ארבעים שנה, יחד עם בני הדת היהודית שלמה [שם המשפחה לא פוענח בוודאות, כנראה Łotniewski], אופה בן חמישים ושמונה שנה, ושמול ליטמן, אופה בן ארבעים ושבע שנה, תושבי המקום. הוא הציג בפנינו ילדה ממין נקבה שנולדה כאן בלודז׳ אתמול בשעה שמונה בבוקר, מאשתו דובריש בת שלושים ושתיים שנה (קריאה משוערת). לילדה זו ניתן בעת ההצהרה השם חנה. מסמך זה הוקרא למצהיר ולעדים ונחתם על ידינו בלבד, שכן המצהירים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on [day and month unread] in 1830 at 9 a.m. [tentative]. Jakub Wagowski, Jewish tailor, local resident, 40, appeared with the Jews Szloma [surname uncertain, probably Łotniewski], baker, 58, and Szmul Litman, baker, 47, local residents. He presented a female child born here yesterday at 8 a.m. to his wife Dobrys, 32 [tentative]. At declaration she received the name Hana. The act was read to the declarant and witnesses and signed by us alone, as the declarants cannot write."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "תאריך הרישום דהוי. ההורים והשנה תומכים בזיהוי עם חנה מפנקס 200.",
+   "The registration line is faded. Parents and year support the match to Hane on folio 200."
+  ],
+  "related": [
+   "WA-1837-D28",
+   "WA-9880-R200"
+  ],
+  "links": {
+   "JRI-Poland": "https://jri-poland.org/record?id=f4b61b6f-8975-4124-b007-111310bba5fc"
+  },
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1837-D27",
+  "title": [
+   "הודס וגובסקה",
+   "Hudes Wagowska"
+  ],
+  "type": "D",
+  "number": "27",
+  "event": "1837-10-11?",
+  "written": "1837-10-12?",
+  "people": [
+   {
+    "person": "hu",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "jt",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1837D27-28",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום [נראה שנים עשר] בחודש אוקטובר שנת אלף שמונה מאות שלושים ושבע, בשעה אחת עשרה בבוקר. התייצב בן הדת היהודית יעקב וגובסקי, חייט בן שלושים ושמונה שנים, תושב לודז׳, בנוכחות העדים בני הדת היהודית יעקב טוביאש (Jakob Tobiasz), אופה בן שלושים ואחת שנה, ו[שם העד השני לא פוענח] בן ארבעים ותשע שנה, תושבי לודז׳, והצהיר כי אתמול בשעה תשע בבוקר נפטרה בתו הודס בת שלוש שנים. לאחר שנוכחנו בפטירתה, מסמך זה הוקרא למצהירים ונחתם על ידינו ועל ידי עד אחד; יתר האנשים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on [apparently 12] October 1837 at 11 a.m. Jakub Wagowski, Jewish tailor, 38, of Łódź, appeared in the presence of the Jewish witnesses Jakob Tobiasz, baker, 31, and [second name unread], 49, residents of Łódź, and stated that yesterday at 9 a.m. his daughter Hudes, aged three, died. Having confirmed her death, we read this act to the declarants and signed it with one witness. The others cannot write."
+  ],
+  "signatures": "Jakób Tobiasz · ✒",
+  "notes": [
+   "היום משוער. הודס ומאיר בינם נרשמו באותו תאריך לידה בפנקס. תאומות אפשרית.",
+   "The day is tentative. Hudes and Majer Binem share a birth date in the register and may be twins."
+  ],
+  "related": [
+   "WA-1837-D28",
+   "WA-9880-R200"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1837-D28",
+  "title": [
+   "חנה וגובסקה",
+   "Hana Wagowska"
+  ],
+  "type": "D",
+  "number": "28",
+  "event": "1837-10-14",
+  "written": "1837-10-15",
+  "people": [
+   {
+    "person": "hana",
+    "role": "deceased",
+    "probable": true
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "jt",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1837D27-28",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום חמישה עשר בחודש אוקטובר שנת אלף שמונה מאות שלושים ושבע, בשעה תשע בבוקר. התייצב בן הדת היהודית יעקב וגובסקי, חייט בן שלושים ושמונה שנה המתגורר בלודז׳, בנוכחות שני עדים, בני הדת היהודית יעקב טוביאש, אופה בן שלושים ואחת שנה, ולייבק הנריקובסקי (Lewek Henrykowski, קריאה משוערת), פועל בן חמישים ושש שנה, תושבי לודז׳, והצהיר כי אתמול בשעה שבע בבוקר נפטרה בתו חנה בת שמונה שנים. לאחר שנוכחנו בפטירתה, מסמך זה הוקרא למצהירים ונחתם על ידינו ועל ידי עד אחד, משום שהאחרים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on 15 October 1837 at 9 a.m. Jakub Wagowski, Jewish tailor, 38, of Łódź, appeared with two Jewish witnesses, Jakob Tobiasz, baker, 31, and Lewek Henrykowski [tentative], laborer, 56, residents of Łódź. He stated that yesterday at 7 a.m. his daughter Hana, aged eight, died. Having confirmed her death, we read this act to the declarants and signed it with one witness because the others cannot write."
+  ],
+  "signatures": "Jakób Tobiasz · ✒",
+  "notes": [
+   "כנראה חנה ילידת 1830. גיל שמונה אינו תואם במדויק. סיבת הפטירה אינה מצוינת.",
+   "Probably Hana born in 1830. Age eight is an imperfect match. No cause is given."
+  ],
+  "related": [
+   "WA-1830-B22",
+   "WA-1837-D27"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1838-B5",
+  "title": [
+   "רבקה וגובסקה",
+   "Ryfka Wagowska"
+  ],
+  "type": "B",
+  "number": "5",
+  "event": "1838-03",
+  "written": "1838-03",
+  "people": [
+   {
+    "person": "ry",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "jt",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1838B5",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום [ייתכן שלושים במרץ; קריאה לא ודאית] בשנת אלף שמונה מאות שלושים ושמונה, בשעה ארבע אחרי הצהריים. התייצב בן הדת היהודית יעקב וגובסקי, חייט בן ארבעים שנה, תושב לודז׳, בנוכחות שני עדים בני הדת היהודית: יעקב טוביאש, אורג אריגים (Sukiennik, קריאה משוערת), בן שלושים ושתיים שנה, ולייבק הנריקובסקי, אופה בן חמישים ושבע שנה, שניהם תושבי לודז׳. הוא הציג בפנינו ילדה ממין נקבה, שנולדה אתמול בשעה השלישית לפנות בוקר, מאשתו דובריש לבית שמולוביץ׳ (z Szmulowiczów, קריאה משוערת) בת ארבעים שנה; בעת הטקס ניתן לה השם רבקה. מסמך זה הוקרא למצהיר ולעדים ונחתם על ידינו ועל ידי עד אחד; האחרים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on [possibly 30 March, uncertain] 1838 at 4 p.m. Jakub Wagowski, Jewish tailor, 40, of Łódź, appeared with two Jewish witnesses, Jakob Tobiasz, cloth weaver (Sukiennik, tentative), 32, and Lewek Henrykowski, baker, 57, both of Łódź. He presented a female child born yesterday at 3 a.m. to his wife Dobrys née Szmulowicz (z Szmulowiczów, tentative), 40. At the ceremony she received the name Ryfka. This act was read to the declarant and witnesses and signed by us and one witness. The others cannot write."
+  ],
+  "signatures": "Jakób Tobiasz · ✒",
+  "notes": [
+   "קריאה מוקדמת הציעה 2 במרץ, מאוחרת 30 במרץ. בנישואי שרה רבקה נכתב 29 במרץ כתאריך לידה. הזיהוי אפשרי. שם האם בשתי הלידות נקרא אחרת.",
+   "An early reading suggested 2 March, a later one 30 March. Sura Rywka’s marriage gives birth on 29 March. The match remains possible. The readings of the mother’s maiden name differ."
+  ],
+  "related": [
+   "WA-1826-B21",
+   "WA-1854-M10",
+   "WA-1858-D4",
+   "WA-9880-R200"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "ry"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1839-D6",
+  "title": [
+   "צירל וגובסקה",
+   "Cyrl Wagowska"
+  ],
+  "type": "D",
+  "number": "6",
+  "event": "1839-03-24",
+  "written": "1839-03-25?",
+  "people": [
+   {
+    "person": "cy",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "son",
+    "probable": false
+   },
+   {
+    "person": "jt",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809427-1839D6",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום [נראה עשרים וחמישה] בחודש מרץ בשנת אלף שמונה מאות שלושים ותשע, בשעה עשר בבוקר. התייצב בן הדת היהודית יעקב וגובסקי, חייט בן ארבעים שנה, תושב המקום, בנוכחות בני הדת היהודית יעקב טוביאש, [אופה או אורג, לא פוענח בוודאות] בן שלושים ושלוש שנה, ולייבק הנריקובסקי, אופה בן חמישים ושבע שנה, תושבי לודז׳. הוא הצהיר כי ביום עשרים וארבעה בחודש ובשנה הנוכחיים, בשעה שתיים אחרי הצהריים, נפטרה כאן בלודז׳ אמו, בת הדת היהודית צירל וגובסקה, אלמנה, שהותירה אחריה שלושה ילדים, בת שבעים שנה [קריאת הגיל משוערת]. לאחר שנוכחנו בפטירתה, מסמך זה הוקרא למצהיר ולעדים ונחתם על ידינו ועל ידי עד אחד; האחרים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on [apparently 25] March 1839 at 10 a.m. Jakub Wagowski, Jewish tailor, 40, local resident, appeared with the Jews Jakob Tobiasz [baker or weaver, uncertain], 33, and Lewek Henrykowski, baker, 57, of Łódź. He stated that on the twenty-fourth of this month and year at 2 p.m. his mother, the Jewish woman Cyrl Wagowska, a widow leaving three children, aged 70 [tentative], died here in Łódź. Having confirmed her death, we read this act to the declarants and signed it with one witness. The others cannot write."
+  ],
+  "signatures": "Jakób Tobiasz · ✒",
+  "notes": [
+   "״Matka Jego״ קושר את צירל ישירות ליעקב. שני ילדיה האחרים ובעלה המנוח אינם נקובים בשמותיהם.",
+   "“Matka Jego” identifies Cyrl as Jakub’s mother. Neither the other two children nor her late husband are named here."
+  ],
+  "related": [
+   "WA-9893-R353",
+   "WA-9880-R200"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1851-B17",
+  "title": [
+   "צירל וגובסקה (1851)",
+   "Cyrl Wagowska (1851)"
+  ],
+  "type": "B",
+  "number": "17",
+  "event": "1851-03-23",
+  "written": "1851-03-24",
+  "people": [
+   {
+    "person": "c2",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "gi",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "hor",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809428-1851B17",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום שנים עשר / עשרים וארבעה במרס 1851, בשעה עשר בבוקר. הופיע היהודי אברם וגובסקי, סוחר בן תשע עשרה שנים, המתגורר כאן בלודז׳, ובנוכחות היהודים הרש ז׳לכובסקי (Hersz Żelechowski, פענוח השם משוער), שמש בית הכנסת, בן ארבעים ושמונה שנים, ואליאש ברק הורין (Eliasz Berek Horyn), סוחר בן שלושים וארבע שנים, המתגוררים בעיר זו, הציג לנו ילדה ממין נקבה, אשר נולדה ביום אתמול בשעה שש בבוקר מאשתו שיינדל לבית זילברשץ (Zylberszatz), בת תשע עשרה שנים, כאן בעיר לודז׳. בטקס ניתן לילדה השם צירל. לאחר מכן נקרא המסמך הזה ונחתם על ידינו ועל ידי העדים, שכן המתייצב הצהיר שאינו יודע לכתוב.",
+   "Drawn up in Łódź on 12/24 March 1851 at 10 a.m. Abram Wagowski, Jewish merchant, 19, living here, appeared with the Jews Hersz Żelechowski [tentative], synagogue attendant, 48, and Eliasz Berek Horyn, merchant, 34, residents of this town. He presented a female child born yesterday at 6 a.m. to his wife Szejndl née Zylberszatz, 19, here in Łódź. At the ceremony she received the name Cyrl. The act was then read and signed by us and the witnesses because the declarant stated he cannot write."
+  ],
+  "signatures": "Hersz Żelechowski (?) · Eliasz Berek Horyn · ✒",
+  "notes": [
+   "שם האם Zylberszatzów תומך בקריאת זילברשץ. האב לא חתם.",
+   "Zylberszatzów supports the reading Zilberszatz. The father did not sign."
+  ],
+  "related": [
+   "WA-1852-B110",
+   "WA-1855-B38",
+   "WA-1865-B128",
+   "WA-1891-D240"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ab",
+     "gi"
+    ],
+    "children": [
+     "c2"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1852-B110",
+  "title": [
+   "וולף לייב וגובסקי",
+   "Wolf Lajb Wagowski"
+  ],
+  "type": "B",
+  "number": "110",
+  "event": "1852-11-11",
+  "written": "1852-11-13",
+  "people": [
+   {
+    "person": "wl",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "gi",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "ber",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "jw",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809428-1852B110",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום אחד / שלושה עשר בנובמבר 1852, בשעה שמונה בבוקר. הופיע היהודי אברם וגובסקי, פועל שכיר, בן עשרים ואחת שנים, המתגורר בלודז׳, ובנוכחות העדים היהודים לייזר ברגייר (Lajzer Bergier), בעל בית קפה, בן ארבעים ושש שנים, ויהודה וולף, אופה בן ארבעים ושמונה שנים, המתגוררים בלודז׳, הציג לנו ילד ממין זכר, אשר נולד שלשום בשעה שתיים אחר חצות הלילה מאשתו הינדל שיינדל לבית זילברשץ, בת עשרים שנים, בלודז׳. בעת הצגת הילד לצורך הענקת שמו ניתן לו השם וולף לייב. לאחר מכן הוקרא המסמך ונחתם על ידינו ועל ידי העדים, שכן המתייצב אינו יודע לכתוב.",
+   "Drawn up in Łódź on 1/13 November 1852 at 8 a.m. Abram Wagowski, Jewish wage laborer, 21, living in Łódź, appeared with Jewish witnesses Lajzer Bergier, café owner, 46, and Juda Wolf, baker, 48, residents of Łódź. He presented a male child born the day before yesterday at 2 a.m. to his wife Hindel Szejndl née Zylberszatz, 20, in Łódź. On presentation for naming he received the names Wolf Lajb. The act was then read and signed by us and the witnesses because the declarant cannot write."
+  ],
+  "signatures": "J. Wolf · L. Bergier · ✒",
+  "notes": [
+   "השם ניתן בעת הצגת הילד. האב אינו חתום כאן, אך חתם ב־1855.",
+   "The child was named on presentation. The father did not sign here but signed in 1855."
+  ],
+  "related": [
+   "WA-1851-B17",
+   "WA-1855-B38"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ab",
+     "gi"
+    ],
+    "children": [
+     "wl"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1853-D12",
+  "title": [
+   "מאיר בינם וגובסקי (1835)",
+   "Majer Binem Wagowski (1835)"
+  ],
+  "type": "D",
+  "number": "12",
+  "event": "1853-02-18?",
+  "written": "1853-02-18?",
+  "people": [
+   {
+    "person": "mb",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "ber",
+    "role": "r",
+    "probable": false
+   },
+   {
+    "person": "jw",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809428-1853D12",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום [היום היוליאני לא פוענח בוודאות, כנראה שישה] / שמונה עשר בפברואר 1853, בשעה שש בערב. התייצבו היהודים לייזר ברגייר, בעל בית קפה, בן ארבעים ושבע שנים, ויהודה וולף, אופה בן ארבעים ותשע שנים, המתגוררים בלודז׳, והצהירו כי היום בשעה חמש בבוקר נפטר בעיר זו היהודי מאיר בינים וגובסקי, רווק בן שמונה עשרה שנים, בנם של יעקב ודובריש בני הזוג וגובסקי, המתגוררים בלודז׳ ומתפרנסים מחייטות. לאחר שנוכחנו במו עינינו בפטירה, נקרא המסמך ונחתם.",
+   "Drawn up in Łódź on [Julian day uncertain, probably 6]/18 February 1853 at 6 p.m. The Jews Lajzer Bergier, café owner, 47, and Juda Wolf, baker, 49, residents of Łódź, appeared and stated that today at 5 a.m. the Jew Majer Binem Wagowski died in this town, unmarried, aged 18, son of Jakub and Dobrys Wagowski, spouses residing in Łódź and earning their livelihood by tailoring. Having seen the death for ourselves, the act was read and signed."
+  ],
+  "signatures": "Juda Wolf · Lajzer Bergier · ✒",
+  "notes": [
+   "התאריך דהוי. בן יעקב ודובריש, בנפרד מבן אברם שנולד ב־1855.",
+   "Date faded. The son of Jakub and Dobrys is distinct from Abram’s son born in 1855."
+  ],
+  "related": [
+   "WA-1855-B38",
+   "WA-9880-R200"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1854-M10",
+  "title": [
+   "לייזר קורק · שרה רבקה וגובסקה",
+   "Lajzer Korek · Sura Rywka Wagowska"
+  ],
+  "type": "M",
+  "number": "10",
+  "event": "1854-03-30?",
+  "written": "1854-03-31?",
+  "people": [
+   {
+    "person": "lk",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "sr",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "ber",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Korek"
+  ],
+  "places": [
+   "Łódź",
+   "Kłodawa"
+  ],
+  "scan": null,
+  "source": "LDS809428-1854M10",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום תשעה עשר / שלושים ואחד במרס 1854, בשעה העשירית בבוקר. הופיע היהודי יחזקאל (השקל) נאומברג [קריאה משוערת], הרב המקומי, ובנוכחות העדים היהודים לייזר ברגייר, בעל בית קפה, בן ארבעים ושמונה שנים, ואיצק קוך [קריאה משוערת], שמש בית הכנסת, בן שלושים ושמונה שנים, המתגוררים בלודז׳, הצהיר לפנינו כי אתמול, בהסכמת הצדדים והורי בני הזוג שנכחו, נערכו נישואין יהודיים דתיים בין לייזר קורק, רווק, שלפי תעודת הלידה המצורפת בן שמונה עשרה שנים, המתגורר בעיר קלודבה (Kłodawa) אצל הוריו יענקל מיכל (?) ואסתר (?) בני הזוג קורק, העוסקים במסחר; לבין הבתולה שרה רבקה וגובסקה, אשר לפי הרישומים המקומיים נולדה ב־29 במרס 1838 בעיר לודז׳ ומתגוררת כאן אצל הוריה יעקב ודובריש בני הזוג וגובסקי, חייטים. לנישואין אלה קדמו שלוש הכרזות בתאריכים 23 בינואר / 4 בפברואר, 30 בינואר / 11 בפברואר, ו־6 / 18 בפברואר של השנה הנוכחית, שהתפרסמו בבתי הכנסת של קלודבה ולודז׳. לא הייתה התנגדות לנישואין. בני הזוג הצהירו בפנינו שלא ערכו הסכם טרום־נישואין. לאחר מכן הוקרא המסמך ונחתם על ידינו, הרב והעדים, שכן יתר המתייצבים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on 19/31 March 1854 at 10 a.m. Yechezkel (Heszel) Naumberg [tentative], local Jewish rabbi, appeared with the Jewish witnesses Lajzer Bergier, café owner, 48, and Icek Koch [tentative], synagogue attendant, 38, residents of Łódź. He declared before us that yesterday, with the consent of the parties and their parents who were present, a Jewish religious marriage took place between Lajzer Korek, bachelor, aged 18 according to the attached birth certificate, living in Kłodawa with his parents Jankiel Michal (?) and Ester (?) Korek, traders, and the maiden Sura Rywka Wagowska, born in Łódź on 29 March 1838 according to local records and living here with her parents Jakub and Dobrys Wagowski, tailors.\n\nThree banns preceded this marriage on 23 January/4 February, 30 January/11 February and 6/18 February of this year in the synagogues of Kłodawa and Łódź. There was no objection. The couple declared before us that they made no prenuptial agreement. The act was then read and signed by us, the rabbi and the witnesses, as the others present cannot write."
+  ],
+  "signatures": "L. Bergier · I. Koch (?) · H. Naumberg (?) · ✒",
+  "notes": [
+   "תאריך לידת הכלה מפורש. השם הנוסף שרה ותאריך הלידה דורשים זהירות בהתאמה לרבקה. קריאת שמות הורי החתן מסופקת.",
+   "The bride’s birth date is explicit. The additional name Sura and the date call for caution in matching Ryfka. The groom’s parents’ names are tentative."
+  ],
+  "related": [
+   "WA-1838-B5",
+   "WA-1858-D4",
+   "WA-9880-R200"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "lk",
+     "sr"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1855-B38",
+  "title": [
+   "מאיר בינים וגובסקי (1855)",
+   "Majer Binem Wagowski (1855)"
+  ],
+  "type": "B",
+  "number": "38",
+  "event": "1855-04-26",
+  "written": "1855-04-27",
+  "people": [
+   {
+    "person": "mb2",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "gi",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809428-1855B38",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום חמישה עשר / עשרים ושבעה באפריל 1855, בשעה שמונה בבוקר. הופיע היהודי אברם וגובסקי, סוחר בן עשרים וארבע שנים, המתגורר בלודז׳, ובנוכחות העדים היהודים יודקה ישראלוביץ׳, חייט בן שישים שנים, ודוד יוסלוביץ׳, כובען בן שלושים ותשע שנים, המתגוררים בלודז׳, הציג לנו ילד ממין זכר אשר נולד אתמול בשעה שלוש בבוקר מאשתו הינדה שיינדל לבית זילברשץ, בת עשרים וחמש שנים, בלודז׳. בעת הצגת הילד ניתן לו השם מאיר בינים. לאחר מכן הוקרא המסמך ונחתם על ידינו ועל ידי המתייצב, שכן העדים אינם יודעים לכתוב.",
+   "Drawn up in Łódź on 15/27 April 1855 at 8 a.m. Abram Wagowski, Jewish merchant, 24, of Łódź, appeared with the Jews Judka Izraelowicz, tailor, 60, and Dawid Joselowicz, hatter, 39, residents of Łódź. He presented a male child born yesterday at 3 a.m. to his wife Hinda Szejndl née Zylberszatz, 25, in Łódź. On presentation he received the names Majer Binem. The act was then read and signed by us and the declarant because the witnesses cannot write."
+  ],
+  "signatures": "Wagowski Abram · ✒",
+  "notes": [
+   "אברם חתם בעצמו. אין דרך לקבוע מתי למד לחתום. הילד נולד אחרי פטירת בן יעקב באותו שם.",
+   "Abram signed here. When he learned to do so is unknown. This child was born after the death of Jakub’s namesake son."
+  ],
+  "related": [
+   "WA-1851-B17",
+   "WA-1852-B110",
+   "WA-1853-D12",
+   "WA-1865-B128"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ab",
+     "gi"
+    ],
+    "children": [
+     "mb2"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1855-B63",
+  "title": [
+   "פנחס מאיר וגובסקי",
+   "Pinkus Majer Wagowski"
+  ],
+  "type": "B",
+  "number": "63",
+  "event": "1855-07-19",
+  "written": "1855-07-19",
+  "people": [
+   {
+    "person": "p",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "w",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809428-1855B63",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום שבעה / תשעה עשר ביולי 1855, בשעה שש אחר הצהריים. הופיע היהודי איזיק וגובסקי, סוחר בן שלושים ושתיים שנים [קריאה סבירה], המתגורר בלודז׳, ובנוכחות העדים היהודים מרדכה קוזלוביץ׳, סוחר בן שלושים ושלוש שנים, ויעקב וגובסקי, חייט בן שישים ושתיים שנים, המתגוררים בלודז׳, הציג לנו ילד ממין זכר אשר נולד היום בשעה חמש בבוקר מאשתו פייגה מחלה לבית בלומנשטיין, בת עשרים ושש שנים, בלודז׳. בעת הצגת הילד ניתנו לו השמות פנחס מאיר. לאחר מכן הוקרא המסמך ונחתם על ידינו, על ידי המתייצב ועל ידי אחד העדים, שכן העד השני אינו יודע לכתוב.",
+   "Drawn up in Łódź on 7/19 July 1855 at 6 p.m. Eyzyk Wagowski, Jewish merchant, 32 [probable reading], of Łódź, appeared with the Jews Mordka Kozłowicz, merchant, 33, and Jakób Wagowski, tailor, 62, residents of Łódź. He presented a male child born today at 5 a.m. to his wife Fajga Machla née Blumenstein, 26, in Łódź. On presentation he received the names Pinkus Majer. The act was then read and signed by us, the declarant and one witness, as the second witness cannot write."
+  ],
+  "signatures": "Eyzyk Wagowski · Mordka Kozłowic · ✒",
+  "notes": [
+   "העד הוא יעקב וגובסקי, חייט בן 62. הוא לא חתם. יליד 1786 היה בן כ־69 ולכן הזיהוי עם הסב משוער. חתימת אייזיק נראית.",
+   "The witness is Jakób Wagowski, a tailor aged 62. He did not sign. A man born in 1786 would be about 69, making the grandfather identification tentative. Eyzyk signed."
+  ],
+  "related": [
+   "WA-9880-R200",
+   "WA-9893-R353",
+   "WA-78-R664",
+   "WA-1860-B78",
+   "WA-1874-M16",
+   "WA-1894-M421",
+   "WA-1898-D980"
+  ],
+  "links": {
+   "JRI-Poland": "https://jri-poland.org/record?id=0617de0b-c8c4-44bd-ba22-cbaa2dbb9e32"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ey",
+     "fm"
+    ],
+    "children": [
+     "p"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1858-D4",
+  "title": [
+   "דובריש וגובסקה",
+   "Dobrys Wagowska"
+  ],
+  "type": "D",
+  "number": "4",
+  "event": "1858-01-26?",
+  "written": "1858-01-26?",
+  "people": [
+   {
+    "person": "d",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "h",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "k",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "k",
+    "probable": false
+   },
+   {
+    "person": "race",
+    "role": "k",
+    "probable": false
+   },
+   {
+    "person": "ruda",
+    "role": "k",
+    "probable": false
+   },
+   {
+    "person": "hor",
+    "role": "r",
+    "probable": false
+   },
+   {
+    "person": "lip",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809428-1858D4",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום [כנראה ארבעה עשר] / עשרים ושישה בינואר 1858, בשעה הרביעית אחר הצהריים. התייצבו היהודים אליאש ברק הורין, שמש בית הכנסת, בן ארבעים ושתיים שנים, ופישל ליפסקי, פועל שכיר בן שלושים ושמונה שנים, המתגוררים בלודז׳, והצהירו כי היום בשמונה בבוקר נפטרה בעיר זו היהודייה דובריש וגובסקה, אשת חייט בת שישים ושש שנים, שהתגוררה בלודז׳, והותירה אחריה את בעלה יעקב וארבעה ילדים – איזיק, אברם, רצה ורודה רבקה. לאחר שנוכחנו במו עינינו בפטירה, הוקרא המסמך ונחתם.",
+   "Drawn up in Łódź on [probably 14]/26 January 1858 at 4 p.m. The Jews Eliasz Berek Horyn, synagogue attendant, 42, and Fiszel Lipski, wage laborer, 38, residents of Łódź, appeared and stated that today at 8 a.m. the Jewish woman Dobrys Wagowska, a tailor’s wife, aged 66, resident in Łódź, died here, leaving her husband Jakub and four children, Eyzyk, Abram, Race and Ruda Rywka. Having seen her death for ourselves, the act was read and signed."
+  ],
+  "signatures": "Eliasz Berek Horyn · Fiszel Lipski (?) · ✒",
+  "notes": [
+   "רודה רבקה ושרה רבקה עשויות להיות אותה אישה. הנוסח בשם ליפסקי פוענח בחלקו. התאריך דהוי.",
+   "Ruda Rywka and Sura Rywka may be the same woman. The wording for Lipski is partly unread. Date faded."
+  ],
+  "related": [
+   "WA-1854-M10",
+   "WA-9880-R200",
+   "WA-1838-B5"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1860-B78",
+  "title": [
+   "מושק וולק וגובסקי",
+   "Mosiek Wolek Wagowski"
+  ],
+  "type": "B",
+  "number": "78",
+  "event": "1860-06-19",
+  "written": "1860-06-20",
+  "people": [
+   {
+    "person": "mw",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "hor",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "lip",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809429-1860B78",
+  "kind": "primary",
+  "text": [
+   "78. לודז׳. נערך בעיר לודז׳ ביום העשרים ביוני שנת אלף שמונה מאות ושישים, בשעה ארבע אחר הצהריים. התייצב היהודי אייזיק וגובסקי, סוחר, בן שלושים ושתיים שנים, המתגורר בלודז׳, ובנוכחות העדים היהודים אליהו־ברק הורין (Eliasz Berek Horyn), שמש בית הכנסת, בן ארבעים ושלוש שנים, ופישל ליפסקי (Fiszel Lipski), פועל שכיר, בן שלושים ושמונה שנים, המתגוררים בלודז׳, הציג בפנינו ילד ממין זכר שנולד ביום הקודם, בשעה שבע בבוקר, לאשתו פייגה מחלה מבית בלומנשטיין, בת עשרים ושש שנים, בלודז׳. לילד זה ניתן בעת מסירת ההודעה השם מושק וולק. לאחר מכן נקראה תעודה זו ונחתמה על ידינו ועל ידי העדים, משום שהמתייצב אינו יודע לכתוב.",
+   "78. Łódź. Drawn up in Łódź on 20 June 1860 at 4 p.m. Eyzyk Wagowski, Jewish merchant, 32, of Łódź, appeared and in the presence of Jewish witnesses Eliasz Berek Horyn, synagogue attendant, 43, and Fiszel Lipski, wage laborer, 38, residents of Łódź, presented a male child born the preceding day at 7 a.m. to his wife Fajga Machla née Blumenstein, 26, in Łódź. On notification he received the names Mosiek Wolek. The act was then read and signed by us and the witnesses because the declarant cannot write."
+  ],
+  "signatures": "Eliasz Berek Horyn · Fiszel Lipski · J. Klewe (?)",
+  "notes": [
+   "האב אינו חתום. גילי ההורים זהים לאלה שנמסרו ב־1855 למרות פער של חמש שנים.",
+   "Father did not sign. The parents’ reported ages are unchanged since 1855 despite five years passing."
+  ],
+  "related": [
+   "WA-1855-B63",
+   "WA-1862-B391",
+   "WA-26-R3"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-1862-B391",
+  "title": [
+   "לייזר שייע וגובסקי",
+   "Lajzer Szyje Wagowski"
+  ],
+  "type": "B",
+  "number": "391",
+  "event": "1862-12-23",
+  "written": "1862-12-24",
+  "people": [
+   {
+    "person": "ls",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "hor",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "lip",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809429-1862B391",
+  "kind": "primary",
+  "text": [
+   "391. לודז׳. נערך בעיר לודז׳ ביום העשרים וארבעה בדצמבר שנת אלף שמונה מאות שישים ושתיים, בשעה שמונה בבוקר. התייצב היהודי אייזיק וגובסקי, סוחר, בן שלושים ושמונה שנים, המתגורר בלודז׳, ובנוכחות העדים היהודים אליהו־ברק הורין, שמש בית הכנסת, בן ארבעים ותשע שנים, ופישל ליפסקי, פועל שכיר, בן שלושים ותשע שנים, המתגוררים בלודז׳, הציג בפנינו ילד ממין זכר, שנולד ביום הקודם בשעה שבע בבוקר, לאשתו פייגה מחלה מבית בלומנשטיין, בת שלושים ושתיים שנים, בלודז׳. לילד זה ניתן בעת מסירת ההודעה השם לייזר שייע. לאחר מכן נקראה התעודה ונחתמה.",
+   "391. Łódź. Drawn up in Łódź on 24 December 1862 at 8 a.m. Eyzyk Wagowski, Jewish merchant, 38, of Łódź, appeared and in the presence of Jewish witnesses Eliasz Berek Horyn, synagogue attendant, 49, and Fiszel Lipski, wage laborer, 39, residents of Łódź, presented a male child born the preceding day at 7 a.m. to his wife Fajga Machla née Blumenstein, 32, in Łódź. On notification he received the names Lajzer Szyje. The act was then read and signed."
+  ],
+  "signatures": "Eliasz Berek Horyn · E. Wagowski · Fiszel Lipski · ✒",
+  "notes": [
+   "שני ההורים התבגרו ברישום בשש שנים בתוך כשנתיים וחצי. הפעם האב חתם.",
+   "Both reported ages rose six years in about two and a half years. Here the father signed."
+  ],
+  "related": [
+   "WA-1860-B78",
+   "WA-1864-B386"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ey",
+     "fm"
+    ],
+    "children": [
+     "ls"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1864-B386",
+  "title": [
+   "חיה סורה וגובסקה",
+   "Haja Sura Wagowska"
+  ],
+  "type": "B",
+  "number": "386",
+  "event": "1864-08-17",
+  "written": "1864-08-25",
+  "people": [
+   {
+    "person": "hs",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809430-1864B386",
+  "kind": "primary",
+  "text": [
+   "386. נערך בעיר לודז׳ ביום השלושה עשר / העשרים וחמישה באוגוסט שנת אלף שמונה מאות שישים וארבע, בשעה שלוש אחר הצהריים. התייצב אייזיק וגובסקי, סוחר בן ארבעים שנים המתגורר בלודז׳, בנוכחות העדים שמואל ולנר (Szmuel Welner; קריאה משוערת), אורג בן שלושים וארבע שנים, ומיכאל סוכצ׳בסקי (Michał Sochaczewski; קריאה משוערת), שומר בן ארבעים וארבע שנים, המתגוררים בלודז׳. הוא הציג בפנינו ילדה ממין נקבה שנולדה כאן בלודז׳ ביום החמישה / השבעה עשר בחודש ובשנה הנוכחיים, בשעה שבע בבוקר, לאשתו פייגה מחלה מבית בלומנשטיין, בת שלושים וחמש שנים, ואשר ניתן לה השם חיה סורה. תעודה זו נקראה ונחתמה על ידינו, על ידי האב ועל ידי העדים.",
+   "386. Drawn up in Łódź on 13/25 August 1864 at 3 p.m. Eyzyk Wagowski, merchant, 40, of Łódź, appeared with witnesses Szmuel Welner [tentative], weaver, 34, and Michał Sochaczewski [tentative], watchman, 44, residents of Łódź. He presented a female child born here on the fifth/seventeenth of this month and year at 7 a.m. to his wife Fajga Machla née Blumenstein, 35, and named Haja Sura. The act was read and signed by us, the father and witnesses."
+  ],
+  "signatures": "E. Wagowski · Szmuel Welner (?) · M. Sochaczewski (?) · ✒",
+  "notes": [
+   "ההורים, העיר ושם הילדה תואמים לתעודת הפטירה. שמות העדים מסופקים.",
+   "Parents, city and child’s name match the death act. Witness readings are tentative."
+  ],
+  "related": [
+   "WA-1870-D135",
+   "WA-1862-B391"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ey",
+     "fm"
+    ],
+    "children": [
+     "hs"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1865-B128",
+  "title": [
+   "אהרן וגובסקי",
+   "Aron Wagowski"
+  ],
+  "type": "B",
+  "number": "128",
+  "event": "1865-06-14",
+  "written": "1865-06-19?",
+  "people": [
+   {
+    "person": "ar",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "gi",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS809430-1865B128",
+  "kind": "primary",
+  "text": [
+   "128. נערך בעיר לודז׳ ביום השבעה / התשעה עשר ביוני שנת אלף שמונה מאות שישים וחמש, בשעה אחת עשרה בבוקר. התייצב אברהם וגובסקי, חייט בן שלושים ושלוש שנים, המתגורר בלודז׳, בנוכחות העדים מאיר לובינסקי (Majer Lubiński; קריאה משוערת), סוכן/מתווך בן שלושים ושלוש שנים, ויוסף רפפורט (Josef Rapoport), אורג בן עשרים וחמש שנים, המתגוררים בלודז׳, והציג בפנינו ילד ממין זכר שנולד בלודז׳ ביום השני / הארבעה עשר בחודש ובשנה הנוכחיים, בשעה ארבע בבוקר, לאשתו שיינדלה מבית זילברשאץ, בת שלושים שנים. לילד ניתן בברית המילה השם אהרן. לאחר מכן נקראה תעודה זו ונחתמה על ידינו, על ידי האב ועל ידי העדים.",
+   "128. Drawn up in Łódź on 7/19 June 1865 at 4 p.m. Abram Wagowski, tailor, 33, of Łódź, appeared with witnesses Majer Lubiński [tentative], agent or broker, 33, and Josef Rapoport, weaver, 25, residents of Łódź, and presented a male child born in Łódź on the second/fourteenth of this month and year at 4 a.m. to his wife Szejndla née Zilberszatz, 30. At circumcision he received the name Aron. The act was then read and signed by us, the father and witnesses."
+  ],
+  "signatures": "Abram Wagowski · M. [?] · J. Rapoport · Pahlen (?)",
+  "notes": [
+   "שם הנעורים נקרא כנראה זילברשץ. האיות המדויק מסופק.",
+   "The probable maiden name is Zilberszatz. Exact spelling remains uncertain."
+  ],
+  "related": [
+   "WA-1851-B17",
+   "WA-1855-B38"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ab",
+     "gi"
+    ],
+    "children": [
+     "ar"
+    ],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1870-B73",
+  "title": [
+   "רוחלה וגובסקה",
+   "Ruchla Wagowska"
+  ],
+  "type": "B",
+  "number": "73",
+  "event": "1870-04-25",
+  "written": "1870-05-02",
+  "people": [
+   {
+    "person": "ru",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "ah",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "hm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "bla",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "koch",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Szpiro"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS767144-1870B73",
+  "kind": "primary",
+  "text": [
+   "73. נערך במשרד פקיד המעמד האזרחי של בעלי האמונה הלא־נוצרית, ראש עיריית לודז׳, בשנת אלף שמונה מאות ושבעים, ביום העשרים באפריל (השני במאי), בשעה עשר בבוקר. התייצב אברהם הירש וגובסקי (Abram Hersz Wagowski), פועל יומי, המתגורר בלודז׳ בבית מספר מאתיים שבעים וארבע, ובנוכחות מרקוש בלכמן (Markus Blachman), בן חמישים ושלוש שנים, ויוסק קוך (Josek Koch), בן שישים שנים, שמשי בית הכנסת המתגוררים בלודז׳, הציג בפנינו ילדה ממין נקבה, בהודיעו שהיא נולדה בלודז׳ ביום השלושה עשר באפריל (העשרים וחמישה באפריל) של השנה הנוכחית, בשעה שבע בבוקר, מאשתו חנה מלכה (Hana Malka) מבית שפירו (Szpiro), בת עשרים שנים. לילדה זו ניתן בטקס הדתי השם רוחלה (Ruchla). תעודה זו נקראה ונחתמה על ידינו ועל ידי העדים. האב הצהיר כי אינו יודע קרוא וכתוב. ראש העיר.",
+   "73. Drawn up at the office of the civil registrar for non-Christian faiths, the mayor of Łódź, in 1870, on 20 April (2 May) at 10 a.m. Abram Hersz Wagowski, day laborer living at house 274 in Łódź, appeared and in the presence of Markus Blachman, 53, and Josek Koch, 60, synagogue attendants living in Łódź, presented a female child. He declared that she was born in Łódź on 13 April (25 April) this year at 7 a.m. to his wife Hana Malka née Szpiro, 20. At the religious ceremony she received the name Ruchla. The act was read and signed by us and the witnesses. The father declared he could neither read nor write. The mayor."
+  ],
+  "signatures": "M. Blachman · Josek Koch · ✒",
+  "notes": [
+   "הכתיב הלטיני Szpiro ברור. גיל האב חסר. ההתאמה לאברם הרש מפנקס 353 משוערת.",
+   "Latin Szpiro is clear. Father’s age is absent. Matching him to Abram Hersz on folio 353 is tentative."
+  ],
+  "related": [
+   "WA-9893-R353"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ah",
+     "hm"
+    ],
+    "children": [
+     "ru"
+    ],
+    "probable": true
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1870-D135",
+  "title": [
+   "חיה סורה וגובסקה",
+   "Haja Sura Wagowska"
+  ],
+  "type": "D",
+  "number": "135",
+  "event": "1870-07-15",
+  "written": "1870-07-16",
+  "people": [
+   {
+    "person": "hs",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "bla",
+    "role": "r",
+    "probable": false
+   },
+   {
+    "person": "koch",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "LDS767144-1870D135",
+  "kind": "primary",
+  "text": [
+   "135. נערך במשרד פקיד המעמד האזרחי של בעלי האמונה הלא־נוצרית, ראש עיריית לודז׳, בשנת אלף שמונה מאות ושבעים, ביום הרביעי (השישה עשר) ביולי, בשעה שתיים אחר הצהריים. התייצבו מרקוש בלכמן, בן חמישים ושלוש שנים, ויוסק קוך, בן שישים שנים, שמשי בית הכנסת המקומיים, והצהירו כי ביום הקודם, בשעה שלוש בבוקר, מתה בלודז׳ חיה סורה וגובסקה (Haja Sura Wagowska), בת שש שנים, בתו של סוחר, ילידת העיר לודז׳, בתם של אייזיק ופייגה מחלה מבית בלומנשטיין, בני הזוג וגובסקי, המתגוררים בלודז׳ בבית מספר מאתיים שבעים וחמש. לאחר אימות מראית עין של מותה של חיה סורה וגובסקה, נקראה תעודה זו ונחתמה על ידינו ועל ידי המצהירים. ראש העיר.",
+   "135. Drawn up at the office of the civil registrar for non-Christian faiths, the mayor of Łódź, in 1870, on 4 (16) July at 2 p.m. Markus Blachman, 53, and Josek Koch, 60, local synagogue attendants, appeared and declared that the preceding day at 3 a.m. Haja Sura Wagowska died in Łódź, aged six, a merchant’s daughter born in Łódź to Eyzyk and Fajga Machla née Blumenstein, spouses Wagowski living at house 275 in Łódź. After visual confirmation of Haja Sura Wagowska’s death, the act was read and signed by us and the declarants. The mayor."
+  ],
+  "signatures": "Josek Koch · M. Blachman · ✒",
+  "notes": [
+   "הגיל נרשם כשש, כחודש לפני יום הולדתה השישי. אין סיבת פטירה.",
+   "Age given as six, about a month before her sixth birthday. No cause recorded."
+  ],
+  "related": [
+   "WA-1864-B386"
+  ],
+  "links": {},
+  "transcript": null,
+  "withheld": true
+ },
+ {
+  "id": "WA-9880-R200",
+  "title": [
+   "בית 90 א׳ · משפחת יעקב",
+   "House 90 A · Jakub’s household"
+  ],
+  "type": "R",
+  "number": "200",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "j",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "race",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "hana",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "mb",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "hu",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "sr",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź",
+   "Stryków",
+   "Lutomiersk"
+  ],
+  "scan": null,
+  "source": "PL_39_221_9880_200",
+  "kind": "primary",
+  "text": [
+   "כותרות העמודות: מספר הבית; סוג הבית; שם ושם המשפחה של התושב; מין (זכר/נקבה); תאריך הלידה (יום, חודש ושנה); מצב משפחתי; מעמד מלידה; דת; מקצוע, מלאכה או דרך אחרת להתפרנס; מקום הלידה; מאין הגיעו; הערות. דף מסומן A, מספר 200. בית 90, אות A. סוג הבית לא מולא. כל בני המשפחה רשומים בני המעמד העירוני הישן (Staro, בעמודת מעמד; המונח מקוצר), בני דת משה.\nיעקב (Jakob) וגובסקי, זכר, יליד 1786, נשוי, בעל הבית וחייט; נולד בסטריקוב (Strykow).\nדובריש (Dobrys), נקבה, ילידת 1795 [קריאת הספרות אינה ודאית לחלוטין], נשואה, אשתו; נולדה בלוטומיירסק (Lutomiersk), הגיעה מסטריקוב.\nראצה (Race), נקבה, ילידת 1822, רווקה, בת, נולדה בלודז׳.\nאייזיק (Eyzyk), זכר, יליד 1824, רווק, בן, נולד בלודז׳.\nחנה (Hane), נקבה, ילידת 1830, רווקה, בת, נולדה בלודז׳; בהערות: נפטרה (Umarła).\nאברם (Abram), זכר, יליד 1832, רווק, בן, נולד בלודז׳.\nמאייר בינם (Maier Binem), זכר, נולד 20 בינואר 1835, רווק, בן, יליד לודז׳.\nאודס (Udes), נקבה, נולדה 20 בינואר 1835, רווקה, בת, ילידת לודז׳; בהערות: נפטרה.\nבסוף הדף נוספה סורה ריפקה וגובסקה (Sure Ryfka Wagowska), נקבה, ילידת 1838, רווקה, בת יעקב (Córka Jak[oba]), נולדה בלודז׳.\n[תושבים שאינם בני המשפחה הושמטו.]",
+   "Column headings: house number, type of house, resident’s full name, sex (male/female), birth date (day, month and year), marital status, estate at birth, religion, occupation, craft or other livelihood, birthplace, origin and remarks. Sheet A, no. 200. House 90, letter A. House type blank. The family are all of the old urban estate (abbreviated Staro in the estate column), of the Mosaic faith.\n\nJakob Wagowski, male, born 1786, married, homeowner and tailor, born in Stryków.\n\nDobrys, female, born 1795 [digits uncertain], married, his wife, born in Lutomiersk, came from Stryków.\n\nRace, female, born 1822, single, daughter, born in Łódź.\n\nEyzyk, male, born 1824, single, son, born in Łódź.\n\nHane, female, born 1830, single, daughter, born in Łódź. Note: died (Umarła).\n\nAbram, male, born 1832, single, son, born in Łódź.\n\nMaier Binem, male, born 20 January 1835, single, son, born in Łódź.\n\nUdes, female, born 20 January 1835, single, daughter, born in Łódź. Note: died.\n\nAdded at the foot: Sure Ryfka Wagowska, female, born 1838, single, daughter of Jakub (Córka Jak[oba]), born in Łódź.\n[Unrelated residents omitted.]"
+  ],
+  "signatures": null,
+  "notes": [
+   "יעקב יליד סטריקוב 1786 לפי הפנקס. 20 בינואר 1835 משותף למאיר בינם ולהודס, אולי תאומים. אין כאן תעודות לידה.",
+   "The register places Jakub’s birth in Stryków in 1786. Majer Binem and Hudes share 20 January 1835, possibly twins. These are register entries."
+  ],
+  "related": [
+   "WA-1837-D27",
+   "WA-1839-D6",
+   "WA-1853-D12",
+   "WA-9893-R353",
+   "WA-1830-B22",
+   "WA-1838-B5",
+   "WA-1854-M10",
+   "WA-1855-B63",
+   "WA-1858-D4",
+   "WA-book-L26",
+   "WA-book-L207",
+   "WA-1893-D1085"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "ey",
+     "hana",
+     "ab",
+     "mb",
+     "hu",
+     "sr",
+     "race"
+    ],
+    "probable": false
+   }
+  ],
+  "years": [
+   "1786",
+   "1795",
+   "1822",
+   "1824",
+   "1830",
+   "1832",
+   "1835",
+   "1838"
+  ],
+  "milestones": [
+   {
+    "person": "j",
+    "date": "1786",
+    "label": [
+     "לידה בסטריקוב לפי פנקס 200",
+     "Birth in Stryków per folio 200"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-9893-R353",
+  "title": [
+   "בית 135 · יעקב ואייזיק",
+   "House 135 · Jakub and Eyzyk"
+  ],
+  "type": "R",
+  "number": "353",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "j",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "cy",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "z",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "gold",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ryf",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ela",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ah",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "p",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "mo",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "mw",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź",
+   "Ujazd",
+   "Lutomiersk",
+   "Bałuty"
+  ],
+  "scan": null,
+  "source": "PL_39_221_9893_353",
+  "kind": "primary",
+  "text": [
+   "כותרות: מספר בית; מספר סידורי; שמות ושמות משפחה (גברים ונשים, שם נעורים ומנישואין קודמים); שמות הורים ושם הנעורים של האם; תאריך ומקום לידה; נשוי/נשואה או לא; מוצא/מעמד; דת; פרנסה; מקום המגורים הקודם; הערות על שינויי מצב, כגון פטירה, העברה ומעבר בית לפי סעיף 15. בכל השורות הרלוונטיות: מוצא עירוני (Miejskie), דת משה (Mojżeszowe), ומגורים קודמים בית 135 (הקיצור הבא אינו מפוענח בוודאות).\n1. יעקב (Jakób) וגובסקי, בן זלק וצירל (Zelka i Cyrli), שנת לידה 1786, מקום הלידה ריק, נשוי, בעל בית. הערה ברוסית: נפטר ב־15/27 בספטמבר 1870.\n2. גולדה וגובסקה, בת סנדר ומאשה [אולי Mascha, אין קריאה ודאית], נולדה 1812, מקום לידה לא ידוע, נשואה, לצד בעלה. הערה בדבר קביעת גילה לפי סעיף 15 להוראה [שאר הפרטים והחתימה אינם ודאיים]; חותמת אדומה: נרשמה בספר החדש מס׳ 135, עמ׳ 2.\n3. ריפקה וגובסקה (Ryfka), בת וולף וגולדה, נולדה 5 בפברואר 1849, עיר [כנראה פביאניצה, קריאה לא ודאית], רווקה וחיה לצד הוריה. הערה: הועברה תחת מס׳ 135, מס׳ סידורי [לא פוענח]; חתימה לא מזוהה.\n4. אלה (Ela) וגובסקה, בת וולף וגולדה, נולדה 24 באוקטובר 1850, מקום לידה [נראה יישוב קונסטנטינוב, לא ודאי], רווקה לצד הוריה. הערה: הועברה להלן, תחת מס׳ סידורי 39; חתימה לא מזוהה.\n5. אייזיק (Ajzyk) וגובסקי, בן יעקב ודובריש לבית אברם (Dobrysz z Abramów), נולד 24 באוקטובר 1824 בלודז׳, נשוי, סוחר. הערה ברוסית: נפטר ב־13/26 ביוני 1900.\n6. פייגה מחלה וגובסקה לבית בלומנשטיין, בת וולף וריפקה, נולדה 19 במרץ 1829 [שנת 1828 נמחקה], בעיר אויאזד (Ujazd), מחוז ברז׳יני; נשואה וחיה עם בעלה. חותמת: נרשמה בספר החדש מס׳ 135, עמ׳ 3.\n7. אברם הרש (Abram Hersz) וגובסקי, בן יעקב ופייגה בלומנשטיין [כך נרשם!], נולד 2 בדצמבר 1847 בעיר אויאזד, מחוז ברז׳יני; במקור רווק ומתגורר עם הוריו, אחר כך נרשם נשוי. הערה ברוסית: נפטר בבאלוטי ב־2/14 באוגוסט 1894; אסמכתה מס׳ 5224 [פרטים נוספים לא פוענחו]. הערה נוספת על באלוטי, מס׳ 7 [לא ודאית].\n8. פינקוס וגובסקי, בן אייזיק ופייגה בלומנשטיין, נולד 19 ביולי 1855 [שנת לידה תוקנה ברישום], בלודז׳, רווק וחי עם הוריו. הערה ברוסית: הועבר לגמינה לוטומיירסק, מחוז לאסק, לפי מסמך מ־10 באוגוסט 1875, מס׳ 2189 [קריאה משוערת]; המשך ההערה לא פוענח.\n9. מורדקה וגובסקי, בן אייזיק ופייגה, נולד בשנת 1856 בלודז׳, רווק לצד הוריו. הערת מעמד/תיקון לא פוענחה במלואה. חותמת: נרשם בספר החדש מס׳ 135, עמ׳ 12.\n10. וולק מושק וגובסקי, בן אייזיק ופייגה בלומנשטיין, נולד 19 ביוני 1860 בלודז׳, רווק לצד הוריו. חותמת: נרשם בספר החדש מס׳ 135, עמ׳ 3. הערות בכתב יד נוספות לא פוענחו בוודאות.\nהמרשם מכיל תיקוני דיו, מחיקות וחותמות מנהליות. אין תאריך יחיד של עריכת כל הדף; ההערות מעידות על עדכונים עד 1900 לפחות. החתימות המנהליות לא זוהו בוודאות.",
+   "Headings: house and sequence numbers, full names (men and women, maiden and former married names), parents and mother’s maiden name, date and place of birth, marital status, origin or estate, religion, livelihood, previous residence and changes such as death, transfer or move under §15. All relevant entries show urban origin (Miejskie), Mosaic faith (Mojżeszowe) and previous residence at house 135 [following abbreviation uncertain].\n\n1. Jakób Wagowski, son of Zelka and Cyrl (Zelka i Cyrli), born 1786, birthplace blank, married, homeowner. Russian note: died 15/27 September 1870.\n\n2. Golda Wagowska, daughter of Sander and Mascha [?], born 1812, place unknown, married, with her husband. Age determination under §15 of the directive [further details and signature uncertain]. Red stamp: entered in new book 135, p. 2.\n\n3. Ryfka Wagowska, daughter of Wolf and Golda, born 5 February 1849 in [probably Pabianice], single with parents. Transferred under no. 135, sequence number [unread]. Unidentified signature.\n\n4. Ela Wagowska, daughter of Wolf and Golda, born 24 October 1850 in [possibly Konstantynów], single with parents. Transferred below to entry 39. Unidentified signature.\n\n5. Ajzyk Wagowski, son of Jakub and Dobrysz z Abramów, born 24 October 1824 in Łódź, married, merchant. Russian note: died 13/26 June 1900.\n\n6. Fajga Machla Wagowska née Blumenstein, daughter of Wolf and Ryfka, born 19 March 1829 [1828 erased] in Ujazd, Brzeziny district, married, with husband. Stamp: new book 135, p. 3.\n\n7. Abram Hersz Wagowski, son of Jakub and Fajga Blumenstein [as written], born 2 December 1847 in Ujazd, Brzeziny district, initially single with parents, later married. Russian note: died in Bałuty on 2/14 August 1894, ref. 5224 [more unread]. Further note on Bałuty, no. 7 [uncertain].\n\n8. Pinkus Wagowski, son of Ajzyk and Fajga Blumenstein, born 19 July 1855 [year corrected] in Łódź, single with parents. Russian note: transferred to Lutomiersk commune, Łask district, by document of 10 August 1875 no. 2189 [tentative], remainder unread.\n\n9. Mordka Wagowski, son of Ajzyk and Fajga, born 1856 in Łódź, single with parents. Status or correction note partly unread. Stamp: new book 135, p. 12.\n\n10. Wolek Mosiek Wagowski, son of Ajzyk and Fajga Blumenstein, born 19 June 1860 in Łódź, single with parents. Stamp: new book 135, p. 3. Additional handwriting uncertain.\n\nThe register contains ink corrections, deletions and administrative stamps. No single compilation date applies. Notes extend to at least 1900. Administrative signatures uncertain."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה.",
+   "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda."
+  ],
+  "related": [
+   "WA-1839-D6",
+   "WA-1855-B63",
+   "WA-1870-B73",
+   "WA-9880-R200",
+   "WA-78-R664",
+   "WA-26-R3",
+   "WA-26-R12",
+   "WA-1913-D84"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "z",
+     "cy"
+    ],
+    "children": [
+     "j"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "ey",
+     "fm"
+    ],
+    "children": [
+     "mo",
+     "mw"
+    ],
+    "probable": false
+   }
+  ],
+  "years": [
+   "1786",
+   "1812",
+   "1824",
+   "1828",
+   "1829",
+   "1847",
+   "1849",
+   "1850",
+   "1855",
+   "1856",
+   "1860",
+   "1870",
+   "1875",
+   "1894",
+   "1900"
+  ],
+  "milestones": [
+   {
+    "person": "j",
+    "date": "1870-09-27",
+    "label": [
+     "פטירה לפי פנקס 353",
+     "Death per folio 353"
+    ]
+   },
+   {
+    "person": "ey",
+    "date": "1824-10-24",
+    "label": [
+     "לידה בלודז׳ לפי פנקס 353",
+     "Birth in Łódź per folio 353"
+    ]
+   },
+   {
+    "person": "ey",
+    "date": "1900-06-26",
+    "label": [
+     "פטירה לפי פנקס 353",
+     "Death per folio 353"
+    ]
+   },
+   {
+    "person": "fm",
+    "date": "1829-03-19",
+    "label": [
+     "לידה באויאזד, שנת הלידה תוקנה",
+     "Birth in Ujazd, year corrected"
+    ]
+   },
+   {
+    "person": "ah",
+    "date": "1847-12-02",
+    "label": [
+     "לידה באויאזד לפי הפנקס",
+     "Birth in Ujazd per register"
+    ]
+   },
+   {
+    "person": "ah",
+    "date": "1894-08-14",
+    "label": [
+     "פטירה בבאלוטי לפי הפנקס",
+     "Death in Bałuty per register"
+    ]
+   },
+   {
+    "person": "mo",
+    "date": "1856",
+    "label": [
+     "לידה בלודז׳ לפי הפנקס",
+     "Birth in Łódź per register"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-78-R664",
+  "title": [
+   "בית 166 · פנחס מאיר ומשפחתו",
+   "House 166 · Pinkus Majer and family"
+  ],
+  "type": "R",
+  "number": "664",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "p",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "e",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "s",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "rub",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "rr",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "la",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "it",
+    "role": "h",
+    "probable": false
+   },
+   {
+    "person": "mp",
+    "role": "h",
+    "probable": false
+   },
+   {
+    "person": "dr",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ch",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "el",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Tobiasz",
+   "Wajsman",
+   "Blumenstein",
+   "Izraelewicz"
+  ],
+  "places": [
+   "Lutomiersk",
+   "Łódź",
+   "Przedbórz",
+   "Rawa Mazowiecka",
+   "Koziegłowy",
+   "Rudnik Wielki",
+   "Błaszki"
+  ],
+  "scan": null,
+  "source": "39/2153/0/6/78 · V · 664",
+  "kind": "primary",
+  "text": [
+   "הכותרות ברוסית: מספר הבית ומספר סידורי; שם ושם משפחה של גברים ושל נשים, לרבות שם נעוריהן ושמן מנישואין ראשונים; שמות ההורים ושם הנעורים של האם; יום, חודש ושנת הלידה; מקום הלידה; מצב משפחתי; מוצא; דת; מקורות פרנסה; מקום המגורים הקודם; הערות על שינויים במצב התושבים לפי סעיף 15. בכל השורות המוצא עירוני והדת יהודית. \n1. פינקוס מאיר וגובסקי, בן אייזיק ופייגה לבית בלומנשטיין, נולד 19 ביולי 1855 בעיר לודז׳, פלך פיוטרקוב. נשוי, פועל. מגורים קודמים: לודז׳, לפי אישור העברה משנת 1875; המספר נראה 33/2189. הערה בענייני שירות צבאי משנת 1876 [לא פוענחה במלואה]. נפטר בעיר לודז׳ ב־22 באוגוסט / 3 בספטמבר 1898. חתימת ראש הגמינה (חותמת אנדריי אולייניקוב, קריאה משוערת) והפקיד.\n2. אישה ששמה נמחק [השם הפרטי ושם הנעורים לא פוענחו בוודאות], בת דוד ורוחל, שם הנעורים של האם לא ידוע, שנת לידה 1852 על סמך מסמך הצהרה, בעיר פשדבוז׳ (Przedbórz), מחוז קונסקי, פלך ראדום; נשואה וחיה לצד בעלה. נרשמה לפי העתק מרשם בעקבות מסמך ממגיסטרט פשדבוז׳ ב־3 במאי 1886 מס׳ 830. הערה: נרשמה תחת מס׳ 79 בדף 257 כרך III לצד בעלה הרש קופר [שם הבעל בספק], משום שנרשמה בטעות אצל בני וגובסקי, ולכן נמחקה. חתימה וחותמת הרשות.\n3. ארלה מריה וגובסקה לבית וייסמן, בת רובין וסורה, לבית קופרשמיטץ [קריאה אפשרית של שם הנעורים: Купершмитцъ, אינה ודאית], נולדה ב־13 ביוני 1852 בפשדבוז׳, מחוז קונסקי, פלך ראדום. נשואה, חיה לצד בעלה. רישום לפי מסמך המגיסטרט בפשדבוז׳ מ־24 בנובמבר 1886 מס׳ 1452 [התאריך והמספר משוערים]. הערה: נפטרה בעיר לודז׳ ב־16/28 באוקטובר 1888. חתימות ראש הגמינה ופקיד.\n4. ריפקה רייזלה [השם השני בספק] וגובסקה, בת פינקוס וארלה מריה לבית וייסמן, ילידת 1879 על סמך מסמך הצהרה, בעיר לודז׳, רווקה, משרתת. מגורים קודמים בלודז׳. לפי מכתב רשות גמינה מ־30 בדצמבר 1891 מס׳ 1676 [מספר בספק], ומסמך המשך מ־4 בפברואר 1892 מס׳ 385, הועברה אל בעלה דוד וייסמן [שם המשפחה בספק]. נחתם בידי ראש הגמינה.\n5. חנה דינה וגובסקה, בת פינקוס וארלה מריה לבית וייסמן. שנת לידה 1876 לפי הצהרה [כך נראה ברישום הישן שנמחק]; לודז׳; רווקה, עם הוריה; מקום מגורים קודם לודז׳. נרשמה להלן במס׳ 7, כתיקון של רישום מוטעה, על סמך פרוטוקול לקביעת גיל מ־16/29 באוקטובר 1906 [קריאה משוערת]. חתימות ראש הגמינה והפקיד.\n6. לאיה וגובסקה, בת פינקוס וארלה מריה לבית וייסמן; שנת לידה 1883 [1881 נמחקה], לפי הצהרה; לודז׳; רווקה, עם הוריה; מקום מגורים קודם לודז׳. הערה בפולנית: נמחקה בעקבות רישומה אצל בעלה איזק־אייזיק טוביאש בעיר ראווה מזובייצקה (Rawa Mazowiecka). הבסיס: מכתב המגיסטרט של ראווה מזובייצקה מ־31 בינואר 1925 מס׳ 345. חותמת וחתימת ראש גמינת לוטומיירסק.\n7. חנה דינה וגובסקה [שם קודם מחוק], בת פינקוס וארלה מריה לבית וייסמן; בשנת 1886, על סמך הצהרה; היישוב והגמינה לוטומיירסק במחוז לאסק; רווקה, עם הוריה; מקום מגורים קודם לוטומיירסק. הערה ברוסית: נמחקה לפי הודעת ראש גמינת רודניק ויילקי במחוז בנדין מיום 30 במרץ 1913 מס׳ 1070, כיוון שנישאה למושק־יעקב פרל ונרשמה עמו ביישוב קוזיגלובי (Koziegłowy), בית מס׳ 170, בדף 1441 [הספרה האחרונה בספק]. חתימות ראש הגמינה והפקיד.\n8. דובריש ריקסה [השם השני בספק] וגובסקה, בת פינקוס וארלה מריה לבית וייסמן, שנת 1888 לפי הצהרה (השנה הקודמת נמחקה), לוטומיירסק במחוז לאסק, רווקה, עם הוריה. לפי הודעת המגיסטרט של לודז׳ מ־16 במאי 1918 מס׳ 1962/18, נמחקה כיוון שנישאה לישראל דוד הטמן (Hetman, קריאה משוערת) ונרשמה עמו בלודז׳. חתימות ראש הגמינה והפקיד.\n9. הינדה וגובסקה לבית ישראלביץ׳, בנישואין קודמים גנסלאב (Гнеславъ, קריאה משוערת), בת בנימין ורוחל־לאיה לבית רייך, נולדה ב־26 בפברואר 1861 [הספרה האחרונה בספק], בעיר בלאשקי (Błaszki), מחוז קאליש; נשואה, לצד בעלה. נרשמה לפי הודעת מגיסטרט העיר בלאשקי מ־6 בנובמבר 1895 מס׳ 2253 [קריאת התאריך משוערת].\n10. אלקה וגובסקה (הרישום בעמודת הגברים נמחק והשם הועתק לעמודת הנשים), בת פינקוס מאיר והינדה גנסלאב לבית ישראלביץ׳, נולדה ב־3/15 באוגוסט 1890 בלודז׳; רווקה, עם הוריה; מקום מגורים קודם לוטומיירסק. הערת תיקון בכתב יד בתחתית השורה לא פוענחה במלואה.\nבדף חותמות רשמיות וחתימות ראשי הגמינות והפקידים; חלק משמותיהם אינם ניתנים לקריאה ודאית.",
+   "Russian headings: house and sequence numbers, names of men and women including maiden and first married names, parents and mother’s maiden name, day, month and year of birth, birthplace, marital status, origin, religion, livelihood, previous residence and changes in residents’ status under §15. All entries are urban and Jewish.\n\n1. Pinkus Majer Wagowski, son of Ajzyk and Fajga née Blumenstein, born 19 July 1855 in Łódź, Piotrków province. Married, laborer. Previously Łódź, by transfer certificate of 1875, apparently 33/2189. Military service note of 1876 [partly unread]. Died in Łódź on 22 August/3 September 1898. Signatures of commune head (stamp possibly Andrei Oleinikov) and clerk.\n\n2. Woman whose name was struck out [given and maiden names uncertain], daughter of Dawid and Ruchla, mother’s maiden name unknown, born 1852 by declaration in Przedbórz, Końskie district, Radom province, married, with husband. Entered from a register copy following Przedbórz municipal document no. 830 of 3 May 1886. Note: entered under no. 79, p. 257, vol. III with husband Hersz Kuper [?], having been registered in error with the Wagowskis and therefore deleted. Official signature and stamp.\n\n3. Erlya Maria Wagowska née Wajsman, daughter of Rubin and Sura née Kupershmitz [possible reading Купершмитцъ, uncertain], born 13 June 1852 in Przedbórz, Końskie district, Radom province. Married, with husband. Entered by Przedbórz municipal document of 24 November 1886 no. 1452 [date and number tentative]. Died in Łódź 16/28 October 1888. Commune head and clerk signed.\n\n4. Ryfka Reizla [second name uncertain] Wagowska, daughter of Pinkus and Erlya Maria née Wajsman, born 1879 by declaration in Łódź, single, servant. Previously Łódź. By commune letter of 30 December 1891 no. 1676 [?] and subsequent document of 4 February 1892 no. 385 transferred to husband Dawid Wajsman [surname uncertain]. Commune head signed.\n\n5. Chana Dina Wagowska, daughter of Pinkus and Erlya Maria née Wajsman. Born 1876 by declaration [apparent deleted entry], Łódź, single with parents, previously Łódź. Re-entered below at no. 7 correcting an erroneous entry by age determination protocol of 16/29 October 1906 [tentative]. Commune head and clerk signed.\n\n6. Laja Wagowska, daughter of Pinkus and Erlya Maria née Wajsman, born 1883 [1881 erased] by declaration in Łódź, single with parents. Polish note: struck off after registration with husband Icek Ajzyk Tobiasz in Rawa Mazowiecka. Authority: letter no. 345 from the Rawa Mazowiecka magistrate of 31 January 1925. Stamp and signature of the head of Lutomiersk commune.\n\n7. Chana Dina Wagowska [earlier name erased], daughter of Pinkus and Erlya Maria née Wajsman, born 1886 by declaration in the town and commune of Lutomiersk, Łask district, single with parents, previously Lutomiersk. Russian note: deleted on notice no. 1070 from the head of Rudnik Wielki commune, Będzin district, dated 30 March 1913, having married Mosiek Jakub Perel and registered with him in Koziegłowy, house 170, folio 1441 [last digit uncertain]. Commune head and clerk signed.\n\n8. Dobrys Riksa [second name uncertain] Wagowska, daughter of Pinkus and Erlya Maria née Wajsman, born 1888 by declaration [previous year erased], Lutomiersk, Łask district, single with parents. By Łódź municipal notice of 16 May 1918 no. 1962/18, deleted on marriage to Izrael Dawid Hetman [tentative] and registration with him in Łódź. Commune head and clerk signed.\n\n9. Hinda Wagowska née Izraelewicz, previously married name Gneslaw (Гнеславъ, tentative), daughter of Beniamin and Ruchla Laja née Reich, born 26 February 1861 [last digit uncertain] in Błaszki, Kalisz district, married, with husband. Entered by Błaszki municipal notice of 6 November 1895 no. 2253 [date tentative].\n\n10. Elka Wagowska [moved from the men’s column to the women’s], daughter of Pinkus Majer and Hinda Gneslaw née Izraelewicz, born 3/15 August 1890 in Łódź, single with parents, previously Lutomiersk. Handwritten correction at foot of row partly unread.\n\nOfficial stamps and signatures of commune heads and clerks appear throughout. Some names cannot be read reliably."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "כרך V, סימול 39/2153/0/6/78. שורה 2 בוטלה כרישום שגוי. ארלה נולדה ב־13 ביוני 1852. לפי תמצית הנישואין שם אמה קופפרמינץ. שורה 7 מתקנת את 5. מכתב 345 מ־31.1.1925 מתעד את העברת לאה לבעלה בראווה. תעודה 443 מתעדת נישואין ב־1911 ולידה בלוטומיירסק מול לודז׳ כאן. אין להסיק משורה 2 נישואין נוספים לפנחס. אשתו הרשומה הבאה היא חינדה.",
+   "Vol. V, 39/2153/0/6/78. Row 2 was an erroneous household assignment. Erlya was born 13 June 1852. The marriage abstract gives her mother’s maiden name as Kupferminc. Row 7 corrects 5. Letter 345 of 31 January 1925 concerns Laja’s transfer to her husband in Rawa. Act 443 records their marriage in 1911 and gives her birthplace as Lutomiersk versus Łódź here. Row 2 does not establish another marriage for Pinkus. Chinda is the next wife listed."
+  ],
+  "related": [
+   "WA-1855-B63",
+   "WA-9893-R353",
+   "WA-78-R665",
+   "WA-lodz-C224",
+   "WA-1912-M440",
+   "WA-1928-M667",
+   "WA-1925-M539",
+   "WA-1911-M443",
+   "WA-1874-M16",
+   "WA-1894-M421",
+   "WA-1898-D980"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "rub",
+     "s"
+    ],
+    "children": [
+     "e"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "p",
+     "e"
+    ],
+    "children": [
+     "rr",
+     "la",
+     "cd",
+     "dr"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "p",
+     "ch"
+    ],
+    "children": [
+     "el"
+    ],
+    "probable": false
+   }
+  ],
+  "years": [
+   "1852",
+   "1855",
+   "1861",
+   "1875",
+   "1876",
+   "1879",
+   "1881",
+   "1883",
+   "1886",
+   "1888",
+   "1890",
+   "1891",
+   "1892",
+   "1895",
+   "1898",
+   "1906",
+   "1913",
+   "1918",
+   "1925"
+  ],
+  "milestones": [
+   {
+    "person": "p",
+    "date": "1898-09-03",
+    "label": [
+     "פטירה בלודז׳ לפי הפנקס",
+     "Death in Łódź per register"
+    ]
+   },
+   {
+    "person": "e",
+    "date": "1852-06-13",
+    "label": [
+     "לידה בפשדבוז׳ לפי הפנקס",
+     "Birth in Przedbórz per register"
+    ]
+   },
+   {
+    "person": "e",
+    "date": "1888-10-28",
+    "label": [
+     "פטירה בלודז׳ לפי הפנקס",
+     "Death in Łódź per register"
+    ]
+   },
+   {
+    "person": "cd",
+    "date": "1886",
+    "label": [
+     "לידה בלוטומיירסק לפי הצהרה מתוקנת",
+     "Birth in Lutomiersk per corrected declaration"
+    ]
+   },
+   {
+    "person": "la",
+    "date": "1883",
+    "label": [
+     "לידה בלודז׳ לפי הצהרה, סתירה לתעודה 443",
+     "Birth in Łódź by declaration, conflicts with 443"
+    ]
+   },
+   {
+    "person": "la",
+    "date": "1925-01-31",
+    "label": [
+     "מכתב המעבר לראווה",
+     "Rawa transfer letter"
+    ]
+   },
+   {
+    "person": "ch",
+    "date": "1861-02-26?",
+    "label": [
+     "לידה בבלאשקי, קריאה מסופקת",
+     "Birth in Błaszki, uncertain reading"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-78-R665",
+  "title": [
+   "בית 166 · המשך המשפחה",
+   "House 166 · Household continued"
+  ],
+  "type": "R",
+  "number": "665",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "p",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "ch",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "e",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "ja",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "cal",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ge",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "hel",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "wo",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "wek",
+    "role": "h",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Wajsman",
+   "Izraelewicz"
+  ],
+  "places": [
+   "Lutomiersk",
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "39/2153/0/6/78 · V · 665",
+  "kind": "primary",
+  "text": [
+   "כל השורות במוצא עירוני ובדת יהודית; הפרנסה לצד ההורים. הכותרות תואמות את דף 664.\n11. יענקל [השם מחוק, קריאה בספק] וגובסקי, בן פינקוס מאיר והגרושה הינדה גנסלאב לבית ישראלביץ׳, נולד 17/29 בספטמבר 1891 בלודז׳, רווק; מגורים קודמים לוטומיירסק. הערה: נפטר בעיר לודז׳ ב־1/13 במרץ 1896. חותמת וחתימות ראש הגמינה והפקיד.\n12. צלל (Цалелъ; כנראה בצלאל) וגובסקי, בן פינקוס מאיר והגרושה הינדה גנסלאב לבית ישראלביץ׳, נולד 10/22 ביולי 1894 בעיר לודז׳, רווק; מגורים קודמים לוטומיירסק. הערה בפולנית: כנשוי, נרשם בדף 666 בספר זה. חתימת ראש הגמינה והערת פקיד.\n13. גרשון הנוך וגובסקי, בן פינקוס והינדה לבית ישראלביץ׳, נולד 3/15 ביולי 1896 בלודז׳, רווק; מגורים קודמים לוטומיירסק. אין הערה נוספת.\n14. חנה דינה וגובסקה, בת פינקוס מאיר וארלה מריה לבית וייסמן, שנת לידה 1886 לפי מסמך הצהרה, ביישוב לוטומיירסק, רווקה, מקום מגורים קודם לוטומיירסק. הערה: נרשמה בדף 664 של ספר זה, תחת מס׳ 7. חתימות ראש הגמינה והפקיד.\n15. הלנה (Елена) וגובסקה, בת פינקוס מאיר והינדה לבית ישראלביץ׳, נולדה 10/22 בינואר 1894, בלודז׳, רווקה; רישום קודם על סמך תעודת לידה. הערה בפולנית: נמחקה על יסוד מכתב משרד גמינת דרֵבְניצה [שם המקום לא ודאי] במחוז בז׳ז׳יני, מ־31 באוקטובר 1925 מס׳ 5242, כמי שנישאה ליוסף־מנלה [שם משפחה נראה Herszkowicz, אינו ודאי], בכפר/יישוב [לא פוענח] מס׳ 350. חתימת ראש גמינת לוטומיירסק.\n16. וולף וגובסקי, בן פינקוס מאיר והינדה לבית ישראלביץ׳, נולד 1/13 בספטמבר 1898 בלודז׳, רווק; נרשם לפי תעודת לידה. הערה בפולנית: על סמך מכתב הרשויות המחוזיות בלודז׳ מ־17 במרץ 1930, מס׳ 5120/[לא פוענח]/30, נוסף כי קיבל אזרחות בלגית.\nחותמת סגירת המרשם בתחתית: הרישומים נבדקו ונסגרו ביום 31 בדצמבר 1930, בהתאם לתקנת שר הפנים מ־16 באוקטובר 1930 בנוגע לרישום תושבות ולספרי אוכלוסין (כתב החוקים של הרפובליקה הפולנית מס׳ 84, סעיף 653). לוטומיירסק, 11 באוקטובר 1931. חותמת הרשות, חתימת ראש הגמינה (Wójt gminy) וחתימת המזכיר (Sekretarz), שמותיהם לא זוהו בוודאות.",
+   "All rows show urban origin, Jewish faith and support by parents. Headings as on folio 664.\n\n11. Jankiel [erased, doubtful] Wagowski, son of Pinkus Majer and the divorcée Hinda Gneslaw née Izraelewicz, born 17/29 September 1891 in Łódź, single, previously Lutomiersk. Died in Łódź 1/13 March 1896. Stamp and signatures of commune head and clerk.\n\n12. Calel (Цалелъ, probably Bezalel) Wagowski, son of Pinkus Majer and the divorcée Hinda Gneslaw née Izraelewicz, born 10/22 July 1894 in Łódź, single, previously Lutomiersk. Polish note: registered as married on folio 666 of this book. Commune head signed, clerk’s note.\n\n13. Gerszon Henoch Wagowski, son of Pinkus and Hinda née Izraelewicz, born 3/15 July 1896 in Łódź, single, previously Lutomiersk. No further note.\n\n14. Chana Dina Wagowska, daughter of Pinkus Majer and Erlya Maria née Wajsman, born 1886 by declaration in Lutomiersk, single, previously Lutomiersk. Entered on folio 664 of this book, no. 7. Commune head and clerk signed.\n\n15. Helena (Елена) Wagowska, daughter of Pinkus Majer and Hinda née Izraelewicz, born 10/22 January 1894 in Łódź, single, previously registered on a birth certificate. Polish note: removed by letter no. 5242 from the commune office of Drewnica [place uncertain], Brzeziny district, dated 31 October 1925, having married Józef Manela [surname looks like Herszkowicz, uncertain], in [unread village or town] no. 350. Head of Lutomiersk commune signed.\n\n16. Wolf Wagowski, son of Pinkus Majer and Hinda née Izraelewicz, born 1/13 September 1898 in Łódź, single, entered by birth certificate. Polish note: letter of 17 March 1930 from Łódź district authorities, no. 5120/[unread]/30, added acquisition of Belgian nationality.\n\nClosing stamp: entries checked and closed 31 December 1930 under the Interior Minister’s regulation of 16 October 1930 on residence registration and population books (Polish Journal of Laws no. 84, item 653). Lutomiersk, 11 October 1931. Official stamp and signatures of commune head (Wójt gminy) and secretary (Sekretarz), names uncertain."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "שורה 14 מפנה לאותה חנה דינה. לידות הלנה וצלל רשומות בהפרש שישה חודשים. וולף נולד עשרה ימים אחרי מות פנחס. קריאת שם בעלה של הלנה מסופקת כאן. בתעודה 539 הוא וקסלר.",
+   "Row 14 refers back to the same Chana Dina. Helena and Calel are recorded six months apart. Wolf was born ten days after Pinkus died. Helena’s husband’s surname is unclear here. Act 539 gives Weksler."
+  ],
+  "related": [
+   "WA-78-R664",
+   "WA-1925-M539",
+   "WA-1935-A147",
+   "WA-1944-T23",
+   "WA-press-011",
+   "WA-press-012"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "p",
+     "ch"
+    ],
+    "children": [
+     "ja",
+     "cal",
+     "ge",
+     "hel",
+     "wo"
+    ],
+    "probable": false
+   }
+  ],
+  "years": [
+   "1886",
+   "1891",
+   "1894",
+   "1896",
+   "1898",
+   "1925",
+   "1930",
+   "1931"
+  ],
+  "milestones": [
+   {
+    "person": "wo",
+    "date": "1898-09-13",
+    "label": [
+     "לידה בלודז׳ לפי הפנקס",
+     "Birth in Łódź per register"
+    ]
+   },
+   {
+    "person": "cal",
+    "date": "1894-07-22",
+    "label": [
+     "לידה בלודז׳, פער של חצי שנה מהלנה",
+     "Birth in Łódź, six months from Helena"
+    ]
+   },
+   {
+    "person": "hel",
+    "date": "1894-01-22",
+    "label": [
+     "לידה בלודז׳, פער של חצי שנה מצלל",
+     "Birth in Łódź, six months from Calel"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-26-R3",
+  "title": [
+   "בית 135 · מושק וולק",
+   "House 135 · Mosiek Wolek"
+  ],
+  "type": "R",
+  "number": "3",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "fm",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "mw",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "eng",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ed",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "fre",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "gb",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "az",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "git",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein",
+   "Engel",
+   "Wołkowicz"
+  ],
+  "places": [
+   "Łódź",
+   "Ujazd",
+   "Grodziec"
+  ],
+  "scan": null,
+  "source": "PL_39_221_26_003",
+  "kind": "primary",
+  "text": [
+   "כותרות הטופס: מספר הבית; מספר סידורי; שם ושם משפחה (גברים; נשים, כולל שם הלידה ושם המשפחה בנישואיהן הראשונים); שמות ההורים ושם הלידה של האם; תאריך הלידה (יום, חודש ושנה); מקום הלידה; מצב משפחתי; מעמד חברתי; דת; אמצעי פרנסה; מקום המגורים הקודם; הערות (בהן נרשמים כל השינויים בחיי התושבים, כגון פטירה, מעבר ליישוב או לבית אחר וכדומה, לפי סעיף 15).\n\nבית מס' 135. שורות 1–7: המעמד הרשום הוא עירוני (мещанское – בן המעמד האזרחי העירוני) והדת יהודית.\n\n1. פייגה מחלה וגובסקה, לבית בלומנשטיין (Блюменштайн). הוריה וולף ורבקה. נולדה ב־19 במרץ 1829 ביישוב אויאזד, מחוז בז'ז'יני. אלמנה; סוחרת; מקום מגורים קודם בית 135, דף 6 (הפניה מספרית כפי שנרשמה). הערה: נפטרה ב־11/24 בינואר 1913. חתימת פקיד לצד ההערה [לא פוענחה]. השורה מחוקה בקו אדום.\n\n2. מושק וולק וגובסקי. הוריו אייזיק ופייגה לבית בלומנשטיין. נולד ב־19 ביוני 1860 בעיר לודז'. רווק [מחוק], נשוי [תיקון]. מקצוע: פקטור (фактор – סוכן/מתווך). מקום מגורים קודם: 10. הערה: נפטר ב־1/14 בנובמבר 1902. השורה מחוקה בקו אדום.\n\n3. חיה וגובסקה לבית אנגל. הוריה ישראל ושפרינצה לבית ליטמן [קריאה משוערת של שם האם]. תאריך הלידה: 10 ביולי 1867, בגרודז'ייץ (Grodziec), מחוז בנדז'ין. אלמנה. בפרנסה נכתב \"אצל בעלה\" ונמחק בקו אדום. מקום מגורים קודם: גמינת גרודז'ייץ. הערה: נרשמה על יסוד תעודת נישואין ו[המשך לא פוענח]; ראו תיק מס' 7046 משנת 1907.\n\n4. אסתר דובריש וגובסקה. הוריה מושק וולף וחיה אנגל. נולדה בלודז' ב־10/22 בדצמבר 1891. רווקה [מחוק], נשואה (נוסף בפולנית Zamiężna). פרנסה אצל אמה. מקום קודם לא נרשם. הערה בפולנית: נרשמה תחת מס' 313–247 אצל בעלה יוזף ילדה קלוגר [קריאה מסויגת: Józef Jeld[a] Kluger]; 7 במרץ 1921 [נראה], חתימה לא מפוענחת. השורה מחוקה בקו אדום.\n\n5. פריידה וגובסקה. הוריה מושק וולף וחיה אנגל. נולדה בלודז' ב־5/17 בנובמבר 1893. רווקה; אצל אמה. אין מקום קודם או הערות.\n\n6. גולדה ביילה וגובסקה. הוריה מושק וולק וחיה אנגל. נולדה בלודז' ב־13/25 בספטמבר 1899. רווקה; אצל הוריה. שאר השדות ריקים. הערה אדומה סמוכה לגבול השורות 6–7 מתייחסת כנראה למסמך רשמי ולתאריך [יתר המילים והשיוך לשורה לא פוענחו].\n\n7. עזריאל יוסף וגובסקי. הוריו מושק וולק וחיה אנגל. נולד בלודז' ב־12/24 באוקטובר 1896. רווק [מחוק], \"נשוי\" בפולנית. אצל הוריו. הערות: מופיע תאריך 16.8.1911, ובתחתית השורה מופיעה כתובת קצרה מ־18.7.1926 [תוכן מלא לא פוענח].\n\n8. גיטלה וגובסקה, לבית וולקוביץ' [קריאה אפשרית: Wołkowicz או Wolkowicz]. הוריה הרשומים הירש ופייגל ז'יבקה לבית מורגנשטיין [שם האם וכתיבו אינם ודאיים]. נולדה ב־18 במאי 1895 ביישוב ששמו ומחוזו לא פוענחו במלואם. נשואה; אין ציון מעמד; יהודייה; אצל בעלה; מקום קודם: הגמינה שבה נולדה [השם לא פוענח]. הערה: נרשמה מכוח תעודת נישואין שנערכה בלודז' [תאריך נראה 1926], מס' 469, ובקשר למסמך משרד הגמינה [שם לא פוענח], וכן מספר הפניה נוסף [לא פוענח]. אין ציון מפורש בעמודת שמה מי בעלה.\n\nחותמת סיום: הרישומים נסגרו ביום 31 בדצמבר 1930 בהתאם לתקנה של שר הפנים מ־16 באוקטובר 1930 בענייני דיווחי מגורים וספרי אוכלוסין (Dz. U. R. P., מס' 84, פריט 653, קריאה משוערת של מספר הגיליון). לודז', 1 באוקטובר 1931 [היום בחותמת מעט מטושטש]. בתחתית חותמת העירייה ושתי חתימות: נשיא העיר (Prezydent) וחבר מועצה/פקיד מסייע (Ławnik), שמות לא פוענחו.",
+   "Form headings: house and sequence numbers, men’s and women’s full names including birth and first married names, parents’ names and mother’s maiden name, day, month and year of birth, birthplace, marital status, social estate, religion, means of support, previous residence and remarks (all changes including death, transfer to another settlement or house under §15).\n\nHouse 135. Rows 1–7: urban estate (мещанское), Jewish religion.\n\n1. Fajga Machla Wagowska née Blumenstein (Блюменштайн). Parents Wolf and Rywka. Born 19 March 1829 in Ujazd, Brzeziny district. Widow, merchant, previously house 135 p. 6 [reference as written]. Died 11/24 January 1913. Clerk’s signature [unread]. Row struck through in red.\n\n2. Mosiek Wolek Wagowski. Parents Ajzyk and Fajga née Blumenstein. Born 19 June 1860 in Łódź. Single [deleted], married [correction]. Factor (фактор, agent or broker). Previous residence 10. Died 1/14 November 1902. Row struck through in red.\n\n3. Haja Wagowska née Engel. Parents Izrael and Szprinca née Litman [mother’s name tentative]. Born 10 July 1867 in Grodziec, Będzin district. Widow. “With husband” under livelihood struck through in red. Previously Grodziec commune. Registered by marriage certificate and [unread], see file 7046 of 1907.\n\n4. Ester Dobrys Wagowska. Parents Mosiek Wolf and Haja Engel. Born in Łódź 10/22 December 1891. Single [deleted], married [Polish addition Zamiężna]. Supported by mother. No previous residence entered. Polish note: registered under 313–247 with husband Józef Jeld[a] Kluger [tentative], apparently 7 March 1921, signature unread. Row struck through in red.\n\n5. Frejda Wagowska. Parents Mosiek Wolf and Haja Engel. Born in Łódź 5/17 November 1893. Single, with mother. No previous residence or remarks.\n\n6. Golda Bajla Wagowska. Parents Mosiek Wolek and Haja Engel. Born in Łódź 13/25 September 1899. Single, with parents. Other fields blank. Red note between rows 6 and 7 probably refers to an official document and date [other words and row attribution unclear].\n\n7. Azriel Josef Wagowski. Parents Mosiek Wolek and Haja Engel. Born in Łódź 12/24 October 1896. Single [deleted], “married” in Polish. With parents. Notes: date 16 August 1911 and a short inscription at the foot dated 18 July 1926 [partly unread].\n\n8. Gitla Wagowska née Wołkowicz [or Wolkowicz]. Parents recorded as Hersz and Feigl Żywka née Morgenstein [mother’s name and spelling uncertain]. Born 18 May 1895 in [town and district partly unread]. Married, estate unspecified, Jewish, with husband. Previously commune of birth [name unread]. Registered by Łódź marriage certificate no. 469 [apparently 1926] in connection with a commune office document [name unread] and further reference [unread]. Husband not named explicitly in her name column.\n\nClosing stamp: entries closed 31 December 1930 under the Interior Minister’s regulation of 16 October 1930 on residence reporting and population books (Dz. U. R. P. no. 84, item 653, issue number tentative). Łódź, 1 October 1931 [day slightly blurred]. Municipal stamp and two signatures below, city president (Prezydent) and assessor (Ławnik), names unread."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות.",
+   "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names."
+  ],
+  "related": [
+   "WA-1860-B78",
+   "WA-9893-R353",
+   "WA-1913-D84",
+   "WA-press-005",
+   "WA-press-006",
+   "WA-press-007",
+   "WA-press-008",
+   "WA-press-009",
+   "WA-press-010"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "mw",
+     "eng"
+    ],
+    "children": [
+     "ed",
+     "fre",
+     "gb",
+     "az"
+    ],
+    "probable": false
+   }
+  ],
+  "years": [
+   "1829",
+   "1860",
+   "1867",
+   "1891",
+   "1893",
+   "1895",
+   "1896",
+   "1899",
+   "1902",
+   "1907",
+   "1911",
+   "1913",
+   "1921",
+   "1926",
+   "1930",
+   "1931"
+  ],
+  "milestones": [
+   {
+    "person": "mw",
+    "date": "1902-11-14",
+    "label": [
+     "פטירה לפי הפנקס",
+     "Death per register"
+    ]
+   },
+   {
+    "person": "az",
+    "date": "1896-10-24",
+    "label": [
+     "לידה לפי הפנקס",
+     "Birth per register"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-26-R12",
+  "title": [
+   "בית 135 · מרדקה",
+   "House 135 · Mordka"
+  ],
+  "type": "R",
+  "number": "12",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "mo",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "pr",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "jf",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "est",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "w8",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "rd",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "g9",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "mal",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein",
+   "Liberman"
+  ],
+  "places": [
+   "Łódź",
+   "Piotrków",
+   "Łuków"
+  ],
+  "scan": null,
+  "source": "PL_39_221_26_012",
+  "kind": "primary",
+  "text": [
+   "כותרות הטופס: מספר הבית; מספר סידורי; שם ושם משפחה (גברים; נשים, כולל שם הלידה ושם המשפחה בנישואיהן הראשונים); שמות ההורים ושם הלידה של האם; תאריך הלידה (יום, חודש, שנה); מקום הלידה; מצב משפחתי; מעמד חברתי; דת; אמצעי פרנסה; מקום מגורים קודם; הערות (פטירה, מעברים ושינויים אחרים לפי סעיף 15).\n\nבית מס' 135. כל השורות: מעמד עירוני (мещанское), דת יהודית.\n\n1. מרדקה וגובסקי; הוריו אייזיק ופייגה. נולד בשנת 1856 בלודז', ללא יום וחודש. נשוי; סוחר. מקום מגורים קודם 131/9. הערה: ספר דרכון מ־16 בינואר 1903. \"נפטר בלודז' ביום 21.4.1921. נמחק על יסוד פנייה/אישור משרד המעמד האזרחי (U.S.C.) מיום 9.10.1921, לודז', מס' 925/2 [מספר לא ודאי], ביום 17.11.1921 [קריאה משוערת]; חתימת פקיד לא פוענחה.\" השורה מחוקה באדום.\n\n2. פרימטה וגובסקה לבית ליברמן; הוריה פישל ומושקה לבית טונברג [קריאה אפשרית של שם הלידה: Тонбергъ]. נולדה ב־12 באוגוסט 1855 בפיוטרקוב. נשואה; אצל בעלה; מקום מגורים קודם 75. הערה: נפטרה בלודז' ב־26 ביוני 1915. לודז', 20 במרץ 1918, חתימת פקיד לא פוענחה. השורה מחוקה באדום.\n\n3. יעקב פישל וגובסקי, בן מרדקה ופרימטה ליברמן. נולד ב־25 ביולי/6 באוגוסט 1882 בלודז'. רווק; אצל הוריו; מקום מגורים קודם 133. הערה: עבר לעיר לוקוב (Łuków) על פי [מסמך] מ־28 בפברואר 1902 מס' 3364, מס' נכנס 2778 לשנת 1902. חתימה לא פוענחה. השורה מחוקה באדום.\n\n4. אסתר וגובסקה, בת מרדקה ופרימטה ליברמן. נולדה ב־4/16 ביולי 1886 בלודז'. רווקה; אצל הוריה; מקום מגורים קודם 107. הערה: נמחקה לפי פנייה של עיריית אופוצ'נו [קריאת המקום אינה ודאית] מ־13 בספטמבר 1907 מס' 3378 [המספר אינו ודאי], ראו מס' נכנס 5107 לשנת 1907. \"בעקבות נישואיה לאברם וילדבאום\" [שם המשפחה קריאה אפשרית: Вильдбумъ]. השורה מחוקה באדום.\n\n5. וולף וגובסקי, בן מרדקה ופרימטה ליברמן. נולד ב־6/18 ביולי 1888 בלודז'. רווק [מחוק] נשוי [תיקון]; אצל הוריו; מקום מגורים קודם 94. הערות: ספרי דרכון ב־9 באוקטובר 1907 וב־3/12 (נראה) 1910; איש מיליציה/עתודה מדרגה שנייה (ратникъ 2 разряда), משנת 1909 [המילים והספרה האחרונה אינן ודאיות].\n\n6. רבקה דובריש וגובסקה, בת מרדקה ופרימטה ליברמן. נולדה ב־2/14 בדצמבר 1890 בלודז'. רווקה; אצל הוריה; מקום מגורים קודם 108. אין הערות.\n\n7. גרשון חנוך וגובסקי, בן מרדקה ופרימטה ליברמן. נולד ב־15/27 בדצמבר 1891 בלודז'. רווק; אצל הוריו; מקום מגורים קודם 131. הערות ברוסית: ספר דרכון [יום וחודש לא פוענחו] 1910; שוחרר משירות צבאי בשנת 1914 [קריאה משוערת]; לפי תעודה של [שם הגוף לא פוענח], מס' 2527 [קריאה משוערת], והפניה נוספת משנת 1914. הערה בפולנית: נפטר בלודז' ביום 9 במאי 1915. חתימה אפשרית חודז'ינסקה (Chodzyńska); 20.3.1918. השורה מחוקה באדום.\n\n8. מלכה וגובסקה לבית שפיצנברג (Шпитценбергъ, קריאה משוערת). הוריה שַיֶה־חיל ומריה דבורה/דוורקה [שם משפחה בלידה לא פוענח]. נולדה ב־1/13 בינואר 1887 ביישוב [השם לא פוענח בביטחון], נשואה; אצל בעלה מס' 5; מקום מגורים קודם: גמינת [לא פוענח]. הערה: נרשמה על סמך תעודת נישואין [מס' לא פוענח], וכן מכתב/הודעת רשות מס' נכנס 6637 לשנת 1911 [מספר משוער].\n\nחותמת סיום: הרישומים נסגרו ביום 31 בדצמבר 1930 בהתאם לתקנה של שר הפנים מ־16 באוקטובר 1930 בענייני דיווחי מגורים וספרי אוכלוסין. בלודז', 1 באוקטובר 1931 [היום בחותמת מטושטש]. בתחתית חותמת העירייה ושתי חתימות: נשיא העיר (Prezydent) וחבר מועצה/פקיד מסייע (Ławnik), שמות לא פוענחו.",
+   "Form headings: house and sequence numbers, full names of men and women including birth and first married names, parents and mother’s birth name, birth date (day, month, year), birthplace, marital status, social estate, religion, livelihood, previous residence and remarks (deaths, transfers, changes of residence under §15).\n\nHouse 135. All rows: urban estate (мещанское), Jewish religion.\n\n1. Mordka Wagowski, parents Ajzyk and Fajga. Born 1856 in Łódź, no day or month. Married, merchant. Previously 131/9. Passport book dated 16 January 1903. “Died in Łódź on 21 April 1921. Deleted by request or certificate from the civil registry (U.S.C.) dated 9 October 1921, Łódź no. 925/2 [uncertain], on 17 November 1921 [tentative]. Clerk’s signature unread.” Row struck through in red.\n\n2. Prymeta Wagowska née Liberman, parents Fiszel and Moszka née Tonberg [possible reading Тонбергъ]. Born 12 August 1855 in Piotrków. Married, with husband, previously 75. Died in Łódź 26 June 1915. Łódź, 20 March 1918, clerk’s signature unread. Row struck through in red.\n\n3. Jakub Fiszel Wagowski, son of Mordka and Prymeta Liberman. Born 25 July/6 August 1882 in Łódź. Single, with parents, previously 133. Moved to Łuków by [document] of 28 February 1902 no. 3364, incoming 2778 of 1902. Signature unread. Row struck through in red.\n\n4. Ester Wagowska, daughter of Mordka and Prymeta Liberman. Born 4/16 July 1886 in Łódź. Single, with parents, previously 107. Removed by request from Opoczno [?] municipality dated 13 September 1907 no. 3378 [?], see incoming 5107 of 1907, “following marriage to Abram Wildbaum” [possible reading Вильдбумъ]. Row struck through in red.\n\n5. Wolf Wagowski, son of Mordka and Prymeta Liberman. Born 6/18 July 1888 in Łódź. Single [struck out], married [correction], with parents, previously 94. Passport books on 9 October 1907 and apparently 3/12 1910. Second-class militia or reserve (ратникъ 2 разряда) from 1909 [wording and last digit uncertain].\n\n6. Rywka Dobrys Wagowska, daughter of Mordka and Prymeta Liberman. Born 2/14 December 1890 in Łódź. Single, with parents, previously 108. No remarks.\n\n7. Gerszon Henoch Wagowski, son of Mordka and Prymeta Liberman. Born 15/27 December 1891 in Łódź. Single, with parents, previously 131. Russian notes: passport book [day and month unread] 1910, released from military service in 1914 [tentative] by [body unread] certificate no. 2527 [tentative] and another reference from 1914. Polish note: died in Łódź on 9 May 1915. Possible signature Chodzyńska, 20 March 1918. Row struck through in red.\n\n8. Malka Wagowska née Spitzenberg (Шпитценбергъ, tentative). Parents Szaje Chil and Maria Dwora or Dworka [maiden name unread]. Born 1/13 January 1887 in [place uncertain], married, with husband no. 5, previously commune [unread]. Registered by marriage certificate [number unread] and official letter or notice, incoming no. 6637 of 1911 [tentative].\n\nClosing stamp: entries closed 31 December 1930 under the Interior Minister’s regulation of 16 October 1930 on residence reporting and population books. Łódź, 1 October 1931 [day blurred]. Municipal stamp and signatures of president (Prezydent) and assessor (Ławnik), names unread."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5.",
+   "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5."
+  ],
+  "related": [
+   "WA-9893-R353"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "mo",
+     "pr"
+    ],
+    "children": [
+     "jf",
+     "est",
+     "w8",
+     "rd",
+     "g9"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "w8",
+     "mal"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "years": [
+   "1855",
+   "1856",
+   "1882",
+   "1886",
+   "1887",
+   "1888",
+   "1890",
+   "1891",
+   "1902",
+   "1903",
+   "1907",
+   "1909",
+   "1910",
+   "1911",
+   "1914",
+   "1915",
+   "1918",
+   "1921",
+   "1930",
+   "1931"
+  ],
+  "milestones": [
+   {
+    "person": "mo",
+    "date": "1921-04-21",
+    "label": [
+     "פטירה לפי הפנקס",
+     "Death per register"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-lodz-C224",
+  "title": [
+   "חנה דינה וגובסקי",
+   "Chana Dina Wagowska"
+  ],
+  "type": "C",
+  "number": "224",
+  "event": null,
+  "written": "1916?",
+  "people": [
+   {
+    "person": "cd",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "p",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fp",
+    "role": "k",
+    "probable": false
+   },
+   {
+    "person": "sl",
+    "role": "k",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel"
+  ],
+  "places": [
+   "Łódź",
+   "Lutomiersk"
+  ],
+  "scan": null,
+  "source": "Łódź · 224",
+  "kind": "primary",
+  "text": [
+   "כרטיס אישי – כרטיס רישום למפקד אוכלוסין (כותרת בגרמנית ובפולנית). מס' 224 בכתב יד בפינה.\n\nשם המשפחה: פרל (Perel).\nלנשים גם שם המשפחה בלידה: וגובסקה (ur. Wagowska).\nשם פרטי: חנה דינה (Chana Dyna).\nשם האב: פינקוס (Pinkus).\nמעמד או מקצוע: אלמנה, מוכרת (wdowa, sprzedająca).\nתאריך ומקום לידה: 10 ביולי 1890 בעיר לודז'.\nמחוז: לא מולא.\nדת: יהודית (mojż., דת משה).\nאזרחות: פולנית.\nתושבת קבע של: לוטומיירסק (Lutomiersk).\nתאריך הגעה ומקום מוצא: לא מולאו.\nכתובת מגורים: רחוב פולנוצנה (Północna) מס' 5, אזור מס V (5).\nתאריך מעבר: לא מולא. הערות: סימני עיפרון חלשים [לא פוענחו].\n\nבני משפחה:\n1. פייגה מריים פ' (Fajga Marjem P.), נולדה ב־16 בדצמבר 1912, בעיר לודז', יהודייה.\n2. סורה לאיה (Sura Laja), שנת לידה 1914; בשדות היום והחודש מופיעים סימני חזרה (מירכאות) על הרשומה הקודמת, לא תאריך חדש מפורש. עיר לידה לודז' לפי סימן חזרה; יהודייה לפי סימן חזרה.\nיתר השורות ריקות.\n\nמופיע סימן הארכיון הממלכתי בלודז'. אין תאריך עריכת הכרטיס או חתימות גלויים בסריקה.",
+   "Personal census registration card (German and Polish heading). No. 224 handwritten in the corner.\n\nSurname: Perel. Birth surname for women: ur. Wagowska. Given names: Chana Dyna. Father: Pinkus. Status or occupation: widow, saleswoman (wdowa, sprzedająca). Born 10 July 1890 in Łódź. District blank. Religion: Jewish (mojż., Mosaic). Citizenship: Polish. Permanent residence: Lutomiersk. Arrival date and origin blank. Address: 5 Północna Street, tax district V (5). Moving date blank. Remarks: faint pencil marks [unread].\n\nFamily members\n\n1. Fajga Marjem P., born 16 December 1912 in Łódź, Jewish.\n\n2. Sura Laja, born 1914. Day and month cells repeat the preceding line with ditto marks, without a new explicit date. Łódź and Jewish by ditto marks.\n\nRemaining rows blank. Mark of the State Archive in Łódź. No visible compilation date or signatures."
+  ],
+  "signatures": null,
+  "notes": [
+   "המפקד מיוחס בקירוב ל־1916. 10.7.1890 בלודז׳ סותר את לוטומיירסק 1886–1887. התאריך של פלה תואם ל־152. אצל שרה לאה רק השנה 1914 מפורשת. אין תאריך עריכה מפורש.",
+   "Census tentatively dated to 1916. Łódź, 10 July 1890 conflicts with Lutomiersk circa 1886–87. Fela’s date matches 152. Only the year 1914 is explicit for Sara Lea. No explicit preparation date."
+  ],
+  "related": [
+   "WA-78-R664",
+   "WA-lodz-C333",
+   "WA-1912-M440",
+   "WA-1928-M667",
+   "WA-1915-B151",
+   "WA-1915-B152",
+   "WA-1926-P341",
+   "WA-1944-T111",
+   "WA-1926-P231"
+  ],
+  "links": {},
+  "transcript": null,
+  "milestones": [
+   {
+    "person": "cd",
+    "date": "1890-07-10",
+    "label": [
+     "לידה בלודז׳ לפי המפקד, סתירה לפנקס",
+     "Birth in Łódź per census, conflicts with register"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-lodz-C333",
+  "title": [
+   "יוסק פרל",
+   "Josek Perel"
+  ],
+  "type": "C",
+  "number": "333",
+  "event": null,
+  "written": "1916?",
+  "people": [
+   {
+    "person": "dp",
+    "role": "a",
+    "probable": true
+   },
+   {
+    "person": "sp",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "sara",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel"
+  ],
+  "places": [
+   "Łódź",
+   "Żarki"
+  ],
+  "scan": null,
+  "source": "Łódź · 333",
+  "kind": "primary",
+  "text": [
+   "כרטיס אישי – כרטיס רישום למפקד אוכלוסין (כותרת בגרמנית ובפולנית). מס' 333 בכתב יד בפינה.\n\nשם המשפחה: פרל (Perel).\nשם פרטי: יוסק (Josek).\nשם האב: שלמה (Szlama).\nמעמד או מקצוע: סוחר, אלמן (handlarz, wdowiec).\nתאריך ומקום לידה: 7 ביולי 1858 בז'ארקי (Żarki).\nמחוז: מחוז אופוצ'נו (p. Opoczyński) כפי שנכתב בכרטיס.\nדת: יהודית (mojż.).\nאזרחות: פולנית (רישום בעיפרון).\nתושב קבע של: סימן שאלה.\nתאריך הגעה ומקום מוצא: לא מולאו.\nכתובת מגורים: רחוב פולנוצנה (Północna) מס' 5, אזור מס V (5).\nתאריך מעבר: לא מולא.\nהערה בעיפרון: \"כרטיס נפרד\" (osobna karta, קריאה אפשרית); לא ברור למי היא מתייחסת.\n\nבני משפחה:\n1. שרה לאיה פ' (Sara Laja P.), נולדה ב־6 במרץ 1900 בלודז', דת יהודית.\nמילה קצרה מחוקה מתחת לשם; יתר השורות ריקות.\n\nמופיע סימן הארכיון הממלכתי בלודז'. אין תאריך עריכה או חתימות גלויים בסריקה.",
+   "Personal census registration card (German and Polish heading). No. 333 handwritten in the corner.\n\nSurname: Perel. Given name: Josek. Father: Szlama. Status or occupation: merchant, widower (handlarz, wdowiec). Born 7 July 1858 in Żarki. District: Opoczno (p. Opoczyński) as written. Religion: Jewish (mojż.). Citizenship: Polish (pencil). Permanent residence: question mark. Arrival date and origin blank. Address: 5 Północna Street, tax district V (5). Moving date blank. Pencil note: “separate card” (osobna karta, possible reading), referent unclear.\n\nFamily members\n\n1. Sara Laja P., born 6 March 1900 in Łódź, Jewish. A short word below the name is erased. Remaining lines blank.\n\nMark of the State Archive in Łódź. No visible date or signatures."
+  ],
+  "signatures": null,
+  "notes": [
+   "התאמה סבירה לדוד יוסק לפי ז׳ארקי, שם האב והגיל ב־247 וב־22. שרה לאיה ילידת 1900 שונה מבת חנה דינה. הקרבה אינה מפורשת. המחוז הועתק כפי שנכתב. התאריך המשוער נוגע למפקד. אין תאריך עריכה מפורש.",
+   "Żarki, father and age in 247 and 22 support a match to Dawid Josek. Sara Laja born 1900 is distinct from Chana Dina’s daughter. Kinship unspecified. District retained as written. The estimated date refers to the census. No explicit preparation date."
+  ],
+  "related": [
+   "WA-lodz-C224",
+   "WA-1878-M22",
+   "WA-1926-P231",
+   "WA-1921-M247"
+  ],
+  "links": {},
+  "transcript": null,
+  "milestones": [
+   {
+    "person": "dp",
+    "date": "1858-07-07",
+    "label": [
+     "לידת יוסק בז׳ארקי, זיהוי משוער",
+     "Birth of Josek in Żarki, tentative match"
+    ]
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1878-M22",
+  "title": [
+   "דוד יוסק פרל · ביילה פריידלה אורבך",
+   "Dawid Josek Perel · Bajla Frajdla Auerbach"
+  ],
+  "type": "M",
+  "number": "22",
+  "event": "1878-09-04",
+  "written": "1878-09-04",
+  "people": [
+   {
+    "person": "dp",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "ba",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "sp",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "fr",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "au",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "de",
+    "role": "mBride",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel",
+   "Auerbach"
+  ],
+  "places": [
+   "Tomaszów",
+   "Żarki"
+  ],
+  "scan": null,
+  "source": "Tomaszów · 22/1878",
+  "kind": "primary",
+  "text": [
+   "נעשה בעיר טומאשוב, ביום עשרים ושלושה באוגוסט / ארבעה בספטמבר שנת אלף שמונה מאות שבעים ושמונה (23 באוגוסט יוליאני / 4 בספטמבר גרגוריאני 1878), בשעה שלוש אחר הצהריים.\n\nאנו מודיעים כי בנוכחות מיכאיל דסאו (Михаил Дессау), יצרן אריגי צמר, בן חמישים ושתיים שנה, ויוסק גיינסברג [שם העד השני בקריאה משוערת], סוחר בן חמישים ושמונה שנה, ששניהם תושבי העיר טומאשוב, נערך ביום זה קשר נישואין דתי בין דוד יוסק פרל (Давид Иосек Перель), רווק בן עשרים שנה, בנם של שלמה ופריידלה/פריילה לבית גולדוואסר, המתגורר ביישוב ז'ארקי, ובין ביילה פריידלה אורבך (Байля Фрайдля Ауербах), בתולה בת עשרים ושבע שנה, בתם של אברהם וצארנה לבית דנקר, המתגוררת בעיר טומאשוב.\n\nלנישואין אלה קדמו שלוש הכרזות שפורסמו בבית הכנסת של היישוב ז'ארקי ביום עשרים ושבעה במאי, שלושה ועשרה ביוני של השנה הנוכחית, ובבית הכנסת של העיר טומאשוב ביום עשרים ושניים ועשרים ותשעה ביולי וביום חמישה באוגוסט של השנה הנוכחית. [בתאריכי ההכרזות נרשם תאריך יחיד; השארתי את התאריכים כפי שהם במקור.]\n\nהסכמת הורי החתן והכלה שנכחו בעצמם בעת עריכת מסמך הנישואין ניתנה בעל פה. הטקס הדתי של הנישואין נערך על ידי רב טומאשוב אליאש וליצ'קר (Элияш Величкер, קריאה אפשרית של שם המשפחה). מסמך זה, לאחר שנקרא, נחתם על ידינו ועל ידי הנוכחים היודעים קרוא וכתוב.\n\nפקיד המעמד האזרחי, ראש העיר (Бургомистр) – חתימה [שם לא פוענח].\nבתחתית: הרב – חתימה \"Э. Величкеръ\" (א' וליצ'קר; קריאה אפשרית).\nלא נראות חתימות נפרדות מזוהות של החתן, הכלה או העדים בסריקה זו.",
+   "Done in Tomaszów on 23 August/4 September 1878 (23 August Julian, 4 September Gregorian) at 3 p.m.\n\nWe announce that in the presence of Mikhail Dessau (Михаил Дессау), wool cloth manufacturer, 52, and Josek Gainsberg [second witness tentative], merchant, 58, both residents of Tomaszów, a religious marriage was contracted today between Dawid Josek Perel (Давид Иосек Перель), bachelor, 20, son of Szlama and Frejdla or Frejla née Goldwasser, residing in Żarki, and Bajla Frajdla Auerbach (Байля Фрайдля Ауербах), maiden, 27, daughter of Abram and Czarna née Denker, residing in Tomaszów.\n\nThree banns preceded this marriage in the synagogue of Żarki on 27 May, 3 and 10 June of this year, and in the synagogue of Tomaszów on 22 and 29 July and 5 August of this year. [Single dates for banns retained as written.]\n\nThe parents of the couple, personally present at the drawing up of the act, gave oral consent. The religious ceremony was performed by the rabbi of Tomaszów, Eliasz Weliczker (Элияш Величкер, surname tentative). After reading, the act was signed by us and those present able to read and write.\n\nCivil registrar, mayor (Бургомистр), signature [name unread]. Below, rabbi’s signature “Э. Величкеръ” [tentative]. No separate identifiable signatures of spouses or witnesses are visible in this scan."
+  ],
+  "signatures": "Э. Величкеръ (?) · ✒",
+  "notes": [
+   "תעודה 247 מזהה את ביילה אורבך כאשתו הראשונה של דוד. ביילה הופמן היא אשתו השנייה. ברוך ומשה יעקב בני הראשונה.",
+   "Act 247 identifies Bajla Auerbach as Dawid’s first wife and Bajla Hofman as his second. Boruch and Moshe Jakub are sons of the first marriage."
+  ],
+  "related": [
+   "WA-lodz-C333",
+   "WA-1912-M440",
+   "WA-1915-D207",
+   "WA-1921-M247",
+   "WA-1921-M646"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "sp",
+     "fr"
+    ],
+    "children": [
+     "dp"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "au",
+     "de"
+    ],
+    "children": [
+     "ba"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-book-L26",
+  "title": [
+   "הנהגת הקהילה ורישומי קבורה",
+   "Community leadership and burials"
+  ],
+  "type": "L",
+  "number": "26",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "ze",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "ma",
+    "role": "n",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Auerbach"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Łódź · 26",
+  "kind": "book",
+  "text": [
+   "ב־1822 מנדל אורבך נמנה עם נציגי הנהגת הקהילה בלודז׳ שהגישו תקציב ובו הכנסות מקבורה. רשימת קבורה משנת 1824 שמביא הספר מזכירה את זליג וגובסקי בן השלוש ב־9 באפריל.",
+   "Mendel Auerbach was among the Łódź community representatives who submitted a budget with burial revenue in 1822. The book cites a burial list recording three-year-old Zelig Wagowski on 9 April 1824."
+  ],
+  "signatures": null,
+  "notes": [
+   "שולי העמוד חסרים. אין זיהוי משפחתי. זליג בן השלוש ב־1824 אינו אביו של יעקב.",
+   "The margin is missing. Kinship unknown. Zelig aged three in 1824 cannot be Jakub’s father."
+  ],
+  "related": [
+   "WA-9880-R200"
+  ],
+  "links": {},
+  "transcript": null,
+  "years": [
+   "1822",
+   "1824"
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-book-L207",
+  "title": [
+   "יעקב החייט · הערה 543",
+   "Jakub the tailor · Note 543"
+  ],
+  "type": "L",
+  "number": "207",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "j",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Łódź · 207",
+  "kind": "book",
+  "text": [
+   "הערה 543 מציעה לזהות את יעקב וגובסקי כחייט שהיה מעורב בסכסוך עם שוליות ב־1828 ובארגון חייטים יהודים ב־1843.",
+   "Note 543 tentatively identifies Jakub Wagowski as a tailor involved in a dispute with apprentices in 1828 and the organisation of Jewish tailors in 1843."
+  ],
+  "signatures": null,
+  "notes": [
+   "הספר מסייג את הזיהוי במילה Prawdopodobnie. הקטע נמשך בעמוד הבא. פנקס הקהילות מזכיר את הנהגת החייטים ב־1843. אתר השטעטל הווירטואלי מזכיר את קבורת יעקב. אלו מקורות משניים.",
+   "The book qualifies the identification with Prawdopodobnie. Continued on the next page. Pinkas Poland discusses the tailors’ leadership in 1843. Virtual Shtetl mentions Jakub’s burial. Both are secondary sources."
+  ],
+  "related": [
+   "WA-9880-R200",
+   "WA-book-L208"
+  ],
+  "links": {
+   "JewishGen · Pinkas Poland": "https://www.jewishgen.org/yizkor/pinkas_poland/pol1_00002.html",
+   "Virtual Shtetl": "https://sztetl.org.pl/en/towns/l/497-lodz/114-cemeteries/20511-cemetery-zachodnia-street"
+  },
+  "transcript": null,
+  "years": [
+   "1828",
+   "1843"
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-book-L208",
+  "title": [
+   "יעקב החייט · המשך הערה 543",
+   "Jakub the tailor · Note 543 continued"
+  ],
+  "type": "L",
+  "number": "208",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "j",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Łódź · 208",
+  "kind": "book",
+  "text": [
+   "בהמשך הערה 543 מתוארים גילוי האגודה החשאית ובית העץ שהיה בבעלות החייט. הספר מפנה לפ׳ פרידמן, תולדות יהודי לודז׳, עמ׳ 191, 283, 317.",
+   "Note 543 continues with the discovery of the clandestine guild and mentions the tailor’s wooden house. The book cites P. Friedman, Dzieje Żydów w Łodzi, pp. 191, 283, 317."
+  ],
+  "signatures": null,
+  "notes": [
+   "הערה 543 מפנה לפרידמן. אין הוכחה לקשר בין רחל אנגל בהערה אחרת למשפחה זו.",
+   "Note 543 cites Friedman. A link to Rachel Engel in another note is unproved."
+  ],
+  "related": [
+   "WA-book-L207"
+  ],
+  "links": {},
+  "transcript": null,
+  "years": [
+   "1843"
+  ],
+  "withheld": true
+ },
+ {
+  "id": "WA-1893-D1085",
+  "title": [
+   "אברם וגובסקי",
+   "Abram Wagowski"
+  ],
+  "type": "D",
+  "number": "1085",
+  "event": "1893-12-12",
+  "written": "1893-12-14",
+  "people": [
+   {
+    "person": "ab",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "gi",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "rab",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Łódź · 1893-D1085",
+  "kind": "secondary",
+  "text": [
+   "לפי תרגום משני, אברם וגובסקי, פועל בן 66 יליד לודז׳, בן יעקב ואלמן גינדה שיינדל זילברשץ, נפטר בעיר ב־30 בנובמבר / 12 בדצמבר 1893 בשעה 20:00. הרב אליאש מייזל מסר את ההודעה ב־2/14 בדצמבר בשעה 14:00 בפני מושקה קלינסקי וויגדור רבינוביץ׳. שם האם אינו ברור.",
+   "A secondary translation reports the death of Abram Wagowski, a Łódź-born worker aged 66, son of Jakub and widower of Ginda Szejndl Zilberszatz. He died in Łódź at 8 p.m. on 30 November / 12 December 1893. Rabbi Eliash Maizel reported it on 2/14 December at 2 p.m. in the presence of Moshka Kalinsky and Vigdor Rabinovitz. His mother’s name is unclear."
+  ],
+  "signatures": "Eliash Maizel · Moshka Kalinsky · Vigdor Rabinovitz · ✒",
+  "notes": [
+   "גיל 66 מרמז על לידה סביב 1827 מול 1832 במרשם. שם האם לא פוענח בתרגום האנגלי.",
+   "Age 66 suggests birth around 1827 versus 1832 in the register. The English translation leaves the mother unnamed."
+  ],
+  "related": [
+   "WA-9880-R200",
+   "WA-1891-D240",
+   "WA-1880-MF"
+  ],
+  "links": {},
+  "transcript": null
+ },
+ {
+  "id": "WA-1891-D240",
+  "title": [
+   "גינדה שיינדל זילברשץ",
+   "Ginda Szejndl Zilberszatz"
+  ],
+  "type": "D",
+  "number": "240",
+  "event": "1891-03-31",
+  "written": "1891-04-01",
+  "people": [
+   {
+    "person": "gi",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "h",
+    "probable": false
+   },
+   {
+    "person": "rab",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Łódź · 1891-D240",
+  "kind": "secondary",
+  "text": [
+   "לפי תרגום משני, גינדה שיינדליה, ילידת לודז׳ בת 66 ובת גולדה זילברשץ, נפטרה ב־19/31 במרץ 1891 בשעה 22:00 והותירה את בעלה אברם וגובסקי. הרב מייזל מסר את ההודעה למחרת בשעה 14:00 בנוכחות פנחס גמבורגסקי ו[ינקה] לצקי. שם האב נקרא בספק ווליירה או וולטר לייב.",
+   "A secondary translation places the death of Ginda Sheindlya, born in Łódź and aged 66, on 19/31 March 1891 at 10 p.m. She left her husband Abram Wagowski. Her parents are given as Golda and possibly Woliera or Wolter Lajb Zilberszatz. Rabbi Maizel reported the death the following day at 2 p.m. before Pincus Gamburgsky and [Yanka] Letsky."
+  ],
+  "signatures": "✒",
+  "notes": [
+   "גיל 66 אינו תואם לגיל בתעודות הילדים. וולף לייב כשם האב הוא הצעת זיהוי משפחתית בלבד.",
+   "Age 66 conflicts with ages in the children’s records. Wolf Lajb as father is a family suggestion only."
+  ],
+  "related": [
+   "WA-1851-B17",
+   "WA-1893-D1085",
+   "WA-1880-MF"
+  ],
+  "links": {},
+  "transcript": null
+ },
+ {
+  "id": "WA-1880-MF",
+  "title": [
+   "מושקל פרנקל · גולדה וגובסקה (כלת פרנקל)",
+   "Moshkel Frenkel · Golda Wagowska (Frenkel)"
+  ],
+  "type": "M",
+  "number": "",
+  "event": "1880-02-09",
+  "written": "1880-02-10",
+  "people": [
+   {
+    "person": "mfk",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "gf",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "ab",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "gi",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "rab",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Zilberszatz",
+   "Frenkel"
+  ],
+  "places": [
+   "Łódź",
+   "Tomaszów"
+  ],
+  "scan": null,
+  "source": "Łódź · 1880-MF",
+  "kind": "secondary",
+  "text": [
+   "לפי תרגום משני, מושקל פרנקל מטומשוב, בן 23, בן הסקל ורייזל לבית רוזנבלום, נישא בלודז׳ ב־9 בפברואר 1880 בשעה 18:00 לגולדה וגובסקה בת ה־19, בת אברם וגינדה שיינדל לבית זילברשץ. הרב מייזל מסר את ההודעה למחרת בפני בלכמן וקוך. ההכרזות נערכו בשתי הערים ולא נחתם הסכם ממון.",
+   "According to a secondary translation, Moshkel Frenkel of Tomaszów, 23, son of Haskel and Reisel née Rosenblum, married Golda Wagowska, 19, daughter of Abram and Ginda Szejndl née Zilberszatz. The ceremony took place in Łódź on 9 February 1880 at 6 p.m. Rabbi Maizel reported it the next day before Blachmann and Koch. Both towns held banns. No prenuptial agreement was reported."
+  ],
+  "signatures": "F. Koch · M. Blachmann · Mayzel · M[?]",
+  "notes": [
+   "מספר התעודה חסר. שמות האם, הורי החתן ותאריכי ההכרזות מסופקים בתרגום.",
+   "Act number missing. The translation leaves doubts over the mother, groom’s parents and banns."
+  ],
+  "related": [
+   "WA-1893-D1085",
+   "WA-1891-D240"
+  ],
+  "links": {},
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "ab",
+     "gi"
+    ],
+    "children": [
+     "gf"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "mfk",
+     "gf"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1944-T111",
+  "title": [
+   "חנה פוזנרסון · ליצמנשטט",
+   "Hanna Posnersohn · Litzmannstadt"
+  ],
+  "type": "T",
+  "number": "111",
+  "event": "1944-10-22",
+  "written": null,
+  "people": [
+   {
+    "person": "cd",
+    "role": "a",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Poznerson"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "ITS · 111 · 5",
+  "kind": "excerpt",
+  "text": [
+   "בעמוד 5 של רשימת השילוח מליצמנשטט מופיעה חנה פוזנרסון. הרשימה מתוארכת ל־22 באוקטובר 1944.",
+   "Hanna Posnersohn appears on page 5 of the transport list from Litzmannstadt dated 22 October 1944."
+  ],
+  "signatures": null,
+  "notes": [
+   "זיהוי מסופק עקב שנת לידה שונה. יעד השילוח אינו מופיע בכותרת הדף. פרטי נוסעות אחרות הושמטו.",
+   "Identification is tentative because the birth year differs. The page heading does not give a destination. Other passengers’ details have been omitted."
+  ],
+  "related": [
+   "WA-lodz-C224",
+   "WA-1928-M667",
+   "WA-1915-B152",
+   "WA-1911-M443"
+  ],
+  "links": {},
+  "transcript": null,
+  "milestones": [],
+  "withheld": true
+ },
+ {
+  "id": "WA-1912-M440",
+  "title": [
+   "משה יעקב פרל · חנה דינה וגובסקי",
+   "Moshe Jakub Perel · Chana Dina Wagowska"
+  ],
+  "type": "M",
+  "number": "440",
+  "event": "1912-06-11",
+  "written": "1912-06-12",
+  "people": [
+   {
+    "person": "mp",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "dp",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "ba",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "p",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "e",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "he",
+    "role": "w",
+    "probable": true
+   },
+   {
+    "person": "tj",
+    "role": "w",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Auerbach",
+   "Wajsman"
+  ],
+  "places": [
+   "Łódź",
+   "Koziegłowy",
+   "Lutomiersk",
+   "Rudnik Wielki"
+  ],
+  "scan": "scans/WA-1912-M440.jpg",
+  "source": "Łódź · 1912-M440",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳, ביום 30 במאי / 12 ביוני 1912, בשעה עשר בבוקר.\n\nהתייצב יושקו מנחם סגל (Juszko Menachem Segal), סגן הרב המקומי, בנוכחות אברהם הבר (Heber), בן שישים ושתיים שנים, ויעקב מאיר טאייך (Tajch) [שם המשפחה משוער], בן שלושים ותשע שנים, שמשי בית הכנסת המקומיים, והצהיר בפנינו כי בלודז׳, בפניו, ביום האתמול [29 במאי / 11 ביוני 1912], בשעה שש אחר הצהריים, כרתו ברית נישואין:\n\nמשה־יעקב פרל, רווק, בן עשרים שנה, יליד העיירה קוז׳יגלובי (Koziegłowy), בנם של דוד וביילה לבית אורבך, בני הזוג פרל, תושב קבע של גמינת רודניק־ויילקי, סוחר המתגורר בעיר לודז׳;\n\nוחנה־דינה וגובסקי, רווקה, בת עשרים וחמש שנים, ילידת העיירה לוטומיירסק, בתם של המנוחים פנחס מאיר וירלי־מרים (Ерли-Маріемъ) לבית וייסמן, בני הזוג וגובסקי, תושבת קבע של גמינת לוטומיירסק, המתגוררת בעיר לודז׳ אצל קרובי משפחתה.\n\nלנישואין אלה קדמו הכרזות בבית הכנסת בלודז׳ בימים 14, 21 ו־28 בינואר של שנה זו.\n\nאבי החתן הביע בעל־פה את הסכמתו לנישואין. לא נערך הסכם טרום־נישואין.\n\nלאחר מכן נקראה תעודה זו ונחתמה על ידינו ועל ידי המשתתפים.",
+   "Drawn up in Łódź on 30 May/12 June 1912 at 10 a.m.\n\nJuszko Menachem Segal, local deputy rabbi, appeared with Abram Heber, 62, and Jakub Majer Tajch [surname tentative], 39, attendants of the local synagogue. He declared before us that in Łódź, before him, yesterday [29 May/11 June 1912] at 6 p.m. the following contracted marriage.\n\nMoshe Jakub Perel, bachelor, 20, born in the town of Koziegłowy, son of Dawid and Bajla née Auerbach, spouses Perel, permanent resident of Rudnik Wielki commune, merchant living in Łódź.\n\nChana Dina Wagowska, maiden, 25, born in the town of Lutomiersk, daughter of the deceased Pinkus Majer and Yerli Mariem (Ерли-Маріемъ) née Wajsman, spouses Wagowski, permanent resident of Lutomiersk commune, living with relatives in Łódź.\n\nBanns preceded this marriage in the Łódź synagogue on 14, 21 and 28 January this year.\n\nThe groom’s father gave oral consent. No prenuptial agreement was made.\n\nThe act was then read and signed by us and the participants."
+  ],
+  "signatures": "M. J. Perel · Chana Dina (Cyrillic) · Juszko Menachem Segal · A. Heber · J. Tajch (?) · D. Perel (?) · ✒",
+  "notes": [
+   "מקום לידת משה יעקב נקרא קוז׳יגלובי. תעודה 207 מציינת לודז׳. קוז׳יגלובי שימשה מושב גמינת רודניק ויילקי בשנים 1870–1914, ולכן רישומי התושבות מתיישבים. גיל חנה דינה מצביע על לידה בסביבות 1886–1887 בלוטומיירסק.",
+   "Moshe Jakub’s birthplace reads Koziegłowy. Act 207 gives Łódź. Koziegłowy was the seat of Rudnik Wielki commune in 1870–1914, explaining the compatible residence entries. Chana Dina’s age suggests birth around 1886–87 in Lutomiersk."
+  ],
+  "related": [
+   "WA-78-R664",
+   "WA-lodz-C224",
+   "WA-1878-M22",
+   "WA-1928-M667",
+   "WA-1915-D207",
+   "WA-1911-M443",
+   "WA-1921-M247",
+   "WA-1921-M646"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [
+     "mp"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "mp",
+     "cd"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1928-M667",
+  "title": [
+   "שלמה פוזנרסון · חנה דינה וגובסקי",
+   "Szlama Poznerson · Chana Dina Wagowska"
+  ],
+  "type": "M",
+  "number": "667",
+  "event": "1926-04-14",
+  "written": "1928-09-07",
+  "people": [
+   {
+    "person": "sz",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "mp",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "p",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "e",
+    "role": "mBride",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Poznerson",
+   "Wajsman"
+  ],
+  "places": [
+   "Łódź",
+   "Lutomiersk",
+   "Koziegłowy"
+  ],
+  "scan": "scans/WA-1928-M667.jpg",
+  "source": "Łódź · 1928-M667",
+  "kind": "primary",
+  "text": [
+   "נעשה בעיר לודז׳, ביום 7 בספטמבר 1928, בשעה אחת אחר הצהריים.\n\nהופיעו העדים הבגירים: וולק טופורק [קריאה משוערת], אורג, ודוד לדרבאום, עובד מסחרי, שניהם מתגוררים בלודז׳, והצהירו בפנינו כי בלודז׳, ביום 14 באפריל 1926, בשעה שבע בערב, כרתו ברית נישואין דתית:\n\nשלמה פוזנרסון, סוחר, בן ארבעים ושתיים שנה, יליד לודז׳ ומתגורר בה, בן הדת היהודית, תושב קבע של העיר לודז׳, אלמן של מרים־מרי [קריאה משוערת] לבית רוזנברג, שנפטרה בלודז׳ בשנת 1925, בנם של יוסף נפתלי ודבורה מרים, בני הזוג פוזנרסון;\n\nוחנה־דינה פרל, בת ארבעים ושתיים שנה, ילידת לוטומיירסק, המתגוררת בלודז׳, בת הדת היהודית, תושבת קבע של מועצת קוז׳יגלובי (Koziegłowy), במחוז בנדין, אלמנת משה יעקב, שנפטר בלודז׳ בשנת 1915, בתם של פנחס מאיר וירלי־מרים [קריאה משוערת], בני הזוג וגובסקי.\n\nלנישואין אלה קדמו שלוש הכרזות בבית הכנסת המקומי, בימים 6, 13 ו־20 במרץ 1926.\n\nאת הנישואין הדתיים ערך חבר הרבנות המקומית, פנחס [שם המשפחה אינו מפוענח בוודאות].\n\nבני הזוג ערכו הסכם טרום־נישואין ביום 14 באפריל 1926, במספר 1416 של פנקס הנוטריון המקומי, יאן קז׳מיינייבסקי (Jan Krzemieniewski).\n\nנקרא, התקבל ונחתם.",
+   "Done in Łódź on 7 September 1928 at 1 p.m.\n\nThe adult witnesses Wolek Toporek [tentative], weaver, and Dawid Lederbaum, commercial employee, both of Łódź, appeared and declared before us that in Łódź on 14 April 1926 at 7 p.m. the following contracted a religious marriage.\n\nSzlama Poznerson, merchant, 42, born and living in Łódź, Jewish, permanent resident of Łódź, widower of Miriam Mari [tentative] née Rosenberg, who died in Łódź in 1925, son of Josef Naftali and Dwora Miriam Poznerson.\n\nChana Dina Perel, 42, born in Lutomiersk, living in Łódź, Jewish, permanent resident of Koziegłowy council, Będzin district, widow of Moshe Jakub, who died in Łódź in 1915, daughter of Pinkus Majer and Yerli Mariem [tentative], spouses Wagowski.\n\nThree banns preceded this marriage in the local synagogue on 6, 13 and 20 March 1926.\n\nThe religious marriage was performed by a member of the local rabbinate, Pinchas [surname uncertain].\n\nThe couple made a prenuptial agreement on 14 April 1926 under no. 1416 in the register of local notary Jan Krzemieniewski.\n\nRead, accepted and signed."
+  ],
+  "signatures": "Szlama Poznerson · Chana Dina Perel · Wolek Toporek (?) · Dawid Lederbaum · ✒",
+  "notes": [
+   "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס 224.",
+   "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with card 224."
+  ],
+  "related": [
+   "WA-78-R664",
+   "WA-lodz-C224",
+   "WA-1912-M440",
+   "WA-1915-D207",
+   "WA-1926-P341",
+   "WA-1944-T111"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=666-667.jpg&sy=1928bb",
+   "JRI-Poland": "https://jri-poland.org/record?id=34b903b5-1fb9-4740-8d40-196ae40839ba"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "sz",
+     "cd"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1915-B151",
+  "title": [
+   "שרה לאה פרל",
+   "Sara Lea Perel"
+  ],
+  "type": "B",
+  "number": "151",
+  "event": "1914-07-16",
+  "written": "1915-02-14",
+  "people": [
+   {
+    "person": "sl",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "motherDeclarant",
+    "probable": false
+   },
+   {
+    "person": "mp",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "it",
+    "role": "w",
+    "probable": true
+   },
+   {
+    "person": "ta",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "tr",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź",
+   "Rudnik Wielki"
+  ],
+  "scan": "scans/WA-1915-B151.jpg",
+  "source": "Łódź · 1915-B151",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳, ביום 1/14 בפברואר 1915, בשעה אחת־עשרה בבוקר.\n\nהופיעה חנה־דינה פרל, לבית וגובסקי, בת עשרים ושבע שנים, סוחרת, תושבת קבע של הרשות המקומית רודניק־ויילקי (Rudnik Wielki), בנוכחות לייזר־לייב טרייסטמן (Treistman), הרב המקומי, איצק־אייזיק טוביאש, בן עשרים ותשע שנים, וחנוך־וולף טאובה, בן ארבעים ושתיים שנים, סוחרים המתגוררים בלודז׳.\n\nהיא הציגה בפנינו ילדה והצהירה כי נולדה בלודז׳ ביום 3/16 ביולי 1914, בשעה שתים־עשרה בצהריים, לה ולבעלה משה־יעקב פרל, בן עשרים ושלוש שנים, שנפטר בלודז׳ בשנה זו.\n\nלילדה זו ניתן השם סורה־לאה (שרה־לאה). לאחר מכן נקראה תעודה זו על ידינו ונחתמה בידי המשתתפים.\n\nהאיחור בהצהרה נגרם עקב נסיבות משפחתיות.",
+   "Drawn up in Łódź on 1/14 February 1915 at 11 a.m.\n\nChana Dina Perel née Wagowska, 27, merchant, permanent resident of Rudnik Wielki municipality, appeared in the presence of Lajzer Lejb Treistman, local rabbi, Icek Ajzyk Tobiasz, 29, and Henoch Wolf Taube, 42, merchants residing in Łódź.\n\nShe presented a female child and declared that she was born in Łódź on 3/16 July 1914 at twelve noon to her and her husband Moshe Jakub Perel, 23, who died in Łódź this year.\n\nThe child was named Sura Lea (Sara Lea). This act was then read by us and signed by the participants.\n\nThe declaration was delayed because of family circumstances."
+  ],
+  "signatures": "Хана Дына Перель · Treistman · И. А. Тобіяш · H. W. Taube · ✒",
+  "notes": [
+   "תאריך הלידה 3/16 ביולי 1914 סותר את המסורת המשפחתית 15 ביולי 1915. כרטיס 224 תומך בשנה בלבד. חנה דינה, האם והמצהירה, רשמה את שתי האחיות באותה שעה אחרי פטירת האב. העד טוביאש כנראה גיסה, בכפוף לפער הגילים בתעודה 443. הנוסח והחתימה מאשרים שהמצהירה היא אם הילדה.",
+   "Birth on 3/16 July 1914 conflicts with the family date of 15 July 1915. Card 224 supports only the year. Chana Dina, mother and declarant, registered both sisters at the same hour after their father’s death. Witness Tobiasz was probably her brother-in-law, subject to the age conflict in 443. The text and signature identify Chana Dina as mother, correcting the earlier midwife reading."
+  ],
+  "related": [
+   "WA-lodz-C224",
+   "WA-1915-D207",
+   "WA-1915-B152",
+   "WA-1911-M443"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "mp",
+     "cd"
+    ],
+    "children": [
+     "sl"
+    ],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1915-D207",
+  "title": [
+   "משה יעקב פרל",
+   "Moshe Jakub Perel"
+  ],
+  "type": "D",
+  "number": "207",
+  "event": "1915-01-29",
+  "written": "1915-01-31",
+  "people": [
+   {
+    "person": "mp",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "dp",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "ba",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "tr",
+    "role": "r",
+    "probable": false
+   },
+   {
+    "person": "he",
+    "role": "w",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Auerbach"
+  ],
+  "places": [
+   "Łódź",
+   "Rudnik Wielki"
+  ],
+  "scan": "scans/WA-1915-D207.jpg",
+  "source": "Łódź · 1915-D207",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום 18/31 בינואר 1915, בשעה עשר בבוקר.\n\nהתייצב לייזר־לייב טרייסטמן (Lejzor Lejb Treistman), הרב המקומי, בנוכחות אברהם הבר (Heber), בן שישים וחמש שנים, וברק־מונש מילגרום (Berek Munesz Milgrom), בן ארבעים ואחת שנים, סוחרים המתגוררים בלודז׳, והצהיר בפנינו כי:\n\nבלודז׳, ביום 16/29 בינואר של שנה זו, בשעה שבע בבוקר, נפטר משה־יעקב פרל, בן עשרים ושלוש שנים, יליד לודז׳, בנם של דוד וביילה, בני הזוג פרל. הוא הותיר אחריו את אשתו האלמנה חנה־דינה לבית וגובסקי. הוא היה סוחר, תושב קבע של גמינת רודניק־ויילקי (Rudnik Wielki).\n\nלאחר שנוכחנו במותו של משה־יעקב פרל, נערכה תעודה זו, נקראה על ידינו ונחתמה בידי המשתתפים.",
+   "Drawn up in Łódź on 18/31 January 1915 at 10 a.m.\n\nLejzor Lejb Treistman, local rabbi, appeared in the presence of Abram Heber, 65, and Berek Munesz Milgrom, 41, merchants living in Łódź, and declared before us the following.\n\nIn Łódź on 16/29 January of this year at 7 a.m., Moshe Jakub Perel, 23, born in Łódź, son of Dawid and Bajla Perel, died. He left his wife, the widow Chana Dina née Wagowska. He was a merchant, a permanent resident of Rudnik Wielki commune.\n\nHaving verified the death of Moshe Jakub Perel, this act was drawn up, read by us and signed by the participants."
+  ],
+  "signatures": "Treistman · Berek Munesz Milgrom · A. Heber · ✒",
+  "notes": [
+   "הפטירה קדמה לרישום ביומיים. אין סיבת מוות. לודז׳ כמקום לידה סותרת את קוז׳יגלובי בתעודת הנישואין. שתי הבנות נרשמו ב־14 בפברואר.",
+   "Death preceded registration by two days. No cause given. Łódź as birthplace conflicts with Koziegłowy in the marriage act. Both daughters were registered on 14 February."
+  ],
+  "related": [
+   "WA-1912-M440",
+   "WA-1928-M667",
+   "WA-1915-B151",
+   "WA-1915-B152",
+   "WA-1878-M22"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0207-0210.jpg&sy=1915ca"
+  },
+  "transcript": null
+ },
+ {
+  "id": "WA-1915-B152",
+  "title": [
+   "פייגה מרים פרל",
+   "Fajga Marjem Perel"
+  ],
+  "type": "B",
+  "number": "152",
+  "event": "1912-12-16",
+  "written": "1915-02-14",
+  "people": [
+   {
+    "person": "fp",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "motherDeclarant",
+    "probable": false
+   },
+   {
+    "person": "mp",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "it",
+    "role": "w",
+    "probable": true
+   },
+   {
+    "person": "ta",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "tr",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź",
+   "Rudnik Wielki"
+  ],
+  "scan": "scans/WA-1915-B152.jpg",
+  "source": "Łódź · 1915-B152",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום 1/14 בפברואר 1915, בשעה אחת־עשרה בבוקר.\n\nהופיעה חנה־דינה פרל, לבית וגובסקי, בת עשרים ושבע שנים, סוחרת, תושבת קבע של גמינת רודניק־ויילקי (Rudnik Wielki), בנוכחות לייזר־לייב טרייסטמן (Treistman), הרב המקומי, איצק־אייזיק טוביאש, בן עשרים ותשע שנים, וחנוך־וולף טאובה, בן ארבעים ושתיים שנים, סוחרים המתגוררים בלודז׳.\n\nהיא הציגה בפנינו ילדה והצהירה כי נולדה בלודז׳ ביום 3/16 בדצמבר 1912, בשעה שבע בבוקר, לה ולבעלה משה־יעקב פרל, בן עשרים ושלוש שנים, שנפטר בלודז׳ בשנה זו.\n\nלילדה זו ניתן השם פייגה מרים (Файга Маріемъ). לאחר מכן נקראה תעודה זו על ידינו ונחתמה בידי המשתתפים.\n\nהאיחור בהצהרה נגרם עקב נסיבות משפחתיות.",
+   "Drawn up in Łódź on 1/14 February 1915 at 11 a.m.\n\nChana Dina Perel née Wagowska, 27, merchant, permanent resident of Rudnik Wielki commune, appeared in the presence of Lajzer Lejb Treistman, local rabbi, Icek Ajzyk Tobiasz, 29, and Henoch Wolf Taube, 42, merchants living in Łódź.\n\nShe presented a female child and declared that she was born in Łódź on 3/16 December 1912 at 7 a.m. to her and her husband Moshe Jakub Perel, 23, who died in Łódź this year.\n\nThe child was named Fajga Marjem (Файга Маріемъ). The act was then read by us and signed by the participants.\n\nThe declaration was delayed because of family circumstances."
+  ],
+  "signatures": "Chana Dina Perel (Cyrillic) · Treistman · Icek Ajzyk Tobiasz · Henoch Wolf Taube · ✒",
+  "notes": [
+   "פלה פרל מזוהה עם פייגה מרים. תאריך הלידה תואם לכרטיס 224. האם, הרב והעדים משותפים לרישום אחותה. סיבת האיחור נמסרה רק כנסיבות משפחתיות.",
+   "Fela Perel is identified as Fajga Marjem. Birth agrees with card 224. Mother, rabbi and witnesses match her sister’s entry. The delay is attributed only to family circumstances."
+  ],
+  "related": [
+   "WA-lodz-C224",
+   "WA-1944-T111",
+   "WA-1915-B151",
+   "WA-1915-D207",
+   "WA-1911-M443"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "mp",
+     "cd"
+    ],
+    "children": [
+     "fp"
+    ],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1925-M539",
+  "title": [
+   "יוסף מנלה וקסלר · הלנה וגובסקה",
+   "Józef Manela Weksler · Helena Wagowska"
+  ],
+  "type": "M",
+  "number": "539",
+  "event": "1925-07-07",
+  "written": "1925-07-15",
+  "people": [
+   {
+    "person": "wek",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "hel",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "ch",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Izraelewicz",
+   "Weksler"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": "scans/WA-1925-M539.jpg",
+  "source": "Łódź · 1925-M539",
+  "kind": "summary",
+  "text": [
+   "הלנה וגובסקי ויוסף מנלה וקסלר נישאו ב־7 ביולי 1925. התעודה נכתבה ב־15 ביולי. אם הכלה חינדה לבית איזראליביץ׳.",
+   "Helena Wagowska and Józef Manela Weksler married on 7 July 1925. The act was drawn up on 15 July. The bride’s mother is Chinda née Izraelewicz."
+  ],
+  "signatures": null,
+  "notes": [
+   "איזראליביץ׳ תואם לשם הנעורים. גנסלאב עשוי להיות שם מנישואין קודמים. וקסלר הוא שם החתן בתעודה זו.",
+   "Izraelewicz matches the maiden name. Gneslaw may be a former married name. This act gives Weksler for the groom."
+  ],
+  "related": [
+   "WA-78-R664",
+   "WA-78-R665"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=538-539.jpg&sy=1925ba"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "wek",
+     "hel"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1913-D84",
+  "title": [
+   "פייגה מחלה בלומנשטיין",
+   "Fajga Machla Blumenstein"
+  ],
+  "type": "D",
+  "number": "84",
+  "event": "1913-01-24",
+  "written": "1913-01-26",
+  "people": [
+   {
+    "person": "fm",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "he",
+    "role": "w",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Blumenstein"
+  ],
+  "places": [
+   "Łódź",
+   "Ujazd"
+  ],
+  "scan": "scans/WA-1913-D84.jpg",
+  "source": "Łódź · 1913-D84",
+  "kind": "summary",
+  "text": [
+   "פייגה מחלה וגובסקי לבית בלומנשטיין, כבת 83, ילידת אויאזד, אלמנת אייזיק וגובסקי, נפטרה ב־11/24 בינואר 1913. התעודה נרשמה ב־13/26 בינואר בשעה 11 בבוקר. שמות הוריה נקראים אולי קלמן ורבקה לאה בלומנשטיין.",
+   "Fajga Machla Wagowska née Blumenstein, about 83, born in Ujazd, widow of Ajzyk Wagowski, died on 11/24 January 1913. Registration took place on 13/26 January at 11 a.m. Her parents’ names may read Kalman and Rywka Lea Blumenstein."
+  ],
+  "signatures": "A. Heber (?) · ✒",
+  "notes": [
+   "שם האב האפשרי קלמן סותר את וולף בפנקסים. פענוח השמות טרם הוכרע. תאריך הפטירה תואם לדף 3. בתחתית חתימות הפקיד, הרב ושני עדים. הבר הוא קריאה משוערת.",
+   "The possible reading Kalman conflicts with Wolf in the registers. Names unresolved. Date of death matches folio 3. The official, rabbi and two witnesses signed. Heber is tentative."
+  ],
+  "related": [
+   "WA-9893-R353",
+   "WA-26-R3"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0083-0086.jpg&sy=1913ca",
+   "JRI-Poland": "https://jri-poland.org/record?id=7c9cad99-1224-45c5-8ec6-56f5fb2d0e79"
+  },
+  "transcript": null
+ },
+ {
+  "id": "WA-1911-M443",
+  "title": [
+   "יצחק אייזיק טוביאש · לאה וגובסקי",
+   "Icek Ajzyk Tobiasz · Laja Wagowska"
+  ],
+  "type": "M",
+  "number": "443",
+  "event": "1911-05-29",
+  "written": "1911-05-30",
+  "people": [
+   {
+    "person": "it",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "la",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "ben",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "wald",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "p",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "e",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "he",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "tj",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Tobiasz",
+   "Wajsman"
+  ],
+  "places": [
+   "Łódź",
+   "Lutomiersk"
+  ],
+  "scan": "scans/WA-1911-M443.jpg",
+  "source": "Łódź · 1911-M443",
+  "kind": "primary",
+  "text": [
+   "נערך בעיר לודז׳ ביום 17/30 במאי 1911, בשעה 12 בצהריים. התייצב גבריאל סגל, סגן הרב המקומי, בנוכחות אברהם הבר, בן 61, ויעקב מאיר טייך, בן 38, עובדי בית הכנסת המקומי, והצהיר שבפניו בלודז׳ אתמול בשעה 7 בערב נערכה ברית נישואין בין איצק־אייזיק טוביאש, רווק בן 23, יליד לודז׳, בנם של בנימין משה ורבקה לבית ולד, בני הזוג טוביאש, סוחר המתגורר בלודז׳, לבין לאה וגובסקי, רווקה בת 27, ילידת העיירה לוטומיירסק, בתם של פנחס וארלה מריה לבית וייסמן, שניהם המנוחים, בני הזוג וגובסקי, המתגוררת בלודז׳ אצל קרוביה.\n\nלנישואין קדמו הכרזות בבית הכנסת בלודז׳ ב־29 בינואר, ב־1 וב־12 בפברואר של שנה זו (כפי שנרשם, ללא המרת לוח שנה). הסכם קדם־נישואין נערך אתמול אצל נוטריון לודז׳ ריברסקי (Rybarski), במספר 3638. לאחר מכן נקרא המסמך על ידינו ונחתם על ידי המשתתפים.",
+   "Drawn up in Łódź on 17/30 May 1911 at twelve noon. Gabriel Segal, the local deputy rabbi, appeared in the presence of Abram Heber, aged 61, and Jacob Majer Tajch, aged 38, employees of the local synagogue, and declared that yesterday at seven in the evening in Łódź a marriage had been contracted before him between Icek Ajzyk Tobiasz, bachelor, aged 23, born in Łódź, son of Benjamin Moszek and Rywka née Wald, the married Tobiasz couple, a merchant resident in Łódź, and Laja Wagowska, maiden, aged 27, born in Lutomiersk, daughter of the deceased Pinkus and Erla Marja née Wajsman, the married Wagowski couple, resident in Łódź with her relatives.\n\nThe marriage was preceded by banns in the Łódź synagogue on 29 January and 1 and 12 February of this year (as written). A prenuptial agreement was concluded yesterday before Łódź notary Rybarski, no. 3638. The act was then read by us and signed by the participants."
+  ],
+  "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
+  "notes": [
+   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.",
+   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152."
+  ],
+  "related": [
+   "WA-78-R664",
+   "WA-1912-M440",
+   "WA-1915-B151",
+   "WA-1915-B152",
+   "WA-1944-T111"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
+   "39/145/0": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/72100"
+  },
+  "transcript": "Тайх · И. А. Тобіяшъ · Л. Ваговская",
+  "relations": [
+   {
+    "pair": [
+     "ben",
+     "wald"
+    ],
+    "children": [
+     "it"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "it",
+     "la"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-1926-P230",
+  "title": [
+   "פירוק השותפות פרל ושולמייסטר",
+   "Dissolution of Perel & Szulmeister"
+  ],
+  "type": "P",
+  "number": "230",
+  "event": "1926-07-01",
+  "written": null,
+  "people": [
+   {
+    "person": "dp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "sc",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Kurjer Łódzki · 304 / 11 · A 3580",
+  "kind": "pressSummary",
+  "text": [
+   "לפי רישום 3580/A, שותפות פרל ושולמייסטר למסחר בסינרים, מטפחות וטקסטיל פורקה החל מ־1 ביולי 1926 על יסוד שטר נוטריוני של א׳ קרנוואלסקי. התאריך המדויק של השטר מוסתר.",
+   "Entry 3580/A reports that the Perel and Szulmeister apron, handkerchief and textile partnership dissolved on 1 July 1926 under a deed of A. Karnawalski. The deed date is obscured."
+  ],
+  "signatures": null,
+  "notes": [
+   "הזיהוי סביר על פי העסק והכתובת. חלק מהשוליים מוסתר. הפירוק קודם לשותפות החדשה. קריאת OCR מציעה Włókniczna לעומת [P]ółnocna בתקריב. הרחוב אינו ודאי. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.",
+   "Probable from firm and address. Binding obscures part of the margin. Dissolution preceded the new partnership. OCR suggests Włókniczna versus [P]ółnocna in the crop. Street uncertain. Compared using the supplied clipping and indexed text."
+  ],
+  "related": [
+   "WA-1926-P231",
+   "WA-1926-P341",
+   "WA-1927-P67",
+   "WA-press-001",
+   "WA-press-002",
+   "WA-press-003",
+   "WA-press-004"
+  ],
+  "links": {
+   "Kurjer Łódzki": "https://bc.wbp.lodz.pl/Content/85885/Kurjer_Lodzki_1926_11_05_nr304a.pdf#page=11"
+  },
+  "transcript": null,
+  "publication": {
+   "journal": "Kurjer Łódzki",
+   "issue": "304",
+   "page": "11",
+   "date": "1926-11-05"
+  }
+ },
+ {
+  "id": "WA-1926-P231",
+  "title": [
+   "שותפות חדשה לייצור ממחטות",
+   "New handkerchief partnership"
+  ],
+  "type": "P",
+  "number": "231",
+  "event": "1926-08-06",
+  "written": null,
+  "people": [
+   {
+    "person": "dp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "sc",
+    "role": "n",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Kurjer Łódzki · 305 / 11 · 10484/A",
+  "kind": "pressSummary",
+  "text": [
+   "הודעה 231, רישום 10484/A. דוד יוסף פרל ואברהם איצק שולמייסטר, שניהם מפולנוצנה 5 בלודז׳, הקימו ב־6 באוגוסט 1926 עסק לייצור ומכירה של מטפחות. השותפות לא הוגבלה בזמן. כל שותף הוסמך לחתום, לקבל כספים ודואר ולייצג את העסק לבדו או עם שותפו. צוין שלא נערכו הסכמי ממון.",
+   "Notice 231, entry 10484/A, identifies Dawid Józef Perel and Abram Icek Szulmeister at 5 Północna, Łódź. Their handkerchief manufacturing and retail business began on 6 August 1926 with an indefinite term. Each could sign, collect funds and mail, and represent the firm independently or jointly. The notice reports no marital property agreements."
+  ],
+  "signatures": null,
+  "notes": [
+   "השם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.",
+   "Full name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text."
+  ],
+  "related": [
+   "WA-lodz-C224",
+   "WA-lodz-C333",
+   "WA-1926-P230",
+   "WA-1926-P341",
+   "WA-1927-P67",
+   "WA-press-001",
+   "WA-press-002",
+   "WA-press-003",
+   "WA-press-004"
+  ],
+  "links": {
+   "Kurjer Łódzki": "https://bc.wbp.lodz.pl/Content/85886/Kurjer_Lodzki_1926_11_06_nr305a.pdf#page=11"
+  },
+  "transcript": null,
+  "publication": {
+   "journal": "Kurjer Łódzki",
+   "issue": "305",
+   "page": "11",
+   "date": "1926-11-06"
+  }
+ },
+ {
+  "id": "WA-1926-P341",
+  "title": [
+   "חנה דינה פרל · הודעת מכירה",
+   "Chana Dyna Perel · Auction notice"
+  ],
+  "type": "P",
+  "number": "341",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "cd",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "dp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "sc",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Perel",
+   "Szulmeister"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Głos Polski · 341 / 11",
+  "kind": "pressSummary",
+  "text": [
+   "ברשימת הרכוש המיועד למכירה פומבית מופיעות מטפחות של פרל ושולמייסטר, ובנפרד של חנה דינה פרל. שתי הרשומות מפנות לפולנוצנה 5. על ההודעה מופיע שמו של א׳ יסינסקי.",
+   "An auction notice lists handkerchiefs held by Perel and Szulmajster and a separate entry for Chana Dyna Perel at the same address, 5 Północna. A. Jasiński is named as the official."
+  ],
+  "signatures": "A. Jasiński",
+  "notes": [
+   "לפי סדר הרשימה, מכירות מתוכננות ל־16 ול־17 בדצמבר. חנה דינה מופיעה בנפרד בשם פרל אחרי הטקס ולפני הרישום. השם והכתובת מחזקים זיהוי. אין ראיה שהמכירה התקיימה. ראשי התיבות נקראו גם D.J. מועדי המכירה טעונים אימות. לגבי חנה דינה המועד המיועד הוא 17 בדצמבר. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.",
+   "Sales scheduled for 16 and 17 December. Chana Dina appears separately as Perel between ceremony and registration. Name and address support the match. Sale not confirmed. Initials also read D.J. Sale dates need checking. Chana Dina’s proposed sale date is 17 December. Compared using the supplied clipping and indexed text."
+  ],
+  "related": [
+   "WA-lodz-C224",
+   "WA-1928-M667",
+   "WA-1926-P231",
+   "WA-1927-P67",
+   "WA-1926-P230",
+   "WA-press-001",
+   "WA-press-002",
+   "WA-press-003",
+   "WA-press-004"
+  ],
+  "links": {
+   "Głos Polski": "https://bc.wbp.lodz.pl/Content/36225/Glos_Polski1926_nr341a.pdf#page=11"
+  },
+  "transcript": null,
+  "publication": {
+   "journal": "Głos Polski",
+   "issue": "341",
+   "page": "11",
+   "date": "1926-12-12"
+  },
+  "planned": true
+ },
+ {
+  "id": "WA-1927-P67",
+  "title": [
+   "מטפחות בפולנוצנה 5",
+   "Handkerchiefs at 5 Północna"
+  ],
+  "type": "P",
+  "number": "67",
+  "event": "1927-03-16",
+  "written": "1927-03-05",
+  "people": [
+   {
+    "person": "dp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "sc",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Ilustrowana Republika · 67 / 9",
+  "kind": "pressSummary",
+  "text": [
+   "פריט 8 בהודעה מ־5 במרץ 1927 מציין מטפחות של פרל ושולמייסטר ושות׳ בפולנוצנה 5. מפקח המס הוא א׳ יסינסקי.",
+   "Item 8 of the 5 March 1927 tax notice identifies handkerchiefs belonging to Perel and Szulmajster & Co. at 5 Północna. The inspector is A. Jasiński."
+  ],
+  "signatures": "A. Jasiński",
+  "notes": [
+   "מועד מתוכנן. הכתובת והסחורה תומכות בזיהוי. אין כאן ראיה לסגירת העסק. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.",
+   "Scheduled sale. Address and goods support the match. This does not establish closure. Compared using the supplied clipping and indexed text."
+  ],
+  "related": [
+   "WA-1926-P231",
+   "WA-1926-P341",
+   "WA-1926-P230",
+   "WA-press-001",
+   "WA-press-002",
+   "WA-press-003",
+   "WA-press-004"
+  ],
+  "links": {
+   "Ilustrowana Republika": "https://bc.wbp.lodz.pl/Content/23322/IlustrowanaRepublika1927kw1Nr067.pdf#page=9"
+  },
+  "transcript": null,
+  "publication": {
+   "journal": "Ilustrowana Republika",
+   "issue": "67",
+   "page": "9",
+   "date": "1927-03-09"
+  },
+  "planned": true
+ },
+ {
+  "id": "WA-1935-A147",
+  "title": [
+   "וולף וגובסקי · בקשת אזרחות",
+   "Wolf Wagowski · Citizenship application"
+  ],
+  "type": "A",
+  "number": "147",
+  "event": null,
+  "written": "1935-04-17",
+  "people": [
+   {
+    "person": "wo",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Bruxelles",
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Chambre des représentants · 147 · p. 51",
+  "kind": "summary",
+  "text": [
+   "וולף וגובסקי, יליד לודז׳ 13.9.1898, מבקש אזרחות. מתגורר בבלגיה מאז 9.7.1919, סוכן מסחרי בבריסל, נשוי, מילא חובת שירות צבאי בארץ מוצאו.",
+   "Wolf Wagowski, born in Łódź on 13 September 1898, applied for citizenship. Resident in Belgium since 9 July 1919, commercial agent in Brussels, married, military service completed in his country of origin."
+  ],
+  "signatures": null,
+  "notes": [
+   "התאריך והעיר תואמים לפנקס. הדוח מתעד בקשה לאזרחות. הוא אינו מאשר את קבלתה, אף שבפנקס יש הערה על רכישתה.",
+   "Birth date and city match the register. This report describes an application. It cannot confirm acquisition despite the register annotation."
+  ],
+  "related": [
+   "WA-78-R665",
+   "WA-1944-T23"
+  ],
+  "links": {
+   "Chambre · 147/51": "https://www.lachambre.be/doc/flwb/pdf/digidoc/DPS/K3111/K31111167/K31111167.pdf#page=51"
+  },
+  "transcript": null,
+  "milestones": [
+   {
+    "person": "wo",
+    "date": "1919-07-09",
+    "label": [
+     "מגורים בבלגיה לפי דוח 1935",
+     "Residence in Belgium per 1935 report"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "WA-1944-T23",
+  "title": [
+   "שילוח XXIII · קזרנה דוסין",
+   "Transport XXIII · Kazerne Dossin"
+  ],
+  "type": "T",
+  "number": "23",
+  "event": "1944-01-15",
+  "written": null,
+  "people": [],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Auschwitz"
+  ],
+  "scan": null,
+  "source": "Kazerne Dossin · XXIII",
+  "kind": "index",
+  "text": [
+   "הפניה לקטלוג קזרנה דוסין ולתיעוד השילוח. פרטי הרשימה זמינים במקור המקושר.",
+   "See the Kazerne Dossin catalogue and the linked transport history for details."
+  ],
+  "signatures": null,
+  "notes": [
+   "מועד השילוח אינו תאריך פטירה. הרישום הארכיוני מציב את השילוח ב־1944 לעומת 1943 במקור הספרותי.",
+   "The date refers to the transport and cannot establish death. The archive dates it to 1944 versus 1943 in the literary account."
+  ],
+  "related": [
+   "WA-78-R665",
+   "WA-1935-A147"
+  ],
+  "links": {
+   "Kazerne Dossin · 34": "https://beeldbank.kazernedossin.eu/portal/published/c4b6ff70f26a4af68dde3776da4f7c0e5049be336eb54169ab021034d94819b17fdc7a74e049468a80d1e357c56ceef9/details",
+   "Transport XXIII": "https://kazernedossin.memorial/transport/transport-23-en/?lang=en"
+  },
+  "transcript": null,
+  "relations": []
+ },
+ {
+  "id": "WA-press-001",
+  "type": "P",
+  "number": "",
+  "title": [
+   "אזהרה על שטר שאבד",
+   "Lost bill warning"
+  ],
+  "text": [
+   "הודעה 3293-3-3 מזהירה מפני רכישת שטר בסך 130,000 מארק שאבד או הושמד בדרך לזמושץ׳. פלדמן משך אותו ב־10 במאי לפירעון ב־10 ביוני. בין המסבים פרל ושולמייסטר ויוליוש סוהרר.",
+   "Notice 3293-3-3 warns against buying a lost or destroyed 130,000-mark bill sent to Zamość. Feldman drew it on 10 May, due 10 June. Endorsers included Perel and Szulmajster and Juliusz Sohrer."
+  ],
+  "notes": [
+   "שמות השותפים תואמים, אך ראשי התיבות D.S. מסופקים. אין ראיה לחוב אישי.",
+   "Partner names match but D.S. is uncertain. No evidence of personal debt."
+  ],
+  "links": {
+   "Dziennik Urzędowy Województwa Łódzkiego": "https://bc.wbp.lodz.pl/Content/68127/Dziennik_Urzedowy1922nr34a.pdf#page=12"
+  },
+  "source": "Dziennik Urzędowy Województwa Łódzkiego · 34 / 984 (PDF 12)",
+  "people": [
+   {
+    "person": "dp",
+    "probable": true,
+    "role": "n"
+   },
+   {
+    "person": "sc",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": null,
+  "written": null,
+  "publication": {
+   "journal": "Dziennik Urzędowy Województwa Łódzkiego",
+   "issue": "34",
+   "page": "984 (PDF 12)",
+   "date": "1922-08-19"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "related": [
+   "WA-1926-P231",
+   "WA-1926-P230",
+   "WA-1926-P341",
+   "WA-1927-P67",
+   "WA-press-002",
+   "WA-press-003",
+   "WA-press-004"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-002",
+  "type": "P",
+  "number": "",
+  "title": [
+   "מדריך עסקים",
+   "Business directory"
+  ],
+  "text": [
+   "ד׳ פרל ושולמייסטר, פולנוצנה 5, לודז׳.",
+   "D. Perel and Szulmajster, 5 Północna, Łódź."
+  ],
+  "notes": [
+   "הכתובת תואמת. ראשי התיבות לבדם אינם מספיקים.",
+   "Address matches. Initials alone are insufficient."
+  ],
+  "links": {
+   "Kalendarz-informator": "https://bc.wbp.lodz.pl/Content/47364/Kalendarz_informator1924a_cz2.pdf#page=94",
+   "1924 · 77": "https://jbc.bj.uj.edu.pl/Content/909570/NDIGCZAS049534_1924_001.pdf#page=77"
+  },
+  "source": "Kalendarz-informator · II / 57 (PDF 94)",
+  "people": [
+   {
+    "person": "dp",
+    "probable": true,
+    "role": "n"
+   },
+   {
+    "person": "sc",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": null,
+  "written": null,
+  "publication": {
+   "journal": "Kalendarz-informator",
+   "issue": "II",
+   "page": "57 (PDF 94)",
+   "date": "1924"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "related": [
+   "WA-1926-P231",
+   "WA-1926-P230",
+   "WA-1926-P341",
+   "WA-1927-P67",
+   "WA-press-001",
+   "WA-press-003",
+   "WA-press-004"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-003",
+  "type": "P",
+  "number": "",
+  "title": [
+   "מסחר בטקסטיל",
+   "Textile sales"
+  ],
+  "text": [
+   "ד׳ פרל, י׳ שולמייסטר ושות׳, פולנוצנה 5.",
+   "D. Perel, I. Szulmajster & Co., 5 Północna."
+  ],
+  "notes": [
+   "התאמה עסקית לפי כתובת ושמות.",
+   "Firm associated by address and names."
+  ],
+  "links": {
+   "Podręczny Rejestr Handlowy": "https://bc.wbp.lodz.pl/Content/52193/Podreczny_Rejestr_Handlowy1926aCz1.pdf#page=19"
+  },
+  "source": "Podręczny Rejestr Handlowy · I / PDF 19",
+  "people": [
+   {
+    "person": "dp",
+    "probable": true,
+    "role": "n"
+   },
+   {
+    "person": "sc",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": null,
+  "written": null,
+  "publication": {
+   "journal": "Podręczny Rejestr Handlowy",
+   "issue": "I",
+   "page": "PDF 19",
+   "date": "1926"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "related": [
+   "WA-1926-P231",
+   "WA-1926-P230",
+   "WA-1926-P341",
+   "WA-1927-P67",
+   "WA-press-001",
+   "WA-press-002",
+   "WA-press-004"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-004",
+  "type": "P",
+  "number": "",
+  "title": [
+   "הודעת מכירה",
+   "Auction notice"
+  ],
+  "text": [
+   "רשות המסים מונה מטפחות מעוקלות של פרל ושולמייסטר בפולנוצנה 5.",
+   "The tax office lists seized handkerchiefs of Perel and Szulmajster at 5 Północna."
+  ],
+  "notes": [
+   "הזיהוי לפי כתובת וסחורה. ראשי התיבות ומועד המכירה מסופקים.",
+   "Address and goods match. Initials and auction date uncertain."
+  ],
+  "links": {
+   "Głos Polski": "https://bc.wbp.lodz.pl/Content/36207/Glos_Polski1926_nr322a.pdf#page=8"
+  },
+  "source": "Głos Polski · 322 / 8",
+  "people": [
+   {
+    "person": "dp",
+    "probable": true,
+    "role": "n"
+   },
+   {
+    "person": "sc",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": null,
+  "written": null,
+  "publication": {
+   "journal": "Głos Polski",
+   "issue": "322",
+   "page": "8",
+   "date": "1926-10-23"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Perel",
+   "Szulmeister"
+  ],
+  "related": [
+   "WA-1926-P231",
+   "WA-1926-P230",
+   "WA-1926-P341",
+   "WA-1927-P67",
+   "WA-press-001",
+   "WA-press-002",
+   "WA-press-003"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-005",
+  "type": "P",
+  "number": "",
+  "title": [
+   "וגובסקי והאחים פוכס",
+   "Wagowski and Fuchs Brothers"
+  ],
+  "text": [
+   "קופת החולים הודיעה על מכירה בפיוטרקובסקה 85 לכיסוי דמי חבר. תשע יריעות בד באורך 301.20 מטר, שני שולחנות ושני כיסאות, בשווי 320.50 זלוטי.",
+   "The health fund announced a sale at 85 Piotrkowska for unpaid contributions. Nine lengths of cloth totaling 301.20 m, two desks and two chairs were valued at 320.50 zł."
+  ],
+  "notes": [
+   "השם דומה לעסק מ־1926. הכתובת שונה ואין זיהוי אישי.",
+   "Firm resembles the 1926 entry. Address differs and no individual is identified."
+  ],
+  "links": {
+   "Głos Polski": "https://bc.wbp.lodz.pl/Content/34952/Glos_Polski1924_nr252a.pdf#page=10"
+  },
+  "source": "Głos Polski · 252 / 10",
+  "people": [],
+  "event": "1924-09-29",
+  "written": "1924-09-11",
+  "publication": {
+   "journal": "Głos Polski",
+   "issue": "252",
+   "page": "10",
+   "date": "1924-09-14"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-26-R3",
+   "WA-press-006"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null,
+  "planned": true
+ },
+ {
+  "id": "WA-press-006",
+  "type": "P",
+  "number": "",
+  "title": [
+   "הסכם רכוש · 3511/A",
+   "Property agreement · 3511/A"
+  ],
+  "text": [
+   "ישראל המכונה גם עזריאל יוסף וגובסקי ואשתו גיטלה לבית וולקוביץ׳ קבעו הפרדה ברכוש קיים ושיתוף בנכסים שייצברו. נוטריון יז׳בסקי, מס׳ 1600. העסק בפיוטרקובסקה 50.",
+   "Izrael, also called Ezriel Józef Wagowski, and wife Gitla née Wołkowicz agreed to separate existing assets and share acquisitions. Jeżewski deed 1600. Business at 50 Piotrkowska."
+  ],
+  "notes": [
+   "התאמה חזקה לשני שמות בדף 3. יום הפרסום לא הוכרע. ההודעה נפרדת מהחוזה.",
+   "Strong match to both names on folio 3. Publication day unknown. Notice distinct from deed."
+  ],
+  "links": {
+   "Obwieszczenia publiczne": "https://jbc.bj.uj.edu.pl/Content/430624/PDF/NDIGCZAS019313_67776878.pdf#page=18",
+   "Jeżewski · 1600": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4508&se=&sy=63&kt=&plik=084.jpg"
+  },
+  "source": "Obwieszczenia publiczne · 80a / 18",
+  "people": [
+   {
+    "person": "az",
+    "probable": true,
+    "role": "n"
+   },
+   {
+    "person": "git",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": "1926-06-23",
+  "written": null,
+  "publication": {
+   "journal": "Obwieszczenia publiczne",
+   "issue": "80a",
+   "page": "18",
+   "date": "1926?"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski",
+   "Wołkowicz"
+  ],
+  "related": [
+   "WA-26-R3",
+   "WA-press-005"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "az",
+     "git"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ]
+ },
+ {
+  "id": "WA-press-007",
+  "type": "P",
+  "number": "",
+  "title": [
+   "דחיית תשלומים בפוזנן",
+   "Payment deferral in Poznań"
+  ],
+  "text": [
+   "לבית האופנה יוסף וגובסקי ושות׳ בוורוצלבסקה 37 ניתנה דחיית תשלומים עד 6 באוגוסט. מונו דוד יעקובוביץ׳ ואוגוסט קלבה למפקחים.",
+   "Józef Wągowski & Co., 37 Wrocławska, received a moratorium until 6 August. Dawid Jakubowicz and August Klebbe were appointed supervisors."
+  ],
+  "notes": [
+   "שם העסק והכתובת מתאימים ל־1938. אין הכרזת פשיטת רגל.",
+   "Firm and address match 1938. No bankruptcy declaration."
+  ],
+  "links": {
+   "Monitor Polski": "https://www.dziennikustaw.gov.pl/M1930116000000.pdf#page=4"
+  },
+  "source": "Monitor Polski · 116 / 4",
+  "people": [],
+  "event": "1930-05-06",
+  "written": null,
+  "publication": {
+   "journal": "Monitor Polski",
+   "issue": "116",
+   "page": "4",
+   "date": "1930-05-20"
+  },
+  "places": [
+   "Poznań"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-26-R3",
+   "WA-press-008",
+   "WA-press-009",
+   "WA-press-010"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-008",
+  "type": "P",
+  "number": "",
+  "title": [
+   "הסדר עם נושים",
+   "Settlement with creditors"
+  ],
+  "text": [
+   "בית המשפט סגר את הליך מניעת חדלות התשלום של בית האופנה יוסף וגובסקי ושות׳ לאחר אישור הסדר.",
+   "The court closed the preventive proceeding for Józef Wągowski & Co. after approval of a settlement."
+  ],
+  "notes": [
+   "הזיהוי לפי שם העסק והעיר בלבד.",
+   "Association by firm and city only."
+  ],
+  "links": {
+   "Monitor Polski": "https://monitorpolski.gov.pl/M1931073000000.pdf#page=6"
+  },
+  "source": "Monitor Polski · 73 / 6",
+  "people": [],
+  "event": "1931-03-16",
+  "written": null,
+  "publication": {
+   "journal": "Monitor Polski",
+   "issue": "73",
+   "page": "6",
+   "date": "1931-03-30"
+  },
+  "places": [
+   "Poznań"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-26-R3",
+   "WA-press-007",
+   "WA-press-009",
+   "WA-press-010"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-009",
+  "type": "P",
+  "number": "",
+  "title": [
+   "מודעת בית האופנה",
+   "Fashion house advertisement"
+  ],
+  "text": [
+   "יוסף וגובסקי בפוזנן מפרסם בגדי גברים, נשים וילדים, תפירה לפי מידה ובדים במחירים המוצגים כנמוכים.",
+   "Józef Wagowski in Poznań advertises clothing for men, women and children, tailoring and fabrics at what it calls low prices."
+  ],
+  "notes": [
+   "טענה פרסומית. השיוך לעסק סביר לפי התחום והעיר.",
+   "Advertising claim. Likely firm match by trade and city."
+  ],
+  "links": {
+   "Strzelec": "https://zbrojownia.cbw.wp.mil.pl/Content/4760/04096_INW_380_1932_NR_52.pdf#page=32",
+   "1933 · 47/28": "https://zbrojownia.cbw.wp.mil.pl/Content/4803/04096_INW_380_1933_NR_47.pdf#page=28",
+   "1933 · 22/21": "https://zbrojownia.cbw.wp.mil.pl/Content/4781/04096_INW_380_1933_NR_22.pdf#page=21"
+  },
+  "source": "Strzelec · 52 / 32",
+  "people": [],
+  "event": null,
+  "written": null,
+  "publication": {
+   "journal": "Strzelec",
+   "issue": "52",
+   "page": "32",
+   "date": "1932-12-25"
+  },
+  "places": [
+   "Poznań"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-26-R3",
+   "WA-press-007",
+   "WA-press-008",
+   "WA-press-010"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-010",
+  "type": "P",
+  "number": "",
+  "title": [
+   "רישום בית האופנה · I.161",
+   "Clothing business · I.161"
+  ],
+  "text": [
+   "בית העסק יוסף וגובסקי לייצור ומכירת בגדים מוכנים בוורוצלבסקה 37 נרשם בבעלות עזריאל יוסף וגובסקי.",
+   "The Józef Wagowski clothing manufacturer and retailer at 37 Wrocławska was registered to Ezriel Józef Wagowski."
+  ],
+  "notes": [
+   "שם מלא נדיר וקשר עסקי. הורי הבעלים אינם מצוינים.",
+   "Rare full name and business connection. Owner’s parents unspecified."
+  ],
+  "links": {
+   "Monitor Polski": "https://dziennikustaw.gov.pl/M1938122000000.pdf#page=5"
+  },
+  "source": "Monitor Polski · 122 / 5",
+  "people": [
+   {
+    "person": "az",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": "1938-04-19",
+  "written": null,
+  "publication": {
+   "journal": "Monitor Polski",
+   "issue": "122",
+   "page": "5",
+   "date": "1938-05-30"
+  },
+  "places": [
+   "Poznań"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-26-R3",
+   "WA-press-007",
+   "WA-press-008",
+   "WA-press-009"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-011",
+  "type": "P",
+  "number": "",
+  "title": [
+   "מפעל גרביים · 25965/A",
+   "Stocking factory · 25965/A"
+  ],
+  "text": [
+   "מפעל הגרביים C. Wągowski בפומורסקה 163 רשום על שם צלל וגובסקי.",
+   "C. Wągowski stocking factory at 163 Pomorska registered to Calel Wągowski."
+  ],
+  "notes": [
+   "שם נדיר ועיר תואמת, ללא הורים. במדריך נקרא 162, טעון אימות.",
+   "Rare name and city match, no parents. Directory reading 162 needs checking."
+  ],
+  "links": {
+   "Monitor Polski": "https://dziennikustaw.gov.pl/M1939147000000.pdf#page=6",
+   "Pomorska · 24": "https://mbc.cyfrowemazowsze.pl/Content/12058/PDF/12058.pdf#page=24"
+  },
+  "source": "Monitor Polski · 147 / 6",
+  "people": [
+   {
+    "person": "cal",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": "1939-03-17",
+  "written": null,
+  "publication": {
+   "journal": "Monitor Polski",
+   "issue": "147",
+   "page": "6",
+   "date": "1939-06-30"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-78-R665",
+   "WA-press-012"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-press-012",
+  "type": "P",
+  "number": "",
+  "title": [
+   "תרומות לקרן ההגנה",
+   "Defence fund donations"
+  ],
+  "text": [
+   "צלל וגובסקי מפומורסקה 19 ברשימת התורמים לקרן ההגנה הלאומית. סכום וסוג תרומתו לא צוינו.",
+   "Calel Wągowski of 19 Pomorska appears on the National Defence Fund donor list. No personal amount or type given."
+  ],
+  "notes": [
+   "שם ורחוב תואמים למפעל, מספר הבית שונה. אין הכרעה אם זו כתובת פרטית.",
+   "Name and street match the factory, number differs. Residential use unconfirmed."
+  ],
+  "links": {
+   "Ilustrowana Republika": "https://bc.wbp.lodz.pl/Content/30937/IlustrowanaRepublika1939kwIINr161.pdf#page=9"
+  },
+  "source": "Ilustrowana Republika · 161 / 9",
+  "people": [
+   {
+    "person": "cal",
+    "probable": true,
+    "role": "n"
+   }
+  ],
+  "event": null,
+  "written": null,
+  "publication": {
+   "journal": "Ilustrowana Republika",
+   "issue": "161",
+   "page": "9",
+   "date": "1939-06-13"
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "related": [
+   "WA-78-R665",
+   "WA-press-011"
+  ],
+  "scan": null,
+  "kind": "ocr",
+  "signatures": null,
+  "transcript": null
+ },
+ {
+  "id": "WA-1874-M16",
+  "title": [
+   "פנחס מאיר וארלה מריה",
+   "Pinkus Majer and Erlya Maria"
+  ],
+  "type": "M",
+  "number": "16",
+  "text": [
+   "תמצית נישואין בפשדבוז׳, 1874. שם נעורי האם סורה נמסר כקופפרמינץ.",
+   "Marriage abstract, Przedbórz, 1874. Mother Sura’s maiden name is given as Kupferminc."
+  ],
+  "source": "Kielce-Radom Journal V/2 · 51",
+  "event": null,
+  "written": null,
+  "year": "1874",
+  "people": [
+   {
+    "person": "p",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "e",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "s",
+    "role": "mBride",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Wajsman"
+  ],
+  "places": [
+   "Przedbórz"
+  ],
+  "scan": null,
+  "kind": "index",
+  "signatures": null,
+  "notes": [
+   "הפניה מחקרית בלבד. הסריקה המקורית לא נבדקה.",
+   "Research reference only. Original scan not examined."
+  ],
+  "links": {
+   "JRI-Poland": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51"
+  },
+  "transcript": null,
+  "related": [
+   "WA-78-R664",
+   "WA-1855-B63"
+  ],
+  "years": [
+   "1874"
+  ]
+ },
+ {
+  "id": "WA-1894-M421",
+  "title": [
+   "נישואין שניים של פנחס מאיר",
+   "Pinkus Majer’s second marriage"
+  ],
+  "type": "M",
+  "number": "421",
+  "text": [
+   "רשומת אינדקס לנישואין שניים, 1894. פרטי הטקס לא אומתו מול התעודה.",
+   "Second marriage indexed in 1894. Ceremony details remain unverified against the act."
+  ],
+  "source": "JRI-Poland · 1894-M421",
+  "event": null,
+  "written": null,
+  "year": "1894",
+  "people": [
+   {
+    "person": "p",
+    "role": "g",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [],
+  "scan": null,
+  "kind": "index",
+  "signatures": null,
+  "notes": [
+   "הפניה מחקרית בלבד. הסריקה המקורית לא נבדקה.",
+   "Research reference only. Original scan not examined."
+  ],
+  "links": {
+   "JRI-Poland": "https://jri-poland.org/record?id=a1413cdd-21d4-4f58-8d44-ce51d0067455"
+  },
+  "transcript": null,
+  "related": [
+   "WA-78-R664",
+   "WA-1855-B63"
+  ],
+  "years": [
+   "1894"
+  ]
+ },
+ {
+  "id": "WA-1898-D980",
+  "title": [
+   "פנחס מאיר וגובסקי",
+   "Pinkus Majer Wagowski"
+  ],
+  "type": "D",
+  "number": "980",
+  "text": [
+   "אינדקס פטירה לשנת 1898. התאריך 3 בספטמבר מגיע מדף 664.",
+   "Death indexed in 1898. The date 3 September comes from folio 664."
+  ],
+  "source": "JRI-Poland · 1898-D980",
+  "event": null,
+  "written": null,
+  "year": "1898",
+  "people": [
+   {
+    "person": "p",
+    "role": "deceased",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "kind": "index",
+  "signatures": null,
+  "notes": [
+   "הפניה מחקרית בלבד. הסריקה המקורית לא נבדקה.",
+   "Research reference only. Original scan not examined."
+  ],
+  "links": {
+   "JRI-Poland": "https://jri-poland.org/record?id=81f2d000-91db-4856-95bb-882a4aeb875a"
+  },
+  "transcript": null,
+  "related": [
+   "WA-78-R664",
+   "WA-1855-B63"
+  ],
+  "years": [
+   "1898"
+  ]
+ },
+ {
+  "id": "WA-1921-M247",
+  "type": "M",
+  "number": "247",
+  "title": [
+   "דוד יוסק פרל · ביילה הופמן",
+   "Dawid Josek Perel · Bajla Hofman"
+  ],
+  "text": [
+   "נערך בעיר לודז׳ ביום 22 במרץ 1921 בשעה אחת אחר הצהריים. התייצבו העדים אברהם סניור, בן 41, וישראל לנדאו, בן 51, שניהם סוחרים המתגוררים בלודז׳, והצהירו בפנינו כי בלודז׳, ביום 18 במרץ של השנה הנוכחית בשעה שבע בערב, כרתו ברית נישואין דתית: דוד יוסק פרל, סוחר, בן 62, יליד ז׳ארקי, מתגורר בלודז׳, בן דת משה, תושב קבע של היישוב קוז׳יגלובי שבמחוז בנדז׳ין, אלמן של ביילה לבית אוירבך, שנפטרה בטומשוב בשנת 1915, בנם של שלמה ופייגלה, בני הזוג פרל; וביילה ברויאר, בת 64, ילידת מוגיילניצה, מתגוררת בלודז׳, בת דת משה, תושבת קבע של העיר טומשוב ראבסקי, אלמנתו של משה ברויאר שנפטר בטומשוב בשנת 1883, בתם של אברהם יעקב ושרה לאה, בני הזוג הופמן. לנישואין אלה קדמו שלוש הכרזות בבית הכנסת המקומי ב־22 וב־29 בינואר וב־5 בפברואר של השנה הנוכחית. חבר הרבנות המקומית יוסף לייבוש רוזנברג ערך את החופה. בני הזוג חתמו על הסכם טרום־נישואין ב־17 במרץ של השנה הנוכחית, במספר 422 בפנקס הנוטריוני אצל נוטריון מקומי ולדיסלב יז׳בסקי. האישה אינה יודעת קרוא וכתוב. המסמך הוקרא, אושר ונחתם.",
+   "This took place in the city of Łódź on 22 March 1921 at one o’clock in the afternoon. Witnesses Abram Senior, aged 41, and Izrael Landau, aged 51, both merchants residing in Łódź, appeared and declared that in Łódź, on 18 March of the current year, at seven o’clock in the evening, the following entered into a religious marriage: Dawid Josek Perel, a merchant, aged 62, born in Żarki, residing in Łódź, of the Mosaic faith, permanent resident of the settlement of Koziegłowy, Będzin county, widower of Bajla née Auerbach, who died in Tomaszów in 1915, son of Szlama and Fajgla, spouses Perel, and Bajla Breuer, aged 64, born in Mogielnica, residing in Łódź, of the Mosaic faith, permanent resident of the town of Tomaszów Rawski, widow of Moszek Breuer, who died in Tomaszów in 1883, daughter of Abram Jakub and Sura Laja, spouses Hofman. The marriage was preceded by three announcements at the local synagogue on 22 and 29 January and 5 February of the current year. The religious marriage was performed by a member of the local rabbinate, Josel Lajbus Rozenberg. The newlyweds entered into a prenuptial agreement on 17 March of the current year, under number 422 of the notarial register with the local notary Władysław Jeżewski. The wife is illiterate. Read aloud, accepted and signed."
+  ],
+  "notes": [
+   "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.",
+   "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928."
+  ],
+  "source": "Łódź · 1921 · 247",
+  "people": [
+   {
+    "person": "dp",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "bh",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "ba",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "sp",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "fg",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "mos",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "ajh",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "slh",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "jlr",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "event": "1921-03-18",
+  "written": "1921-03-22",
+  "places": [
+   "Łódź",
+   "Tomaszów",
+   "Żarki",
+   "Koziegłowy",
+   "Mogielnica"
+  ],
+  "families": [
+   "Perel",
+   "Auerbach",
+   "Breuer",
+   "Hofman"
+  ],
+  "related": [
+   "WA-lodz-C333",
+   "WA-1878-M22",
+   "WA-1912-M440",
+   "WA-1921-M646"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
+   "Jeżewski": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/72117",
+   "1921 · 59": "https://skanoteka.genealodzy.pl/id4508"
+  },
+  "signatures": "Dawid Perel (?) · J.L. Rozenberg · A. Senior · I. Landau · ✒",
+  "kind": "primary",
+  "transcript": null,
+  "scan": "scans/WA-1921-M247.jpg",
+  "relations": [
+   {
+    "pair": [
+     "dp",
+     "bh"
+    ],
+    "children": [],
+    "probable": false
+   },
+   {
+    "pair": [
+     "mos",
+     "bh"
+    ],
+    "children": [],
+    "probable": false
+   },
+   {
+    "pair": [
+     "ajh",
+     "slh"
+    ],
+    "children": [
+     "bh"
+    ],
+    "probable": false
+   }
+  ],
+  "milestones": [
+   {
+    "person": "ba",
+    "date": "1915",
+    "label": [
+     "פטירה בטומשוב לפי נישואי דוד ב־1921",
+     "Death in Tomaszów according to Dawid’s 1921 marriage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "WA-1921-M646",
+  "type": "M",
+  "number": "646",
+  "title": [
+   "ברוך פרל · רבקה קנטורוביץ׳",
+   "Boruch Perel · Rywka Kantorowicz"
+  ],
+  "text": [
+   "נערך בלודז׳ ביום 18 ביולי 1921 בשעה אחת אחר הצהריים. התייצבו העדים לייזר ליטרמן, מורה בן 66, ויעקב מנדליק (קריאה משוערת), מתווך בן 36, שניהם תושבי לודז׳, והצהירו כי בלודז׳ ב־11 ביולי בשבע בערב כרתו ברית נישואין דתית: ברוך פרל, רווק, סנדלר בן 34, יליד קוז׳יגלובי, מתגורר בלודז׳, בן דת משה, תושב קבע של גמינת קוז׳יגלובי במחוז בנדז׳ין, בנם של דוד יוסק וביילה לבית אורבך, בני הזוג פרל; והרווקה רבקה קנטורוביץ׳, בת 26, ילידת טומשוב, מתגוררת בלודז׳, בת דת משה, תושבת קבע של העיר טומשוב ראבסקי, בתם של [שם האב לא ברור, אולי לוקן/סוקן] וחיה זלדה לבית אורבך, בני הזוג קנטורוביץ׳. לנישואין קדמו שלוש הכרזות בבית הכנסת המקומי ב־21 וב־28 במאי וב־4 ביוני. את החופה ערך חבר הרבנות המקומית יוסף לייבוש רוזנברג. בני הזוג לא חתמו על הסכם טרום־נישואין. המסמך הוקרא, התקבל ונחתם.",
+   "Executed in Łódź on 18 July 1921 at one in the afternoon. Witnesses Lajzer Literman, teacher aged 66, and Jakub Mendlik [tentative], intermediary/broker aged 36, both residing in Łódź, appeared and declared that in Łódź on 11 July of the current year at seven in the evening entered into a religious marriage: Boruch Perl, bachelor, shoemaker aged 34, born in Koziegłowy, residing in Łódź, Mosaic faith, permanent resident of the commune of Koziegłowy, Będzin county, son of Dawid Josek and Bajla née Orbach, spouses Perel, and unmarried Rywka Kantorowicz, aged 26, born in Tomaszów, residing in Łódź, Mosaic faith, permanent resident of Tomaszów Rawski, daughter of [father unclear, possibly Luken/Suken] and Chaja Zelda née Orbach, spouses Kantorowicz. Three banns in local synagogue 21 and 28 May and 4 June. Rabbi board member Josel Lajbus Rozenberg officiated. No prenuptial agreement. Read aloud, accepted and signed."
+  ],
+  "notes": [
+   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.",
+   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship."
+  ],
+  "source": "Łódź · 1921 · 646",
+  "people": [
+   {
+    "person": "bp",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "rk",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "dp",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "ba",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "cz",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "jlr",
+    "role": "t",
+    "probable": false
+   }
+  ],
+  "event": "1921-07-11",
+  "written": "1921-07-18",
+  "places": [
+   "Łódź",
+   "Tomaszów",
+   "Koziegłowy"
+  ],
+  "families": [
+   "Perel",
+   "Auerbach",
+   "Kantorowicz"
+  ],
+  "related": [
+   "WA-1878-M22",
+   "WA-1912-M440",
+   "WA-1921-M247"
+  ],
+  "links": {
+   "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg"
+  },
+  "signatures": "B. Perel · R. Kantorowicz · J.L. Rozenberg · L. Literman · J. Mendlik (?) · ✒",
+  "kind": "primary",
+  "transcript": null,
+  "scan": "scans/WA-1921-M646.jpg",
+  "relations": [
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [
+     "bp"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "bp",
+     "rk"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ]
+ }
+];

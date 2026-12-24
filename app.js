@@ -1,0 +1,137 @@
+'use strict';
+const $=s=>document.querySelector(s), main=$('main'), modal=$('dialog');
+const byId=Object.fromEntries(RECORDS.map(r=>[r.id,r]));
+const kind={pressSummary:'עיתונות · סיכום|Press · summary',primary:'תעודה מקורית|Original record',secondary:'תקציר תרגום משני|Secondary translation digest',book:'ספר היסטורי · סיכום|Historical book · summary',excerpt:'קטע נבחר|Selected extract',press:'עיתונות · קטע מתורגם|Press · translated excerpt',ocr:'אינדקס / OCR · סיכום|Index / OCR · summary',summary:'פענוח חלקי · סיכום|Partial reading · summary',index:'אינדקס או תמצית בלבד|Index or abstract only'};
+const types={B:'לידה|Birth',D:'פטירה|Death',M:'נישואין|Marriage',R:'מרשם תושבים|Population register',C:'מפקד|Census',T:'שילוח|Transport',L:'ספרות|Book',A:'מסמך רשמי|Official document',P:'עיתונות ומדריכים|Press and directories'};
+const roles={a:'ברשימה|Listed',child:'ילד/ה|Child',deceased:'נפטר/ת|Deceased',k:'ילד/ה|Child',f:'אב|Father',m:'אם|Mother',w:'עד|Witness',r:'מצהיר|Declarant',son:'בן|Son',n:'אזכור|Mention',g:'חתן|Groom',b:'כלה|Bride',h:'בעל|Husband',v:'בן/בת זוג שנפטרו|Late spouse',t:'רב|Rabbi',motherDeclarant:'אם ומצהירה|Mother and declarant',fBride:'אבי הכלה|Bride’s father',mBride:'אם הכלה|Bride’s mother',fGroom:'אבי החתן|Groom’s father',mGroom:'אם החתן|Groom’s mother'};
+const cities={'Łódź':'לודז׳',Lutomiersk:'לוטומיירסק',Stryków:'סטריקוב',Przedbórz:'פשדבוז׳',Koziegłowy:'קוז׳יגלובי',Tomaszów:'טומשוב','Rudnik Wielki':'רודניק ויילקי','Rawa Mazowiecka':'ראווה מזובייצקה',Żarki:'ז׳ארקי',Poznań:'פוזנן',Ujazd:'אויאזד',Bruxelles:'בריסל',Auschwitz:'אושוויץ',Köln:'קלן',Mogielnica:'מוגיילניצה',Błaszki:'בלאשקי',Bałuty:'באלוטי',Łuków:'לוקוב',Grodziec:'גרודז׳ייץ',Kłodawa:'קלודבה',Piotrków:'פיוטרקוב'};
+const fam={Wagowski:'וגובסקי',Perel:'פרל',Tobiasz:'טוביאש',Poznerson:'פוזנרסון',Auerbach:'אורבך',Wajsman:'וייסמן',Blumenstein:'בלומנשטיין',Izraelewicz:'איזראליביץ׳',Szulmeister:'שולמייסטר',Zilberszatz:'זילברשץ',Hofman:'הופמן',Breuer:'ברויאר',Kantorowicz:'קנטורוביץ׳',Weksler:'וקסלר',Engel:'אנגל',Liberman:'ליברמן',Wołkowicz:'וולקוביץ׳',Frenkel:'פרנקל',Goldberg:'גולדברג',Korek:'קורק',Szpiro:'שפירו'};
+let lang=0,zoom=1,route,slug;
+const filters={records:{},press:{},people:{}};
+const t=s=>Array.isArray(s)?s[lang]:s.split('|')[lang]||s;
+const name=k=>t(PEOPLE[k].name);
+const city=k=>lang?k:cities[k]||k;
+const family=k=>lang?k:fam[k]||k;
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const norm=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05bd׳״'’"]/g,'').replaceAll('ł','l').replace(/[-־.·,#]/g,' ').replace(/\s+/g,' ').trim();
+const ext=(href,str)=>'<a class="ext" target="_blank" rel="noopener noreferrer" href="'+esc(href)+'">'+esc(str)+' ↗</a>';
+const person=k=>'<a href="#person/'+k+'">'+esc(name(k))+'</a>';
+const role=p=>t(roles[p.role])+(p.probable?' · '+t('זיהוי משוער|Tentative match'):'');
+const pin=RECORDS.filter(r=>r.scan);
+const uniq=xs=>[...new Set(xs)].sort((x,y)=>x.localeCompare(y,lang?'en':'he'));
+const entries=k=>RECORDS.filter(a=>a.people.some(p=>p.person===k));
+const keyDate=r=>r.event||r.publication?.date||r.written||r.year||'';
+const years=r=>uniq([r.event,r.written,r.publication?.date,...(r.years||[]),...(r.milestones||[]).map(x=>x.date)].filter(Boolean).map(x=>x.slice(0,4)));
+const date=x=>x?'<bdi>'+(x.endsWith('?')?'≈ ':'')+x.replace('?','').split('-').reverse().join('.')+'</bdi>':'—';
+const code=r=>'<bdi class="mono">'+r.id+'</bdi>';
+const nav={records:'תעודות|Records',people:'אנשים|People',tree:'עץ משפחה|Family tree',press:'עיתונות|Press',research:'מחקר ומקורות|Research'};
+const title=r=>t(r.title);
+const btnPrint=()=>'<button class="print">'+t('הדפסה / PDF|Print / PDF')+'</button>';
+const match=(s,q)=>norm(q||'').split(' ').every(w=>norm(s).includes(w));
+function select(id,label,list,format,selected,all=true){
+ return '<label>'+label+'<select id="'+id+'">'+(all?'<option value="">'+t('הכול|All')+'</option>':'')+list.map(k=>'<option value="'+esc(k)+'" '+(selected===k?'selected':'')+'>'+esc(format(k))+'</option>').join('')+'</select></label>';
+}
+const listNames=keys=>keys.sort((a,b)=>name(a).localeCompare(name(b),lang?'en':'he'));
+function render(){
+ [route,slug]=location.hash.slice(1).split('/');route=route||'records';
+ document.documentElement.lang=lang?'en':'he';document.documentElement.dir=lang?'ltr':'rtl';
+ $('header').innerHTML='<div class="bar"><a class="brand" href="#records"><span>W</span>'+t('וגובסקי · פרל|Wagowski · Perel')+'</a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k==='records')?'aria-current="page"':'')+' href="#'+k+'">'+t(v)+'</a>').join('')+'</nav><button id="lang">'+t('English|עברית')+'</button></div>';
+ $('#lang').onclick=()=>{lang=1-lang;try{localStorage.setItem('wagLang',lang)}catch{}render()};
+ $('footer').innerHTML='<bdi>W · P</bdi> &nbsp; '+t('מהדורה ציבורית|Public edition')+' · <a href="#research">'+t('מקורות ושימוש|Sources and use')+'</a>';
+ if(route==='doc'&&Object.hasOwn(byId,slug))documentPage(byId[slug]);
+ else if(route==='person'&&Object.hasOwn(PEOPLE,slug))profile(slug);
+ else if(route==='research')research();
+ else if(route==='tree')tree();
+ else {if(!Object.hasOwn(filters,route))route='records';catalog()}
+ document.title=$('h1').innerText.replaceAll('\n',' ')+' · '+t('ארכיון משפחתי|Family archive');
+ document.querySelectorAll('.print').forEach(b=>b.onclick=()=>window.print());
+}
+function catalog(){
+ const f=filters[route], people=route==='people',press=route==='press',all=press?RECORDS.filter(a=>a.type==='P'):RECORDS;
+ const hero=route==='records';
+ main.innerHTML=(hero?'<section class="hero"><div><small>'+t('אוספים משפחתיים  /  פולין ובלגיה|FAMILY COLLECTIONS  /  POLAND & BELGIUM')+'</small><h1>'+t('ארכיון שורשים<br>משפחת וגובסקי ופרל|The Wagowski & Perel<br>Family Archive')+'</h1><p>'+RECORDS.length+t(' פריטים · | records · ')+Object.keys(PEOPLE).length+t(' אנשים| people')+'</p></div><a href="#tree/p"><span>'+t('לעץ המשפחה|Explore the family tree')+' ↗</span></a></section>':'<h1>'+t(nav[route])+'</h1><p>'+t(press?'מודעות, מדריכי עסקים ועיתונות היסטורית. הכותרות תיאוריות. תאריך הפרסום מופיע לצד שם המקור.|Notices, directories and historical press. Titles are editorial. Publication dates appear beside each source.':'בחרו שם כדי לעיין בציר הזמן ובתעודות.|Select a name to explore the timeline and records.')+'</p>')+
+ '<section class="filters"><label>'+t('חיפוש חופשי|Search')+'<input type="search" id="q" value="'+esc(f.q||'')+'" placeholder="'+t('שם, מקום, מספר תעודה…|Name, place, record number…')+'"></label>'+
+ (people?'':select('person',t('אדם|Person'),listNames(uniq(all.flatMap(a=>a.people.map(x=>x.person)))),name,f.person)+select('family',t('משפחה|Family'),uniq(all.flatMap(a=>a.families)),family,f.family)+select('place',t('מקום|Place'),uniq(all.flatMap(a=>a.places)),city,f.place)+select('year',t('שנה|Year'),uniq(all.flatMap(years)).reverse(),x=>x,f.year)+(press?select('journal',t('פרסום|Publication'),uniq(all.map(a=>a.publication.journal)),x=>x,f.journal):select('type',t('סוג|Type'),Object.keys(types),x=>t(types[x]),f.type)))+'</section>'+
+ '<div class="line"><h2 id="count" aria-live="polite"></h2><button id="reset">'+t('ניקוי סינון|Reset filters')+'</button>'+(people?'':select('sort',t('מיון|Order'),['featured','old','new'],x=>t({featured:'נבחרים תחילה|Featured first',old:'מהישן לחדש|Oldest first',new:'מהחדש לישן|Newest first'}[x]),f.sort,false))+'</div><section id="results"></section>';
+ function results(){
+ let html='',n=0;
+ if(people){
+ const ids=listNames(Object.keys(PEOPLE).filter(k=>match(PEOPLE[k].name.join(' ')+' '+PEOPLE[k].aliases,f.q)));
+ n=ids.length;html='<div class="grid">'+ids.map(k=>'<a href="#person/'+k+'"><strong>'+esc(name(k))+'</strong><small>'+esc(PEOPLE[k].name[1-lang])+'</small><b>'+entries(k).length+'</b></a>').join('')+'</div>'
+ }else{
+ const items=all.filter(a=>(!f.person||a.people.some(p=>p.person===f.person))&&(!f.family||a.families.includes(f.family))&&(!f.place||a.places.includes(f.place))&&(!f.year||years(a).includes(f.year))&&(!f.type||a.type===f.type)&&(!f.journal||a.publication.journal===f.journal)&&(!f.q||match([a.id,a.number,a.source,...a.title,...a.places,...a.places.map(c=>cities[c]),...a.families,...a.families.map(c=>fam[c]),...a.text,...years(a),...a.people.flatMap(p=>[...PEOPLE[p.person].name,PEOPLE[p.person].aliases])].join(' '),f.q)));
+ n=items.length;
+ const featured=['WA-1915-B151','WA-1915-B152','WA-1912-M440','WA-78-R664','WA-1921-M247','WA-1911-M443','WA-lodz-C224'];
+ const weight=a=>featured.includes(a.id)?featured.indexOf(a.id):100;
+ items.sort((a,b)=>f.sort==='new'?keyDate(b).localeCompare(keyDate(a)):f.sort==='old'?(keyDate(a)||'z').localeCompare(keyDate(b)||'z'):weight(a)-weight(b));
+ html=items.map(r=>row(r)).join('')
+ }
+ $('#count').textContent=n+t(people?' אנשים| people':' תוצאות| results');
+ $('#results').innerHTML=n?html:'<p>'+t('אין התאמה. נסו כתיב אחר או הסירו מסנן.|No matches. Try another spelling or clear a filter.')+'</p>';
+ }
+ main.querySelectorAll('input,select').forEach(el=>el.oninput=()=>{f[el.id]=el.value;results()});
+ $('#reset').onclick=()=>{filters[route]={};catalog()};results();
+}
+function row(r,p){
+ return '<a class="row" href="#doc/'+r.id+'"><span class="type">'+t(types[r.type])+(r.number?' <bdi>№ '+esc(r.number)+'</bdi>':'')+'</span><div><strong>'+esc(title(r))+'</strong><small>'+(p?esc(role(p))+' · ':'')+esc(r.publication?r.source:r.places.map(city).slice(0,2).join(' · '))+'</small></div><div>'+date(r.publication?.date||keyDate(r))+'<small>'+t(kind[r.kind])+'</small></div><span class="arrow">'+t('←|→')+'</span></a>';
+}
+function info(k,v){return '<div><small>'+t(k)+'</small>'+v+'</div>'}
+function documentPage(r){
+ const pub=r.publication;
+ main.innerHTML='<div class="line"><a href="#'+(pub?'press':'records')+'">'+t('חזרה לקטלוג|Back to catalogue')+'</a>'+code(r)+btnPrint()+'</div><div class="kicker">'+t(types[r.type])+(r.number?' · <bdi>№ '+esc(r.number)+'</bdi>':'')+' · '+t(kind[r.kind])+'</div><h1>'+esc(title(r))+'</h1>'+
+ '<div class="facts">'+info(r.planned?'מועד מתוכנן|Planned date':'מועד האירוע|Event date',date(r.event))+info('כתיבה או רישום|Written or registered',date(r.written))+ (pub?info('פרסום|Published',date(pub.date)):'')+(r.year?info('שנת האינדקס|Index year',date(r.year)):'')+info('ודאות ומקור|Evidence',t(({pressSummary:'תקריב ואינדקס|Clipping and index',primary:r.scan?'מקור מצולם|Scanned original':'על פי המקור|Based on original',ocr:'טעון אימות בצילום|Image check pending',index:'מקור עקיף|Indirect source',summary:'פענוח חלקי|Partial reading',book:'עדות משנית|Secondary account',secondary:'תרגום עקיף|Indirect translation',press:'קטע מאונדקס ותקריב|Index and clipping',excerpt:'קטע נבחר|Extract'})[r.kind]))+info('מקומות|Places',esc(r.places.map(city).join(' · ')||'—'))+info('מקור|Source','<bdi>'+esc(r.source)+'</bdi>')+'</div>'+
+ '<div class="compare '+(r.scan?'':'noimg')+'">'+(r.scan?'<aside><div class="line"><b>'+t(r.kind==='book'?'צילום הספר|Book scan':'צילום המקור|Source scan')+'</b><button id="expand">'+t('הגדלה ⤢|Enlarge ⤢')+'</button></div><button class="sheet" aria-label="'+t('הגדלת צילום|Enlarge scan')+'"><img src="'+r.scan+'" alt="'+esc(title(r))+'"></button><small class="credit"><bdi>Archiwum Państwowe w Łodzi · Polskie Towarzystwo Genealogiczne</bdi><br>'+ext(r.links.Metryki,'Metryki · '+r.source)+' · '+t('קטע מן הסריקה|Scan detail')+'</small></aside>':'')+
+ '<article><h2>'+t(({pressSummary:'סיכום ההודעה|Notice summary',secondary:'תמצית מתרגום אנגלי|Summary of an English translation',summary:'סיכום הממצא|Record summary',index:'פרטי ההפניה|Index details',ocr:'סיכום לפי טקסט מאונדקס|Summary from indexed text',book:'תמצית היסטורית|Historical summary',press:'תרגום הקטע הרלוונטי|Relevant excerpt',excerpt:'תקציר נבחר|Selected summary'})[r.kind]||'תרגום לעברית|English translation')+'</h2>'+
+ (!r.scan?'<p class="hint">'+t(r.kind==='secondary'?'המקור אינו מצורף. התמצית מבוססת על תרגום קודם.|The original is unavailable. This summary draws on an earlier translation.':r.kind==='ocr'?'לפי טקסט מאונדקס. לא אומתה כאן תמונת העמוד המלאה.|Based on indexed text. Full page image has not been verified here.':r.withheld?'צילום המקור נשמר באוסף הפרטי. כאן מובא הטקסט בלבד.|The scan remains in the private collection. This edition provides the text only.':'הפריט מוצג ללא צילום. ראו את פרטי המקור בהמשך.|No image is reproduced. See source details below.')+'</p>':'')+
+ '<div class="translation">'+esc(t(r.text))+'</div></article></div>'+
+ '<section class="notes"><h2>'+t('הערת מחקר והצלבה|Research and comparison')+'</h2><p>'+esc(t(r.notes))+'</p></section>'+
+ '<div class="meta"><section><h2>'+t('אנשים ותפקידים|People and roles')+'</h2>'+r.people.map(p=>'<div class="pair">'+person(p.person)+'<small>'+role(p)+'</small></div>').join('')+(r.people.length?'':t('ללא זיהוי אישי|No individual identified'))+'</section><section><h2>'+t('מקורות וחתימות|Sources and signatures')+'</h2><div class="links">'+Object.entries(r.links).map(([n,url])=>ext(url,n)).join('')+'</div><p>'+t('חתימות או שמות מודפסים|Signatures or printed credits')+'<br><bdi>'+esc(r.signatures||'—').replace('✒',t('פקיד הרישום או הרשות|Registrar or authority'))+'</bdi></p>'+
+ '<small>'+t(r.transcript?'תמלול חלקי|Partial transcription':'אין תמלול זמין בשפת המקור|No source-language transcript available')+'</small>'+(r.transcript?'<p dir="auto">'+esc(r.transcript)+'</p>':'')+'</section></div>'+
+ '<h2>'+t('לקריאה משווה|Compare records')+'</h2>'+r.related.map(k=>row(byId[k])).join('');
+ if(r.kind==='secondary')$('.translation').insertAdjacentHTML('afterend','<small>'+t('החתימות מתוארות בתרגום בלבד.|Signatures reported in translation only.')+'</small>');
+ if(r.scan)$('#expand').onclick=$('.sheet').onclick=()=>openScan(r);
+}
+function openScan(r){
+ modal.onclose=()=>{if(!modal.open)modal.replaceChildren()};
+ modal.innerHTML='<div class="line"><button id="close">'+t('סגירה ×|Close ×')+'</button><button id="minus">−</button><button id="fit">100%</button><button id="plus">+</button><a href="'+r.scan+'" download>'+t('הורדה|Download')+'</a></div><div class="pan" tabindex="0"><img src="'+r.scan+'" alt="'+esc(title(r))+'"></div>';
+ modal.showModal();let n=1;const box=$('.pan'),img=$('.pan img');
+ const resize=x=>{const k=x/n;n=x;const l=box.scrollLeft+box.clientWidth/2,h=box.scrollTop+box.clientHeight/2;img.style.width=100*n+'%';box.scrollLeft=l*k-box.clientWidth/2;box.scrollTop=h*k-box.clientHeight/2;$('#fit').textContent=Math.round(n*100)+'%'};
+ $('#close').onclick=()=>modal.close();$('#plus').onclick=()=>resize(Math.min(8,n*1.5));$('#minus').onclick=()=>resize(Math.max(1,n/1.5));$('#fit').onclick=()=>resize(1);
+ img.ondragstart=()=>false;box.onpointerdown=e=>{if(e.pointerType==='mouse'){box.setPointerCapture(e.pointerId);box.onpointermove=ev=>{box.scrollLeft-=ev.movementX;box.scrollTop-=ev.movementY}}};box.onlostpointercapture=()=>box.onpointermove=null;
+}
+
+const families=[];
+for(const a of RECORDS)for(const rel of a.relations||[]){
+ let f=families.find(x=>x.pair.join()==rel.pair.join()&&x.probable===rel.probable);
+ if(!f){f={pair:rel.pair,children:[],sources:[],probable:rel.probable};families.push(f)}
+ f.children.push(...rel.children.filter(k=>!f.children.includes(k)));
+ f.sources.push(a.id);
+}
+const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))));
+function profile(k){
+ const a=PEOPLE[k],docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
+ const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
+ main.innerHTML='<div class="line"><a href="#people">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+(treeKeys().includes(k)?'<a class="ext" href="#tree/'+k+'">'+t('מיקום בעץ|View in tree')+'</a>':'')+'</div>'+
+ '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div>';
+}
+function tree(){
+ const keys=treeKeys(),k=keys.includes(slug)?slug:'p';
+ const node=id=>'<div class="node '+(k===id?'active':'')+'">'+person(id)+(id!==k?'<a class="branch" href="#tree/'+id+'">'+t('לענף|Explore')+' ↗</a>':'<small>'+t('במוקד|In focus')+'</small>')+'</div>';
+ const branch=f=>'<section class="unit '+(f.probable?'doubt':'')+'"><div class="evidence">'+(f.probable?t('קשר משוער|Tentative link'):t('תימוכין|Evidence'))+' '+f.sources.map(id=>'<a href="#doc/'+id+'">'+code(byId[id])+'</a>').join(' ')+'</div><div class="couple">'+node(f.pair[0])+'<i></i>'+node(f.pair[1])+'</div>'+(f.children.length?'<div class="down"></div><div class="kids">'+f.children.map(id=>'<div>'+node(id)+'</div>').join('')+'</div>':'')+'</section>';
+ const ancestors=families.filter(f=>f.children.includes(k)),unions=families.filter(f=>f.pair.includes(k));
+ main.innerHTML='<h1>'+t('עץ המשפחה|Family tree')+'</h1><p>'+t('לחיצה על שם פותחת את דף האדם. בחרו ״לענף״ כדי לעבור דור. קו מקווקו מציין זיהוי משוער.|Select a name for records or Explore to change generations. Dashed lines mark tentative identifications.')+'</p>'+
+ '<div class="line controls">'+select('focus',t('ענף|Branch'),keys,name,k,false)+'<button id="less" aria-label="−">−</button><button id="actual"></button><button id="more">+</button>'+btnPrint()+'</div><div class="tree">'+
+ (ancestors.length?'<h2>'+t('משפחת המוצא|Family of origin')+'</h2>'+ancestors.map(branch).join(''):'')+
+ (unions.length?'<h2>'+t('זוגות וילדים|Couples and children')+'</h2>'+unions.map(branch).join(''):'')+'</div>';
+ $('#focus').onchange=e=>location.hash='tree/'+e.target.value;
+ const scale=n=>{zoom=Math.max(.55,Math.min(1.8,n));$('#actual').textContent=Math.round(zoom*100)+'%';$('.tree').style.zoom=zoom};
+ $('#more').onclick=()=>scale(zoom+.15);$('#less').onclick=()=>scale(zoom-.15);$('#actual').onclick=()=>scale(1);scale(zoom);
+}
+function research(){
+ main.innerHTML='<h1>'+t('מחברת המחקר ומקורות|Research notebook')+'</h1><article><h2>'+t('אופן הקריאה|Reading the collection')+'</h2><p>'+t('התרגומים משמרים את הנוסח שנקרא, כולל סוגריים וספקות. רוב התרגומים לאנגלית נערכו מהעברית. בתאריכים כפולים מוצג בקטלוג התאריך הגרגוריאני. ≈ מציין תיארוך משוער, מקף מציין מידע חסר. כל דף פנקס מרכז עדכונים מתקופות שונות.|Translations preserve uncertain readings and brackets. Most English versions derive from the Hebrew. Catalogue dates use the Gregorian part of dual dates. ≈ indicates an estimate and a dash marks missing information. Registers span multiple updates.')+'</p><p>'+t('הערות המחקר מבוססות על השוואה בין הפריטים. זיהוי משוער בתפקיד אינו קביעה של זהות. קישורי GENI עוזרים בניווט ואינם תחליף למסמך. סינון שנה כולל גם שנים המוזכרות בפנקסים.|Research notes compare sources. A tentative role match does not establish identity. GENI links aid navigation. The year filter also includes selected register years.')+'</p><section class="terms"><h2>'+t('מקורות ושימוש|Sources and use')+'</h2><p>'+t('עשר התעודות המצולמות מלודז׳ הן קטעים מסריקות באדיבות החברה הגנאלוגית הפולנית וארכיון המדינה בלודז׳. הן מוצגות ללימוד ולחקר המשפחה. בכל דף יש ייחוס וקישור לסריקה המלאה. יש לבדוק את תנאי המקור לפני שימוש נוסף.|Ten Łódź records are shown as details from scans provided by the Polish Genealogical Society and the State Archive in Łódź for family research and education. Each record credits and links to the full source. Check the provider’s terms before further use.')+'</p><div class="links">'+ext('https://geneteka.genealodzy.pl/inscription/data/ogenetece.php','PTG · Metryki')+ext('https://www.szukajwarchiwach.gov.pl/ponowne-wykorzystanie','Archiwa Państwowe')+ext('https://articles.familysearch.org/hc/en-us/articles/41672056350235-Do-I-have-a-legal-right-to-use-images-I-find-on-FamilySearch','FamilySearch')+'</div><p>'+t('צילומי מיקרופילם, כרטיסי מפקד, מרשמים ודפי ספר נשמרים באוסף הפרטי. התרגומים, התמציות וההפניות מוצגים לפי סוג המקור. לרשימת קזרנה דוסין מובא קישור בלבד. תמציות מהעיתונות מבוססות על תקריבים או טקסט מאונדקס, כמסומן בכל פריט.|Microfilm, census, register and book images remain in the private collection. Each entry identifies whether it presents a translation, a summary or a reference. The Kazerne Dossin list is linked only. Press summaries distinguish supplied clippings from indexed text.')+'</p></section><h2>'+t('תיקונים והצלבות|Revisions and comparisons')+'</h2>'+
+ ['WA-1915-B151','WA-1912-M440','WA-1911-M443','WA-1921-M247','WA-1921-M646','WA-78-R664','WA-9893-R353','WA-1838-B5','WA-1855-B63','WA-1944-T23'].filter(id=>byId[id]).map(id=>'<p><a href="#doc/'+id+'">'+code(byId[id])+'</a> · '+esc(t(byId[id].notes))+'</p>').join('')+
+ '<h2>'+t('מסמכים שטרם אותרו|Still to locate')+'</h2><ul>'+MISSING.map(m=>'<li>'+esc(t(m))+'</li>').join('')+'</ul></article>';
+}
+try{lang=localStorage.getItem('wagLang')==='1'?1:0}catch{}
+window.addEventListener('hashchange',()=>{if(modal.open)modal.close();render();scrollTo(0,0)});
+render();

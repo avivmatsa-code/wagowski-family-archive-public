@@ -1,0 +1,818 @@
+const PEOPLE = {
+ "j": {
+  "name": [
+   "יעקב וגובסקי",
+   "Jakub Wagowski"
+  ],
+  "aliases": "Jakob Jacob Jacub Jakób",
+  "geni": "https://www.geni.com/people/96-Jacub-Wagowski/6000000014291503548"
+ },
+ "d": {
+  "name": [
+   "דובריש וגובסקה",
+   "Dobrys Wagowska"
+  ],
+  "aliases": "Dobrysz Abram Szmulowicz",
+  "geni": null
+ },
+ "cy": {
+  "name": [
+   "צירל וגובסקה",
+   "Cyrl Wagowska"
+  ],
+  "aliases": "Cyrli",
+  "geni": null
+ },
+ "z": {
+  "name": [
+   "זלק",
+   "Zelka"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ld": {
+  "name": [
+   "לייזר דוד וגובסקי",
+   "Lajzer Dawid Wagowski"
+  ],
+  "aliases": "Laizer",
+  "geni": null
+ },
+ "baby": {
+  "name": [
+   "יעקב וגובסקי (תינוק)",
+   "Jakob Wagowski (infant)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "mf": {
+  "name": [
+   "מלכה פישלה וגובסקה",
+   "Malka Fiszla Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "hana": {
+  "name": [
+   "חנה וגובסקה",
+   "Hana Wagowska"
+  ],
+  "aliases": "Hane",
+  "geni": null
+ },
+ "hu": {
+  "name": [
+   "הודס וגובסקה",
+   "Hudes Wagowska"
+  ],
+  "aliases": "Udes",
+  "geni": null
+ },
+ "ry": {
+  "name": [
+   "רבקה וגובסקה",
+   "Ryfka Wagowska"
+  ],
+  "aliases": "Rywka",
+  "geni": null
+ },
+ "sr": {
+  "name": [
+   "שרה רבקה וגובסקה",
+   "Sura Rywka Wagowska"
+  ],
+  "aliases": "Sure Ryfka Sara Korek",
+  "geni": null
+ },
+ "race": {
+  "name": [
+   "ראצה וגובסקה",
+   "Race Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ruda": {
+  "name": [
+   "רודה רבקה",
+   "Ruda Rywka"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "mb": {
+  "name": [
+   "מאיר בינם וגובסקי (1835)",
+   "Majer Binem Wagowski (1835)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ey": {
+  "name": [
+   "אייזיק וגובסקי",
+   "Eyzyk Wagowski"
+  ],
+  "aliases": "Ayzyk Ajzyk Icek Izik איזיק",
+  "geni": null
+ },
+ "fm": {
+  "name": [
+   "פייגה מחלה בלומנשטיין",
+   "Fajga Machla Blumenstein"
+  ],
+  "aliases": "Wagowska Blumensztajn וגובסקה",
+  "geni": null
+ },
+ "ab": {
+  "name": [
+   "אברם וגובסקי",
+   "Abram Wagowski"
+  ],
+  "aliases": "אברהם",
+  "geni": null
+ },
+ "gi": {
+  "name": [
+   "גינדה שיינדל זילברשץ",
+   "Ginda Szejndl Zilberszatz"
+  ],
+  "aliases": "Hinda Ginda Sheindlya Zylberszatz Wagowska שיינדלה הינדל",
+  "geni": null
+ },
+ "c2": {
+  "name": [
+   "צירל וגובסקה (1851)",
+   "Cyrl Wagowska (1851)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "wl": {
+  "name": [
+   "וולף לייב וגובסקי",
+   "Wolf Lajb Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "lk": {
+  "name": [
+   "לייזר קורק",
+   "Lajzer Korek"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "mb2": {
+  "name": [
+   "מאיר בינים וגובסקי (1855)",
+   "Majer Binem Wagowski (1855)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "p": {
+  "name": [
+   "פנחס מאיר וגובסקי",
+   "Pinkus Majer Wagowski"
+  ],
+  "aliases": "פינקוס Pinchas Meir",
+  "geni": "https://www.geni.com/people/Pinkus-Majer-Wagowski/6000000008464776527"
+ },
+ "mw": {
+  "name": [
+   "מושק וולק וגובסקי",
+   "Mosiek Wolek Wagowski"
+  ],
+  "aliases": "Mojsze Wolf Wolek Mosiek",
+  "geni": "https://www.geni.com/people/Mojsze-Wolf-Wagowski/6000000014291869258"
+ },
+ "mo": {
+  "name": [
+   "מרדקה וגובסקי",
+   "Mordka Wagowski"
+  ],
+  "aliases": "Mordka Yosef מרדכי יוסף",
+  "geni": "https://www.geni.com/people/Mordka-Yosef-Wagowski/6000000014291720447"
+ },
+ "ls": {
+  "name": [
+   "לייזר שייע וגובסקי",
+   "Lajzer Szyje Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "hs": {
+  "name": [
+   "חיה סורה וגובסקה",
+   "Haja Sura Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ar": {
+  "name": [
+   "אהרן וגובסקי",
+   "Aron Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ah": {
+  "name": [
+   "אברם הרש וגובסקי",
+   "Abram Hersz Wagowski"
+  ],
+  "aliases": "Abram Herz אברהם הירש",
+  "geni": "https://www.geni.com/people/Abram-Herz-Wagowski/6000000014291748290"
+ },
+ "hm": {
+  "name": [
+   "חנה מלכה שפירו",
+   "Hana Malka Szpiro"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ru": {
+  "name": [
+   "רוחלה וגובסקה",
+   "Ruchla Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "e": {
+  "name": [
+   "ארלה מריה וייסמן",
+   "Erlya Maria Wajsman"
+  ],
+  "aliases": "Erlja Marja Erla ירלי מרים וגובסקה Wagowska",
+  "geni": "https://www.geni.com/people/Erlja-Marja-Wagowska-Wajsman/6000000008464830622"
+ },
+ "s": {
+  "name": [
+   "סורה וייסמן",
+   "Sura Wajsman"
+  ],
+  "aliases": "Kupferminc קופפרמינץ",
+  "geni": "https://www.geni.com/people/Sura-Wajsman/6000000037866542463"
+ },
+ "rub": {
+  "name": [
+   "רובין וייסמן",
+   "Rubin Wajsman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ch": {
+  "name": [
+   "חינדה איזראליביץ׳",
+   "Chinda Izraelewicz"
+  ],
+  "aliases": "Hinda Gneslaw Izrailewicz הינדה גנסלאב",
+  "geni": "https://www.geni.com/people/Chinda-Wagowska-Izrailewicz-Gneslaw/6000000013730887344"
+ },
+ "cd": {
+  "name": [
+   "חנה דינה וגובסקי",
+   "Chana Dina Wagowska"
+  ],
+  "aliases": "פרל פוזנרסון Perel Chana Dyna Hanna Posnersohn Poznerson וגובסקה",
+  "geni": "https://www.geni.com/people/Chana-Dina-Poznerson/6000000008433809152"
+ },
+ "la": {
+  "name": [
+   "לאה וגובסקי",
+   "Laja Wagowska"
+  ],
+  "aliases": "Laia Tobiash Sara Lea Tobiasz לאיה שרה לאה טוביאש",
+  "geni": "https://www.geni.com/people/Laia-Tobiash/6000000008452957309"
+ },
+ "it": {
+  "name": [
+   "יצחק אייזיק טוביאש",
+   "Icek Ajzyk Tobiasz"
+  ],
+  "aliases": "איצק Isaac Tobiash",
+  "geni": null
+ },
+ "ben": {
+  "name": [
+   "בנימין משה טוביאש",
+   "Benjamin Moszek Tobiasz"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "wald": {
+  "name": [
+   "רבקה ולד",
+   "Rywka Wald"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "rr": {
+  "name": [
+   "רבקה רייזלה וגובסקה",
+   "Ryfka Reizla Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "dr": {
+  "name": [
+   "דובריש ריקסה וגובסקה",
+   "Dobrys Riksa Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "el": {
+  "name": [
+   "אלקה וגובסקה",
+   "Elka Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ja": {
+  "name": [
+   "יענקל (?) וגובסקי",
+   "Jankiel (?) Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "cal": {
+  "name": [
+   "צלל וגובסקי",
+   "Calel Wagowski"
+  ],
+  "aliases": "בצלאל",
+  "geni": null
+ },
+ "ge": {
+  "name": [
+   "גרשון הנוך וגובסקי (1896)",
+   "Gerszon Henoch Wagowski (1896)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "hel": {
+  "name": [
+   "הלנה וגובסקה",
+   "Helena Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "wek": {
+  "name": [
+   "יוסף מנלה וקסלר",
+   "Józef Manela Weksler"
+  ],
+  "aliases": "Wexler",
+  "geni": null
+ },
+ "wo": {
+  "name": [
+   "וולף וגובסקי (1898)",
+   "Wolf Wagowski (1898)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "dp": {
+  "name": [
+   "דוד יוסק פרל",
+   "Dawid Josek Perel"
+  ],
+  "aliases": "Dawid Józef Yosek דוד יוסף",
+  "geni": "https://www.geni.com/people/Dawid-Yosek-Perel/6000000008434503775"
+ },
+ "ba": {
+  "name": [
+   "ביילה פריידלה אורבך",
+   "Bajla Frajdla Auerbach"
+  ],
+  "aliases": "Orbach Perel בלה פרל",
+  "geni": null
+ },
+ "mp": {
+  "name": [
+   "משה יעקב פרל",
+   "Moshe Jakub Perel"
+  ],
+  "aliases": "Mosiek Moshe Jacob",
+  "geni": null
+ },
+ "sl": {
+  "name": [
+   "שרה לאה פרל",
+   "Sara Lea Perel"
+  ],
+  "aliases": "Sura Laja Sura Lea סורה לאיה",
+  "geni": null
+ },
+ "fp": {
+  "name": [
+   "פייגה מרים פרל",
+   "Fajga Marjem Perel"
+  ],
+  "aliases": "Fela Pela פלה",
+  "geni": null
+ },
+ "sz": {
+  "name": [
+   "שלמה פוזנרסון",
+   "Szlama Poznerson"
+  ],
+  "aliases": "Shlomo",
+  "geni": null
+ },
+ "sp": {
+  "name": [
+   "שלמה פרל",
+   "Szlama Perel"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "fr": {
+  "name": [
+   "פריידלה גולדווסר",
+   "Frejdla Goldwasser"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "au": {
+  "name": [
+   "אברהם אורבך",
+   "Abram Auerbach"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "de": {
+  "name": [
+   "צארנה דנקר",
+   "Czarna Denker"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "sara": {
+  "name": [
+   "שרה לאיה פ׳ (1900)",
+   "Sara Laja P. (1900)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "gf": {
+  "name": [
+   "גולדה וגובסקה (כלת פרנקל)",
+   "Golda Wagowska (Frenkel)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "mfk": {
+  "name": [
+   "מושקל פרנקל",
+   "Moshkel Frenkel"
+  ],
+  "aliases": "Frankel",
+  "geni": null
+ },
+ "ze": {
+  "name": [
+   "זליג וגובסקי",
+   "Zelig Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ma": {
+  "name": [
+   "מנדל אורבך",
+   "Mendel Auerbach"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "jt": {
+  "name": [
+   "יעקב טוביאש",
+   "Jakób Tobiasz"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "he": {
+  "name": [
+   "אברהם הבר",
+   "Abram Heber"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "tj": {
+  "name": [
+   "יעקב מאיר טייך",
+   "Jakub Majer Tajch"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ta": {
+  "name": [
+   "חנוך וולף טאובה",
+   "Henoch Wolf Taube"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "tr": {
+  "name": [
+   "לייזר לייב טרייסטמן",
+   "Lajzer Lejb Treistman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "sc": {
+  "name": [
+   "אברהם איצק שולמייסטר",
+   "Abram Icek Szulmeister"
+  ],
+  "aliases": "Szulmajster",
+  "geni": null
+ },
+ "eng": {
+  "name": [
+   "חיה אנגל",
+   "Haja Engel"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ed": {
+  "name": [
+   "אסתר דובריש וגובסקה",
+   "Ester Dobrys Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "fre": {
+  "name": [
+   "פריידה וגובסקה",
+   "Frejda Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "gb": {
+  "name": [
+   "גולדה ביילה וגובסקה",
+   "Golda Bajla Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "az": {
+  "name": [
+   "עזריאל יוסף וגובסקי",
+   "Azriel Josef Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "git": {
+  "name": [
+   "גיטלה וולקוביץ׳",
+   "Gitla Wołkowicz"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "pr": {
+  "name": [
+   "פרימטה ליברמן",
+   "Prymeta Liberman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "jf": {
+  "name": [
+   "יעקב פישל וגובסקי",
+   "Jakub Fiszel Wagowski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "est": {
+  "name": [
+   "אסתר וגובסקה",
+   "Ester Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "w8": {
+  "name": [
+   "וולף וגובסקי (1888)",
+   "Wolf Wagowski (1888)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "rd": {
+  "name": [
+   "רבקה דובריש וגובסקה",
+   "Rywka Dobrys Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "g9": {
+  "name": [
+   "גרשון חנוך וגובסקי (1891)",
+   "Gerszon Henoch Wagowski (1891)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "mal": {
+  "name": [
+   "מלכה שפיצנברג",
+   "Malka Spitzenberg"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "gold": {
+  "name": [
+   "גולדה וגובסקה (1812)",
+   "Golda Wagowska (1812)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ryf": {
+  "name": [
+   "ריפקה וגובסקה (1849)",
+   "Ryfka Wagowska (1849)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ela": {
+  "name": [
+   "אלה וגובסקה",
+   "Ela Wagowska"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "hor": {
+  "name": [
+   "אליאש ברק הורין",
+   "Eliasz Berek Horyn"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "lip": {
+  "name": [
+   "פישל ליפסקי",
+   "Fiszel Lipski"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "ber": {
+  "name": [
+   "לייזר ברגייר",
+   "Lajzer Bergier"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "jw": {
+  "name": [
+   "יהודה וולף",
+   "Juda Wolf"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "bla": {
+  "name": [
+   "מרקוש בלכמן",
+   "Markus Blachman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "koch": {
+  "name": [
+   "יוסק קוך",
+   "Josek Koch"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "rab": {
+  "name": [
+   "אליאש מייזל",
+   "Eliash Maizel"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "bh": {
+  "name": [
+   "ביילה הופמן",
+   "Bajla Hofman"
+  ],
+  "aliases": "Hoffman Breuer ברויאר פרל",
+  "geni": null
+ },
+ "mos": {
+  "name": [
+   "משה ברויאר",
+   "Moszek Breuer"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "bp": {
+  "name": [
+   "ברוך פרל",
+   "Boruch Perel"
+  ],
+  "aliases": "Perl Baruch",
+  "geni": null
+ },
+ "rk": {
+  "name": [
+   "רבקה קנטורוביץ׳",
+   "Rywka Kantorowicz"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "cz": {
+  "name": [
+   "חיה זלדה אורבך",
+   "Chaja Zelda Orbach"
+  ],
+  "aliases": "Auerbach",
+  "geni": null
+ },
+ "ajh": {
+  "name": [
+   "אברהם יעקב הופמן",
+   "Abram Jakub Hofman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "slh": {
+  "name": [
+   "שרה לאה הופמן",
+   "Sura Laja Hofman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "fg": {
+  "name": [
+   "פייגלה פרל",
+   "Fajgla Perel"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "jlr": {
+  "name": [
+   "יוסף לייבוש רוזנברג",
+   "Josel Lajbus Rozenberg"
+  ],
+  "aliases": "",
+  "geni": null
+ }
+};
