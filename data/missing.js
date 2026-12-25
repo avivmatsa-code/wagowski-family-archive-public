@@ -1,86 +1,90 @@
 const MISSING = [
- [
-  "פטירת ביילה אורבך · טומשוב 1915 לפי תעודה 247",
-  "Death of Bajla Auerbach · Tomaszów 1915 per act 247"
- ],
- [
-  "לידת ארלה מריה וייסמן · 1852 · 21/563/0/-/26",
-  "Birth of Erlya Maria Wajsman · 1852 · 21/563/0/-/26"
- ],
- [
-  "לידת לאה (שרה לאה) וגובסקי, בת פנחס וארלה מריה",
-  "Birth of Laja (Sara Lea) Wagowska, daughter of Pinkus and Erlya Maria"
- ],
- [
-  "לידת יצחק אייזיק טוביאש",
-  "Birth of Icek Ajzyk Tobiasz"
- ],
- [
-  "שרה לאה פרל ויונאס טורנר · תעודת נישואין; תעודות לידה, הורים, ילדים ופטירה; מרשם לודז׳ 6208118",
-  "Sara Laja Perel and Jonas Turner · marriage act; birth, parents, children and death records; Łódź register 6208118"
- ],
- [
-  "שרה לאה פרל · פער 1900 בכרטיס המפקד (סביב 1916, משוער) מול 1903 ב־GENI",
-  "Sara Laja Perel · 1900 census-card birth (circa 1916, estimated) vs 1903 on GENI"
- ],
- [
-  "לידת פרידה גולדברג בפשדבוז׳ 1888/1889 והמקור של נישואי הוריה מס׳ 12/1881",
-  "Frajda Goldberg birth in Przedbórz circa 1888/1889 and original parents’ marriage #12/1881"
- ],
- [
-  "הרש אבא בנקר · מקור לידה 99/1850 ונישואין לפרימט (גוטמן?) · האם רבקה והכרעת שם נעורים",
-  "Hersz Aba Bankier · original 1850/99 birth and marriage to Frimet (Gutman?) · mother Rywka and maiden-name conflict"
- ],
- [
-  "הקשר המדויק בנקר–צמיר · נישואי הרש אבא ופרימט ומקור לידה 99/1850; מקור נישואי 12/1881. שלוש לידות בני עמנואל אותרו.",
-  "Exact Bankier–Zamir kinship · Hersz Aba/Frimet marriage, original 99/1850 birth and original 12/1881 marriage; all three sons’ births found."
- ],
- [
-  "לידת רחל שומיראי באוזורקוב או גלובנו, 1883 · סתירה בין מקור נישואין לעץ Ancestry",
-  "Rachla Szumiraj birth Ozorków or Głowno, 1883 · marriage act vs Ancestry tree discrepancy"
- ],
- [
-  "לידות דוד יוסק פרל 54/1858, אהרן 57/1867 ומרדכי מנדל 32/1873 · סריקות מקור ז׳ארקי",
-  "Original Żarki birth acts: Dawid Josek 54/1858, Aron 57/1867 and Mordka Mendel 32/1873"
- ],
- [
-  "רישום פטירת פרידה צימרמן 7.8.1942 ומוטל 15.5.1943 (מועמד) · פנקסי פטירה ובתי חולים בגטו לודז׳, RG-05.008M",
-  "Frajda Cymerman death 7 Aug 1942 and Motel 15 May 1943 (candidate) · Łódź ghetto death/hospital records RG-05.008M"
- ],
- [
-  "ביילה פרל לבית הופמן · תעודת פטירה בגטו אפריל 1942 (זיהוי מסויג); כרטיס מקורי ושמות בני משפחה",
-  "Bajla Perl née Hofman · candidate April 1942 ghetto death and original resident card/family identifiers"
- ],
- [
-  "דבורה מרים פוזנרסון · תעודת פטירה 1942 וכרטיס גטו Dworska 25/16",
-  "Dwojra Mariem Poznerson · 1942 death act and original ghetto card, Dworska 25/16"
- ],
- [
-  "משפחות שולמייסטר, טורנר, הלפרן וורשביאק · כרטיסי גטו, אשפוזים, פטירה ושילוח; תשומת לב לוורשה ולודז׳",
-  "Szulmajster, Turner, Halpern, Warszawiak · ghetto cards, hospital, death and deportation registers; Warsaw and Łódź"
- ],
- [
-  "תעודת הנישואין של אברהם איצק ודבורה שולמייסטר · בירור Brener/Berner/Perel; מרשם קבע בטומשוב",
-  "Marriage of Abram Icek and Dwora Szulmajster · resolve Brener/Berner/Perel; Tomaszów permanent residence"
- ],
- [
-  "ברוך ומוטל פרל, זיסלה אייבנשוץ וטובה שולמייסטר · רשומות פטירה או תיעוד השואה; הגורל לא אומת",
-  "Boruch and Motel Perel, Zysla Eibenschutz, Tova Szulmajster · death/Holocaust records; fate unverified"
- ],
- [
-  "הסכם קדם־הנישואין המלא של לאה וגובסקי ויצחק אייזיק טוביאש, 29.5.1911 · נוטריון ריברסקי 3638 (המפתח המקורי אותר, ההסכם טרם נמצא)",
-  "Full prenuptial agreement of Laja Wagowska and Icek Ajzyk Tobiasz, 29 May 1911 · Rybarski 3638 (original index found, deed not yet located)"
- ],
- [
-  "הסכם קדם־הנישואין מס׳ 1600 של עזריאל וגיטלה וגובסקי, 23.6.1926 אצל יז׳בסקי; תעודת נישואין 469 ומודעה 3511/A נמצאו.",
-  "Full prenuptial agreement 1600 of Ezriel and Gitla Wagowski, 23 Jun 1926, Jeżewski; marriage act 469 and notice 3511/A found."
- ],
- [
-  "שנת לידת יעקב וגובסקי: תעודות 1824 תומכות בסביבות 1794–1795, מול 1786 במרשם; חיפוש נישואיו לדובריש בטרם 1822.",
-  "Jakub Wagowski birth year: 1824 acts support circa 1794–95 vs 1786 in register; seek marriage to Dobrys before 1822."
- ],
- [
-  "שמות הורי פייגה מחלה ופרימטה ליברמן ושמות הנעורים הסותרים בתעודת מרדכי יוסף 598/1921.",
-  "Fajga Machla and Frymeta Liberman parents; maiden-name discrepancies in Mordka Josef death act 598/1921."
- ]
+  [
+    "פטירת ביילה אורבך · טומשוב 1915 לפי תעודה 247",
+    "Death of Bajla Auerbach · Tomaszów 1915 per act 247"
+  ],
+  [
+    "לידת ארלה מריה וייסמן · 1852 · 21/563/0/-/26",
+    "Birth of Erlya Maria Wajsman · 1852 · 21/563/0/-/26"
+  ],
+  [
+    "לידת לאה (שרה לאה) וגובסקי, בת פנחס וארלה מריה",
+    "Birth of Laja (Sara Lea) Wagowska, daughter of Pinkus and Erlya Maria"
+  ],
+  [
+    "לידת יצחק אייזיק טוביאש",
+    "Birth of Icek Ajzyk Tobiasz"
+  ],
+  [
+    "שרה לאה פרל ויונאס טורנר · לידות, ילדים, פטירה ומרשם קבע 6208118 (1903–1931); תעודת 887/1919 נמצאה",
+    "Sara Laja Perel and Jonas Torner · births, children, deaths, register 6208118 (1903–1931); marriage 887/1919 found"
+  ],
+  [
+    "שרה לאה פרל · פער 1900 בכרטיס המפקד (סביב 1916, משוער) מול 1903 ב־GENI",
+    "Sara Laja Perel · 1900 census-card birth (circa 1916, estimated) vs 1903 on GENI"
+  ],
+  [
+    "לידת פרידה גולדברג בפשדבוז׳ 1888/1889 והמקור של נישואי הוריה מס׳ 12/1881",
+    "Frajda Goldberg birth in Przedbórz circa 1888/1889 and original parents’ marriage #12/1881"
+  ],
+  [
+    "הרש אבא בנקר · מקור לידה 99/1850 ונישואין לפרימט (גוטמן?) · האם רבקה והכרעת שם נעורים",
+    "Hersz Aba Bankier · original 1850/99 birth and marriage to Frimet (Gutman?) · mother Rywka and maiden-name conflict"
+  ],
+  [
+    "הקשר המדויק בנקר–צמיר · נישואי הרש אבא ופרימט ומקור לידה 99/1850; מקור נישואי 12/1881. שלוש לידות בני עמנואל אותרו.",
+    "Exact Bankier–Zamir kinship · Hersz Aba/Frimet marriage, original 99/1850 birth and original 12/1881 marriage; all three sons’ births found."
+  ],
+  [
+    "לידת רחל שומיראי באוזורקוב או גלובנו, 1883 · סתירה בין מקור נישואין לעץ Ancestry",
+    "Rachla Szumiraj birth Ozorków or Głowno, 1883 · marriage act vs Ancestry tree discrepancy"
+  ],
+  [
+    "לידות דוד יוסק פרל 54/1858, אהרן 57/1867 ומרדכי מנדל 32/1873 · סריקות מקור ז׳ארקי",
+    "Original Żarki birth acts: Dawid Josek 54/1858, Aron 57/1867 and Mordka Mendel 32/1873"
+  ],
+  [
+    "רישום פטירת פרידה צימרמן 7.8.1942 ומוטל 15.5.1943 (מועמד) · פנקסי פטירה ובתי חולים בגטו לודז׳, RG-05.008M",
+    "Frajda Cymerman death 7 Aug 1942 and Motel 15 May 1943 (candidate) · Łódź ghetto death/hospital records RG-05.008M"
+  ],
+  [
+    "ביילה פרל לבית הופמן · תעודת פטירה בגטו אפריל 1942 (זיהוי מסויג); כרטיס מקורי ושמות בני משפחה",
+    "Bajla Perl née Hofman · candidate April 1942 ghetto death and original resident card/family identifiers"
+  ],
+  [
+    "דבורה מרים פוזנרסון · תעודת פטירה 1942 וכרטיס גטו Dworska 25/16",
+    "Dwojra Mariem Poznerson · 1942 death act and original ghetto card, Dworska 25/16"
+  ],
+  [
+    "משפחות שולמייסטר, טורנר, הלפרן וורשביאק · כרטיסי גטו, אשפוזים, פטירה ושילוח; תשומת לב לוורשה ולודז׳",
+    "Szulmajster, Turner, Halpern, Warszawiak · ghetto cards, hospital, death and deportation registers; Warsaw and Łódź"
+  ],
+  [
+    "תעודת הנישואין של אברהם איצק ודבורה שולמייסטר · בירור Brener/Berner/Perel; מרשם קבע בטומשוב",
+    "Marriage of Abram Icek and Dwora Szulmajster · resolve Brener/Berner/Perel; Tomaszów permanent residence"
+  ],
+  [
+    "ברוך ומוטל פרל, זיסלה אייבנשוץ וטובה שולמייסטר · רשומות פטירה או תיעוד השואה; הגורל לא אומת",
+    "Boruch and Motel Perel, Zysla Eibenschutz, Tova Szulmajster · death/Holocaust records; fate unverified"
+  ],
+  [
+    "הסכם קדם־הנישואין המלא של לאה וגובסקי ויצחק אייזיק טוביאש, 29.5.1911 · נוטריון ריברסקי 3638 (המפתח המקורי אותר, ההסכם טרם נמצא)",
+    "Full prenuptial agreement of Laja Wagowska and Icek Ajzyk Tobiasz, 29 May 1911 · Rybarski 3638 (original index found, deed not yet located)"
+  ],
+  [
+    "הסכם קדם־הנישואין מס׳ 1600 של עזריאל וגיטלה וגובסקי, 23.6.1926 אצל יז׳בסקי; תעודת נישואין 469 ומודעה 3511/A נמצאו.",
+    "Full prenuptial agreement 1600 of Ezriel and Gitla Wagowski, 23 Jun 1926, Jeżewski; marriage act 469 and notice 3511/A found."
+  ],
+  [
+    "שנת לידת יעקב וגובסקי: תעודות 1824 תומכות בסביבות 1794–1795, מול 1786 במרשם; חיפוש נישואיו לדובריש בטרם 1822.",
+    "Jakub Wagowski birth year: 1824 acts support circa 1794–95 vs 1786 in register; seek marriage to Dobrys before 1822."
+  ],
+  [
+    "שמות הורי פייגה מחלה ופרימטה ליברמן ושמות הנעורים הסותרים בתעודת מרדכי יוסף 598/1921.",
+    "Fajga Machla and Frymeta Liberman parents; maiden-name discrepancies in Mordka Josef death act 598/1921."
+  ],
+  [
+    "טורנר · תיק מסחרי 14052/A (1928–1935), מפעל שמואל יצחק, זהות הילדים וגורלם",
+    "Torner · business file 14052/A (1928–1935), Szmul Icek's factory, children’s identities and fates"
+  ]
 ];
