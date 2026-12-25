@@ -9,7 +9,7 @@ main{padding:36px 0 70px;min-height:85vh}
 .bar,.line,.pair,.links,.brand,nav,.row,.couple,.kids{display:flex;align-items:center;gap:16px}
 .bar{min-height:86px;justify-content:space-between}
 .brand{font-weight:700;font-size:23px;line-height:normal;gap:12px}
-.brand span{border-radius:50%;display:grid;place-items:center;border:1px solid var(--rust);outline:1px solid var(--rust);outline-offset:3px;width:36px;height:36px;color:var(--rust);font-size:24px;font-weight:400}
+.brand .brand-mark{border-radius:50%;display:grid;place-items:center;border:1px solid var(--rust);outline:1px solid var(--rust);outline-offset:3px;width:36px;height:36px;color:var(--rust);font-size:24px;font-weight:400}
 nav{gap:clamp(14px,2.8vw,42px)}
 nav a{padding:10px 0;border-bottom:2px solid transparent}
 a{color:inherit;text-decoration:none}
@@ -197,3 +197,6 @@ nav a:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
 .grid .person-docs{font-size:13px;font-weight:400;color:var(--ink);margin-top:9px;padding-top:8px;border-top:1px solid var(--line);margin-inline-end:-34px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:900px){nav{justify-content:space-between}nav a{flex:1 1 auto;padding:10px 8px}}
 @media(max-width:700px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}nav a{white-space:normal;min-width:0;padding:10px 4px;font-size:14px}.grid .person-docs{margin-inline-end:-33px}}
+
+/* Four principal family branches: equal size and weight in both languages. */
+.brand{font-size:17px;flex-shrink:0;gap:12px}.brand .brand-mark{flex:0 0 36px}.brand-names{white-space:nowrap;line-height:1.35}.hero h1{font-size:clamp(30px,3.35vw,52px);line-height:1.24;font-weight:700;overflow-wrap:normal}.hero-label{display:block;font-size:.62em;font-weight:500;color:#edd6ac;margin-bottom:13px}.hero h1 .hero-label{line-height:1.4}html[lang=en] .hero h1{font-size:clamp(29px,3.1vw,47px)}@media(max-width:900px){.brand{font-size:17px}}@media(max-width:700px){.brand{font-size:16px;gap:10px}.hero h1,html[lang=en] .hero h1{font-size:clamp(26px,7.4vw,34px)}.hero-label{margin-bottom:8px}}@media print{.hero-label{color:inherit}}
