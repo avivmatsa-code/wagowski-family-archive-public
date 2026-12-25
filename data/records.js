@@ -3057,8 +3057,8 @@ const RECORDS = [
   ],
   "signatures": "Э. Величкеръ (?) · ✒",
   "notes": [
-   "תעודה 247 מזהה את ביילה אורבך כאשתו הראשונה של דוד. ביילה הופמן היא אשתו השנייה. ברוך ומשה יעקב בני הראשונה.",
-   "Act 247 identifies Bajla Auerbach as Dawid’s first wife and Bajla Hofman as his second. Boruch and Moshe Jakub are sons of the first marriage."
+   "תעודה 247 מזהה את ביילה אורבך כאשתו הראשונה של דוד. ביילה הופמן היא אשתו השנייה. ברוך ומשה יעקב בני הראשונה. עדכון 25.12.2026: אינדקס בית 312 בטומשוב והודעת הירושה מ־1947 מחזקים את זיהוי אברהם וצארנה לבית דנקר ואת ענף משפחתה של ביילה; שמות הורי אברהם עדיין לא אותרו.",
+   "Act 247 identifies Bajla Auerbach as Dawid’s first wife and Bajla Hofman as his second. Boruch and Moshe Jakub are sons of the first marriage. Update 25 Dec 2026: the Tomaszów house 312 index and 1947 inheritance notice support identification of Abram and Czarna née Denker and Bajla's family branch; Abram's parents are still unknown."
   ],
   "related": [
    "WA-lodz-C333",
@@ -3066,7 +3066,10 @@ const RECORDS = [
    "WA-1915-D207",
    "WA-1921-M247",
    "WA-1921-M646",
-   "WA-Perel-Turner-Family"
+   "WA-Perel-Turner-Family",
+   "WA-Tomaszow-R312-Arbach",
+   "WA-Tomaszow-R312-Denkier",
+   "WA-1947-A19-Orbach"
   ],
   "links": {
    "Szukaj w Archiwach · 1878 register, 48/340/0/-/12 · act 22": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10043850",
@@ -5849,7 +5852,9 @@ const RECORDS = [
    "WA-1878-M22",
    "WA-1912-M440",
    "WA-1921-M646",
-   "WA-1921-M246"
+   "WA-1921-M246",
+   "WA-Tomaszow-R312-Arbach",
+   "WA-1947-A19-Orbach"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
@@ -5974,7 +5979,8 @@ const RECORDS = [
    "WA-1878-M22",
    "WA-1912-M440",
    "WA-1921-M247",
-   "WA-1921-M645"
+   "WA-1921-M645",
+   "WA-Tomaszow-R312-Arbach"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg"
@@ -9002,5 +9008,369 @@ const RECORDS = [
     "Recorded ten days after the wedding; the groom signed, the bride could not write. Parentage corroborated by Rachla's original act: both names, mother's maiden surname and birthplace. Acknowledgement of Pinkus provides his reported birth date. Act 646 is adjacent in registration only."
    ]
   }
+ },
+ {
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "id": "WA-Tomaszow-R312-Arbach",
+  "title": [
+   "משפחת אורבך בטומשוב · בית 312",
+   "Arbach family in Tomaszów · house 312"
+  ],
+  "type": "R",
+  "number": "312",
+  "event": null,
+  "written": null,
+  "kind": "index",
+  "source": "Archiwum Państwowe w Łodzi · katalog / indeks mieszkańców, jednostka 10060344",
+  "people": [
+   {
+    "person": "au",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "de",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "ba",
+    "role": "child",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Auerbach",
+   "Denker",
+   "Perel"
+  ],
+  "places": [
+   "Tomaszów Mazowiecki"
+  ],
+  "relations": [
+   {
+    "pair": [
+     "au",
+     "de"
+    ],
+    "children": [
+     "ba"
+    ],
+    "probable": false
+   }
+  ],
+  "text": [
+   "אינדקס מרשם התושבים, בית מס׳ 312 בטומשוב: אברהם ארבך (Arbach), יליד 1830 בטומשוב; צארנה ארבך, ילידת 1830 בטומשוב; ביילה ארבך, בת אברהם וצארנה, ילידת 1851 בטומשוב. אלה שנות לידה המופיעות באינדקס ולא תאריכי לידה מלאים.",
+   "The population-register index lists house 312 in Tomaszów: Abram Arbach, born 1830 in Tomaszów; Czarna Arbach, born 1830 in Tomaszów; Bajla Arbach, daughter of Abram and Czarna, born 1851 in Tomaszów. These are indexed birth years, not complete birth dates."
+  ],
+  "notes": [
+   "25.12.2026: תעודת נישואין 22/1878 של ביילה פריידלה ודוד יוסק פרל מוסרת את שמות הוריה אברהם וצארנה. גיל ביילה ושמות הוריה תואמים היטב לאינדקס. אין לאחד את ביילה עם אשתו השנייה של דוד יוסק, ביילה הופמן. לא הוכח קשר בין אברהם ובין מנדל אורבך מלודז׳. יש לאתר את תעודת לידת אברהם ונישואיו.",
+   "25 Dec 2026: marriage act 22/1878 for Bajla Frajdla and Dawid Josek Perel gives her parents as Abram and Czarna. Her age and parents fit the index closely. Do not conflate her with Dawid Josek’s second wife, Bajla Hofman. No relationship between Abram and Mendel Orbach of Łódź is established. Seek Abram’s birth and marriage acts."
+  ],
+  "related": [
+   "WA-1878-M22",
+   "WA-1921-M247",
+   "WA-1921-M646",
+   "WA-Tomaszow-R312-Denkier",
+   "WA-1947-A19-Orbach"
+  ],
+  "links": {
+   "ארכיון המדינה · אינדקס מרשם התושבים / residence register": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10060344?refererPlid=678730",
+   "ספר לידות 1830 · קטלוג בלבד / birth register catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9924274"
+  },
+  "researchAssessment": {
+   "delay": [
+    "מועד עריכת המרשם המקורי ומועד דיווח הנתונים אינם ידועים; 1830 ו־1851 הם שנות לידה, לא שנת מפקד.",
+    "Original register compilation and reporting dates are unknown; 1830 and 1851 are birth years, not a census date."
+   ],
+   "evidence": [
+    "תאימות גבוהה לתעודת הנישואין 22/1878 ול־247/1921; האינדקס אינו צילום מקורי. שמות ומקום המגורים משותפים, אך שנות הלידה ומיקום ההורים מותנים באימות הסריקה. הקשר בין ביילה והוריה מבוסס גם בתעודת הנישואין.",
+    "Strong consistency with marriage acts 22/1878 and 247/1921; the index is not an original scan. Names and residence align, but birth years and parents’ birthplace await image verification. Bajla’s parentage is independently supported by the marriage act."
+   ]
+  },
+  "years": [
+   "1830",
+   "1851"
+  ]
+ },
+ {
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "id": "WA-Tomaszow-R312-Denkier",
+  "title": [
+   "משפחת דנקר · דוד ורוחלה מקלושין",
+   "Denkier family · Dawid and Ruchla of Kałuszyn"
+  ],
+  "type": "R",
+  "number": "312",
+  "event": null,
+  "written": null,
+  "kind": "index",
+  "source": "Archiwum Państwowe w Łodzi · katalog / indeks mieszkańców, jednostki 10060326, 10060327, 10060344",
+  "people": [
+   {
+    "person": "denker-dawid",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "denker-ruchla",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "de",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "denker-gitla",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "denker-rajzla",
+    "role": "child",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Denker",
+   "Auerbach",
+   "Perel"
+  ],
+  "places": [
+   "Tomaszów Mazowiecki",
+   "Kałuszyn"
+  ],
+  "relations": [
+   {
+    "pair": [
+     "denker-dawid",
+     "denker-ruchla"
+    ],
+    "children": [
+     "de",
+     "denker-gitla",
+     "denker-rajzla"
+    ],
+    "probable": true
+   }
+  ],
+  "text": [
+   "אינדקסים של מרשם התושבים מציינים בבית מס׳ 312 בטומשוב: צארנה דנקייר, בת דוד ורוחלה, ילידת 1830 בטומשוב; דוד דנקייר, יליד 1803 בקלושין; רוחלה דנקייר, ילידת 1801 בקלושין; גיטלה דנקייר, בת דוד ורוחלה, ילידת 1835; רייזלה דנקייר, בת דוד וריכלה, ילידת 1837. שם נעורי רוחלה לא נמסר. האיות Denkier מקביל ל־Denker במקורות אחרים.",
+   "Population-register indexes list house 312 in Tomaszów: Czarna Denkier, daughter of Dawid and Ruchla, born 1830 in Tomaszów; Dawid Denkier, born 1803 in Kałuszyn; Ruchla Denkier, born 1801 in Kałuszyn; Gitla Denkier, daughter of Dawid and Ruchla, born 1835; Rajzla Denkier, daughter of Dawid and Rychla, born 1837. Ruchla’s maiden surname is not given. Denkier is a spelling variant of Denker in other sources."
+  ],
+  "notes": [
+   "25.12.2026: צארנה דנקייר וצארנה ארבך באותה כתובת, באותה שנה ובאותה עיר; זיהוי קרוב לוודאי, עדיין ללא תצלום מקורי. דוד ורוחלה הם אפוא ככל הנראה סביה של ביילה פריידלה אורבך מצד האם. גיטלה ורייזלה ככל הנראה אחיות צארנה. אין לקבוע תאריכי פטירה או להסיק שמות נעורים מהאינדקס.",
+   "25 Dec 2026: Czarna Denkier and Czarna Arbach share house, birth year and town; very likely the same woman, but original scans are still missing. Dawid and Ruchla are thus likely Bajla Frajdla Auerbach’s maternal grandparents; Gitla and Rajzla are likely Czarna’s sisters. No death dates or maiden surnames can be inferred from the index."
+  ],
+  "related": [
+   "WA-Tomaszow-R312-Arbach",
+   "WA-1878-M22",
+   "WA-1947-A19-Orbach"
+  ],
+  "links": {
+   "ארכיון המדינה · דנקר / Denkier index 10060326": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10060326?_Jednostka_cur=9&_Jednostka_delta=20&_Jednostka_resetCur=false&refererPlid=678730",
+   "ארכיון המדינה · אינדקס נוסף / index 10060327": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10060327?_Jednostka_delta=60&_Jednostka_resetCur=false",
+   "ארכיון המדינה · רוחלה / Ruchla, 10060344": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10060344?refererPlid=678730"
+  },
+  "researchAssessment": {
+   "delay": [
+    "מועדי הכנת המרשמים ומשך הזמן מהלידות לרישום אינם ידועים; השנים הן שנת לידה לפי אינדקס.",
+    "Dates of register compilation and elapsed time from birth to entry are unknown; years are indexed birth years."
+   ],
+   "evidence": [
+    "ההתאמה המדויקת של צארנה בשם, שנת לידה, מקום ומס׳ בית בין האינדקסים מחזקת את הזיהוי. תעודת 22/1878 והודעת 1947 מחזקות את שם משפחת האם דנקר. מרשמים שונים עשויים להתבסס על אותו רישום; אין לראות בהם ראיות עצמאיות עד עיון במקור.",
+    "Exact match of Czarna’s name, birth year, place and house number across indexes supports identification. Act 22/1878 and the 1947 notice support her maiden surname Denker. Multiple registers may derive from the same entry; do not treat them as independent proof without originals."
+   ]
+  },
+  "years": [
+   "1801",
+   "1803",
+   "1830",
+   "1835",
+   "1837"
+  ]
+ },
+ {
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "id": "WA-1947-A19-Orbach",
+  "title": [
+   "יעקב אהרן אורבך ושיינדלה מלכה ולד · הודעת ירושה",
+   "Jakub Aron Orbach and Szajndla Malka Wald · inheritance notice"
+  ],
+  "type": "A",
+  "number": "17, 19",
+  "event": null,
+  "written": "1947-02-14",
+  "kind": "excerpt",
+  "source": "Monitor Polski, 14.02.1947, nr 19, p. 4, items 17 and 19",
+  "people": [
+   {
+    "person": "orbach-jakub-aron",
+    "role": "deceased",
+    "probable": true
+   },
+   {
+    "person": "au",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "de",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "orbach-szajndla",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "wald-dawid-1947",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "rommer-chana",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Auerbach",
+   "Denker",
+   "Wald",
+   "Perel"
+  ],
+  "places": [
+   "Tomaszów Mazowiecki"
+  ],
+  "relations": [
+   {
+    "pair": [
+     "au",
+     "de"
+    ],
+    "children": [
+     "orbach-jakub-aron"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "orbach-jakub-aron",
+     "orbach-szajndla"
+    ],
+    "children": [],
+    "probable": false
+   },
+   {
+    "pair": [
+     "wald-dawid-1947",
+     "rommer-chana"
+    ],
+    "children": [
+     "orbach-szajndla"
+    ],
+    "probable": false
+   }
+  ],
+  "text": [
+   "תמצית בתרגום מהפולנית, סעיפים 17 ו־19: יעקב אהרן אורבך, ששמו מופיע גם כינקייל (Jankiel vel Jakub-Aron), בן אברהם וצארנה לבית דנקר, נרשם כמי שנפטר בטומשוב מזובייצקה ב־2.11.1942. סעיף 17 עוסק בזכויותיו בנכס שמספרו המשטרתי 382 ומספרו בספר המשכנתאות 212. סעיף 19 מציין את יעקב אהרן ואת רעייתו שיינדלה מלכה לבית ולד, בת דוד וחנה לבית רומר; גם פטירתה מצוינת ב־2.11.1942 בטומשוב. שניהם נזכרים כבעלי המחצית השמאלית של הנכס שמספרו המשטרתי 380 ומספרו בספר המשכנתאות 167. ההודעה נוגעת להליכי ירושה. שם המשפחה מופיע בשלושה איותים, בקריאה הנוכחית Anerbach/Oerbach/Orbach.",
+   "Translated summary, items 17 and 19: Jankiel also called Jakub-Aron Orbach, son of Abram and Czarna née Denker, is recorded as deceased in Tomaszów Mazowiecki on 2 Nov 1942. Item 17 concerns his interest in property police no. 382, mortgage register no. 212. Item 19 identifies Jakub-Aron and his wife Szajndla-Malka née Wald, daughter of Dawid and Chana née Rommer; her death is also stated as 2 Nov 1942 in Tomaszów. Both are listed as owners of the left half of property police no. 380, mortgage register no. 167. The notice concerns inheritance proceedings. The surname appears in three spellings, read here as Anerbach/Oerbach/Orbach."
+  ],
+  "notes": [
+   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד.",
+   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation."
+  ],
+  "related": [
+   "WA-Tomaszow-R312-Arbach",
+   "WA-Tomaszow-R312-Denkier",
+   "WA-1878-M22",
+   "WA-1921-M247"
+  ],
+  "links": {
+   "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4"
+  },
+  "researchAssessment": {
+   "delay": [
+    "ההודעה פורסמה 14.2.1947, כ־4 שנים ו־3 חודשים לאחר תאריך הפטירה הנקוב 2.11.1942. אין מידע על מועד הדיווח הראשוני או מקור קביעת הפטירה.",
+    "Published 14 Feb 1947, about four years and three months after the stated death date, 2 Nov 1942. Initial reporting date and basis for the death determination are unknown."
+   ],
+   "evidence": [
+    "מסמך משפטי רשמי מאוחר, לא תעודת פטירה ולא עדות ישירה; פרטי רכוש והורות מפורשים. רישום שני בני הזוג באותו יום אינו מוכיח מוות בפועל באותו יום, מקום או נסיבות. הורות תואמת באופן חזק את נישואי ביילה ואת אינדקס המרשם.",
+    "Official later legal notice, not a death certificate or eyewitness account; property and parentage are explicit. Identical stated death dates do not establish actual date, place or circumstances of death. Parentage strongly matches Bajla’s marriage act and the population register."
+   ]
+  },
+  "years": [
+   "1942",
+   "1947"
+  ]
+ },
+ {
+  "id": "WA-1836-A-VOTE",
+  "title": [
+   "בחירות לוועד הקהילה בלודז׳ · יעקב וגובסקי",
+   "Łódź synagogue board election · Jakub Wagowski"
+  ],
+  "type": "A",
+  "number": "",
+  "event": "1836-09-15",
+  "written": "1836-09-15",
+  "people": [
+   {
+    "person": "j",
+    "role": "a",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "תעתיק פולני בתצלום מהמצגת המשפחתית, עמוד 2/2; המקור הארכיוני טרם אותר.",
+  "kind": "secondary",
+  "text": [
+   "לפי התעתיק של פרוטוקול הבחירות לחבר הראשון של ועד בית הכנסת (Dozór Bóżniczy) בלודז׳, מ־3/15 בספטמבר 1836, יעקב וגובסקי רשום בשורה 24, בסיווג 4 של תשלום המס הדתי. קולו נרשם למועמד משה פילגרים (Mosiek Pilgrym). סיכום ההצבעה: מנדל אורבך – 19, איצק בלוואט – 7, משה פילגרים – 10. מנדל אורבך נבחר לחבר הראשון בוועד. בתחתית שמות חברי מועצת העיר, ראש העיר טנגרמן ורב העיר חזקאל נאומברג. נראים ברשימה מספרים 23–40; העמוד הראשון אינו בידינו.",
+   "According to the Polish transcription of the election minutes for the first member of the Łódź synagogue supervisory board (Dozór Bóżniczy), dated 3/15 September 1836, Jakub Wagowski appears on row 24, in class 4 of the religious contribution. His vote is marked for Mosiek Pilgrym. Totals: Mendel Orbach 19, Iciek Bławat 7, Mosiek Pilgrym 10. Mendel Orbach was elected the first board member. The bottom names municipal councillors, Mayor Tangermann and Rabbi Haskiel Naumberg. Rows 23–40 are visible; the first page has not been located."
+  ],
+  "signatures": "Jeżewicz · Czapliński · Gozdowski · Tangermann · Haskiel Naumberg (names in transcription; original signatures not inspected)",
+  "notes": [
+   "25.12.2026: צילום מסך של תעתיק מודפס, לא צילום כתב היד המקורי. כותרת העמוד מונה את סיווג תשלום המס הדתי, ולא סכום או מעמד כלכלי מוחלט. השם והעיר, מרשם התושבים 1836–1841 (דף 200) ומסמכי הלידות והפטירות בלודז׳ מתיישבים עם יעקב ממשפחתנו, אך בהיעדר פרטי זיהוי נוספים בפרוטוקול ההתאמה מסויגת. אין להסיק קשר משפחתי למנדל אורבך או למועמדים אחרים. אותרה יחידה 39/221/0/2.4/1586 העוסקת בוועד בשנים 1828–1837, אך טרם אומת שהפרוטוקול נמצא בה. תצלום התעתיק נשמר באוסף הפרטי.",
+   "25 Dec 2026: screenshot of a typeset transcription, not the original manuscript. The table records a religious contribution class, not an amount or absolute wealth. The name and town align with the 1836–1841 population register (p. 200) and Łódź civil records for our Jakub, but absent further identifiers in the minutes the match remains provisional. No kinship with Mendel Orbach or other candidates is established. Archival unit 39/221/0/2.4/1586 concerns the board in 1828–1837 and is a possible source, not yet verified as containing this protocol. The transcription screenshot is retained in the private archive."
+  ],
+  "related": [
+   "WA-9880-R200",
+   "WA-9893-R353",
+   "WA-book-L207",
+   "WA-book-L208"
+  ],
+  "links": {
+   "קטלוג הארכיון · יחידה מועמדת / possible archival unit": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10092537",
+   "Virtual Shtetl · historical synagogue context": "https://sztetl.org.pl/en/towns/l/497-lodz/112-synagogues-houses-of-prayer-and-others/86855-first-communal-synagogue-lodz-ul-dworska-currently-wolborska"
+  },
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "התעתיק נושא את התאריך 3/15.9.1836; לכאורה נערך באותו יום. מועד העתקת הטקסט אינו ידוע.",
+    "The transcription bears the date 3/15 Sep 1836, suggesting same-day minutes. The modern transcription date is unknown."
+   ],
+   "evidence": [
+    "המסמך מעיד לכאורה על השתתפות יעקב בחיי הקהילה, שבע שנים לפני אזכורו כמנהיג אגודת החייטים ב־1843. המקור שבידינו הוא תעתיק בלבד, לא מקור חתום; יש לאתר עמוד 1 ואת כתב היד כדי לאמת את שיטת ההצבעה, התאריך והזהות. מרשם דף 200 ממקם יעקב החייט בעיר באותה תקופה; אין בו אישור להצבעה עצמה.",
+    "This adds evidence of possible civic and religious participation seven years before Jakub's documented 1843 leadership in the tailors’ association. The item is a transcription, not a signed original; seek page 1 and the manuscript to verify election method, date and identification. Population register p. 200 places Jakub the tailor in Łódź in the same period; it does not corroborate the vote itself."
+   ]
+  },
+  "withheld": true
  }
 ];

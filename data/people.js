@@ -460,7 +460,7 @@ const PEOPLE = {
    "אברהם אורבך",
    "Abram Auerbach"
   ],
-  "aliases": "",
+  "aliases": "Arbach Orbach Oerbach",
   "geni": null
  },
  "de": {
@@ -468,7 +468,7 @@ const PEOPLE = {
    "צארנה דנקר",
    "Czarna Denker"
   ],
-  "aliases": "",
+  "aliases": "Denkier Arbach Auerbach",
   "geni": null
  },
  "sara": {
@@ -1229,6 +1229,70 @@ const PEOPLE = {
    "Pinkus Szumraj"
   ],
   "aliases": "Pinchas",
+  "geni": null
+ },
+ "denker-dawid": {
+  "name": [
+   "דוד דנקר (יליד 1803)",
+   "Dawid Denkier (b. 1803)"
+  ],
+  "aliases": "Denker",
+  "geni": null
+ },
+ "denker-ruchla": {
+  "name": [
+   "רוחלה דנקר (ילידת 1801)",
+   "Ruchla Denkier (b. 1801)"
+  ],
+  "aliases": "Rychla Rachel Denker",
+  "geni": null
+ },
+ "denker-gitla": {
+  "name": [
+   "גיטלה דנקר (ילידת 1835)",
+   "Gitla Denkier (b. 1835)"
+  ],
+  "aliases": "Denker",
+  "geni": null
+ },
+ "denker-rajzla": {
+  "name": [
+   "רייזלה דנקר (ילידת 1837)",
+   "Rajzla Denkier (b. 1837)"
+  ],
+  "aliases": "Reizel Denker",
+  "geni": null
+ },
+ "orbach-jakub-aron": {
+  "name": [
+   "יעקב אהרן אורבך",
+   "Jakub Aron Orbach"
+  ],
+  "aliases": "Jankiel Anerbach Oerbach Auerbach Arbach",
+  "geni": null
+ },
+ "orbach-szajndla": {
+  "name": [
+   "שיינדלה מלכה ולד",
+   "Szajndla Malka Wald"
+  ],
+  "aliases": "Orbach Auerbach",
+  "geni": null
+ },
+ "wald-dawid-1947": {
+  "name": [
+   "דוד ולד (אבי שיינדלה)",
+   "Dawid Wald (father of Szajndla)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "rommer-chana": {
+  "name": [
+   "חנה רומר",
+   "Chana Rommer"
+  ],
+  "aliases": "Wald",
   "geni": null
  }
 };
