@@ -35,7 +35,7 @@ const listNames=keys=>keys.sort((a,b)=>name(a).localeCompare(name(b),lang?'en':'
 function render(){
  [route,slug]=location.hash.slice(1).split('/');route=route||'records';
  document.documentElement.lang=lang?'en':'he';document.documentElement.dir=lang?'ltr':'rtl';
- $('header').innerHTML='<div class="bar"><a class="brand" href="#records"><span>W</span>'+t('וגובסקי · פרל|Wagowski · Perel')+'</a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k==='records')?'aria-current="page"':'')+' href="#'+k+'">'+t(v)+'</a>').join('')+'</nav><button id="lang">'+t('English|עברית')+'</button></div>';
+ $('header').innerHTML='<div class="bar"><a class="brand" href="#records"><span>W</span>'+t('וגובסקי · פרל|Wagowski · Perel')+'</a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k===(byId[slug]?.type==='P'?'press':'records'))?'aria-current="page"':'')+' href="#'+k+'">'+t(v)+'</a>').join('')+'</nav><button id="lang">'+t('English|עברית')+'</button></div>';
  $('#lang').onclick=()=>{lang=1-lang;try{localStorage.setItem('wagLang',lang)}catch{}render()};
  $('footer').innerHTML='<bdi>W · P</bdi> &nbsp; '+t('מהדורה ציבורית|Public edition')+' · <a href="#research">'+t('מקורות ושימוש|Sources and use')+'</a>';
  if(route==='doc'&&Object.hasOwn(byId,slug))documentPage(byId[slug]);
@@ -46,6 +46,27 @@ function render(){
  document.title=$('h1').innerText.replaceAll('\n',' ')+' · '+t('ארכיון משפחתי|Family archive');
  document.querySelectorAll('.print').forEach(b=>b.onclick=()=>window.print());
 }
+const docLabels={B:'תעודת לידה|Birth certificate',D:'תעודת פטירה|Death certificate',M:'תעודת נישואין|Marriage certificate',R:'מרשם תושבים|Population register',C:'מפקד אוכלוסין|Census',L:'ספר היסטורי|Historical book',P:'עיתונות|Press record',A:'מסמך רשמי|Official document',T:'רשימת שילוח|Transport list'};
+function documentLabel(r){
+ if(r.kind==='testimony')return t('עדות משפחתית|Family testimony');
+ if(r.kind==='index'&&['B','D','M'].includes(r.type))return t({B:'רישום לידה|Birth index',D:'רישום פטירה|Death index',M:'רישום נישואין|Marriage index'}[r.type]);
+ return t(docLabels[r.type]||'תעודה|Record');
+}
+function fitPeopleDocs(){
+ for(const el of main.querySelectorAll('.person-docs')){
+  const labels=entries(el.dataset.person).map(documentLabel), distinct=[...new Set(labels)], more=t('ותעודות נוספות|and more records');
+  if(!labels.length){el.textContent='';continue}
+  const full=labels.join(' · ');
+  el.title=full;
+  const base=labels.length===2&&distinct.length===1?[distinct[0]+' ×2']:distinct.slice(0,2);
+  const limit=labels.length>2;
+  function show(n){const shown=base.slice(0,n);const truncated=limit||n<base.length; el.textContent=shown.join(' · ')+(truncated?(shown.length?' · ':'')+more:'')}
+  show(base.length);
+  if(el.scrollWidth>el.clientWidth&&base.length>1)show(1);
+  if(el.scrollWidth>el.clientWidth&&labels.length>1)show(0);
+ }
+}
+window.addEventListener('resize',()=>{if(route==='people')fitPeopleDocs()});
 function catalog(){
  const f=filters[route], people=route==='people',press=route==='press',all=press?RECORDS.filter(a=>a.type==='P'):RECORDS;
  const hero=route==='records', defaultSort=hero?'old':'featured', order=f.sort||defaultSort;
@@ -57,7 +78,7 @@ function catalog(){
  let html='',n=0;
  if(people){
  const ids=listNames(Object.keys(PEOPLE).filter(k=>match(PEOPLE[k].name.join(' ')+' '+PEOPLE[k].aliases,f.q)));
- n=ids.length;html='<div class="grid">'+ids.map(k=>'<a href="#person/'+k+'"><strong>'+esc(name(k))+'</strong><small>'+esc(PEOPLE[k].name[1-lang])+'</small><b>'+entries(k).length+'</b></a>').join('')+'</div>'
+ n=ids.length;html='<div class="grid">'+ids.map(k=>'<a href="#person/'+k+'"><strong>'+esc(name(k))+'</strong><small>'+esc(PEOPLE[k].name[1-lang])+'</small><small class="person-docs" data-person="'+esc(k)+'"></small><b>'+entries(k).length+'</b></a>').join('')+'</div>'
  }else{
  const items=all.filter(a=>(!f.person||a.people.some(p=>p.person===f.person))&&(!f.family||a.families.includes(f.family))&&(!f.place||a.places.includes(f.place))&&(!f.year||years(a).includes(f.year))&&(!f.type||a.type===f.type)&&(!f.journal||a.publication.journal===f.journal)&&(!f.q||match([a.id,a.number,a.source,...a.title,...a.places,...a.places.map(c=>cities[c]),...a.families,...a.families.map(c=>fam[c]),...a.text,...years(a),...a.people.flatMap(p=>[...PEOPLE[p.person].name,PEOPLE[p.person].aliases])].join(' '),f.q)));
  n=items.length;
@@ -70,6 +91,7 @@ function catalog(){
  $('#filter-active').textContent=active?active+t(' מסננים פעילים| active filters'):'';
  $('#count').textContent=n+t(people?' אנשים| people':' תוצאות| results');
  $('#results').innerHTML=n?html:'<p>'+t('אין התאמה. נסו כתיב אחר או הסירו מסנן.|No matches. Try another spelling or clear a filter.')+'</p>';
+ if(people)fitPeopleDocs();
  }
  main.querySelectorAll('input,select').forEach(el=>el.oninput=()=>{f[el.id]=el.value;results()});
  $('#filter-panel').ontoggle=e=>{f.open=e.target.open};
