@@ -3490,8 +3490,8 @@ const RECORDS = [
   ],
   "signatures": "Хана Дына Перель · Treistman · И. А. Тобіяш · H. W. Taube · ✒",
   "notes": [
-   "תאריך הלידה 3/16 ביולי 1914 סותר את המסורת המשפחתית 15 ביולי 1915. כרטיס 224 תומך בשנה בלבד. חנה דינה, האם והמצהירה, רשמה את שתי האחיות באותה שעה אחרי פטירת האב. העד טוביאש כנראה גיסה, בכפוף לפער הגילים בתעודה 443. הנוסח והחתימה מאשרים שהמצהירה היא אם הילדה.",
-   "Birth on 3/16 July 1914 conflicts with the family date of 15 July 1915. Card 224 supports only the year. Chana Dina, mother and declarant, registered both sisters at the same hour after their father’s death. Witness Tobiasz was probably her brother-in-law, subject to the age conflict in 443. The text and signature identify Chana Dina as mother, correcting the earlier midwife reading."
+   "תאריך הלידה 3/16 ביולי 1914 סותר את המסורת המשפחתית 15 ביולי 1915. כרטיס 224 תומך בשנה בלבד. חנה דינה, האם והמצהירה, רשמה את שתי האחיות באותה שעה אחרי פטירת האב. העד טוביאש כנראה גיסה, בכפוף לפער הגילים בתעודה 443. הנוסח והחתימה מאשרים שהמצהירה היא אם הילדה. בדיקה חוזרת ב־25.12.2026: כל תעודות הלידה 147–158 בשלושה צילומי הפנקס הרצופים נרשמו ב־1/14 בפברואר 1915. בתעודה 151 נקרא במפורש 3/16 ביולי 1914, והאם הציגה את הילדה לפני הרשם. לכן תאריך הרישום אינו מאוחר מיולי 1915, ותאריך הלידה המתועד נותר 16.7.1914. לפי עדותו של אביב מצא מפי שרה לאה עצמה, היא סיפרה שנולדה ב־15.7.1915; עדות זו נשמרת לצד התיעוד הסותר.",
+   "Birth on 3/16 July 1914 conflicts with the family date of 15 July 1915. Card 224 supports only the year. Chana Dina, mother and declarant, registered both sisters at the same hour after their father’s death. Witness Tobiasz was probably her brother-in-law, subject to the age conflict in 443. The text and signature identify Chana Dina as mother, correcting the earlier midwife reading. Rechecked on 25 December 2026: birth acts 147–158 across three consecutive register openings are all dated 1/14 February 1915. Act 151 explicitly states 3/16 July 1914 and that the mother presented the child. Thus registration did not take place after July 1915; the documented birth date remains 16 July 1914. Aviv Matsa recalls Sara Lea herself saying she was born on 15 July 1915; her testimony is retained alongside the conflicting record."
   ],
   "related": [
    "WA-lodz-C224",
@@ -3500,7 +3500,9 @@ const RECORDS = [
    "WA-1911-M443"
   ],
   "links": {
-   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa"
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
+   "Metryki · acts 147–150": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0147-0150.jpg",
+   "Metryki · acts 155–158": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0155-0158.jpg"
   },
   "transcript": null,
   "relations": [
