@@ -2836,8 +2836,8 @@ const RECORDS = [
   "places": [
    "Łódź"
   ],
-  "scan": null,
-  "source": "Łódź · 26",
+  "scan": "scans/WA-book-L26.jpg",
+  "source": "Stary cmentarz żydowski w Łodzi · 1938 · p. 26",
   "kind": "book",
   "text": [
    "ב־1822 מנדל אורבך נמנה עם נציגי הנהגת הקהילה בלודז׳ שהגישו תקציב ובו הכנסות מקבורה. רשימת קבורה משנת 1824 שמביא הספר מזכירה את זליג וגובסקי בן השלוש ב־9 באפריל.",
@@ -2852,15 +2852,24 @@ const RECORDS = [
    "WA-9880-R200"
   ],
   "links": {
-   "Stary Cmentarz Żydowski w Łodzi (1938) · digitised book": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
-   "JewishGen · Zelig Wagowski 1824 (transcribed index)": "https://groups.jewishgen.org/g/main/message/273430"
+   "JewishGen · Zelig Wagowski 1824 (transcribed index)": "https://groups.jewishgen.org/g/main/message/273430",
+   "University of Łódź Digital Library · 1938 edition (public domain)": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+   "Regional Digital Library · 1938 edition (public domain)": "https://bc.wbp.lodz.pl/dlibra/docmetadata?id=75562&showContent=true"
   },
   "transcript": null,
   "years": [
    "1822",
    "1824"
   ],
-  "withheld": true
+  "scanCredit": [
+   "צילום העמוד מאוסף המשפחה · Stary cmentarz żydowski w Łodzi (1938), עמ׳ 26 · נחלת הכלל לפי קטלוגי הספריות בלודז׳",
+   "Page photographed from the family collection · Stary cmentarz żydowski w Łodzi (1938), p. 26 · public domain per Łódź library catalogues"
+  ],
+  "scanCreditUrl": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+  "scanCreditLabel": [
+   "מהדורה דיגיטלית ומעמד הזכויות",
+   "Digital edition and rights status"
+  ]
  },
  {
   "id": "WA-book-L207",
@@ -2885,8 +2894,8 @@ const RECORDS = [
   "places": [
    "Łódź"
   ],
-  "scan": null,
-  "source": "Łódź · 207",
+  "scan": "scans/WA-book-L207.jpg",
+  "source": "Stary cmentarz żydowski w Łodzi · 1938 · p. 207",
   "kind": "book",
   "text": [
    "הערה 543 מציעה לזהות את יעקב וגובסקי כחייט שהיה מעורב בסכסוך עם שוליות ב־1828 ובארגון חייטים יהודים ב־1843.",
@@ -2904,14 +2913,23 @@ const RECORDS = [
   "links": {
    "JewishGen · Pinkas Poland": "https://www.jewishgen.org/yizkor/pinkas_poland/pol1_00002.html",
    "Virtual Shtetl": "https://sztetl.org.pl/en/towns/l/497-lodz/114-cemeteries/20511-cemetery-zachodnia-street",
-   "Stary Cmentarz Żydowski w Łodzi (1938) · book edition to compare": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775"
+   "University of Łódź Digital Library · 1938 edition (public domain)": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+   "Regional Digital Library · 1938 edition (public domain)": "https://bc.wbp.lodz.pl/dlibra/docmetadata?id=75562&showContent=true"
   },
   "transcript": null,
   "years": [
    "1828",
    "1843"
   ],
-  "withheld": true
+  "scanCredit": [
+   "צילום העמוד מאוסף המשפחה · Stary cmentarz żydowski w Łodzi (1938), עמ׳ 207 · נחלת הכלל לפי קטלוגי הספריות בלודז׳",
+   "Page photographed from the family collection · Stary cmentarz żydowski w Łodzi (1938), p. 207 · public domain per Łódź library catalogues"
+  ],
+  "scanCreditUrl": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+  "scanCreditLabel": [
+   "מהדורה דיגיטלית ומעמד הזכויות",
+   "Digital edition and rights status"
+  ]
  },
  {
   "id": "WA-book-L208",
@@ -2936,8 +2954,8 @@ const RECORDS = [
   "places": [
    "Łódź"
   ],
-  "scan": null,
-  "source": "Łódź · 208",
+  "scan": "scans/WA-book-L208.jpg",
+  "source": "Stary cmentarz żydowski w Łodzi · 1938 · p. 208",
   "kind": "book",
   "text": [
    "בהמשך הערה 543 מתוארים גילוי האגודה החשאית ובית העץ שהיה בבעלות החייט. הספר מפנה לפ׳ פרידמן, תולדות יהודי לודז׳, עמ׳ 191, 283, 317.",
@@ -2952,14 +2970,23 @@ const RECORDS = [
    "WA-book-L207"
   ],
   "links": {
-   "Stary Cmentarz Żydowski w Łodzi (1938) · book edition to compare": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
-   "JewishGen · historical account of Łódź tailors": "https://www.jewishgen.org/yizkor/pinkas_poland/pol1_00002.html"
+   "JewishGen · historical account of Łódź tailors": "https://www.jewishgen.org/yizkor/pinkas_poland/pol1_00002.html",
+   "University of Łódź Digital Library · 1938 edition (public domain)": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+   "Regional Digital Library · 1938 edition (public domain)": "https://bc.wbp.lodz.pl/dlibra/docmetadata?id=75562&showContent=true"
   },
   "transcript": null,
   "years": [
    "1843"
   ],
-  "withheld": true
+  "scanCredit": [
+   "צילום העמוד מאוסף המשפחה · Stary cmentarz żydowski w Łodzi (1938), עמ׳ 208 · נחלת הכלל לפי קטלוגי הספריות בלודז׳",
+   "Page photographed from the family collection · Stary cmentarz żydowski w Łodzi (1938), p. 208 · public domain per Łódź library catalogues"
+  ],
+  "scanCreditUrl": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+  "scanCreditLabel": [
+   "מהדורה דיגיטלית ומעמד הזכויות",
+   "Digital edition and rights status"
+  ]
  },
  {
   "id": "WA-1893-D1085",
