@@ -2886,7 +2886,8 @@ const RECORDS = [
    "WA-1915-B152",
    "WA-1926-P341",
    "WA-1944-T111",
-   "WA-1926-P231"
+   "WA-1926-P231",
+   "WA-Perel-Cymerman-Family"
   ],
   "links": {
    "JRI-Poland · Łódź Registration Cards project (not individual card)": "https://jri-poland.org/project/Lodz/Registration-Cards-Project/",
@@ -3897,7 +3898,8 @@ const RECORDS = [
    "WA-lodz-C224",
    "WA-1915-D207",
    "WA-1915-B152",
-   "WA-1911-M443"
+   "WA-1911-M443",
+   "WA-Perel-Cymerman-Family"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
@@ -4088,7 +4090,8 @@ const RECORDS = [
    "WA-1944-T111",
    "WA-1915-B151",
    "WA-1915-D207",
-   "WA-1911-M443"
+   "WA-1911-M443",
+   "WA-Perel-Cymerman-Family"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
@@ -6082,6 +6085,121 @@ const RECORDS = [
    "evidence": [
     "עדות אביב מצא מחזקת את GENI ו־Genealogie Online ביחס לזוגיות, אך עצי משפחה עשויים לשתף מקור. כרטיס מפקד 333 (סביב 1916, תיארוך משוער) נותן ילידת 1900 מול 1903 ב־GENI; 22/1878 ו־440/1912 מספקות הקשר הורי אך אינן מאמתות את אמה. אין תעודת נישואין, לכן אין להעדיף תאריך כלשהו או לאחד עם שרה לאה בת משה.",
     "Aviv Matsa’s family testimony supports GENI and Genealogie Online for the marriage, but trees may share a source. Census card 333 (circa 1916, estimated) gives 1900 versus GENI’s 1903; marriages 22/1878 and 440/1912 provide family context but do not establish the mother. No marriage act: do not prefer a date or conflate with Moshe’s daughter Sara Lea."
+   ]
+  }
+ },
+ {
+  "id": "WA-Perel-Cymerman-Family",
+  "type": "M",
+  "number": "",
+  "title": [
+   "שרה לאה פרל ומשה צימרמן (צמיר) · עדות משפחתית",
+   "Sara Lea Perel and Moshe Cymerman (Zamir) · family testimony"
+  ],
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "sl",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "motel-cymerman",
+    "role": "fGroom",
+    "probable": true
+   },
+   {
+    "person": "frida-goldberg",
+    "role": "mGroom",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Cymerman",
+   "Goldberg"
+  ],
+  "places": [
+   "Łódź",
+   "Israel"
+  ],
+  "scan": null,
+  "source": "עדות משפחתית / Family testimony · 25.12.2026; GENI",
+  "kind": "testimony",
+  "text": [
+   "לפי עדות המשפחה מ־25.12.2026, שרה לאה פרל, בת משה פרל וחנה דינה וגובסקי, נישאה בישראל למשה צימרמן, יליד לודז׳, בנם של מוטל צימרמן ופרידה לבית גולדברג. ב־GENI מופיעים בני הזוג בשמות שרה לאה צמיר (פרל) ומשה צמיר (Cymerman), ושנות חייו של משה 1914–1959. מועד ומקום הנישואין המדויק אינם ידועים.",
+   "Family testimony dated 25 December 2026 identifies Sara Lea Perel, daughter of Moshe Perel and Chana Dina Wagowska, as the wife of Moshe Cymerman from Łódź, son of Motel Cymerman and Frida née Goldberg; they married in Israel. GENI identifies the couple as Sara Lea Zamir (Perel) and Moshe Zamir (Cymerman), with Moshe’s lifespan 1914–1959. Exact marriage date and place remain unknown."
+  ],
+  "notes": [
+   "עץ GENI הוא מקור משני; שמות הורי משה באים מעדות המשפחה, לא מתעודה מקורית. נבדק מפתח לידות לודז׳ 1913–1915, דפים SkU-149–151 באות Ц, ללא התאמה מוכחת בשנים 1914–1915. שני מועמדים מ־1913, תעודות 485 ו־646, אינם מתאימים בשמות ההורים. אין להסיק קרבה בין משפחות צימרמן או גולדברג על סמך שם בלבד. יש להמשיך לחפש רישומים מאוחרים, רישום משק בית ותעודת נישואין.",
+   "GENI is secondary; Moshe’s parents’ names come from family testimony, not an original act. Łódź 1913–1915 birth index pages SkU-149–151 (Ц) were inspected; no confirmed match in 1914–1915. Two 1913 candidates, acts 485 and 646, have different parents. Do not infer kinship from the common surnames Cymerman or Goldberg alone. Search late registrations, household records and a marriage act next."
+  ],
+  "signatures": null,
+  "transcript": null,
+  "links": {
+   "GENI – Moshe Zamir (Cymerman)": "https://www.geni.com/people/Moshe-Zamir-Cymerman/6000000008434586278",
+   "GENI – Sara Lea Zamir (Perel)": "https://www.geni.com/people/Sara-Lea-Zamir/6000000008434573272",
+   "Metryki – 1913–1915 birth index": "https://metryki.genealodzy.pl/id3860-sy1913ad-kt1",
+   "Metryki – 1913 act 485 (excluded)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913aa&kt=1&plik=0483-0486.jpg",
+   "Metryki – 1913 act 646 (excluded)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ac&kt=1&plik=0643-0646.jpg"
+  },
+  "related": [
+   "WA-1915-B151",
+   "WA-lodz-C224",
+   "WA-1915-B152"
+  ],
+  "relations": [
+   {
+    "pair": [
+     "moshe-cymerman",
+     "sl"
+    ],
+    "children": [],
+    "probable": false
+   },
+   {
+    "pair": [
+     "motel-cymerman",
+     "frida-goldberg"
+    ],
+    "children": [
+     "moshe-cymerman"
+    ],
+    "probable": true
+   }
+  ],
+  "milestones": [
+   {
+    "person": "moshe-cymerman",
+    "date": "1914",
+    "label": [
+     "שנת לידה לפי GENI, טרם אומתה בתעודה",
+     "Birth year per GENI, not yet verified by an act"
+    ]
+   },
+   {
+    "person": "moshe-cymerman",
+    "date": "1959",
+    "label": [
+     "שנת פטירה לפי GENI, טרם אומתה בתעודה",
+     "Death year per GENI, not yet verified by an act"
+    ]
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "עדות משפחתית מ־25.12.2026; אין תעודת נישואין או מועד נישואין מדויק, לכן פער הדיווח אינו ידוע.",
+    "Family testimony dated 25 December 2026; no marriage act or exact date, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "GENI מחזק את זיהוי בני הזוג אך עשוי להישען על אותו מקור משפחתי. תעודה 151 וכרטיס מפקד 224 (סביב 1916, תיארוך משוער) מחזקים את זהותה של שרה לאה; 151 קובע לידה 16.7.1914, בעוד GENI מציין 1915. אין מקור ראשוני להורי משה או לתאריכי חייו; לא נייחס רישומים בעלי שם דומה ללא אימות הורים, כתובת או קרובים נוספים.",
+    "GENI corroborates the couple’s identity but may rely on the same family source. Birth act 151 and census card 224 (circa 1916, estimated) support Sara Lea’s identity; act 151 records birth 16 July 1914, whereas GENI gives 1915. No primary record yet for Moshe’s parents or life dates; similarly named records must not be linked without matching parents, address or other relatives."
    ]
   }
  }

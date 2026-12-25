@@ -420,8 +420,8 @@ const PEOPLE = {
    "שרה לאה פרל",
    "Sara Lea Perel"
   ],
-  "aliases": "Sura Laja Sura Lea סורה לאיה",
-  "geni": null
+  "aliases": "Sura Laja Sura Lea סורה לאיה שרה לאה צמיר שרה לאה צימרמן Sara Lea Zamir Tzamir Cymerman",
+  "geni": "https://www.geni.com/people/Sara-Lea-Zamir/6000000008434573272"
  },
  "fp": {
   "name": [
@@ -829,6 +829,30 @@ const PEOPLE = {
    "Jonas Turner"
   ],
   "aliases": "Torner Jonas",
+  "geni": null
+ },
+ "moshe-cymerman": {
+  "name": [
+   "משה צימרמן (צמיר)",
+   "Moshe Cymerman (Zamir)"
+  ],
+  "aliases": "Moszek Moshe Tzamir Zimmermann Zimmerman Cymmerman Cimerman Цимерман Циммерман משה צמיר",
+  "geni": "https://www.geni.com/people/Moshe-Zamir-Cymerman/6000000008434586278"
+ },
+ "motel-cymerman": {
+  "name": [
+   "מוטל צימרמן",
+   "Motel Cymerman"
+  ],
+  "aliases": "Mordka Mordechaj Motek Zimmermann Zimmerman Cymmerman Cimerman",
+  "geni": null
+ },
+ "frida-goldberg": {
+  "name": [
+   "פרידה גולדברג",
+   "Frida Goldberg"
+  ],
+  "aliases": "Fryda Freida Frajda",
   "geni": null
  }
 };
