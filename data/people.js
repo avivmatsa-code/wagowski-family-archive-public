@@ -1318,5 +1318,53 @@ const PEOPLE = {
   ],
   "aliases": "Mosiek Moshe Denker",
   "geni": null
+ },
+ "poznerson-dwojra-mariem": {
+  "name": [
+   "דבורה מרים פוזנרסון",
+   "Dwojra Mariem Poznerson"
+  ],
+  "aliases": "Dwora Miriam Posnersohn Poznersohn",
+  "geni": null
+ },
+ "poznerson-josef-naftali": {
+  "name": [
+   "יוסף נפתלי פוזנרסון",
+   "Josef Naftali Poznerson"
+  ],
+  "aliases": "Jozef Naftali Posnersohn",
+  "geni": null
+ },
+ "dvora-perel-szulmajster": {
+  "name": [
+   "דבורה שולמייסטר לבית פרל",
+   "Dwora Szulmajster née Perel"
+  ],
+  "aliases": "Dvora Dwojra Perl Szulmeister",
+  "geni": null
+ },
+ "lotka-szulmajster": {
+  "name": [
+   "לוטקה שולמייסטר",
+   "Lotka Szulmajster"
+  ],
+  "aliases": "Szulmeister",
+  "geni": null
+ },
+ "moshe-szulmajster-1927": {
+  "name": [
+   "משה שולמייסטר (יליד 1927)",
+   "Moshe Szulmajster (b. 1927)"
+  ],
+  "aliases": "Moszek Szulmeister",
+  "geni": null
+ },
+ "shlomo-torner-1922": {
+  "name": [
+   "שלמה טורנר (יליד 1922)",
+   "Shlomo Turner (b. 1922)"
+  ],
+  "aliases": "Szlama Salomon Torner",
+  "geni": null
  }
 };

@@ -2968,7 +2968,8 @@ const RECORDS = [
    "WA-1878-M22",
    "WA-1926-P231",
    "WA-1921-M247",
-   "WA-Perel-Turner-Family"
+   "WA-Perel-Turner-Family",
+   "WA-YV-Turner-Sara840116"
   ],
   "links": {
    "JRI-Poland · Łódź Registration Cards project (not individual card)": "https://jri-poland.org/project/Lodz/Registration-Cards-Project/",
@@ -3069,7 +3070,8 @@ const RECORDS = [
    "WA-Perel-Turner-Family",
    "WA-Tomaszow-R312-Arbach",
    "WA-Tomaszow-R312-Denkier",
-   "WA-1947-A19-Orbach"
+   "WA-1947-A19-Orbach",
+   "WA-YV-Szulmajster-Dvora800743"
   ],
   "links": {
    "Szukaj w Archiwach · 1878 register, 48/340/0/-/12 · act 22": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10043850",
@@ -3597,7 +3599,8 @@ const RECORDS = [
    "WA-lodz-C224",
    "WA-1928-M667",
    "WA-1915-B152",
-   "WA-1911-M443"
+   "WA-1911-M443",
+   "WA-2017-L-Poznerson-Ghetto"
   ],
   "links": {
    "Arolsen Archives · Litzmannstadt list material (collection)": "https://collections.arolsen-archives.org/en/archive/1-1-22-1"
@@ -3701,7 +3704,8 @@ const RECORDS = [
    "WA-1911-M443",
    "WA-1921-M247",
    "WA-1921-M646",
-   "WA-Perel-Turner-Family"
+   "WA-Perel-Turner-Family",
+   "WA-YV-Szulmajster-Dvora800743"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba",
@@ -3776,6 +3780,16 @@ const RECORDS = [
     "person": "e",
     "role": "mBride",
     "probable": false
+   },
+   {
+    "person": "poznerson-josef-naftali",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "poznerson-dwojra-mariem",
+    "role": "mGroom",
+    "probable": false
    }
   ],
   "families": [
@@ -3798,8 +3812,8 @@ const RECORDS = [
   ],
   "signatures": "Szlama Poznerson · Chana Dina Perel · Wolek Toporek (?) · Dawid Lederbaum · ✒",
   "notes": [
-   "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.",
-   "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated).\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified."
+   "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nעדכון 25.12.2026: אנציקלופדיית גטו לודז׳ מאשרת כי אמו של שלמה דבורה מרים (1860–1942) התגוררה עמו, ומוסיפה פרטי כתובת ועיסוקו בגטו. עם זאת, היא מציינת לידה 4.3.1890, לעומת גיל 42 ב־1928. עדיין לא נמצאה תעודת פטירה מקורית לדבורה מרים.",
+   "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated).\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nUpdate 25 Dec 2026: The Łódź Ghetto Encyclopedia identifies Szlama’s mother Dwojra Mariem (1860–1942) as part of his household and adds addresses and his work in the ghetto. It gives birth on 4 March 1890 versus age 42 in the 1928 marriage act. Her original death certificate has not been found."
   ],
   "related": [
    "WA-78-R664",
@@ -3807,7 +3821,8 @@ const RECORDS = [
    "WA-1912-M440",
    "WA-1915-D207",
    "WA-1926-P341",
-   "WA-1944-T111"
+   "WA-1944-T111",
+   "WA-2017-L-Poznerson-Ghetto"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=666-667.jpg&sy=1928bb",
@@ -3821,6 +3836,16 @@ const RECORDS = [
      "cd"
     ],
     "children": [],
+    "probable": false
+   },
+   {
+    "pair": [
+     "poznerson-josef-naftali",
+     "poznerson-dwojra-mariem"
+    ],
+    "children": [
+     "sz"
+    ],
     "probable": false
    }
   ],
@@ -4355,8 +4380,8 @@ const RECORDS = [
   ],
   "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
   "notes": [
-   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.",
-   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship."
+   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.",
+   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only."
   ],
   "related": [
    "WA-78-R664",
@@ -4364,7 +4389,8 @@ const RECORDS = [
    "WA-1915-B151",
    "WA-1915-B152",
    "WA-1944-T111",
-   "WA-1925-M539"
+   "WA-1925-M539",
+   "WA-1947-A19-Orbach"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
@@ -4513,8 +4539,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "השם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.",
-   "Full name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text."
+   "השם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.\n\nעדכון 25.12.2026: השערה חזקה: דפי העד של דבורה שולמייסטר לבית פרל ובעלה אברהם מחברים את השמות למשפחת דוד יוסק. סביר שאברהם איצק השותף העסקי היה חתנו של דוד יוסק, אך יש לאמת זאת בתעודת נישואין או במסמך עם שמו המלא והזוגיות. כתובת פולנוצנה 5 היא כתובת העסק, לא בהכרח כתובת מגוריהם המאוחרת.",
+   "Full name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text.\n\nUpdate 25 Dec 2026: Strong hypothesis: the Pages of Testimony of Dwora Szulmajster née Perel and husband Abraham connect the names to Dawid Josek's family. The business partner Abram Icek was likely Dawid Josek's son-in-law, pending a marriage act or another document with full name and spouse. 5 Północna is the business address, not necessarily their later residence."
   ],
   "related": [
    "WA-lodz-C224",
@@ -4525,7 +4551,9 @@ const RECORDS = [
    "WA-press-001",
    "WA-press-002",
    "WA-press-003",
-   "WA-press-004"
+   "WA-press-004",
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Szulmajster-Abraham471424"
   ],
   "links": {
    "Kurjer Łódzki": "https://bc.wbp.lodz.pl/Content/85886/Kurjer_Lodzki_1926_11_06_nr305a.pdf#page=11"
@@ -5781,8 +5809,8 @@ const RECORDS = [
    "This took place in the city of Łódź on 22 March 1921 at one o’clock in the afternoon. Witnesses Abram Senior, aged 41, and Izrael Landau, aged 51, both merchants residing in Łódź, appeared and declared that in Łódź, on 18 March of the current year, at seven o’clock in the evening, the following entered into a religious marriage: Dawid Josek Perel, a merchant, aged 62, born in Żarki, residing in Łódź, of the Mosaic faith, permanent resident of the settlement of Koziegłowy, Będzin county, widower of Bajla née Auerbach, who died in Tomaszów in 1915, son of Szlama and Fajgla, spouses Perel, and Bajla Breuer, aged 64, born in Mogielnica, residing in Łódź, of the Mosaic faith, permanent resident of the town of Tomaszów Rawski, widow of Moszek Breuer, who died in Tomaszów in 1883, daughter of Abram Jakub and Sura Laja, spouses Hofman. The marriage was preceded by three announcements at the local synagogue on 22 and 29 January and 5 February of the current year. The religious marriage was performed by a member of the local rabbinate, Josel Lajbus Rozenberg. The newlyweds entered into a prenuptial agreement on 17 March of the current year, under number 422 of the notarial register with the local notary Władysław Jeżewski. The wife is illiterate. Read aloud, accepted and signed."
   ],
   "notes": [
-   "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.",
-   "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart."
+   "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.\n\nעדכון 25.12.2026: דף העד 1020699 מציין את ביילה אשת דוד יוסף ומותה מרעב בגטו לודז׳, אך שנת 1865 ומקום בז׳ז׳יני סותרים את גיל 64 ומוגיילניצה בתעודה זו. עדיפות לתעודת הנישואין שנערכה בנוכחותה. רשומת גטו 15776979 (ילידת 1856, פטירה 16.4.1942) היא מועמדת חזקה לפי שם, גיל וזיכרון משפחתי בלבד; אין לאשר תאריך זה עד זיהוי נוסף.",
+   "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Page of Testimony 1020699 identifies Bajla, wife of David Yosef, and her death from starvation in the Łódź ghetto; birth 1865 in Brzeziny conflicts with age 64 and Mogielnica here. Prefer the marriage act recorded in her presence. Ghetto record 15776979 (born 1856, death 16 Apr 1942) is a strong candidate by name, age and family memory only; do not establish the date without further corroboration."
   ],
   "source": "Łódź · 1921 · 247",
   "people": [
@@ -5854,7 +5882,9 @@ const RECORDS = [
    "WA-1921-M646",
    "WA-1921-M246",
    "WA-Tomaszow-R312-Arbach",
-   "WA-1947-A19-Orbach"
+   "WA-1947-A19-Orbach",
+   "WA-YV-LodzGhetto-BajlaPerel15776979",
+   "WA-YV-BajlaPerel-1020699"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
@@ -5927,8 +5957,8 @@ const RECORDS = [
    "Executed in Łódź on 18 July 1921 at one in the afternoon. Witnesses Lajzer Literman, teacher aged 66, and Jakub Mendlik [tentative], intermediary/broker aged 36, both residing in Łódź, appeared and declared that in Łódź on 11 July of the current year at seven in the evening entered into a religious marriage: Boruch Perl, bachelor, shoemaker aged 34, born in Koziegłowy, residing in Łódź, Mosaic faith, permanent resident of the commune of Koziegłowy, Będzin county, son of Dawid Josek and Bajla née Orbach, spouses Perel, and unmarried Rywka Kantorowicz, aged 26, born in Tomaszów, residing in Łódź, Mosaic faith, permanent resident of Tomaszów Rawski, daughter of [father unclear, possibly Luken/Suken] and Chaja Zelda née Orbach, spouses Kantorowicz. Three banns in local synagogue 21 and 28 May and 4 June. Rabbi board member Josel Lajbus Rozenberg officiated. No prenuptial agreement. Read aloud, accepted and signed."
   ],
   "notes": [
-   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.",
-   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart."
+   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.\n\nעדכון 25.12.2026: לפי זיכרון משפחתי ייתכן שגם ברוך פרל נספה בשואה. במאגר יד ושם נבדקו וריאנטים של שמו ללא זיהוי חד-משמעי. אין לקבוע מועד או מקום פטירה. רשומת רבקה פרל משנת 1890 בלודז׳ (13560840) מתייחסת לאשת עזריאל ולא לבעל ברוך.",
+   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Family memory suggests Boruch Perel may also have perished in the Holocaust. Variants were searched in Yad Vashem with no conclusive identity. No death date or place is established. Rywka Perel born 1890 in Łódź (13560840) is identified as Azriel’s wife, not Boruch’s."
   ],
   "source": "Łódź · 1921 · 646",
   "people": [
@@ -6071,8 +6101,8 @@ const RECORDS = [
    "Family testimony confirmed on 25 December 2026 that Sara Laja, sister of Moshe Jakub Perel, was married to Jonas Turner. Dawid Josek Perel’s GENI tree lists Sara Laja Torner as his daughter. Genealogie Online also lists the couple. The marriage date and place have not yet been located."
   ],
   "notes": [
-   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.",
-   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified."
+   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.\n\nעדכון 25.12.2026: דפי עד מ־15.6.1956 מאשרים את הזוגיות, את שנת הלידה 1903 לפי העד ואת שלמה יליד 1922 כבנם. העדות מוסיפה כי לזוג שני ילדים, השני טרם זוהה בשמו. שרה לאה, יונאס ושלמה נספו בשואה; מקום ויום פטירתם אינם ידועים.",
+   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified.\n\nUpdate 25 Dec 2026: Pages of Testimony dated 15 Jun 1956 confirm the marriage, birth year 1903 per the informant, and their son Shlomo born 1922. The couple reportedly had two children; the second is not yet identified. Sara Laja, Jonas and Shlomo perished in the Holocaust; their exact places and dates of death are unknown."
   ],
   "signatures": null,
   "transcript": null,
@@ -6083,7 +6113,10 @@ const RECORDS = [
   "related": [
    "WA-lodz-C333",
    "WA-1878-M22",
-   "WA-1912-M440"
+   "WA-1912-M440",
+   "WA-YV-Turner-Sara840116",
+   "WA-YV-Turner-Shlomo832387",
+   "WA-YV-Turner-Jonas1506332"
   ],
   "relations": [
    {
@@ -6196,7 +6229,8 @@ const RECORDS = [
    "WA-YV-LodzGhetto-Frajda4477299",
    "WA-1913-M728",
    "WA-Bankier-Salek-Family",
-   "WA-1913-M725"
+   "WA-1913-M725",
+   "WA-YV-BajlaPerel-1020699"
   ],
   "relations": [
    {
@@ -7123,7 +7157,10 @@ const RECORDS = [
    "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records."
   ],
   "links": {
-   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/4477361"
+   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/4477361",
+   "ארכיון לודז׳ · כרטיסי רישום מקוריים / original ghetto registration cards": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
+   "JewishGen · רשימת תושבי הגטו / Łódź ghetto database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
+   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html"
   },
   "related": [
    "WA-YV-Cymerman-Motel",
@@ -7181,7 +7218,10 @@ const RECORDS = [
    "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records."
   ],
   "links": {
-   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/4477460"
+   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/4477460",
+   "ארכיון לודז׳ · כרטיסי רישום מקוריים / original ghetto registration cards": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
+   "JewishGen · רשימת תושבי הגטו / Łódź ghetto database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
+   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html"
   },
   "related": [
    "WA-YV-Cymerman-Motel",
@@ -7240,7 +7280,10 @@ const RECORDS = [
    "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records."
   ],
   "links": {
-   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/15336190"
+   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/15336190",
+   "ארכיון לודז׳ · כרטיסי רישום מקוריים / original ghetto registration cards": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
+   "JewishGen · רשימת תושבי הגטו / Łódź ghetto database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
+   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html"
   },
   "related": [
    "WA-YV-Cymerman-Motel",
@@ -9321,8 +9364,8 @@ const RECORDS = [
    "Translated summary, items 17 and 19: Jankiel also called Jakub-Aron Orbach, son of Abram and Czarna née Denker, is recorded as deceased in Tomaszów Mazowiecki on 2 Oct 1942 according to item 17, but 2 Nov 1942 according to item 19. Item 17 concerns his interest in property police no. 382, mortgage register no. 212. Item 19 identifies Jakub-Aron and his wife Szajndla-Malka née Wald, daughter of Dawid and Chana née Rommer; her death is also stated as 2 Nov 1942 in Tomaszów. Both are listed as owners of the left half of property police no. 380, mortgage register no. 167. The notice concerns inheritance proceedings. The surname appears in three spellings, read here as Anerbach/Oerbach/Orbach. Item 21 records Szajndla-Malka’s brother Jakub-Majer Wald and his wife Rywka née Kalman as joint owners of the right half of the same property. Item 20 names her sister Ela Lachmanowicz née Wald, owner of the left half of a different property (police no. 321, mortgage no. 385)."
   ],
   "notes": [
-   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות. ספר יזכור טומשוב מ־1969 מונה את יעקב אהרן אורבך (מס׳ 43) ומלכה אורבך לבית ולד (מס׳ 92) ברשימת הנספים, ובכך מחזק את זיהוים כנספי השואה. לפי מוזיאון טומשוב, פינוי הגטו וגירוש לטרבלינקה התרחשו בסוף אוקטובר ותחילת נובמבר 1942. אין הוכחה אישית ליעד הגירוש, למקום או ליום הפטירה.",
-   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history. The 1969 Tomaszów memorial book lists Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92) among Holocaust victims, corroborating their likely fate. According to the Tomaszów Museum, liquidation of the ghetto and deportation to Treblinka occurred in late October/early November 1942. No individual evidence yet establishes their destination or place or day of death."
+   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות. ספר יזכור טומשוב מ־1969 מונה את יעקב אהרן אורבך (מס׳ 43) ומלכה אורבך לבית ולד (מס׳ 92) ברשימת הנספים, ובכך מחזק את זיהוים כנספי השואה. לפי מוזיאון טומשוב, פינוי הגטו וגירוש לטרבלינקה התרחשו בסוף אוקטובר ותחילת נובמבר 1942. אין הוכחה אישית ליעד הגירוש, למקום או ליום הפטירה.\n\nעדכון 25.12.2026: כיוון מחקר: משפחת ולד מופיעה גם בענף טוביאש: רבקה ולד, אם יצחק אייזיק (נישואין 443/1911). הוריה טרם זוהו; שם משפחה זהה אינו הוכחת קרבה, ואין קישור בעץ.",
+   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history. The 1969 Tomaszów memorial book lists Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92) among Holocaust victims, corroborating their likely fate. According to the Tomaszów Museum, liquidation of the ghetto and deportation to Treblinka occurred in late October/early November 1942. No individual evidence yet establishes their destination or place or day of death.\n\nUpdate 25 Dec 2026: Research lead: the Wald surname also appears in the Tobiasz branch: Rywka Wald, mother of Icek Ajzyk (marriage 443/1911). Her parents have not been identified. The surname alone is not evidence of kinship; no tree link is made."
   ],
   "related": [
    "WA-Tomaszow-R312-Arbach",
@@ -9330,7 +9373,8 @@ const RECORDS = [
    "WA-1878-M22",
    "WA-1921-M247",
    "WA-1927-P4330-Orbach",
-   "WA-1969-L-Orbach-Yizkor"
+   "WA-1969-L-Orbach-Yizkor",
+   "WA-1911-M443"
   ],
   "links": {
    "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4",
@@ -9469,6 +9513,12 @@ const RECORDS = [
     "פרסום ממשלתי בן התקופה, נבדק בצילום, מוסיף כתובת ועיסוק אך לא פרטי הורות. זיהוי עם יעקב אהרן נשאר בגדר מועמד, עד שיימצא מסמך המקשר את הכתובת או בני המשפחה.",
     "Contemporary official publication, visually verified, adds address and occupation but no parentage. Identification with Jakub Aron remains a candidate until a document connects the address or family members."
    ]
+  },
+  "publication": {
+   "journal": "Obwieszczenia Publiczne",
+   "date": "1927-04-30",
+   "issue": "35a",
+   "page": "5"
   }
  },
  {
@@ -9537,5 +9587,794 @@ const RECORDS = [
     "Later memorial source corroborates identity of the victims and suggests possible duplicate submissions. The 1947 notice itself conflicts on Jakub Aron's death date (2 Oct versus 2 Nov); the memorial book cannot resolve that. No individual place or circumstances of death are established."
    ]
   }
+ },
+ {
+  "id": "WA-2017-L-Poznerson-Ghetto",
+  "title": [
+   "שלמה פוזנרסון ודבורה מרים · אנציקלופדיית גטו לודז׳",
+   "Szlama and Dwojra Mariem Poznerson · Łódź Ghetto Encyclopedia"
+  ],
+  "type": "L",
+  "number": "167",
+  "kind": "book",
+  "source": "Adam Sitarek & Ewa Wiatr (eds.), Encyclopedia of the Ghetto: The Unfinished Project of the Łódź Ghetto Archivists, Łódź State Archive, 2017, p. 167; APŁ PSŻ 1103 p. 192; AŻIH 205/349 p. 301",
+  "event": null,
+  "written": null,
+  "year": "2017",
+  "years": [
+   "1860",
+   "1890",
+   "1941",
+   "1942",
+   "1943",
+   "1944",
+   "2017"
+  ],
+  "people": [
+   {
+    "person": "sz",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "poznerson-dwojra-mariem",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "cd",
+    "role": "v",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Poznerson",
+   "Wagowski",
+   "Perel"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "poznerson-dwojra-mariem"
+    ],
+    "children": [
+     "sz"
+    ],
+    "probable": false
+   }
+  ],
+  "text": [
+   "תמצית מהערך על שלמה פוזנרסון בעמ׳ 167: נרשם כיליד 4.3.1890. לפני המלחמה התגורר ברח׳ יאראצ׳ה (Jaracza) 65, ובגטו בדבורסקה (Dworska) 25/16 עם אשתו חנה בינה (1886–1944?) ואמו דבורה מרים (Dwojra Mariem, 1860–1942). שלמה כיהן כמנהל משותף של נגריית הגטו החל מ־14.5.1941, תחילה בזגיירסקה 94, ומ־1.4.1943 בצ׳יישיילסקה 24/26. מקור הערך הוא מסמכי הגטו המצוינים בספר.",
+   "Summary of the entry on Szlama Poznerson, p. 167: it gives his birth as 4 March 1890. Before the war he lived at 65 Jaracza Street and in the ghetto at 25/16 Dworska Street with his wife Chana Bina (1886–1944?) and mother Dwojra Mariem (1860–1942). He was a co-manager of the ghetto carpentry workshop from 14 May 1941, first at 94 Zgierska Street and from 1 April 1943 at 24/26 Ciesielska Street. The entry cites the original ghetto records."
+  ],
+  "notes": [
+   "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.",
+   "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate."
+  ],
+  "related": [
+   "WA-1928-M667",
+   "WA-1944-T111"
+  ],
+  "links": {
+   "אנציקלופדיית הגטו, עמ׳ 167 / edited publication p. 167": "https://www.academia.edu/35070330/Encyclopedia_of_the_Ghetto_The_Unfinished_Project_of_the_%C5%81%C3%B3d%C5%BA_Ghetto_Archivists",
+   "ארכיון לודז׳ · היחידה המקורית 39/278/0/14/1103 / original archival unit": "https://www.szukajwarchiwach.gov.pl/web/guest/jednostka/-/jednostka/2796816?refererPlid=678730",
+   "מרשם תושבים · אינדקס א / population register index": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207962",
+   "מרשם תושבים · אינדקס ב / population register index": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208116"
+  },
+  "researchAssessment": {
+   "delay": [
+    "המהדורה המודרנית יצאה ב־2017, כ־75 שנה אחרי פטירת דבורה מרים לפי הספר. תיק האנציקלופדיה המקורית מתוארך 1944, והערות העורכים מסתמכות על מקורות נוספים; מועד הדיווח על הפטירה לא נבדק.",
+    "The modern edition was published in 2017, about 75 years after Dwojra Mariem's reported death. The archival encyclopedia file is dated 1944; the editors also cite other sources. The original death-report date was not verified."
+   ],
+   "evidence": [
+    "הצלבת תעודת נישואין 667, שם אם דו-רכיבי, כתובת המשפחה וזיכרון משפחתי מספקת זיהוי חזק. הערך מצטט תיעוד גטו בן התקופה, אך הסריקה המקורית של עמוד 192 לא נבדקה. שם חנה ותאריכי הלידה דורשים השוואה מול מקור. אין להסיק נסיבות מוות או תאריך מדויק.",
+    "Cross-checking marriage act 667, the mother's double name, the family address and family memory supports a strong identification. The entry cites contemporary ghetto records but the original page 192 has not been examined. Chana's name and birth dates require comparison. No exact date or circumstances of death can be inferred."
+   ]
+  }
+ },
+ {
+  "id": "WA-YV-LodzGhetto-BajlaPerel15776979",
+  "title": [
+   "ביילה פרל · רשימת תושבי גטו לודז׳ (זיהוי סביר מאוד)",
+   "Bajla Perel · Łódź ghetto inhabitants (strong candidate)"
+  ],
+  "type": "R",
+  "number": "15776979",
+  "event": "1942-04-16",
+  "written": null,
+  "years": [
+   "1856",
+   "1942",
+   "1994"
+  ],
+  "kind": "summary",
+  "people": [
+   {
+    "person": "bh",
+    "role": "deceased",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Hofman",
+   "Breuer"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Yad Vashem, Łódź-Names: List of the Ghetto Inhabitants, 1940–1944, 1994; digital record 15776979",
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "text": [
+   "ברשימה הדיגיטלית נרשמה ביילה פרל (Bajla Perel) ילידת 1856. כתובות: Rybna 16 דירה 3 ו־Gnieźnieńska 17. תאריך פטירה 16.4.1942; מקום מוות מדויק אינו נמסר. אין בה פרטי הורים, שם נעורים או בן זוג.",
+   "The digital list records Bajla Perel born in 1856, addresses Rybna 16 apartment 3 and Gnieźnieńska 17, and death date 16 April 1942. The precise place of death is not specified. No parents, maiden surname or spouse appear in this record."
+  ],
+  "notes": [
+   "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.",
+   "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically."
+  ],
+  "related": [
+   "WA-1921-M247",
+   "WA-YV-BajlaPerel-1020699"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual digital record": "https://collections.yadvashem.org/en/names/15776979",
+   "ארכיון לודז׳ · כרטיסי רישום ועבודה / original register-card collection": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
+   "JewishGen · רשימת גטו לודז׳ / database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html"
+  },
+  "researchAssessment": {
+   "delay": [
+    "הפרסום מ־1994, כ־52 שנה אחרי תאריך הפטירה המצוין; מועד רישום הפטירה בכרטיס המקורי אינו ידוע.",
+    "Published in 1994, about 52 years after the stated death date. The original entry date is unknown."
+   ],
+   "evidence": [
+    "התאמה חזקה של שם נשוי, שנת לידה משוערת, עיר וזיכרון משפחתי לתעודת נישואין 247/1921. הרשומה הדיגיטלית אינה מסמך מקורי ולא מספקת הורות או בן זוג. תאריך המוות ישויך לביילה הופמן בסימון השערה חזקה עד להצלבה. דף העד החדש מאמת את הגורל אך אינו מאמת את תאריך 16.4.1942, ויש סתירת שנת לידה וכתובות.",
+    "Strong match on married name, approximate birth year, city and family memory to marriage act 247/1921. The digital register is not an original image and lacks parentage/spouse. Attribute the reported death date to Bajla Hofman only as a strong hypothesis pending corroboration. The newly identified Page of Testimony corroborates the fate, not 16 Apr 1942, and gives conflicting birth and address details."
+   ]
+  }
+ },
+ {
+  "id": "WA-YV-BajlaPerel-1020699",
+  "title": [
+   "דף עד · ביילה פרל, אשת דוד יוסף",
+   "Page of Testimony · Bajla Perl, wife of David Yosef"
+  ],
+  "type": "D",
+  "number": "1020699",
+  "kind": "testimony",
+  "event": null,
+  "written": "1956-06-15",
+  "years": [
+   "1865",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "bh",
+    "role": "deceased",
+    "probable": true
+   },
+   {
+    "person": "dp",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Hofman",
+   "Breuer",
+   "Cymerman"
+  ],
+  "places": [
+   "Łódź",
+   "Brzeziny"
+  ],
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 1020699; digital record",
+  "text": [
+   "דף העד שנקרא חזותית: ביילה פרל, אשת דוד יוסף, ילידת 1865 בבז׳ז׳יני (Brzeziny), כתובת לפני המלחמה רח׳ פילסודסקייגו 17 בלודז׳. נרשם כי מתה מרעב בגטו לודז׳. מוסר העדות כתב את יחס הקרבה ״סבתא של אשתי״, ככל הנראה משה צמיר, בעלה של שרה לאה פרל; תאריך מסירת העדות נראה 15.6.1956. מספר הילדים נראה 5, קריאה מסויגת.",
+   "Visually examined Page of Testimony: Bajla Perl, wife of David Yosef, born 1865 in Brzeziny, prewar address 17 Piłsudskiego Street, Łódź. It reports death from starvation in the Łódź ghetto. The submitter described the relationship as 'my wife's grandmother', apparently Moshe Zamir, husband of Sara Lea Perel; the submission date appears to be 15 June 1956. The number of children appears to be five, a tentative reading."
+  ],
+  "notes": [
+   "25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.",
+   "25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979."
+  ],
+  "related": [
+   "WA-1921-M247",
+   "WA-YV-LodzGhetto-BajlaPerel15776979",
+   "WA-Perel-Cymerman-Family",
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Turner-Shlomo832387"
+  ],
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual Page of Testimony": "https://collections.yadvashem.org/en/names/1020699"
+  },
+  "researchAssessment": {
+   "delay": [
+    "מועד דף העד נראה 15.6.1956, כ־14 שנים לאחר שנת הפטירה המשוערת לפי זיכרון המשפחה; אין תאריך פטירה בדף.",
+    "The submission date appears to be 15 June 1956, approximately fourteen years after the family’s estimated death year; the form does not give an exact death date."
+   ],
+   "evidence": [
+    "שם הבעל והקרבה המשפחתית מוסיפים ראיה עצמאית לזיהוי אלמנתו של דוד יוסק. תעודת נישואין 247/1921 עדיפה לפרטי הלידה כיוון שנכתבה בנוכחות הצדדים. אין להכריע בתאריך הפטירה בין דף העד לבין רשומת הגטו הנפרדת בלא ראיה נוספת.",
+    "The husband’s name and stated familial relationship support identification of Dawid Josek’s widow. Marriage act 247/1921, recorded in the parties’ presence, is preferred for birth details. The death date cannot be established by merging the separate ghetto-list candidate without further proof."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Szulmajster-Dvora800743",
+  "number": "800743",
+  "event": "1942?",
+  "years": [
+   "1882",
+   "1942",
+   "1927",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "dp",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "ba",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "sc",
+    "role": "v",
+    "probable": true
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   },
+   {
+    "person": "moshe-szulmajster-1927",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [
+     "dvora-perel-szulmajster"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "dvora-perel-szulmajster",
+     "sc"
+    ],
+    "children": [
+     "moshe-szulmajster-1927"
+    ],
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Szulmajster",
+   "Auerbach"
+  ],
+  "text": [
+   "לפי דף העד הדיגיטלי, דבורה שולמייסטר נולדה בלודז׳ ב־1882, בת דוד יוסף וביילה, נשואה לאברהם. נספתה בגטו לודז׳ בגיל 60, כלומר ככל הנראה ב־1942. משה צמיר מסר שהיא דודתו. דף זה מציין חמישה ילדים וכתובת לפני המלחמה פילסודסקייגו 17. בסעיף הילדים מופיע בנה משה, יליד 1927; יד ושם יצר עבורו רשומה דיגיטלית נפרדת 8894988 מאותו דף עד. הוא נזכר כנספה בשואה ללא תאריך או מקום פטירה מפורשים.",
+   "According to the digital Page of Testimony, Dwora Szulmajster was born in Łódź in 1882, daughter of David Yosef and Bajla, married to Abraham. She died in the Łódź ghetto aged 60, implying approximately 1942. Moshe Zamir identified her as his aunt. The form records five children and prewar address 17 Piłsudskiego. Her son Moshe, born 1927, is named in the children section; Yad Vashem created separate digital record 8894988 from this same Page of Testimony. He is listed as killed in the Holocaust without specific death date or place."
+  ],
+  "notes": [
+   "זיהוי חזק מאוד כאחותו של משה יעקב פרל וכבת דוד יוסק וביילה פריידלה, שהיו נשואים מ־1878. אברהם בעלה הוא בסבירות גבוהה אברהם איצק שולמייסטר, שותף דוד יוסק בעסק בפולנוצנה 5 לפי העיתונות מ־1926; נדרשת תעודת נישואין או מקור אחר המחבר את השם הכפול לשם בעלה. גיל המוות אינו תאריך מדויק. כתובת פילסודסקייגו 17 מופיעה גם בדפי העד על ביילה פרל, אברהם שולמייסטר, לוטקה ושלמה טורנר; התאמה המחזקת את זיהוי המשפחה. אין להוסיף את שלושת הילדים האחרים שלא זוהו בשמותיהם. דף העד המקורי נבדק חזותית.",
+   "Very strong identification as Moshe Jakub Perel's sister and daughter of Dawid Josek and Bajla Frajdla, married in 1878. Her husband Abraham is a strong candidate for Abram Icek Szulmeister, Dawid Josek's business partner at 5 Północna per the 1926 notices; a marriage act or another source connecting his full name is still needed. Age at death is not an exact date. The Piłsudskiego 17 address also appears on the testimonies for Bajla Perl, Abraham Szulmajster, Lotka and Shlomo Turner, strengthening the family identification. Do not identify the three unnamed children without further evidence. The original form was visually examined."
+  ],
+  "related": [
+   "WA-1878-M22",
+   "WA-1926-P231",
+   "WA-1912-M440",
+   "WA-YV-Szulmajster-Abraham471424",
+   "WA-YV-Szulmajster-Lotka471832",
+   "WA-YV-BajlaPerel-1020699"
+  ],
+  "title": [
+   "דף עד · דבורה שולמייסטר לבית פרל ובנה משה",
+   "Page of Testimony · Dwora Szulmajster née Perel and her son Moshe"
+  ],
+  "type": "D",
+  "kind": "testimony",
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "places": [
+   "Łódź"
+  ],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 800743 · 15.6.1956; original form visually examined",
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/800743",
+   "יד ושם · רשומת הבן מאותו דף / son, same testimony": "https://collections.yadvashem.org/en/names/8894988"
+  },
+  "researchAssessment": {
+   "delay": [
+    "דף העד נמסר ב־15.6.1956. כאשר מצוינת פטירה ב־1942, מדובר בעדות כ־14 שנים לאחר האירוע; כאשר אין מועד פטירה אין לחשב פער מדויק.",
+    "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
+    "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Szulmajster-Abraham471424",
+  "number": "471424",
+  "event": "1942",
+  "years": [
+   "1882",
+   "1942",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "sc",
+    "role": "deceased",
+    "probable": true
+   },
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "v",
+    "probable": true
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "sc",
+     "dvora-perel-szulmajster"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel"
+  ],
+  "text": [
+   "דף העד הדיגיטלי מציין אברהם שולמייסטר, יליד 1882, סוחר, שנפטר בגטו לודז׳ ב־1942. כתובת לפני המלחמה פילסודסקייגו 17, ולפי דף העד חמישה ילדים. המוסר כתב ״דוד של אשתי״.",
+   "The digital Page of Testimony identifies Abraham Szulmajster, born 1882, a merchant who died in the Łódź ghetto in 1942. Prewar residence 17 Piłsudskiego, and according to the form five children. The submitter wrote 'my wife's uncle'."
+  ],
+  "notes": [
+   "דף העד על דבורה מציין את בעלה אברהם, ודפי העד על לוטקה ומשה מציינים הורים אברהם ודבורה. השם, המקצוע, העיר והשותפות עם דוד יוסק מחזקים את ההשערה שהוא אברהם איצק שולמייסטר; קשר זה אינו מוכח בתעודה ראשונית, ואין להסיק יום פטירה מדויק. דף העד המקורי נבדק חזותית.",
+   "Dwora's testimony names Abraham as her husband; Lotka and Moshe's testimony records name their parents as Abraham and Dwora. Name, profession, city and business partnership with Dawid Josek support the hypothesis that he was Abram Icek Szulmeister; a primary record is still needed. No exact death day is given. The original form was visually examined."
+  ],
+  "related": [
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-1926-P231",
+   "WA-YV-Szulmajster-Lotka471832"
+  ],
+  "title": [
+   "דף עד · אברהם שולמייסטר",
+   "Page of Testimony · Abraham Szulmajster"
+  ],
+  "type": "D",
+  "kind": "testimony",
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "places": [
+   "Łódź"
+  ],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 471424 · 15.6.1956; original form visually examined",
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/471424"
+  },
+  "researchAssessment": {
+   "delay": [
+    "דף העד נמסר ב־15.6.1956. כאשר מצוינת פטירה ב־1942, מדובר בעדות כ־14 שנים לאחר האירוע; כאשר אין מועד פטירה אין לחשב פער מדויק.",
+    "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
+    "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Szulmajster-Lotka471832",
+  "number": "471832",
+  "event": null,
+  "years": [
+   "1925",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "lotka-szulmajster",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "sc",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "dvora-perel-szulmajster",
+     "sc"
+    ],
+    "children": [
+     "lotka-szulmajster"
+    ],
+    "probable": true
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel"
+  ],
+  "text": [
+   "דף העד הדיגיטלי: לוטקה שולמייסטר, ילידת לודז׳ 1925, בת אברהם ודבורה, רווקה. מקום שהייתה במלחמה ומקום הירצחה נמסרו כוורשה; תאריך לא נמסר. כתובת לפני המלחמה פילסודסקייגו 17 בלודז׳. מוסר העדות הגדיר את קרבתו ״בת דודה של אשתי שרה לאה״.",
+   "Digital Page of Testimony: Lotka Szulmajster, born in Łódź in 1925, daughter of Abraham and Dwora, unmarried. Her wartime location and place of murder are reported as Warsaw; no date recorded. Prewar residence 17 Piłsudskiego in Łódź. The submitter described her as 'my wife Sara Lea's cousin'."
+  ],
+  "notes": [
+   "דפי העד על הוריה ועל אחיה משה מחזקים את הזיהוי, אך הם מאותו מוסר. אין לקבוע תאריך או נסיבות מוות פרטניות מעבר למה שנרשם. זיהוי האב עם אברהם איצק מסויג. דף העד המקורי נבדק חזותית.",
+   "Pages of Testimony for her parents and brother Moshe corroborate identification, but share an informant. Do not assign an unrecorded death date or circumstances. The father's identification with Abraham Icek remains tentative. The original form was visually examined."
+  ],
+  "related": [
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Szulmajster-Abraham471424"
+  ],
+  "title": [
+   "דף עד · לוטקה שולמייסטר",
+   "Page of Testimony · Lotka Szulmajster"
+  ],
+  "type": "D",
+  "kind": "testimony",
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "places": [
+   "Łódź",
+   "Warsaw"
+  ],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 471832 · 15.6.1956; original form visually examined",
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/471832"
+  },
+  "researchAssessment": {
+   "delay": [
+    "דף העד נמסר ב־15.6.1956. כאשר מצוינת פטירה ב־1942, מדובר בעדות כ־14 שנים לאחר האירוע; כאשר אין מועד פטירה אין לחשב פער מדויק.",
+    "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
+    "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Turner-Sara840116",
+  "number": "840116",
+  "event": null,
+  "years": [
+   "1903",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "sara-turner",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "dp",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "ba",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "jonas-turner",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [
+     "sara-turner"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "sara-turner",
+     "jonas-turner"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Turner",
+   "Perel",
+   "Auerbach"
+  ],
+  "text": [
+   "דף העד הדיגיטלי: שרה לאה טורנר לבית פרל, ילידת לודז׳ 1903, בת דוד יוסף וביילה, אשת יונאס. לפני המלחמה גרה בפולנוצנה 1 בלודז׳, ובמלחמה בגטו לודז׳. נרצחה בשואה; תאריך ומקום מוות מדויקים אינם רשומים. דף העד מציין שני ילדים; רק שלמה זוהה עד כה בשמו.",
+   "Digital Page of Testimony: Sara Laja Turner née Perel, born in Łódź in 1903, daughter of David Yosef and Bajla, wife of Jonas. Her prewar address was 1 Północna in Łódź and she was in the Łódź ghetto during the war. She was murdered in the Holocaust; exact date and location of death are not recorded. The form records two children; only Shlomo has been identified by name so far."
+  ],
+  "notes": [
+   "דף העד מחזק את העדות המשפחתית ואת שנת 1903 בעץ Geni לעומת 1900 במרשם 333; אין להעדיף עדות מאוחרת על רישום מוקדם לפני עיון בתעודת לידה. לפי שנת הלידה, ביילה האם היא ככל הנראה ביילה פריידלה אורבך, ולא ביילה הופמן שנישאה לדוד יוסק ב־1921. אין לבלבל עם אחייניתה שרה לאה פרל (ילידת 1914 לפי תעודה 151). דף העד המקורי נבדק חזותית.",
+   "The testimony corroborates the family account and 1903 in Geni versus 1900 in register 333; do not prefer retrospective testimony over an earlier record without the birth act. On chronology, the mother Bajla is likely Bajla Frajdla Auerbach, not Bajla Hofman who married Dawid Josek in 1921. She is distinct from her niece Sara Lea Perel (born 1914 per act 151). The original form was visually examined."
+  ],
+  "related": [
+   "WA-Perel-Turner-Family",
+   "WA-lodz-C333",
+   "WA-YV-Turner-Jonas1506332",
+   "WA-YV-Turner-Shlomo832387"
+  ],
+  "title": [
+   "דף עד · שרה לאה טורנר לבית פרל",
+   "Page of Testimony · Sara Laja Turner née Perel"
+  ],
+  "type": "D",
+  "kind": "testimony",
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "places": [
+   "Łódź"
+  ],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 840116 · 15.6.1956; original form visually examined",
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/840116"
+  },
+  "researchAssessment": {
+   "delay": [
+    "דף העד נמסר ב־15.6.1956. כאשר מצוינת פטירה ב־1942, מדובר בעדות כ־14 שנים לאחר האירוע; כאשר אין מועד פטירה אין לחשב פער מדויק.",
+    "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
+    "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Turner-Shlomo832387",
+  "number": "832387",
+  "event": null,
+  "years": [
+   "1922",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "shlomo-torner-1922",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "jonas-turner",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "sara-turner",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "jonas-turner",
+     "sara-turner"
+    ],
+    "children": [
+     "shlomo-torner-1922"
+    ],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Turner",
+   "Perel"
+  ],
+  "text": [
+   "דף העד הדיגיטלי: שלמה טורנר, יליד לודז׳ 1922, בן יונאס ושרה לאה, רווק. כתובת לפני המלחמה פילסודסקייגו 17, לודז׳, ובמלחמה בגטו לודז׳. נרצח בשואה, ללא יום או מקום מוות מדויקים.",
+   "Digital Page of Testimony: Shlomo Turner, born in Łódź in 1922, son of Jonas and Sara Laja, unmarried. Prewar residence 17 Piłsudskiego Street, Łódź, and during the war in the Łódź ghetto. Murdered in the Holocaust; no exact date or place of death recorded."
+  ],
+  "notes": [
+   "אותה כתובת מוקדמת מופיעה בדף העד של ביילה פרל אשת דוד יוסף (1020699), ולפיכך מחזקת את זיהוי אלמנת דוד יוסק ואת הקשר המשפחתי. אין להסיק שכולם גרו שם באותו מועד או מה היה מקום המוות. הכתוב במקור מאשר שנרצח בידי הגרמנים, אך לא קובע מקום או תאריך. דף העד המקורי נבדק חזותית.",
+   "The same prewar address appears on Bajla Perl's Page of Testimony (1020699), wife of David Yosef, strengthening identification of his widow and family connection. This does not establish simultaneous residence or the place of death. The original confirms that German forces murdered him, but does not establish exact place or date. The original form was visually examined."
+  ],
+  "related": [
+   "WA-YV-Turner-Sara840116",
+   "WA-YV-Turner-Jonas1506332",
+   "WA-YV-BajlaPerel-1020699",
+   "WA-Perel-Turner-Family"
+  ],
+  "title": [
+   "דף עד · שלמה טורנר (יליד 1922)",
+   "Page of Testimony · Shlomo Turner (b. 1922)"
+  ],
+  "type": "D",
+  "kind": "testimony",
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "places": [
+   "Łódź"
+  ],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 832387 · 15.6.1956; original form visually examined",
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/832387"
+  },
+  "researchAssessment": {
+   "delay": [
+    "דף העד נמסר ב־15.6.1956. כאשר מצוינת פטירה ב־1942, מדובר בעדות כ־14 שנים לאחר האירוע; כאשר אין מועד פטירה אין לחשב פער מדויק.",
+    "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
+    "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Turner-Jonas1506332",
+  "number": "1506332",
+  "event": null,
+  "years": [
+   "1900",
+   "1956"
+  ],
+  "people": [
+   {
+    "person": "jonas-turner",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "sara-turner",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "jonas-turner",
+     "sara-turner"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Turner",
+   "Perel"
+  ],
+  "text": [
+   "דף העד הדיגיטלי: יונאס טורנר יליד לודז׳ 1900, סוחר נשוי, שהתגורר בלודז׳ ובגטו; נרצח בשואה, ללא יום או מקום מוות מדויקים. שם האב משה נרשם אך נמחק בקו במקור; אינו ניתן לקביעה. לפני המלחמה גר ברחוב פולנוצנה 1, ונרשמו שני ילדים.",
+   "Digital Page of Testimony: Jonas Turner, born in Łódź in 1900, a married merchant who lived in Łódź and the ghetto, murdered in the Holocaust with no exact date or place of death recorded. The father's name Moshe was entered but then crossed out on the original; it is not established. His prewar address was 1 Północna, with two children recorded."
+  ],
+  "notes": [
+   "דפי העד על אשתו שרה לאה ובנו שלמה מחזקים את זיהוי המשפחה. אין לקבוע את שם האב שנמחק או להסיק מקום פטירה מהשהות בגטו. דף העד המקורי נבדק חזותית.",
+   "The Pages of Testimony for his wife Sara Laja and son Shlomo corroborate the family identification. Do not assign a father's name from the crossed-out entry or infer place of death from ghetto residence. The original form was visually examined."
+  ],
+  "related": [
+   "WA-YV-Turner-Sara840116",
+   "WA-YV-Turner-Shlomo832387",
+   "WA-Perel-Turner-Family"
+  ],
+  "title": [
+   "דף עד · יונאס טורנר",
+   "Page of Testimony · Jonas Turner"
+  ],
+  "type": "D",
+  "kind": "testimony",
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "places": [
+   "Łódź"
+  ],
+  "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 1506332 · 15.6.1956; original form visually examined",
+  "links": {
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/1506332"
+  },
+  "researchAssessment": {
+   "delay": [
+    "דף העד נמסר ב־15.6.1956. כאשר מצוינת פטירה ב־1942, מדובר בעדות כ־14 שנים לאחר האירוע; כאשר אין מועד פטירה אין לחשב פער מדויק.",
+    "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
+    "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+   ]
+  },
+  "withheld": true
  }
 ];
