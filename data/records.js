@@ -4539,8 +4539,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "השם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.\n\nעדכון 25.12.2026: השערה חזקה: דפי העד של דבורה שולמייסטר לבית פרל ובעלה אברהם מחברים את השמות למשפחת דוד יוסק. סביר שאברהם איצק השותף העסקי היה חתנו של דוד יוסק, אך יש לאמת זאת בתעודת נישואין או במסמך עם שמו המלא והזוגיות. כתובת פולנוצנה 5 היא כתובת העסק, לא בהכרח כתובת מגוריהם המאוחרת.",
-   "Full name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text.\n\nUpdate 25 Dec 2026: Strong hypothesis: the Pages of Testimony of Dwora Szulmajster née Perel and husband Abraham connect the names to Dawid Josek's family. The business partner Abram Icek was likely Dawid Josek's son-in-law, pending a marriage act or another document with full name and spouse. 5 Północna is the business address, not necessarily their later residence."
+   "השם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.\n\nעדכון 25.12.2026: השערה חזקה: דפי העד של דבורה שולמייסטר לבית פרל ובעלה אברהם מחברים את השמות למשפחת דוד יוסק. סביר שאברהם איצק השותף העסקי היה חתנו של דוד יוסק, אך יש לאמת זאת בתעודת נישואין או במסמך עם שמו המלא והזוגיות. כתובת פולנוצנה 5 היא כתובת העסק, לא בהכרח כתובת מגוריהם המאוחרת.\n\nעדכון 19:40: המשפחה אישרה שהשותף אברהם איצק שולמייסטר היה חתנו של דוד יוסק, בעלה של דבורה פרל. החיזוק המשפחתי מצטרף לדפי העד; תעודת נישואין מקורית עדיין חסרה.",
+   "Full name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text.\n\nUpdate 25 Dec 2026: Strong hypothesis: the Pages of Testimony of Dwora Szulmajster née Perel and husband Abraham connect the names to Dawid Josek's family. The business partner Abram Icek was likely Dawid Josek's son-in-law, pending a marriage act or another document with full name and spouse. 5 Północna is the business address, not necessarily their later residence.\n\nUpdate 19:40: the family confirmed that business partner Abram Icek Szulmeister was Dawid Josek’s son-in-law, Dwora Perel’s husband. Family corroboration joins the Pages of Testimony; the original marriage act is still missing."
   ],
   "related": [
    "WA-lodz-C224",
@@ -6101,8 +6101,8 @@ const RECORDS = [
    "Family testimony confirmed on 25 December 2026 that Sara Laja, sister of Moshe Jakub Perel, was married to Jonas Turner. Dawid Josek Perel’s GENI tree lists Sara Laja Torner as his daughter. Genealogie Online also lists the couple. The marriage date and place have not yet been located."
   ],
   "notes": [
-   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.\n\nעדכון 25.12.2026: דפי עד מ־15.6.1956 מאשרים את הזוגיות, את שנת הלידה 1903 לפי העד ואת שלמה יליד 1922 כבנם. העדות מוסיפה כי לזוג שני ילדים, השני טרם זוהה בשמו. שרה לאה, יונאס ושלמה נספו בשואה; מקום ויום פטירתם אינם ידועים.",
-   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified.\n\nUpdate 25 Dec 2026: Pages of Testimony dated 15 Jun 1956 confirm the marriage, birth year 1903 per the informant, and their son Shlomo born 1922. The couple reportedly had two children; the second is not yet identified. Sara Laja, Jonas and Shlomo perished in the Holocaust; their exact places and dates of death are unknown."
+   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.\n\nעדכון 25.12.2026: דפי עד מ־15.6.1956 מאשרים את הזוגיות, את שנת הלידה 1903 לפי העד ואת שלמה יליד 1922 כבנם. העדות מוסיפה כי לזוג שני ילדים, השני טרם זוהה בשמו. שרה לאה, יונאס ושלמה נספו בשואה; מקום ויום פטירתם אינם ידועים.\n\nהעץ ב־Geni נבדק ביום 25.12 קודם לאיתור דפי העד: ששת ילדיו של דוד יוסק (משה, ברוך, דבורה שולמייסטר, זיסלה אייבנשוץ, מרדקה/מוטל ושרה לאה טורנר). דפי העד החדשים מחזקים פרטים קיימים בעץ ואינם בהכרח דמויות חדשות למחקר המשפחה. ניסיון בדיקה חוזר נחסם זמנית ב־CAPTCHA; קישורים לפרופילים יתווספו לאחר עיון.",
+   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified.\n\nUpdate 25 Dec 2026: Pages of Testimony dated 15 Jun 1956 confirm the marriage, birth year 1903 per the informant, and their son Shlomo born 1922. The couple reportedly had two children; the second is not yet identified. Sara Laja, Jonas and Shlomo perished in the Holocaust; their exact places and dates of death are unknown.\n\nGeni was reviewed on 25 Dec before the newly located testimony forms: Dawid Josek’s six children (Moshe, Boruch, Dwora Szulmajster, Zysla Eibenschutz, Mordka/Motel and Sara Laja Torner). The testimony forms independently support details already in the tree and are not necessarily new people. The repeat check is temporarily blocked by CAPTCHA; profile links will be added after verification."
   ],
   "signatures": null,
   "transcript": null,
@@ -9719,8 +9719,8 @@ const RECORDS = [
    "The digital list records Bajla Perel born in 1856, addresses Rybna 16 apartment 3 and Gnieźnieńska 17, and death date 16 April 1942. The precise place of death is not specified. No parents, maiden surname or spouse appear in this record."
   ],
   "notes": [
-   "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.",
-   "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically."
+   "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.",
+   "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses."
   ],
   "related": [
    "WA-1921-M247",
@@ -9794,8 +9794,8 @@ const RECORDS = [
    "Visually examined Page of Testimony: Bajla Perl, wife of David Yosef, born 1865 in Brzeziny, prewar address 17 Piłsudskiego Street, Łódź. It reports death from starvation in the Łódź ghetto. The submitter described the relationship as 'my wife's grandmother', apparently Moshe Zamir, husband of Sara Lea Perel; the submission date appears to be 15 June 1956. The number of children appears to be five, a tentative reading."
   ],
   "notes": [
-   "25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.",
-   "25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979."
+   "25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.",
+   "25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses."
   ],
   "related": [
    "WA-1921-M247",
@@ -9848,7 +9848,7 @@ const RECORDS = [
    {
     "person": "sc",
     "role": "v",
-    "probable": true
+    "probable": false
    },
    {
     "person": "moshe-cymerman",
@@ -9880,7 +9880,7 @@ const RECORDS = [
     "children": [
      "moshe-szulmajster-1927"
     ],
-    "probable": true
+    "probable": false
    }
   ],
   "families": [
@@ -9893,8 +9893,8 @@ const RECORDS = [
    "According to the digital Page of Testimony, Dwora Szulmajster was born in Łódź in 1882, daughter of David Yosef and Bajla, married to Abraham. She died in the Łódź ghetto aged 60, implying approximately 1942. Moshe Zamir identified her as his aunt. The form records five children and prewar address 17 Piłsudskiego. Her son Moshe, born 1927, is named in the children section; Yad Vashem created separate digital record 8894988 from this same Page of Testimony. He is listed as killed in the Holocaust without specific death date or place."
   ],
   "notes": [
-   "זיהוי חזק מאוד כאחותו של משה יעקב פרל וכבת דוד יוסק וביילה פריידלה, שהיו נשואים מ־1878. אברהם בעלה הוא בסבירות גבוהה אברהם איצק שולמייסטר, שותף דוד יוסק בעסק בפולנוצנה 5 לפי העיתונות מ־1926; נדרשת תעודת נישואין או מקור אחר המחבר את השם הכפול לשם בעלה. גיל המוות אינו תאריך מדויק. כתובת פילסודסקייגו 17 מופיעה גם בדפי העד על ביילה פרל, אברהם שולמייסטר, לוטקה ושלמה טורנר; התאמה המחזקת את זיהוי המשפחה. אין להוסיף את שלושת הילדים האחרים שלא זוהו בשמותיהם. דף העד המקורי נבדק חזותית.",
-   "Very strong identification as Moshe Jakub Perel's sister and daughter of Dawid Josek and Bajla Frajdla, married in 1878. Her husband Abraham is a strong candidate for Abram Icek Szulmeister, Dawid Josek's business partner at 5 Północna per the 1926 notices; a marriage act or another source connecting his full name is still needed. Age at death is not an exact date. The Piłsudskiego 17 address also appears on the testimonies for Bajla Perl, Abraham Szulmajster, Lotka and Shlomo Turner, strengthening the family identification. Do not identify the three unnamed children without further evidence. The original form was visually examined."
+   "זיהוי חזק מאוד כאחותו של משה יעקב פרל וכבת דוד יוסק וביילה פריידלה, שהיו נשואים מ־1878. אברהם בעלה הוא בסבירות גבוהה אברהם איצק שולמייסטר, שותף דוד יוסק בעסק בפולנוצנה 5 לפי העיתונות מ־1926; נדרשת תעודת נישואין או מקור אחר המחבר את השם הכפול לשם בעלה. גיל המוות אינו תאריך מדויק. כתובת פילסודסקייגו 17 מופיעה גם בדפי העד על ביילה פרל, אברהם שולמייסטר, לוטקה ושלמה טורנר; התאמה המחזקת את זיהוי המשפחה. אין להוסיף את שלושת הילדים האחרים שלא זוהו בשמותיהם. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.",
+   "Very strong identification as Moshe Jakub Perel's sister and daughter of Dawid Josek and Bajla Frajdla, married in 1878. Her husband Abraham is a strong candidate for Abram Icek Szulmeister, Dawid Josek's business partner at 5 Północna per the 1926 notices; a marriage act or another source connecting his full name is still needed. Age at death is not an exact date. The Piłsudskiego 17 address also appears on the testimonies for Bajla Perl, Abraham Szulmajster, Lotka and Shlomo Turner, strengthening the family identification. Do not identify the three unnamed children without further evidence. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record."
   ],
   "related": [
    "WA-1878-M22",
@@ -9947,12 +9947,12 @@ const RECORDS = [
    {
     "person": "sc",
     "role": "deceased",
-    "probable": true
+    "probable": false
    },
    {
     "person": "dvora-perel-szulmajster",
     "role": "v",
-    "probable": true
+    "probable": false
    },
    {
     "person": "moshe-cymerman",
@@ -9967,7 +9967,7 @@ const RECORDS = [
      "dvora-perel-szulmajster"
     ],
     "children": [],
-    "probable": true
+    "probable": false
    }
   ],
   "families": [
@@ -9979,8 +9979,8 @@ const RECORDS = [
    "The digital Page of Testimony identifies Abraham Szulmajster, born 1882, a merchant who died in the Łódź ghetto in 1942. Prewar residence 17 Piłsudskiego, and according to the form five children. The submitter wrote 'my wife's uncle'."
   ],
   "notes": [
-   "דף העד על דבורה מציין את בעלה אברהם, ודפי העד על לוטקה ומשה מציינים הורים אברהם ודבורה. השם, המקצוע, העיר והשותפות עם דוד יוסק מחזקים את ההשערה שהוא אברהם איצק שולמייסטר; קשר זה אינו מוכח בתעודה ראשונית, ואין להסיק יום פטירה מדויק. דף העד המקורי נבדק חזותית.",
-   "Dwora's testimony names Abraham as her husband; Lotka and Moshe's testimony records name their parents as Abraham and Dwora. Name, profession, city and business partnership with Dawid Josek support the hypothesis that he was Abram Icek Szulmeister; a primary record is still needed. No exact death day is given. The original form was visually examined."
+   "דף העד על דבורה מציין את בעלה אברהם, ודפי העד על לוטקה ומשה מציינים הורים אברהם ודבורה. השם, המקצוע, העיר והשותפות עם דוד יוסק מחזקים את ההשערה שהוא אברהם איצק שולמייסטר; קשר זה אינו מוכח בתעודה ראשונית, ואין להסיק יום פטירה מדויק. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.",
+   "Dwora's testimony names Abraham as her husband; Lotka and Moshe's testimony records name their parents as Abraham and Dwora. Name, profession, city and business partnership with Dawid Josek support the hypothesis that he was Abram Icek Szulmeister; a primary record is still needed. No exact death day is given. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record."
   ],
   "related": [
    "WA-YV-Szulmajster-Dvora800743",
@@ -10033,7 +10033,7 @@ const RECORDS = [
    {
     "person": "sc",
     "role": "f",
-    "probable": true
+    "probable": false
    },
    {
     "person": "dvora-perel-szulmajster",
@@ -10055,7 +10055,7 @@ const RECORDS = [
     "children": [
      "lotka-szulmajster"
     ],
-    "probable": true
+    "probable": false
    }
   ],
   "families": [
@@ -10067,8 +10067,8 @@ const RECORDS = [
    "Digital Page of Testimony: Lotka Szulmajster, born in Łódź in 1925, daughter of Abraham and Dwora, unmarried. Her wartime location and place of murder are reported as Warsaw; no date recorded. Prewar residence 17 Piłsudskiego in Łódź. The submitter described her as 'my wife Sara Lea's cousin'."
   ],
   "notes": [
-   "דפי העד על הוריה ועל אחיה משה מחזקים את הזיהוי, אך הם מאותו מוסר. אין לקבוע תאריך או נסיבות מוות פרטניות מעבר למה שנרשם. זיהוי האב עם אברהם איצק מסויג. דף העד המקורי נבדק חזותית.",
-   "Pages of Testimony for her parents and brother Moshe corroborate identification, but share an informant. Do not assign an unrecorded death date or circumstances. The father's identification with Abraham Icek remains tentative. The original form was visually examined."
+   "דפי העד על הוריה ועל אחיה משה מחזקים את הזיהוי, אך הם מאותו מוסר. אין לקבוע תאריך או נסיבות מוות פרטניות מעבר למה שנרשם. זיהוי האב עם אברהם איצק מסויג. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.",
+   "Pages of Testimony for her parents and brother Moshe corroborate identification, but share an informant. Do not assign an unrecorded death date or circumstances. The father's identification with Abraham Icek remains tentative. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record."
   ],
   "related": [
    "WA-YV-Szulmajster-Dvora800743",
