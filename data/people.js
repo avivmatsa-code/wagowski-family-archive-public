@@ -893,7 +893,7 @@ const PEOPLE = {
    "Moshe Goldberg"
   ],
   "aliases": "Moszek Moses Mosiek Berek משה ברק",
-  "geni": null
+  "geni": "https://www.geni.com/people/Mosiek-Berek-Goldberg/6000000048606546979"
  },
  "chana-goldberg-mother": {
   "name": [
@@ -901,7 +901,7 @@ const PEOPLE = {
    "Chana Goldberg née Bankier"
   ],
   "aliases": "Khana Hana Banker Bankier בנקר בנקייר",
-  "geni": null
+  "geni": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398"
  },
  "zalma-cymerman": {
   "name": [
@@ -1005,7 +1005,7 @@ const PEOPLE = {
    "Chaja Goldberg (1882)"
   ],
   "aliases": "Haja Chaya",
-  "geni": null
+  "geni": "https://www.geni.com/people/Haja-Goldberg/6000000109834355935"
  },
  "szyia-goldberg-1885": {
   "name": [
@@ -1013,6 +1013,142 @@ const PEOPLE = {
    "Szyia Goldberg (1885)"
   ],
   "aliases": "Szaja Shaya",
+  "geni": null
+ },
+ "hersz-aba-bankier": {
+  "name": [
+   "הרש אבא בנקר",
+   "Hersz Aba Bankier"
+  ],
+  "aliases": "Gersh Aba Herszek",
+  "geni": null
+ },
+ "frimet-gutman-bankier": {
+  "name": [
+   "פרימט בנקר לבית גוטמן (?)",
+   "Frimet Bankier née Gutman (?)"
+  ],
+  "aliases": "Frimet Frymet Gutman Guttman",
+  "geni": null
+ },
+ "emanuel-bankier": {
+  "name": [
+   "עמנואל בנקר",
+   "Emanuel Bankier"
+  ],
+  "aliases": "Emanuil Emmanuil Banker",
+  "geni": null
+ },
+ "rachla-szumiraj-bankier": {
+  "name": [
+   "רחל (רוזה) בנקר לבית שומיראי",
+   "Rachla (Roza) Bankier née Szumiraj"
+  ],
+  "aliases": "Szumeraj Szumiraj Schumiraj Ruchla Rachel",
+  "geni": "https://www.geni.com/people/Rachla-Roza-Bankier/6000000109834401848"
+ },
+ "lejb-szumiraj": {
+  "name": [
+   "לייב שומיראי",
+   "Lejb Szumiraj"
+  ],
+  "aliases": "Leib Szumeraj",
+  "geni": null
+ },
+ "chaja-sura-jakubowicz": {
+  "name": [
+   "חיה שרה שומיראי לבית יעקובוביץ׳",
+   "Chaja Sura Szumiraj née Jakubowicz"
+  ],
+  "aliases": "Haja Sura Chaja Sara Jakubowicz",
+  "geni": null
+ },
+ "szyja-salek-bankier": {
+  "name": [
+   "שעיה (סלק) בנקר",
+   "Szyja (Salek) Bankier"
+  ],
+  "aliases": "Szaja Szaia Jehoszua Banker שעיה סאלק בנקייר",
+  "geni": "https://www.geni.com/people/Szyja-Bankier/6000000109833734981"
+ },
+ "hersz-abram-bankier": {
+  "name": [
+   "הרש אברהם בנקר",
+   "Hersz Abram Bankier"
+  ],
+  "aliases": "Abram Hersz Banker",
+  "geni": null
+ },
+ "aron-bankier": {
+  "name": [
+   "אהרן בנקר",
+   "Aron Banker"
+  ],
+  "aliases": "Aaron Bankier",
+  "geni": "https://www.geni.com/people/Aron-Banker/6000000001072320012"
+ },
+ "liba-bankier": {
+  "name": [
+   "ליבה בנקר",
+   "Liba Bankier"
+  ],
+  "aliases": "Liba Krybus",
+  "geni": null
+ },
+ "judka-krybus": {
+  "name": [
+   "יודקה קריבוס",
+   "Judka Krybus"
+  ],
+  "aliases": "Judka Juda Krybus",
+  "geni": null
+ },
+ "dawid-jakob-bankier": {
+  "name": [
+   "דוד יעקב בנקר",
+   "Dawid Jakob Bankier"
+  ],
+  "aliases": "David Jacob Banker",
+  "geni": null
+ },
+ "bayla-malka-lewkowicz": {
+  "name": [
+   "ביילה מלכה לבית לבקוביץ׳",
+   "Bayla Malka Lewkowicz"
+  ],
+  "aliases": "Bajla Malka",
+  "geni": null
+ },
+ "mirla-bankier": {
+  "name": [
+   "מירלה שוורץ לבית בנקר",
+   "Mirla Szwarc née Bankier"
+  ],
+  "aliases": "Mirla Schwartz",
+  "geni": "https://www.geni.com/people/Mirla-Szwarc/6000000037923772113"
+ },
+ "icyk-szwarc": {
+  "name": [
+   "איציק שוורץ",
+   "Icyk Szwarc"
+  ],
+  "aliases": "Icek Schwartz",
+  "geni": null
+ },
+ "mendel-wigdor-bankier": {
+  "name": [
+   "מנדל ויגדור בנקר",
+   "Mendel Wigdor Bankier"
+  ],
+  "aliases": "Mendel Wigdor Victor",
+  "geni": "https://www.geni.com/people/Mendel-Wigdor-Bankier/6000000036328774322"
+ },
+ "marya-bankier": {
+  "name": [
+   "מריה בנקר (שם נעורים לא ידוע)",
+   "Marya Bankier (maiden name unknown)"
+  ],
+  "aliases": "Maria Marya",
   "geni": null
  }
 };

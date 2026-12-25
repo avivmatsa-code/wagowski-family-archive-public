@@ -6169,7 +6169,9 @@ const RECORDS = [
    "WA-YV-LodzGhetto-Motel4477361",
    "WA-YV-LodzGhetto-Motel4477460",
    "WA-YV-LodzGhetto-Frajda4477299",
-   "WA-1913-M728"
+   "WA-1913-M728",
+   "WA-Bankier-Salek-Family",
+   "WA-1913-M725"
   ],
   "relations": [
    {
@@ -7326,8 +7328,8 @@ const RECORDS = [
    "Recorded in Łódź on 16/29 September 1913 at 11 a.m. Deputy rabbi Icek Menachem Segal, with witnesses Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, declared that the previous evening, 15/28 September at 8 p.m., a religious wedding was solemnized between Motek Cymerman, bachelor aged 23, merchant born and permanently registered in Garwolin, living in Łódź, son of Kiwa (second given name tentatively Mela) and Chaja née Liebhaber/Libhaber (tentative reading), and Frajda Goldberg, maiden aged 24, born and permanently registered in Przedbórz and living in Łódź with her mother, daughter of the late Moszek and Chana née Bankier. Banns recorded on 10, 17 and 24 August. No prenuptial agreement."
   ],
   "notes": [
-   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה.",
-   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing."
+   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.",
+   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification."
   ],
   "links": {
    "Metryki – original act 728": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=728-729.jpg",
@@ -7342,7 +7344,10 @@ const RECORDS = [
    "WA-1881-M12-Goldberg",
    "WA-1915-B151",
    "WA-1915-B152",
-   "WA-1915-D207"
+   "WA-1915-D207",
+   "WA-1913-M725",
+   "WA-1850-B99-Bankier",
+   "WA-Bankier-Salek-Family"
   ],
   "researchAssessment": {
    "delay": [
@@ -7350,8 +7355,8 @@ const RECORDS = [
     "One day from ceremony to registration."
    ],
    "evidence": [
-    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור.",
-    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected."
+    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה.",
+    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship."
    ]
   }
  },
@@ -7436,8 +7441,8 @@ const RECORDS = [
    "JRI index entry 12, Przedbórz, 1881: Mosiek Berek Goldberg married Hana Bankier. His parents are Michal and Ester; hers Szaja and Rywka. The expanded published transcription gives groom age 21 and bride 22, groom's father living and bride's father deceased; Ester’s maiden name is transcribed TANUR? and Rywka's SPEREN? (question marks in the source)."
   ],
   "notes": [
-   "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה.",
-   "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified."
+   "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה. נמצאו שלוש רשומות נישואין של ילדי שייע ורבקה: ליבה 1864, דוד יעקב 1866 ומירלה 1870. אינדקס 99/1850 של הרש אבא בן שייע ורבקה אברמוביץ׳, ואב עמנואל בתעודת 725/1913, מחזקים את ההשערה של קשר בין המשפחות. שם הנעורים של רבקה כאן נותר סותר. עץ Geni תואם לגיל חנה, בעלה וילדיה חיה ושייע; מציג גם את מירלה ומנדל ויגדור כאחות ואח למחצה, בהתאמה. מקור העץ עשוי להיות אותם אינדקסים.",
+   "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified. Three marriage indexes identify children of Szaja and Rywka: Liba (1864), Dawid Jakob (1866), and Mirla (1870). Birth index 99/1850 for Hersz Aba son of Szyia and Rywka Abramowicz, and Emanuel’s father in act 725/1913, strengthen the proposed relationship. Rywka’s maiden name remains conflicting. Geni matches Hana’s age, spouse, Haja and Szyia children, and names Mirla as sister and Mendel Wigdor as half brother; the tree may use the same indexes."
   ],
   "links": {
    "JRI-Poland – 1881 marriage index": "https://jri-poland.org/record?id=790693e4-d0f9-4fcb-afd5-3d9c547c042c",
@@ -7445,13 +7450,22 @@ const RECORDS = [
    "State Archive – 1881 register": "https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/10043281",
    "JRI – Hinda Tauba marriage 1874 (candidate)": "https://jri-poland.org/record?id=4fce1b1a-4302-411d-856b-59daf88f89bb",
    "JRI – Hana Goldberg 1866 birth (candidate)": "https://jri-poland.org/record?id=ebc5e3e5-8959-4295-bb62-d2b8a9b5ca77",
-   "JRI – Hana Goldberg 1886 marriage (candidate)": "https://jri-poland.org/record?id=61763966-99b3-4344-9cee-4c01dee84e5f"
+   "JRI – Hana Goldberg 1886 marriage (candidate)": "https://jri-poland.org/record?id=61763966-99b3-4344-9cee-4c01dee84e5f",
+   "Geni – Hana (public tree)": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398",
+   "Geni – Mosiek Berek (public tree)": "https://www.geni.com/people/Mosiek-Berek-Goldberg/6000000048606546979"
   },
   "related": [
    "WA-1913-M728",
    "WA-YV-Cymerman-Frajda",
    "WA-1882-B119-Goldberg",
-   "WA-1885-B4-Goldberg"
+   "WA-1885-B4-Goldberg",
+   "WA-1850-B99-Bankier",
+   "WA-1913-M725",
+   "WA-1864-M34-Bankier",
+   "WA-1866-M9-Bankier",
+   "WA-1870-M25-Bankier",
+   "WA-1822-M20-Bankier",
+   "WA-1823-B3-Bankier"
   ],
   "researchAssessment": {
    "delay": [
@@ -7459,8 +7473,8 @@ const RECORDS = [
     "Only the registration year 1881 is known; exact ceremony/registration dates are unavailable."
    ],
    "evidence": [
-    "תעודה 728/1913 מחזקת את זיהוי בני הזוג והעיר; אינדקס JRI וטבלת התמלול מוסיפים ארבעה שמות של סבים וגילים, אך המקור המקורי לא נבדק ותעתיקי שמות נעורים אינם ודאיים.",
-    "Act 728/1913 corroborates the couple and town; JRI and the published transcription add four grandparents and ages, but the original was not inspected and maiden names remain tentative."
+    "תעודה 728/1913 מחזקת את זיהוי בני הזוג והעיר; אינדקס JRI וטבלת התמלול מוסיפים ארבעה שמות של סבים וגילים, אך המקור המקורי לא נבדק ותעתיקי שמות נעורים אינם ודאיים. המקור 725/1913 ואינדקס 99/1850 מספקים קשר נוסף אך לא מכריעים את קריאת שם נעורי רבקה.",
+    "Act 728/1913 corroborates the couple and town; JRI and the published transcription add four grandparents and ages, but the original was not inspected and maiden names remain tentative. Act 725/1913 and birth index 99/1850 add a further link but do not resolve Rywka’s maiden-name reading."
    ]
   }
  },
@@ -7520,12 +7534,13 @@ const RECORDS = [
    "Przedbórz birth index 1882, act 119: Chaja Goldberg, parents Mosiek Berek and Hana. Parents match the 1881 couple and Frajda’s parents in 1913."
   ],
   "notes": [
-   "אינדקס בלבד, אין תמונת המקור. התאמת שני שמות ההורים, המקום והתקופה מחזקת מאוד את ההשערה כי מדובר באח/ות של פריידה; שם נעורי האם לא צוין כאן.",
-   "Index only, without the original image. Matching both parents, town and dates makes the sibling identification strong, but the mother’s maiden name is not supplied here."
+   "אינדקס בלבד, אין תמונת המקור. התאמת שני שמות ההורים, המקום והתקופה מחזקת מאוד את ההשערה כי מדובר באח/ות של פריידה; שם נעורי האם לא צוין כאן. פרופיל Geni של חנה מציג אותה כבת; ייתכן שהעץ נגזר מאותו רישום.",
+   "Index only, without the original image. Matching both parents, town and dates makes the sibling identification strong, but the mother’s maiden name is not supplied here. Hana’s Geni profile lists her as a daughter; this may derive from the same record."
   ],
   "links": {
    "JRI-Poland – birth index": "https://jri-poland.org/record?id=77627276-0317-4911-8db1-32b76c92757e",
-   "State Archive – 1882 birth register": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10043282"
+   "State Archive – 1882 birth register": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10043282",
+   "Geni – Haja (public tree)": "https://www.geni.com/people/Haja-Goldberg/6000000109834355935"
   },
   "related": [
    "WA-1881-M12-Goldberg",
@@ -7599,11 +7614,12 @@ const RECORDS = [
    "Przedbórz birth index 1885, act 4: Szyia Goldberg, parents Mosiek Berek and Hana. Parents match the 1881 couple and Frajda’s parents in 1913."
   ],
   "notes": [
-   "אינדקס בלבד, אין תמונת המקור. התאמת שני שמות ההורים, המקום והתקופה מחזקת מאוד את ההשערה כי מדובר באח/ות של פריידה; שם נעורי האם לא צוין כאן.",
-   "Index only, without the original image. Matching both parents, town and dates makes the sibling identification strong, but the mother’s maiden name is not supplied here."
+   "אינדקס בלבד, אין תמונת המקור. התאמת שני שמות ההורים, המקום והתקופה מחזקת מאוד את ההשערה כי מדובר באח/ות של פריידה; שם נעורי האם לא צוין כאן. ציר הזמן של פרופיל Geni של חנה מציג את לידת שייע ב־1885; ייתכן שהעץ נגזר מאותו רישום.",
+   "Index only, without the original image. Matching both parents, town and dates makes the sibling identification strong, but the mother’s maiden name is not supplied here. Hana’s Geni timeline lists Szyia’s birth in 1885; the tree may derive from the same record."
   ],
   "links": {
-   "JRI-Poland – birth index": "https://jri-poland.org/record?id=31613bc7-c396-4f6b-99f8-e39f65e715ef"
+   "JRI-Poland – birth index": "https://jri-poland.org/record?id=31613bc7-c396-4f6b-99f8-e39f65e715ef",
+   "Geni – mother’s timeline": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398"
   },
   "related": [
    "WA-1881-M12-Goldberg",
@@ -7884,5 +7900,842 @@ const RECORDS = [
     "The mother's Page of Testimony lists the child's name and age; consistent but from the same family witness, not an independent civil source."
    ]
   }
+ },
+ {
+  "id": "WA-1913-M725",
+  "title": [
+   "נישואי עמנואל בנקר ורחל שומיראי",
+   "Marriage of Emanuel Bankier and Rachla Szumeraj"
+  ],
+  "type": "M",
+  "kind": "primary",
+  "number": "725",
+  "event": "1913-09-28",
+  "written": "1913-09-29",
+  "people": [
+   {
+    "person": "emanuel-bankier",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "rachla-szumiraj-bankier",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "hersz-aba-bankier",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "frimet-gutman-bankier",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "lejb-szumiraj",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "chaja-sura-jakubowicz",
+    "role": "mBride",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "hersz-aba-bankier",
+     "frimet-gutman-bankier"
+    ],
+    "children": [
+     "emanuel-bankier"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "lejb-szumiraj",
+     "chaja-sura-jakubowicz"
+    ],
+    "children": [
+     "rachla-szumiraj-bankier"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "emanuel-bankier",
+     "rachla-szumiraj-bankier"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · fonds 1568 · 1913ba · act 725 · p.363 (right page) · Metryki / PTG · accessed 2026-12-25",
+  "text": [
+   "נרשם בעיר לודז׳ ב־16/29 בספטמבר 1913 בשעה עשר בבוקר. הרב המקומי המשני יצחק מנחם סגל הופיע בנוכחות אברהם הבר בן 63 וברקו מונש מילגרם בן 39, סוחרים המתגוררים בלודז׳, והצהיר כי אתמול בערב, בשעה שבע, נערכו נישואין דתיים בין עמנואל בנקר, רווק בן 27, יליד פשדבוז׳, בן הרש אבא המנוח ופרימט לבית גוטמן (קריאה מסויגת), בני הזוג בנקר, תושב קבע בפשדבוז׳ המתגורר בפועל בלודז׳; לבין רחל שומיראי, רווקה בת 30, ילידת אוזורקוב, בת לייב וחיה שרה לבית יעקובוביץ׳, בני הזוג שומיראי, תושבת קבע באוזורקוב המתגוררת בלודז׳ עם הוריה. קדמו לנישואין הכרזות בבית הכנסת בלודז׳ ב־15, 22 ו־29 ביולי אותה שנה כפי שנרשם. לא נערך הסכם טרום־נישואין. המסמך הוקרא ונחתם בידי הנוכחים; בסופו הערה על מחיקה בשורה התשיעית.",
+   "Recorded in Łódź on 16/29 September 1913 at ten in the morning. Deputy local rabbi Icek Menachem Segal appeared with Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, and declared that the preceding evening at seven a religious marriage was solemnized between Emanuel Banker, bachelor aged 27, born in Przedbórz, son of the late Hersz Aba and Frimet née Gutman (tentative reading), spouses Banker, permanently registered in Przedbórz and actually living in Łódź; and Rachla Szumeraj, maiden aged 30, born in Ozorków, daughter of Lejb and Chaja Sura née Jakubowicz, spouses Szumeraj, permanently registered in Ozorków and living in Łódź with her parents. Banns in the Łódź synagogue on 15, 22 and 29 July as written. No prenuptial agreement. Read and signed; a note at the end concerns a deletion in the ninth line."
+  ],
+  "notes": [
+   "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.",
+   "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found."
+  ],
+  "links": {
+   "Metryki – original act 725": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=724-725.jpg",
+   "JRI – marriage index": "https://jri-poland.org/record?id=f4d61bf6-031a-473f-9d48-76370667f155",
+   "Geni – Rachla Szumiraj": "https://www.geni.com/people/Rachla-Roza-Bankier/6000000109834401848",
+   "Ancestry – family tree": "https://www.ancestry.com/genealogy/records/rachla-szumiraj-24-2g3l3yp"
+  },
+  "related": [
+   "WA-1913-M728",
+   "WA-1881-M12-Goldberg",
+   "WA-1850-B99-Bankier",
+   "WA-Bankier-Salek-Family",
+   "WA-1921-B2581-Bankier",
+   "WA-1920-B3401A-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד מהחופה לרישום.",
+    "One day from ceremony to registration."
+   ],
+   "evidence": [
+    "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר.",
+    "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree."
+   ]
+  },
+  "places": [
+   "Łódź",
+   "Przedbórz",
+   "Ozorków"
+  ],
+  "families": [
+   "Bankier",
+   "Szumiraj",
+   "Gutman",
+   "Jakubowicz"
+  ],
+  "scan": "scans/WA-1913-M725.jpg",
+  "transcript": null,
+  "signatures": "Icek Menachem Segal · Abram Heber · Berek Munesh Milgram · E. Banker · R. Szumeraj · civil registrar"
+ },
+ {
+  "id": "WA-1850-B99-Bankier",
+  "title": [
+   "לידת הרש אבא בנקר (קריאה מסויגת)",
+   "Birth of Hersz Aba (?) Bankier"
+  ],
+  "type": "B",
+  "kind": "index",
+  "number": "99",
+  "event": "1850",
+  "written": null,
+  "people": [
+   {
+    "person": "hersz-aba-bankier",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "szaja-bankier",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "rywka-bankier",
+    "role": "m",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "szaja-bankier",
+     "rywka-bankier"
+    ],
+    "children": [
+     "hersz-aba-bankier"
+    ],
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · Fond 563 · 1850 B99 · accessed 2026-12-25",
+  "text": [
+   "היילוד הרש אבא (?) בנקר, אב שייע (Szyia), אם רבקה לבית אברמוביץ׳. סימן השאלה אחרי השם מופיע באינדקס עצמו.",
+   "Newborn Hersz Aba (?) Bankier, father Szyia, mother Rywka Abramowicz. The question mark is in the index."
+  ],
+  "notes": [
+   "סביר שזהו אביו של עמנואל לפי תעודת 725/1913, שנת גיל מתאימה ושם כפול חריג באותה עיר. אב ואם באינדקס זה תואמים לשמות הפרטיים של הורי חנה בנקר בנישואי 1881. שם נעורי האם שם תומלל SPEREN? בניגוד ל־Abramowicz כאן; אפשרות לפטרונים או קריאה אחרת נשארת פתוחה.",
+   "Likely Emanuel’s father in act 725/1913: uncommon double name and same town, plausible age. Parents’ given names match Hana’s 1881 marriage. Her mother's maiden name was tentatively transcribed SPEREN?, versus Abramowicz here; a patronymic or reading difference remains open."
+  ],
+  "links": {
+   "JRI – direct birth index": "https://jri-poland.org/record?id=8f50f9ac-931f-4467-9d2b-f8d4efa4bdef"
+  },
+  "related": [
+   "WA-1913-M725",
+   "WA-1881-M12-Goldberg",
+   "WA-1864-M34-Bankier",
+   "WA-1866-M9-Bankier",
+   "WA-1870-M25-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "אינדקס בלבד; דורש צילום מקור ותעודת נישואין של הרש ופרימט. הקשר לקרובי צמיר מסומן משוער.",
+    "Index only; original and marriage of Hersz/Frimet needed. Relation to Zamir remains provisional."
+   ]
+  },
+  "places": [
+   "Przedbórz"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-Bankier-Salek-Family",
+  "title": [
+   "משפחת סלק (שעיה) בנקר – הצלבת מקורות",
+   "Family of Szyja (Salek) Bankier – source comparison"
+  ],
+  "type": "A",
+  "kind": "summary",
+  "number": "",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "szyja-salek-bankier",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "emanuel-bankier",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "rachla-szumiraj-bankier",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "hersz-abram-bankier",
+    "role": "a",
+    "probable": true
+   },
+   {
+    "person": "aron-bankier",
+    "role": "a",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "emanuel-bankier",
+     "rachla-szumiraj-bankier"
+    ],
+    "children": [
+     "szyja-salek-bankier",
+     "hersz-abram-bankier",
+     "aron-bankier"
+    ],
+    "probable": true
+   }
+  ],
+  "source": "Geni · public historical family profile; Ancestry member tree; family testimony (December 2026); JRI-Poland",
+  "text": [
+   "בעץ Geni שעיה בנקר נולד בפולין ב־1917 ונפטר בישראל ב־2000 בגיל 82. אמו רחל/רוזה שומיראי (1883–1942), ושני אחיו הרש אברהם (1914 לפי העץ) ואהרן (1921). עץ Ancestry מזהה את אבי השלושה כעמנואל בנקר (1885–1943). השם המלא שם נכתב Szyja Jehoszua Banker. זיכרון משפחתי ופרט מזהה שנבדק מחזקים את הזיהוי. פרטי צאצאים חיים אינם מוצגים.",
+   "The Geni tree lists Szyja Bankier born in Poland in 1917 and deceased in Israel in 2000 aged 82. Mother Rachla/Roza Szumiraj (1883–1942), brothers Hersz Abram (1914 according to the tree) and Aron (1921). The Ancestry tree identifies their father as Emanuel Banker (1885–1943) and names Szyja Jehoszua Banker. Family recollection and a corroborating identifying detail strengthen the identification. Living descendants are excluded."
+  ],
+  "notes": [
+   "נישואי 725/1913 מאמתים את הזוג; שני אינדקסי הלידה בלודז׳ קושרים את אברהם ואהרן לאב בשם עמנואל. תעודת לידת שעיה טרם נמצאה. אין להציג את תאריכי העץ כתאריכי מקור אזרחי.",
+   "Act 725/1913 confirms the couple; two Łódź birth indexes link Abram and Aron to a father named Emanuel. Szyja’s birth act remains missing. Tree dates are not civil-record dates."
+  ],
+  "links": {
+   "Geni – Salek": "https://www.geni.com/people/Szyja-Bankier/6000000109833734981",
+   "Geni – mother": "https://www.geni.com/people/Rachla-Roza-Bankier/6000000109834401848",
+   "Geni – Aron": "https://www.geni.com/people/Aron-Banker/6000000001072320012",
+   "Ancestry – family tree": "https://www.ancestry.com/genealogy/records/rachla-szumiraj-24-2g3l3yp"
+  },
+  "related": [
+   "WA-1913-M725",
+   "WA-1850-B99-Bankier",
+   "WA-1921-B2581-Bankier",
+   "WA-1920-B3401A-Bankier",
+   "WA-1913-M728"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "העדות המשפחתית בשנת 2026; העצים נערכו מאוחר יותר. אין תאריך רישום אזרחי ללידה ולפטירה.",
+    "Family recollection reported in 2026; trees compiled later. No civil birth/death registration dates established."
+   ],
+   "evidence": [
+    "העדות האישית מאשרת פרט מזהה; העצים עשויים להיות תלויים זה בזה, אינם ראיות עצמאיות. המסמכים 725/1913 ו־JRI לידות האחים מחזקים את זיהוי המשפחה; טרם הושלמה שרשרת הראיות לכל הדורות.",
+    "Family recollection confirms an identifying detail; trees may be dependent, not independent proof. Act 725/1913 and JRI birth indexes corroborate the family; chain not fully proven."
+   ]
+  },
+  "places": [
+   "Łódź",
+   "Poland",
+   "Israel"
+  ],
+  "families": [
+   "Bankier",
+   "Szumiraj",
+   "Cymerman",
+   "Goldberg"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1921-B2581-Bankier",
+  "title": [
+   "לידת אהרן בנקר",
+   "Birth of Aron Bankier"
+  ],
+  "type": "B",
+  "kind": "index",
+  "number": "2581",
+  "event": "1921",
+  "written": "1921",
+  "people": [
+   {
+    "person": "aron-bankier",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "emanuel-bankier",
+    "role": "f",
+    "probable": true
+   }
+  ],
+  "relations": [],
+  "source": "JRI-Poland · Łódź · Birth register 1921 #2581 · accessed 2026-12-25",
+  "text": [
+   "אינדקס לידה מס׳ 2581 בפנקס לודז׳ משנת 1921; האב עמנואל בנקר. האם אינה מצוינת באינדקס. העץ המשפחתי נותן שנת לידה 1921.",
+   "Łódź birth register 1921 index no. 2581 lists father Emanuel Bankier; mother not indexed. Family tree gives birth year 1921."
+  ],
+  "notes": [
+   "שנת הפנקס תואמת את שנת הלידה בעץ. יש לאתר את המקור.",
+   "Register year agrees with tree birth year; seek original."
+  ],
+  "links": {
+   "JRI – direct birth index": "https://jri-poland.org/record?id=ff16ade5-29fd-440d-8be8-83f5e7fbba55"
+  },
+  "related": [
+   "WA-Bankier-Salek-Family",
+   "WA-1913-M725",
+   "WA-1920-B3401A-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "שם האב והשנה מתאימים לענף; שם האם ומועד הלידה לא ידועים מהאינדקס.",
+    "Father’s name and chronology fit the branch; mother and exact event date are not supplied."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1920-B3401A-Bankier",
+  "title": [
+   "רישום לידת הרש אברהם בנקר",
+   "Registration of birth of Hersz Abram Bankier"
+  ],
+  "type": "B",
+  "kind": "index",
+  "number": "3401A",
+  "event": null,
+  "written": "1920",
+  "people": [
+   {
+    "person": "hersz-abram-bankier",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "emanuel-bankier",
+    "role": "f",
+    "probable": true
+   }
+  ],
+  "relations": [],
+  "source": "JRI-Poland · Łódź · Birth register 1920 #3401A · accessed 2026-12-25",
+  "text": [
+   "אינדקס לידה מס׳ 3401A בפנקס לודז׳ משנת 1920; האב עמנואל בנקר. האם אינה מצוינת באינדקס. העץ המשפחתי נותן שנת לידה 1914.",
+   "Łódź birth register 1920 index no. 3401A lists father Emanuel Bankier; mother not indexed. Family tree gives birth year 1914."
+  ],
+  "notes": [
+   "פער בין שנת הלידה 1914 בעץ לשנת הפנקס 1920; ייתכן רישום מאוחר, אין לקבוע עיכוב בלי המקור.",
+   "Birth year 1914 in the tree versus 1920 register may reflect late registration, not confirmed without original."
+  ],
+  "links": {
+   "JRI – direct birth index": "https://jri-poland.org/record?id=8d27cbfc-179c-48a3-b7ef-0e485923d3a9"
+  },
+  "related": [
+   "WA-Bankier-Salek-Family",
+   "WA-1913-M725",
+   "WA-1921-B2581-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "לא ניתן לחשב; אפשרות לרישום מאוחר בכשש שנים, לא הוכחה.",
+    "Cannot calculate; possible late registration around six years, not proven."
+   ],
+   "evidence": [
+    "שם האב והשנה מתאימים לענף; שם האם ומועד הלידה לא ידועים מהאינדקס.",
+    "Father’s name and chronology fit the branch; mother and exact event date are not supplied."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1864-M34-Bankier",
+  "title": [
+   "נישואי יודקה קריבוס וליבה בנקר",
+   "Marriage of Judka Krybus and Liba Bankier"
+  ],
+  "type": "M",
+  "kind": "index",
+  "number": "34",
+  "event": "1864",
+  "written": null,
+  "people": [
+   {
+    "person": "judka-krybus",
+    "role": "g",
+    "probable": true
+   },
+   {
+    "person": "liba-bankier",
+    "role": "b",
+    "probable": true
+   },
+   {
+    "person": "szaja-bankier",
+    "role": "fBride",
+    "probable": true
+   },
+   {
+    "person": "rywka-bankier",
+    "role": "mBride",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "szaja-bankier",
+     "rywka-bankier"
+    ],
+    "children": [
+     "liba-bankier"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "judka-krybus",
+     "liba-bankier"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · 1864 M34 · accessed 2026-12-25",
+  "text": [
+   "אינדקס נישואין מס׳ 34 בפשדבוז׳ משנת 1864: יודקה קריבוס וליבה בנקר. הורי בן/בת משפחת בנקר רשומים כשייע ורבקה.",
+   "Przedbórz marriage index 34/1864: Judka Krybus and Liba Bankier. The Bankier spouse’s parents are Szaja and Rywka."
+  ],
+  "notes": [
+   "שני שמות ההורים והמקום מתאימים להורי חנה בנקר בתעודת 1881/12; זיהוי כאח/אחות של חנה סביר מאוד אך חסר מקור מצולם. ",
+   "Both parental given names and locality match Hana’s parents in 1881/12; likely sibling, pending original. "
+  ],
+  "links": {
+   "JRI – direct marriage index": "https://jri-poland.org/record?id=0100c433-96bf-4f2d-887b-70ee3f337e01",
+   "Geni – Hana Goldberg": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398"
+  },
+  "related": [
+   "WA-1881-M12-Goldberg",
+   "WA-1850-B99-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "אינדקס בלבד; עץ Geni עשוי להתבסס על אותם רישומים. יש לבדוק תעודות מקור לפני קביעת קשר ודאי.",
+    "Index only; Geni may derive from these same records. Verify original acts before declaring the relationship proven."
+   ]
+  },
+  "places": [
+   "Przedbórz"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1866-M9-Bankier",
+  "title": [
+   "נישואי דוד יעקב בנקר וביילה מלכה לבקוביץ׳",
+   "Marriage of Dawid Jakob Bankier and Bayla Malka Lewkowicz"
+  ],
+  "type": "M",
+  "kind": "index",
+  "number": "9",
+  "event": "1866",
+  "written": null,
+  "people": [
+   {
+    "person": "dawid-jakob-bankier",
+    "role": "g",
+    "probable": true
+   },
+   {
+    "person": "bayla-malka-lewkowicz",
+    "role": "b",
+    "probable": true
+   },
+   {
+    "person": "szaja-bankier",
+    "role": "fGroom",
+    "probable": true
+   },
+   {
+    "person": "rywka-bankier",
+    "role": "mGroom",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "szaja-bankier",
+     "rywka-bankier"
+    ],
+    "children": [
+     "dawid-jakob-bankier"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "dawid-jakob-bankier",
+     "bayla-malka-lewkowicz"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · 1866 M9 · accessed 2026-12-25",
+  "text": [
+   "אינדקס נישואין מס׳ 9 בפשדבוז׳ משנת 1866: דוד יעקב בנקר וביילה מלכה לבקוביץ׳. הורי בן/בת משפחת בנקר רשומים כשייע ורבקה.",
+   "Przedbórz marriage index 9/1866: Dawid Jakob Bankier and Bayla Malka Lewkowicz. The Bankier spouse’s parents are Szaja and Rywka."
+  ],
+  "notes": [
+   "שני שמות ההורים והמקום מתאימים להורי חנה בנקר בתעודת 1881/12; זיהוי כאח/אחות של חנה סביר מאוד אך חסר מקור מצולם. ",
+   "Both parental given names and locality match Hana’s parents in 1881/12; likely sibling, pending original. "
+  ],
+  "links": {
+   "JRI – direct marriage index": "https://jri-poland.org/record?id=787869c6-f91a-4bb5-9ee6-f31b6ddb3d25",
+   "Geni – Hana Goldberg": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398"
+  },
+  "related": [
+   "WA-1881-M12-Goldberg",
+   "WA-1850-B99-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "אינדקס בלבד; עץ Geni עשוי להתבסס על אותם רישומים. יש לבדוק תעודות מקור לפני קביעת קשר ודאי.",
+    "Index only; Geni may derive from these same records. Verify original acts before declaring the relationship proven."
+   ]
+  },
+  "places": [
+   "Przedbórz"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1870-M25-Bankier",
+  "title": [
+   "נישואי איציק שוורץ ומירלה בנקר",
+   "Marriage of Icyk Szwarc and Mirla Bankier"
+  ],
+  "type": "M",
+  "kind": "index",
+  "number": "25",
+  "event": "1870",
+  "written": null,
+  "people": [
+   {
+    "person": "icyk-szwarc",
+    "role": "g",
+    "probable": true
+   },
+   {
+    "person": "mirla-bankier",
+    "role": "b",
+    "probable": true
+   },
+   {
+    "person": "szaja-bankier",
+    "role": "fBride",
+    "probable": true
+   },
+   {
+    "person": "rywka-bankier",
+    "role": "mBride",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "szaja-bankier",
+     "rywka-bankier"
+    ],
+    "children": [
+     "mirla-bankier"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "icyk-szwarc",
+     "mirla-bankier"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · 1870 M25 · accessed 2026-12-25",
+  "text": [
+   "אינדקס נישואין מס׳ 25 בפשדבוז׳ משנת 1870: איציק שוורץ ומירלה בנקר. הורי בן/בת משפחת בנקר רשומים כשייע ורבקה.",
+   "Przedbórz marriage index 25/1870: Icyk Szwarc and Mirla Bankier. The Bankier spouse’s parents are Szaja and Rywka."
+  ],
+  "notes": [
+   "שני שמות ההורים והמקום מתאימים להורי חנה בנקר בתעודת 1881/12; זיהוי כאח/אחות של חנה סביר מאוד אך חסר מקור מצולם. עץ Geni של חנה מציג את מירלה במפורש כאחותה.",
+   "Both parental given names and locality match Hana’s parents in 1881/12; likely sibling, pending original. Hana’s public Geni profile explicitly lists Mirla as her sister."
+  ],
+  "links": {
+   "JRI – direct marriage index": "https://jri-poland.org/record?id=14f7abd1-8fc7-485f-95cb-676835a908ae",
+   "Geni – Hana Goldberg": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398"
+  },
+  "related": [
+   "WA-1881-M12-Goldberg",
+   "WA-1850-B99-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "אינדקס בלבד; עץ Geni עשוי להתבסס על אותם רישומים. יש לבדוק תעודות מקור לפני קביעת קשר ודאי.",
+    "Index only; Geni may derive from these same records. Verify original acts before declaring the relationship proven."
+   ]
+  },
+  "places": [
+   "Przedbórz"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1822-M20-Bankier",
+  "title": [
+   "נישואי שייע בנקר ומריה – מועמדים",
+   "Marriage of Szyia Bankier (?) and Marya – candidate"
+  ],
+  "type": "M",
+  "kind": "index",
+  "number": "20",
+  "event": "1822",
+  "written": null,
+  "people": [
+   {
+    "person": "szaja-bankier",
+    "role": "g",
+    "probable": true
+   },
+   {
+    "person": "marya-bankier",
+    "role": "b",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "szaja-bankier",
+     "marya-bankier"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · Marriage 1822 #20",
+  "text": [
+   "אינדקס: שייע בנקר (?) ומריה, הורי החתן מנדל ושרה, הורי הכלה אברהם וגיטלה. קריאת שם המשפחה ופרטי ההורים מחייבים מקור.",
+   "Index: Szyia Bankier (?) and Marya, groom’s parents Mendel and Sora, bride’s Abram and Gidla. Verify original spelling and parentage."
+  ],
+  "notes": [
+   "ההתאמה לשייע, אבי חנה, נשענת על לידת מנדל ב־1823 ועל עץ המציג אותו כאחיה למחצה. אין למזג דורות לפני אימות.",
+   "Identification with Hana’s father rests on Mendel’s 1823 birth and the tree listing him as her half brother. Provisional."
+  ],
+  "links": {
+   "JRI – direct marriage index": "https://jri-poland.org/record?id=6e399f30-ea43-49d3-821a-59239289e679"
+  },
+  "related": [
+   "WA-1823-B3-Bankier",
+   "WA-1881-M12-Goldberg"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "שם המשפחה מסומן בספק באינדקס; אין צילום. ממצא מנחה למחקר בלבד.",
+    "Surname uncertain in the index; no image. Research lead only."
+   ]
+  },
+  "places": [
+   "Przedbórz"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
+ },
+ {
+  "id": "WA-1823-B3-Bankier",
+  "title": [
+   "לידת מנדל בנקר – 1823",
+   "Birth of Mendel Bankier – 1823"
+  ],
+  "type": "B",
+  "kind": "index",
+  "number": "3",
+  "event": "1823",
+  "written": null,
+  "people": [
+   {
+    "person": "mendel-wigdor-bankier",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "szaja-bankier",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "marya-bankier",
+    "role": "m",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "szaja-bankier",
+     "marya-bankier"
+    ],
+    "children": [
+     "mendel-wigdor-bankier"
+    ],
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · Birth 1823 #3",
+  "text": [
+   "היילוד מנדל בנקר, האב שייע והאם מריה (?) לפי האינדקס.",
+   "Newborn Mendel Bankier, father Szyja and mother Marya (?) according to the index."
+  ],
+  "notes": [
+   "בעץ Geni מנדל ויגדור (1823–1894) מופיע כאח למחצה של חנה. זוהי התאמה סבירה, לא תחליף לתעודות המקור.",
+   "Geni lists Mendel Wigdor (1823–1894) as Hana’s half brother; strong candidate, not original proof."
+  ],
+  "links": {
+   "JRI – direct birth index": "https://jri-poland.org/record?id=e06fccb6-79e9-4f88-88ea-d0388d0720fa",
+   "Geni – Mendel Wigdor": "https://www.geni.com/people/Mendel-Wigdor-Bankier/6000000036328774322"
+  },
+  "related": [
+   "WA-1822-M20-Bankier",
+   "WA-1881-M12-Goldberg"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
+    "Register year only; exact dates unavailable for a delay calculation."
+   ],
+   "evidence": [
+    "הצלבת האינדקס והעץ מעלה אפשרות לנישואין קודמים של שייע. יש לבדוק את המקור ואת נישואיו לרבקה.",
+    "Index and tree suggest earlier marriage of Szyja; verify original and marriage to Rywka."
+   ]
+  },
+  "places": [
+   "Przedbórz"
+  ],
+  "families": [
+   "Bankier"
+  ],
+  "scan": null,
+  "transcript": null,
+  "signatures": null
  }
 ];

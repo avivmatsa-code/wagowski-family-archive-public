@@ -22,5 +22,21 @@ const MISSING = [
  [
   "שרה לאה פרל · פער 1900 בכרטיס המפקד (סביב 1916, משוער) מול 1903 ב־GENI",
   "Sara Laja Perel · 1900 census-card birth (circa 1916, estimated) vs 1903 on GENI"
+ ],
+ [
+  "לידת פרידה גולדברג בפשדבוז׳ 1888/1889 והמקור של נישואי הוריה מס׳ 12/1881",
+  "Frajda Goldberg birth in Przedbórz circa 1888/1889 and original parents’ marriage #12/1881"
+ ],
+ [
+  "הרש אבא בנקר · מקור לידה 99/1850 ונישואין לפרימט (גוטמן?) · האם רבקה והכרעת שם נעורים",
+  "Hersz Aba Bankier · original 1850/99 birth and marriage to Frimet (Gutman?) · mother Rywka and maiden-name conflict"
+ ],
+ [
+  "לידת שעיה (סלק) בנקר 1917; מקורות לידות אברהם (3401A/1920) ואהרן (2581/1921) · בירור קשר מדויק לצמיר",
+  "Szyja (Salek) Bankier birth 1917; brothers’ original acts 3401A/1920 and 2581/1921 · confirm Zamir kinship"
+ ],
+ [
+  "לידת רחל שומיראי באוזורקוב או גלובנו, 1883 · סתירה בין מקור נישואין לעץ Ancestry",
+  "Rachla Szumiraj birth Ozorków or Głowno, 1883 · marriage act vs Ancestry tree discrepancy"
  ]
 ];
