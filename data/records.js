@@ -597,8 +597,8 @@ const RECORDS = [
     "Likely one day; registration day tentative."
    ],
    "evidence": [
-    "יעקב עצמו זיהה את המנוחה כאמו. זו עדות ישירה וחזקה יותר ממסורת מאוחרת ליחסי אם–בן; דף 353 מחזק את שם צירל ומוסיף את שם האב זלק. המסמך אינו נותן את שמות שני הילדים האחרים או הבעל המנוח.",
-    "Jakub himself identified the deceased as his mother. This is firsthand evidence stronger than later tradition for the relationship; page 353 corroborates Cyrl and adds father Zelka. Neither the other two children nor the deceased husband is named here."
+    "יעקב עצמו זיהה את המנוחה כאמו. זו עדות ישירה וחזקה יותר ממסורת מאוחרת ליחסי אם–בן; דף 353 מחזק את שם צירל ומוסיף את שם האב זלק. המסמך אינו נותן את שמות שני הילדים האחרים או הבעל המנוח. יעקב עצמו נוכח ודיווח על אמו, ולכן ההורות חזקה; גילו 40 היה מצביע על לידה סביב 1798–1799, בניגוד ל־1786 בדף 200 (כרך 1836–1841). שני המקורות נוצרו עשרות שנים לאחר לידתו ולכן גם נוכחותו אינה הופכת גיל מעוגל לשנת לידה מוכחת.",
+    "Jakub himself identified the deceased as his mother. This is firsthand evidence stronger than later tradition for the relationship; page 353 corroborates Cyrl and adds father Zelka. Neither the other two children nor the deceased husband is named here. Jakub himself attended and reported his mother, strengthening the relationship; age 40 implies birth about 1798–1799, contradicting 1786 on page 200 (volume 1836–1841). Both sources were created decades after his birth; his presence does not turn a rounded age into a proven birth year."
    ]
   }
  },
@@ -1120,8 +1120,8 @@ const RECORDS = [
     "Same day (according to recorded dates)."
    ],
    "evidence": [
-    "אייזיק האב התייצב וחתם ביום הלידה. דפים 353 ו־664 מחזקים את התאריך וההורים; 78/1860 מחזקת את הזוג. לכן תעודת הלידה עדיפה לתאריך; גיל יעקב העד סותר את 1786 במרשם ואינו מוכיח שזה הסב. אינדקסי הנישואין והפטירה מוסיפים רצף מאוחר.",
-    "Father Eyzyk appeared and signed on the birth day. Pages 353 and 664 corroborate date and parentage; birth 78/1860 confirms the couple. The birth act takes priority for date; witness Jakub’s age conflicts with 1786 in the register and does not prove he was the grandfather. Marriage/death indexes add later events."
+    "אייזיק האב התייצב וחתם ביום הלידה. דפים 353 ו־664 מחזקים את התאריך וההורים; 78/1860 מחזקת את הזוג. לכן תעודת הלידה עדיפה לתאריך; גיל יעקב העד סותר את 1786 במרשם ואינו מוכיח שזה הסב. אינדקסי הנישואין והפטירה מוסיפים רצף מאוחר. תוספת להצלבה: דף 200 (1836–1841) רושם יעקב יליד 1786, כ־50 שנה לאחר לידתו המיוחסת; גיל עד 62 כאן היה מצביע על 1792–1793 אם מדובר באותו אדם. אף שזו עדות בזמן האירוע של פנחס, זוהי הצהרת גיל של העד ולא תעודת לידתו. סתירה זו אינה מכריעה את שנת לידת יעקב.",
+    "Father Eyzyk appeared and signed on the birth day. Pages 353 and 664 corroborate date and parentage; birth 78/1860 confirms the couple. The birth act takes priority for date; witness Jakub’s age conflicts with 1786 in the register and does not prove he was the grandfather. Marriage/death indexes add later events. Additional comparison: page 200 (1836–1841) gives Jakub’s 1786 birth, about 50 years later; witness age 62 here would imply 1792–1793 if the same man. Although contemporaneous with Pinkus’s birth, this is a witness age, not the witness’s birth act. The conflict does not settle Jakub’s birth year."
    ]
   }
  },
@@ -1214,8 +1214,8 @@ const RECORDS = [
     "Same day per text; date faint."
    ],
    "evidence": [
-    "שני מצהירים ורישום אימות הפטירה סמוך לאירוע; המקור חזק לפטירה ולבעל. דף 200 מחזק את הילדים ומוסיף את פטירת הודס וחנה קודם לכן; 10/1854 ו־5/1838 תומכות באופן חלקי בזיהוי רבקה. גיל המוות משוער, לא תעודת לידה.",
-    "Two declarants and recorded verification close to the event make this strong for death and spouse. Page 200 corroborates children and the earlier deaths of Udes and Hana; 10/1854 and 5/1838 partly support Rywka’s identity. Death age is approximate, not a birth record."
+    "שני מצהירים ורישום אימות הפטירה סמוך לאירוע; המקור חזק לפטירה ולבעל. דף 200 מחזק את הילדים ומוסיף את פטירת הודס וחנה קודם לכן; 10/1854 ו־5/1838 תומכות באופן חלקי בזיהוי רבקה. גיל המוות משוער, לא תעודת לידה. גיל דובריש 66 ב־1858 מתיישב עם לידה בקירוב 1791–1792 לעומת 1795 בדף 200, שתקופת הכיסוי 1836–1841 החלה כ־41 שנה אחרי השנה המיוחסת. אין כאן תאריך לידה מדויק או עדותה האישית בפטירה; יש לשמור את הפער.",
+    "Two declarants and recorded verification close to the event make this strong for death and spouse. Page 200 corroborates children and the earlier deaths of Udes and Hana; 10/1854 and 5/1838 partly support Rywka’s identity. Death age is approximate, not a birth record. Dobrys’s age 66 in 1858 suggests about 1791–1792 versus 1795 in page 200, whose 1836–1841 volume began about 41 years after her indicated birth. No exact birth date or personal testimony at death is available; preserve the discrepancy."
    ]
   }
  },
@@ -1861,8 +1861,8 @@ const RECORDS = [
     "Volume 1836–1841 according to the catalogue. Cannot calculate: no compilation or individual reporting date."
    ],
    "evidence": [
-    "המרשם מחזק את משפחת יעקב ואת לידות חנה, הודס, מאיר ורבקה ביחס לתעודות 22/1830, 27–28/1837, 12/1853 ו־5/1838. דף 353 חוזר על שנת יעקב ומוסיף הורים. זהו מרשם מצטבר: תעודות לידה/פטירה סמוכות לאירוע עדיפות; גיל אברם בפטירה 1085/1893 סותר את 1832, ונשאר במחלוקת.",
-    "This register supports Jakub’s household and Hana, Udes, Maier and Rywka against acts 22/1830, 27–28/1837, 12/1853 and 5/1838. Page 353 repeats Jakub’s year and adds his parents. It is cumulative: contemporary civil acts take priority; Abram’s age in death 1085/1893 conflicts with 1832 and remains unresolved."
+    "המרשם מחזק את משפחת יעקב ואת לידות חנה, הודס, מאיר ורבקה ביחס לתעודות 22/1830, 27–28/1837, 12/1853 ו־5/1838. דף 353 חוזר על שנת יעקב ומוסיף הורים. זהו מרשם מצטבר: תעודות לידה/פטירה סמוכות לאירוע עדיפות; גיל אברם בפטירה 1085/1893 סותר את 1832, ונשאר במחלוקת. השלכת התיארוך על המהימנות: אם שנת הלידה 1786 נכונה, הכרך נפתח כ־50 שנה לאחר לידת יעקב (1836), ותקופת הכיסוי מסתיימת ב־1841. לא ידוע מתי בדיוק נרשם הפרט או אם הועתק ממסמך קודם. גם שנת דובריש 1795 קדמה לפתיחת הכרך בכ־41 שנה, ואייזיק 1824 בכ־12 שנה. גילי יעקב המדווחים בלידות 21/1826, 11/1828, 22/1830 ובפטירות 27–28/1837 ו־6/1839 משתנים ואינם מאמתים את 1786 באופן עקבי; לפיכך 1786 היא שנת הלידה המפורשת המועדפת במרשם, לא שנת לידה ודאית. לגבי הילדים שנולדו בשנות ה־30 של המאה ה־19 המרשם קרוב הרבה יותר לאירוע, ותעודת לידה ישירה עדיפה אם קיימת.",
+    "This register supports Jakub’s household and Hana, Udes, Maier and Rywka against acts 22/1830, 27–28/1837, 12/1853 and 5/1838. Page 353 repeats Jakub’s year and adds his parents. It is cumulative: contemporary civil acts take priority; Abram’s age in death 1085/1893 conflicts with 1832 and remains unresolved. Reliability implication: if 1786 is correct, the volume opened about 50 years after Jakub’s birth (1836), and covers through 1841. The actual entry date and whether an earlier record was copied are unknown. Dobrys’s 1795 year precedes the opening by about 41 years; Eyzyk’s 1824 year by about 12. Jakub’s reported ages in births 21/1826, 11/1828, 22/1830 and deaths 27–28/1837 and 6/1839 vary and do not consistently support 1786; it remains the preferred explicitly recorded register year, not a proven birth year. Entries for children born in the 1830s are much closer to birth; a direct birth act takes priority when available."
    ]
   }
  },
@@ -2085,8 +2085,8 @@ const RECORDS = [
     "Volume 1864–1902 according to the catalogue. No single interval: register updated over years, through at least 1900."
    ],
    "evidence": [
-    "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה.",
-    "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act."
+    "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה. פתיחת הכרך ב־1864 היא כ־78 שנה אחרי שנת הלידה 1786 המיוחסת ליעקב וכ־40 שנה אחרי לידת אייזיק (1824). התאמת 1786 לדף 200 (1836–1841) מחזקת את עקביות הרישום, אך ייתכן שהנתון הועתק ולכן אין שני מקורות בלתי תלויים. לגבי אייזיק נרשם כאן יום לידה מלא, אולם תעודת לידה מתאימה טרם אותרה; לגבי פנחס ומושק וולק יש תעודות לידה ישירות 63/1855 ו־78/1860, והן עדיפות ליום הלידה ולהורים. אין להסיק שהאנשים מסרו את הפרטים אישית בעת פתיחת הכרך.",
+    "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act. The volume opened in 1864, about 78 years after Jakub’s indicated birth in 1786 and 40 after Eyzyk’s birth in 1824. Agreement with page 200 (1836–1841) supports consistency but may reflect copying, not two independent sources. Eyzyk’s full birth date appears here but the matching birth act is not yet found; for Pinkus and Moszek Wolf the contemporary birth acts 63/1855 and 78/1860 take precedence for date and parents. Do not infer the individuals personally supplied details when the volume opened."
    ]
   }
  },
@@ -2340,8 +2340,8 @@ const RECORDS = [
     "Volume 1887–1931 according to the catalogue. Most birth reporting intervals unknown. Chana Dina’s age correction is dated 1906; her 1913 and Laja’s 1925 transfers are later residence annotations."
    ],
    "evidence": [
-    "לידה 63/1855 ודף 353 מחזקים את פנחס; 16/1874, 421/1894 ו־980/1898 מוסיפים אינדקסים. שורה 7 מתיישבת עם נישואין 440/1912 ו־667/1928, המועדפים לגבי זהות ומקום לידת חנה דינה על כרטיס מפקד 224 (סביב 1916, תיארוך משוער) השונה, משום שנכחה בחתונתה הראשונה. 443/1911 עדיפה למקום לידת לאה; מכתב 1925 מעיד על העברת תושבות, לא על מועד חתונה. שורה 2 בוטלה.",
-    "Birth 63/1855 and page 353 corroborate Pinkus; indexes 16/1874, 421/1894 and 980/1898 add later events. Row 7 is consistent with marriages 440/1912 and 667/1928, preferable for Chana Dina’s identity and birthplace over conflicting census card 224 (circa 1916, estimated), since she attended her first wedding. Act 443/1911 takes priority for Laja’s birthplace; the 1925 letter is a residence transfer, not a wedding date. Row 2 was cancelled."
+    "לידה 63/1855 ודף 353 מחזקים את פנחס; 16/1874, 421/1894 ו־980/1898 מוסיפים אינדקסים. שורה 7 מתיישבת עם נישואין 440/1912 ו־667/1928, המועדפים לגבי זהות ומקום לידת חנה דינה על כרטיס מפקד 224 (סביב 1916, תיארוך משוער) השונה, משום שנכחה בחתונתה הראשונה. 443/1911 עדיפה למקום לידת לאה; מכתב 1925 מעיד על העברת תושבות, לא על מועד חתונה. שורה 2 בוטלה. פתיחת הכרך ב־1887 היא כ־32 שנה אחרי לידת פנחס (1855) וכ־35 שנה אחרי לידת ארלה (1852). לפנחס יש תעודת לידה 63/1855 מאותו יום שהאב חתם עליה, ולכן המרשם המאוחר משמש חיזוק ולא תחליף. פרטי ארלה נרשמו בהתבסס על מסמך רשות מ־1886 (קריאה משוערת); יש משקל להצהרה המתועדת אך אין עדיין תעודת לידה מקורית שלה. אצל חנה דינה שנת 1886 הוכנסה בתיקון המבוסס על פרוטוקול גיל מ־1906, כ־20 שנה לאחר שנת הלידה הנטענת; יש להבחין בין תיקון מנהלי לבין עדות בזמן לידה.",
+    "Birth 63/1855 and page 353 corroborate Pinkus; indexes 16/1874, 421/1894 and 980/1898 add later events. Row 7 is consistent with marriages 440/1912 and 667/1928, preferable for Chana Dina’s identity and birthplace over conflicting census card 224 (circa 1916, estimated), since she attended her first wedding. Act 443/1911 takes priority for Laja’s birthplace; the 1925 letter is a residence transfer, not a wedding date. Row 2 was cancelled. The volume opened in 1887, about 32 years after Pinkus’s birth (1855) and 35 after Erlya’s (1852). Pinkus has a same-day birth act 63/1855 signed by his father, so this later register corroborates rather than replaces it. Erlya’s details cite an 1886 municipal document (tentative reading); that documented declaration has weight but her original birth act is still missing. Chana Dina’s corrected 1886 year is based on a 1906 age protocol, about 20 years after the claimed birth; distinguish a later administrative correction from birth-time evidence."
    ]
   }
  },
@@ -2501,8 +2501,8 @@ const RECORDS = [
     "Volume 1887–1931 according to the catalogue. Cumulative updates; register closed 31 December 1930 and certified 11 October 1931, not the birth-reporting dates."
    ],
    "evidence": [
-    "המשך דף 664, לא מקור עצמאי לחנה דינה. 539/1925 מחזק את אם הלנה ומבהיר את שם החתן ועדיף לרישום הנישואין. 147/1935 ו־XXIII/1944 מחזקים את לידת וולף. הערת אזרחות 1930 מול בקשה 1935 דורשת בירור, לא הוכחה לאזרחות. פער חצי שנה בין לידות הלנה וצלל מצריך את שתי תעודות הלידה.",
-    "Continuation of page 664, not an independent source for Chana Dina. Marriage 539/1925 supports Helena’s mother and clarifies the groom, preferred for marriage details. Report 147/1935 and transport XXIII/1944 corroborate Wolf’s birth. The 1930 citizenship annotation versus 1935 application needs investigation, not proof of citizenship. Helena and Calel’s six-month birth interval requires original birth acts."
+    "המשך דף 664, לא מקור עצמאי לחנה דינה. 539/1925 מחזק את אם הלנה ומבהיר את שם החתן ועדיף לרישום הנישואין. 147/1935 ו־XXIII/1944 מחזקים את לידת וולף. הערת אזרחות 1930 מול בקשה 1935 דורשת בירור, לא הוכחה לאזרחות. פער חצי שנה בין לידות הלנה וצלל מצריך את שתי תעודות הלידה. הכרך נפתח לפני לידות הלנה (1894), צלל (1894), גרשון הנוך (1896) וולף (1898); לכן אפשר שהערכים הראשוניים נוספו קרוב ללידה, אך אין יום רישום קריא. הלנה וולף רשומים על סמך תעודות לידה, כך שיש להעדיף את התעודות עצמן אם יימצאו ולא להסתמך על חישוב מתוך המרשם. חיזוק לידת וולף ב־1935 וב־1944 מאוחר בהרבה, וייתכן שהוא נשען על אותם פרטי זיהוי. פער של שישה חודשים בין הלנה לצלל דורש בירור עצמאי.",
+    "Continuation of page 664, not an independent source for Chana Dina. Marriage 539/1925 supports Helena’s mother and clarifies the groom, preferred for marriage details. Report 147/1935 and transport XXIII/1944 corroborate Wolf’s birth. The 1930 citizenship annotation versus 1935 application needs investigation, not proof of citizenship. Helena and Calel’s six-month birth interval requires original birth acts. The volume opened before the births of Helena (1894), Calel (1894), Gerszon Henoch (1896) and Wolf (1898); initial entries could be near the births, but no readable registration day is given. Helena and Wolf are explicitly recorded from birth certificates; prefer those originals when found over inference from the register. Wolf’s corroboration in 1935 and 1944 is much later and may derive from the same identity documentation. The six-month interval between Helena and Calel needs independent evidence."
    ]
   }
  },
@@ -2660,8 +2660,8 @@ const RECORDS = [
     "Volume 1903–1931 according to the catalogue. No single reporting date; closure 31 December 1930 and administrative signature in 1931. Individual update intervals unknown."
    ],
    "evidence": [
-    "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים.",
-    "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage."
+    "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים. כרך 1903–1931 נפתח כ־43 שנה אחרי לידת מושק וולק (1860) ואף אחרי פטירתו ב־1902. לפיכך רישומו בכרך המאוחר הוא בוודאות לא עדות שנערכה במועד לידתו, וייתכן שהועתק ממרשם קודם. לידה 78/1860 ודף 353 הם מקורות עדיפים לתאריך הלידה. פרטי ילדיו ילידי 1891–1899 קדמו אף הם לפתיחת הכרך; יש לאמת אותם בתעודות המקור. פטירת פייגה ב־1913 היא עדכון בתוך תקופת הכרך ותעודה 84 מתעדת אותה יומיים לאחר האירוע.",
+    "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage. The 1903–1931 volume opened about 43 years after Moszek Wolf’s birth (1860) and after his death in 1902; this later volume is not a birth-time account and may copy an earlier register. Birth 78/1860 and page 353 are preferable for his birth date. His children born 1891–1899 also predate this volume; verify with individual acts. Fajga’s 1913 death falls within its coverage and act 84 was recorded two days afterward."
    ]
   }
  },
@@ -2820,8 +2820,8 @@ const RECORDS = [
     "Volume 1903–1931 according to the catalogue. Cumulative register: Mordka died 21 April 1921, confirmation 9 October 1921 (171 days); deletion probably 17 November 1921. Deaths in 1915 annotated in 1918. These are not civil death reporting dates."
    ],
    "evidence": [
-    "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665).",
-    "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665)."
+    "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665). כרך 1903–1931 נפתח כ־47 שנה אחרי לידת מרדקה (1856), כ־48 שנה אחרי לידת פרימטה (1855), ולאחר לידת חמשת ילדיהם הרשומים. זהו תיעוד מינהלי מאוחר, ייתכן מועתק; דף 353 משמר את הדור הקודם אך אינו בהכרח ראיה עצמאית. תאריכי הפטירה והמעבר נמסרים בהערות מתוארכות, אולם אין כאן תעודות הלידה או הנישואין המקוריות של כולם. עד לאיתורן יש לתת לנתונים מעמד של תאריכים מתועדים במרשם, לא אימות ודאי מפי ההורים.",
+    "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665). The 1903–1931 volume opened about 47 years after Mordka’s birth (1856), 48 after Prymeta’s (1855), and after the five listed children were born. This is later administrative evidence, potentially copied; page 353 preserves the earlier generation but is not necessarily independent. Dated annotations report deaths and moves, but not all original birth or marriage acts are available. Treat these as register-reported dates, not confirmed firsthand parental testimony."
    ]
   }
  },
@@ -2911,8 +2911,8 @@ const RECORDS = [
     "Card tentatively circa 1916; compilation date absent, so exact intervals cannot be calculated."
    ],
    "evidence": [
-    "כרטיס מנהלי מאוחר מאשש את האלמנות ואת שתי הבנות: 207/1915, 151/1915 ו־152/1915. תאריך פלה תואם בדיוק; אצל שרה לאה רק 1914 מפורשת. ייתכן שהכרטיס נשען על התעודות ולכן אינו אימות עצמאי ודאי. 440/1912 ו־667/1928 ודף 664 סותרים את תאריך ומקום לידת חנה דינה; עדיפות לנישואין שבהם נכחה ולשורה המתוקנת, בכפוף לאיתור תעודת לידה.",
-    "A later administrative card corroborates widowhood and both daughters: 207/1915, 151/1915 and 152/1915. Fela’s date matches exactly; only 1914 is explicit for Sara Lea. The card may derive from the acts, so independence is uncertain. Marriages 440/1912 and 667/1928 and page 664 conflict with Chana Dina’s birth details; prefer the first marriage she attended and corrected row pending birth record."
+    "כרטיס מנהלי מאוחר מאשש את האלמנות ואת שתי הבנות: 207/1915, 151/1915 ו־152/1915. תאריך פלה תואם בדיוק; אצל שרה לאה רק 1914 מפורשת. ייתכן שהכרטיס נשען על התעודות ולכן אינו אימות עצמאי ודאי. 440/1912 ו־667/1928 ודף 664 סותרים את תאריך ומקום לידת חנה דינה; עדיפות לנישואין שבהם נכחה ולשורה המתוקנת, בכפוף לאיתור תעודת לידה. אם הכרטיס הוכן סביב 1916, שנת לידת חנה דינה הרשומה בו (1890) נמסרה כ־26 שנה לאחר מכן, או הועתקה; אין ראיה מי מסר אותה. פלה ושרה לאה היו אז בערך בנות ארבע ושנתיים, ולכן נתוניהן קרובים יותר לאירוע, אך ייתכן שנלקחו מתעודות 151–152 שנרשמו בפברואר 1915. אין לראות בכרטיס מקור עצמאי אוטומטית.",
+    "A later administrative card corroborates widowhood and both daughters: 207/1915, 151/1915 and 152/1915. Fela’s date matches exactly; only 1914 is explicit for Sara Lea. The card may derive from the acts, so independence is uncertain. Marriages 440/1912 and 667/1928 and page 664 conflict with Chana Dina’s birth details; prefer the first marriage she attended and corrected row pending birth record. If prepared circa 1916, Chana Dina’s recorded 1890 birth was reported about 26 years later or copied; the informant is unknown. Fela and Sara Lea were roughly four and two, so their information is closer to birth but may derive from acts 151–152 registered in February 1915. Do not automatically treat the card as independent."
    ]
   }
  },
@@ -2992,8 +2992,8 @@ const RECORDS = [
     "Card tentatively circa 1916; exact compilation date absent."
    ],
    "evidence": [
-    "22/1878 ו־247/1921 תומכות בזיהוי דוד יוסק לפי מקום מוצא, גיל ואב; 646/1921 מוסיפה את ברוך. כרטיס זה אינו מוכיח שהילדה שרה לאיה היא אשת יונאס טורנר: GENI נותן שנת 1903 לעומת 1900 בכרטיס. אין להעדיף אינדקס משפחתי או לכפות התאמה בלי תעודה.",
-    "Marriage acts 22/1878 and 247/1921 support Dawid Josek’s identification by origin, age and father; 646/1921 adds Baruch. The card does not prove the girl Sara Laja married Jonas Turner: GENI gives 1903 versus 1900 here. Do not prefer a family tree or force the match without a record."
+    "22/1878 ו־247/1921 תומכות בזיהוי דוד יוסק לפי מקום מוצא, גיל ואב; 646/1921 מוסיפה את ברוך. כרטיס זה אינו מוכיח שהילדה שרה לאיה היא אשת יונאס טורנר: GENI נותן שנת 1903 לעומת 1900 בכרטיס. אין להעדיף אינדקס משפחתי או לכפות התאמה בלי תעודה. אם הכרטיס נערך סביב 1916, שנת לידתו של דוד יוסק (1858) קדמה לו בכ־58 שנה, ושנת 1900 של שרה לאיה בכ־16 שנה. אין ראיה שהנתונים נמסרו אישית או הועתקו. תעודת הלידה והנישואין עדיפות לפרטי יוסק; לגבי שרה לאיה חסרה תעודת לידה שתקשור אותה למשפחת טורנר.",
+    "Marriage acts 22/1878 and 247/1921 support Dawid Josek’s identification by origin, age and father; 646/1921 adds Baruch. The card does not prove the girl Sara Laja married Jonas Turner: GENI gives 1903 versus 1900 here. Do not prefer a family tree or force the match without a record. If compiled circa 1916, Dawid Josek’s recorded 1858 birth predates it by about 58 years, and Sara Laja’s 1900 by about 16. Whether directly reported or copied is unknown. Original birth and marriage acts take precedence for Josek; Sara Laja’s birth act is missing for establishing the Turner identification."
    ]
   }
  },
