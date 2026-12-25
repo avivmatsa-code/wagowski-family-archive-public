@@ -41,13 +41,15 @@ const RECORDS = [
   ],
   "signatures": "Lewek Hober (?) · Abram Bronowski (?) · ✒",
   "notes": [
-   "גיל יעקב ושמות העדים מסופקים. גילי ההורים משתנים בין הרישומים.",
-   "Jakub’s age and witness names are uncertain. Parental ages vary across the acts."
+   "גיל יעקב ושמות העדים מסופקים. גילי ההורים משתנים בין הרישומים.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+   "Jakub’s age and witness names are uncertain. Parental ages vary across the acts.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
   ],
   "related": [
    "WA-1827-D1",
    "WA-1828-B11",
-   "WA-1838-B5"
+   "WA-1838-B5",
+   "WA-1822-B74",
+   "WA-1824-B159"
   ],
   "links": {
    "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
@@ -75,8 +77,8 @@ const RECORDS = [
     "6 days from event to registration."
    ],
    "evidence": [
-    "האב יעקב הציג את הילד בחלוף שישה ימים; מקור ראשון לשם ולהורים, עדיף על שחזור מגילים מאוחרים. תעודה 11/1828 מחזקת את זוג ההורים, אך משנה את גיליהם. פטירה 1/1827 אינה מוכיחה שזה אותו ילד; השם שונה.",
-    "Father Jakub presented the child six days later: firsthand evidence for the name and parents, stronger than age-derived estimates. Act 11/1828 confirms the parental pair but reports different ages. Death 1/1827 does not establish the same child; the name differs."
+    "האב יעקב הציג את הילד בחלוף שישה ימים; מקור ראשון לשם ולהורים, עדיף על שחזור מגילים מאוחרים. תעודה 11/1828 מחזקת את זוג ההורים, אך משנה את גיליהם. פטירה 1/1827 אינה מוכיחה שזה אותו ילד; השם שונה.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+    "Father Jakub presented the child six days later: firsthand evidence for the name and parents, stronger than age-derived estimates. Act 11/1828 confirms the parental pair but reports different ages. Death 1/1827 does not establish the same child; the name differs.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
    ]
   }
  },
@@ -1081,8 +1083,8 @@ const RECORDS = [
   ],
   "signatures": "Eyzyk Wagowski · Mordka Kozłowic · ✒",
   "notes": [
-   "העד הוא יעקב וגובסקי, חייט בן 62. הוא לא חתם. יליד 1786 היה בן כ־69 ולכן הזיהוי עם הסב משוער. חתימת אייזיק נראית.",
-   "The witness is Jakób Wagowski, a tailor aged 62. He did not sign. A man born in 1786 would be about 69, making the grandfather identification tentative. Eyzyk signed."
+   "העד הוא יעקב וגובסקי, חייט בן 62. הוא לא חתם. יליד 1786 היה בן כ־69 ולכן הזיהוי עם הסב משוער. חתימת אייזיק נראית.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+   "The witness is Jakób Wagowski, a tailor aged 62. He did not sign. A man born in 1786 would be about 69, making the grandfather identification tentative. Eyzyk signed.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
   ],
   "related": [
    "WA-9880-R200",
@@ -1091,7 +1093,9 @@ const RECORDS = [
    "WA-1860-B78",
    "WA-1874-M16",
    "WA-1894-M421",
-   "WA-1898-D980"
+   "WA-1898-D980",
+   "WA-1824-B159",
+   "WA-1913-D84"
   ],
   "links": {
    "JRI-Poland": "https://jri-poland.org/record?id=0617de0b-c8c4-44bd-ba22-cbaa2dbb9e32",
@@ -1120,8 +1124,8 @@ const RECORDS = [
     "Same day (according to recorded dates)."
    ],
    "evidence": [
-    "אייזיק האב התייצב וחתם ביום הלידה. דפים 353 ו־664 מחזקים את התאריך וההורים; 78/1860 מחזקת את הזוג. לכן תעודת הלידה עדיפה לתאריך; גיל יעקב העד סותר את 1786 במרשם ואינו מוכיח שזה הסב. אינדקסי הנישואין והפטירה מוסיפים רצף מאוחר. תוספת להצלבה: דף 200 (1836–1841) רושם יעקב יליד 1786, כ־50 שנה לאחר לידתו המיוחסת; גיל עד 62 כאן היה מצביע על 1792–1793 אם מדובר באותו אדם. אף שזו עדות בזמן האירוע של פנחס, זוהי הצהרת גיל של העד ולא תעודת לידתו. סתירה זו אינה מכריעה את שנת לידת יעקב.",
-    "Father Eyzyk appeared and signed on the birth day. Pages 353 and 664 corroborate date and parentage; birth 78/1860 confirms the couple. The birth act takes priority for date; witness Jakub’s age conflicts with 1786 in the register and does not prove he was the grandfather. Marriage/death indexes add later events. Additional comparison: page 200 (1836–1841) gives Jakub’s 1786 birth, about 50 years later; witness age 62 here would imply 1792–1793 if the same man. Although contemporaneous with Pinkus’s birth, this is a witness age, not the witness’s birth act. The conflict does not settle Jakub’s birth year."
+    "אייזיק האב התייצב וחתם ביום הלידה. דפים 353 ו־664 מחזקים את התאריך וההורים; 78/1860 מחזקת את הזוג. לכן תעודת הלידה עדיפה לתאריך; גיל יעקב העד סותר את 1786 במרשם ואינו מוכיח שזה הסב. אינדקסי הנישואין והפטירה מוסיפים רצף מאוחר. תוספת להצלבה: דף 200 (1836–1841) רושם יעקב יליד 1786, כ־50 שנה לאחר לידתו המיוחסת; גיל עד 62 כאן היה מצביע על 1792–1793 אם מדובר באותו אדם. אף שזו עדות בזמן האירוע של פנחס, זוהי הצהרת גיל של העד ולא תעודת לידתו. סתירה זו אינה מכריעה את שנת לידת יעקב.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+    "Father Eyzyk appeared and signed on the birth day. Pages 353 and 664 corroborate date and parentage; birth 78/1860 confirms the couple. The birth act takes priority for date; witness Jakub’s age conflicts with 1786 in the register and does not prove he was the grandfather. Marriage/death indexes add later events. Additional comparison: page 200 (1836–1841) gives Jakub’s 1786 birth, about 50 years later; witness age 62 here would imply 1792–1793 if the same man. Although contemporaneous with Pinkus’s birth, this is a witness age, not the witness’s birth act. The conflict does not settle Jakub’s birth year.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
    ]
   }
  },
@@ -1192,13 +1196,14 @@ const RECORDS = [
   ],
   "signatures": "Eliasz Berek Horyn · Fiszel Lipski (?) · ✒",
   "notes": [
-   "רודה רבקה ושרה רבקה עשויות להיות אותה אישה. הנוסח בשם ליפסקי פוענח בחלקו. התאריך דהוי.",
-   "Ruda Rywka and Sura Rywka may be the same woman. The wording for Lipski is partly unread. Date faded."
+   "רודה רבקה ושרה רבקה עשויות להיות אותה אישה. הנוסח בשם ליפסקי פוענח בחלקו. התאריך דהוי.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.",
+   "Ruda Rywka and Sura Rywka may be the same woman. The wording for Lipski is partly unread. Date faded.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son."
   ],
   "related": [
    "WA-1854-M10",
    "WA-9880-R200",
-   "WA-1838-B5"
+   "WA-1838-B5",
+   "WA-1822-B74"
   ],
   "links": {
    "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
@@ -1214,8 +1219,8 @@ const RECORDS = [
     "Same day per text; date faint."
    ],
    "evidence": [
-    "שני מצהירים ורישום אימות הפטירה סמוך לאירוע; המקור חזק לפטירה ולבעל. דף 200 מחזק את הילדים ומוסיף את פטירת הודס וחנה קודם לכן; 10/1854 ו־5/1838 תומכות באופן חלקי בזיהוי רבקה. גיל המוות משוער, לא תעודת לידה. גיל דובריש 66 ב־1858 מתיישב עם לידה בקירוב 1791–1792 לעומת 1795 בדף 200, שתקופת הכיסוי 1836–1841 החלה כ־41 שנה אחרי השנה המיוחסת. אין כאן תאריך לידה מדויק או עדותה האישית בפטירה; יש לשמור את הפער.",
-    "Two declarants and recorded verification close to the event make this strong for death and spouse. Page 200 corroborates children and the earlier deaths of Udes and Hana; 10/1854 and 5/1838 partly support Rywka’s identity. Death age is approximate, not a birth record. Dobrys’s age 66 in 1858 suggests about 1791–1792 versus 1795 in page 200, whose 1836–1841 volume began about 41 years after her indicated birth. No exact birth date or personal testimony at death is available; preserve the discrepancy."
+    "שני מצהירים ורישום אימות הפטירה סמוך לאירוע; המקור חזק לפטירה ולבעל. דף 200 מחזק את הילדים ומוסיף את פטירת הודס וחנה קודם לכן; 10/1854 ו־5/1838 תומכות באופן חלקי בזיהוי רבקה. גיל המוות משוער, לא תעודת לידה. גיל דובריש 66 ב־1858 מתיישב עם לידה בקירוב 1791–1792 לעומת 1795 בדף 200, שתקופת הכיסוי 1836–1841 החלה כ־41 שנה אחרי השנה המיוחסת. אין כאן תאריך לידה מדויק או עדותה האישית בפטירה; יש לשמור את הפער.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.",
+    "Two declarants and recorded verification close to the event make this strong for death and spouse. Page 200 corroborates children and the earlier deaths of Udes and Hana; 10/1854 and 5/1838 partly support Rywka’s identity. Death age is approximate, not a birth record. Dobrys’s age 66 in 1858 suggests about 1791–1792 versus 1795 in page 200, whose 1836–1841 volume began about 41 years after her indicated birth. No exact birth date or personal testimony at death is available; preserve the discrepancy.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son."
    ]
   }
  },
@@ -1794,8 +1799,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "יעקב יליד סטריקוב 1786 לפי הפנקס. 20 בינואר 1835 משותף למאיר בינם ולהודס, אולי תאומים. אין כאן תעודות לידה. טווח השנים בקטלוג הארכיון: 1836–1841 (לודז׳, העיר העתיקה, 39/221/0/3.2.3/9880). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
-   "The register places Jakub’s birth in Stryków in 1786. Majer Binem and Hudes share 20 January 1835, possibly twins. These are register entries. Archival catalogue coverage: 1836–1841 (Łódź, Old Town, 39/221/0/3.2.3/9880). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
+   "יעקב יליד סטריקוב 1786 לפי הפנקס. 20 בינואר 1835 משותף למאיר בינם ולהודס, אולי תאומים. אין כאן תעודות לידה. טווח השנים בקטלוג הארכיון: 1836–1841 (לודז׳, העיר העתיקה, 39/221/0/3.2.3/9880). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.",
+   "The register places Jakub’s birth in Stryków in 1786. Majer Binem and Hudes share 20 January 1835, possibly twins. These are register entries. Archival catalogue coverage: 1836–1841 (Łódź, Old Town, 39/221/0/3.2.3/9880). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son."
   ],
   "related": [
    "WA-1837-D27",
@@ -1809,7 +1814,10 @@ const RECORDS = [
    "WA-1858-D4",
    "WA-book-L26",
    "WA-book-L207",
-   "WA-1893-D1085"
+   "WA-1893-D1085",
+   "WA-1822-B74",
+   "WA-1824-B159",
+   "WA-1824-D61"
   ],
   "links": {
    "Szukaj w Archiwach · 39/221/0/3.2.3/9880 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207945",
@@ -1861,8 +1869,8 @@ const RECORDS = [
     "Volume 1836–1841 according to the catalogue. Cannot calculate: no compilation or individual reporting date."
    ],
    "evidence": [
-    "המרשם מחזק את משפחת יעקב ואת לידות חנה, הודס, מאיר ורבקה ביחס לתעודות 22/1830, 27–28/1837, 12/1853 ו־5/1838. דף 353 חוזר על שנת יעקב ומוסיף הורים. זהו מרשם מצטבר: תעודות לידה/פטירה סמוכות לאירוע עדיפות; גיל אברם בפטירה 1085/1893 סותר את 1832, ונשאר במחלוקת. השלכת התיארוך על המהימנות: אם שנת הלידה 1786 נכונה, הכרך נפתח כ־50 שנה לאחר לידת יעקב (1836), ותקופת הכיסוי מסתיימת ב־1841. לא ידוע מתי בדיוק נרשם הפרט או אם הועתק ממסמך קודם. גם שנת דובריש 1795 קדמה לפתיחת הכרך בכ־41 שנה, ואייזיק 1824 בכ־12 שנה. גילי יעקב המדווחים בלידות 21/1826, 11/1828, 22/1830 ובפטירות 27–28/1837 ו־6/1839 משתנים ואינם מאמתים את 1786 באופן עקבי; לפיכך 1786 היא שנת הלידה המפורשת המועדפת במרשם, לא שנת לידה ודאית. לגבי הילדים שנולדו בשנות ה־30 של המאה ה־19 המרשם קרוב הרבה יותר לאירוע, ותעודת לידה ישירה עדיפה אם קיימת.",
-    "This register supports Jakub’s household and Hana, Udes, Maier and Rywka against acts 22/1830, 27–28/1837, 12/1853 and 5/1838. Page 353 repeats Jakub’s year and adds his parents. It is cumulative: contemporary civil acts take priority; Abram’s age in death 1085/1893 conflicts with 1832 and remains unresolved. Reliability implication: if 1786 is correct, the volume opened about 50 years after Jakub’s birth (1836), and covers through 1841. The actual entry date and whether an earlier record was copied are unknown. Dobrys’s 1795 year precedes the opening by about 41 years; Eyzyk’s 1824 year by about 12. Jakub’s reported ages in births 21/1826, 11/1828, 22/1830 and deaths 27–28/1837 and 6/1839 vary and do not consistently support 1786; it remains the preferred explicitly recorded register year, not a proven birth year. Entries for children born in the 1830s are much closer to birth; a direct birth act takes priority when available."
+    "המרשם מחזק את משפחת יעקב ואת לידות חנה, הודס, מאיר ורבקה ביחס לתעודות 22/1830, 27–28/1837, 12/1853 ו־5/1838. דף 353 חוזר על שנת יעקב ומוסיף הורים. זהו מרשם מצטבר: תעודות לידה/פטירה סמוכות לאירוע עדיפות; גיל אברם בפטירה 1085/1893 סותר את 1832, ונשאר במחלוקת. השלכת התיארוך על המהימנות: אם שנת הלידה 1786 נכונה, הכרך נפתח כ־50 שנה לאחר לידת יעקב (1836), ותקופת הכיסוי מסתיימת ב־1841. לא ידוע מתי בדיוק נרשם הפרט או אם הועתק ממסמך קודם. גם שנת דובריש 1795 קדמה לפתיחת הכרך בכ־41 שנה, ואייזיק 1824 בכ־12 שנה. גילי יעקב המדווחים בלידות 21/1826, 11/1828, 22/1830 ובפטירות 27–28/1837 ו־6/1839 משתנים ואינם מאמתים את 1786 באופן עקבי; לפיכך 1786 היא שנת הלידה המפורשת המועדפת במרשם, לא שנת לידה ודאית. לגבי הילדים שנולדו בשנות ה־30 של המאה ה־19 המרשם קרוב הרבה יותר לאירוע, ותעודת לידה ישירה עדיפה אם קיימת.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.",
+    "This register supports Jakub’s household and Hana, Udes, Maier and Rywka against acts 22/1830, 27–28/1837, 12/1853 and 5/1838. Page 353 repeats Jakub’s year and adds his parents. It is cumulative: contemporary civil acts take priority; Abram’s age in death 1085/1893 conflicts with 1832 and remains unresolved. Reliability implication: if 1786 is correct, the volume opened about 50 years after Jakub’s birth (1836), and covers through 1841. The actual entry date and whether an earlier record was copied are unknown. Dobrys’s 1795 year precedes the opening by about 41 years; Eyzyk’s 1824 year by about 12. Jakub’s reported ages in births 21/1826, 11/1828, 22/1830 and deaths 27–28/1837 and 6/1839 vary and do not consistently support 1786; it remains the preferred explicitly recorded register year, not a proven birth year. Entries for children born in the 1830s are much closer to birth; a direct birth act takes priority when available.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son."
    ]
   }
  },
@@ -1962,8 +1970,8 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה. טווח השנים בקטלוג הארכיון: 1864–1902 (לודז׳, רובע I, 39/221/0/3.2.3/9893). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
-   "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda. Archival catalogue coverage: 1864–1902 (Łódź, district I, 39/221/0/3.2.3/9893). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
+   "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה. טווח השנים בקטלוג הארכיון: 1864–1902 (לודז׳, רובע I, 39/221/0/3.2.3/9893). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.",
+   "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda. Archival catalogue coverage: 1864–1902 (Łódź, district I, 39/221/0/3.2.3/9893). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence."
   ],
   "related": [
    "WA-1839-D6",
@@ -1973,7 +1981,10 @@ const RECORDS = [
    "WA-78-R664",
    "WA-26-R3",
    "WA-26-R12",
-   "WA-1913-D84"
+   "WA-1913-D84",
+   "WA-1824-B159",
+   "WA-1824-D61",
+   "WA-1921-D598"
   ],
   "links": {
    "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959",
@@ -2085,8 +2096,8 @@ const RECORDS = [
     "Volume 1864–1902 according to the catalogue. No single interval: register updated over years, through at least 1900."
    ],
    "evidence": [
-    "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה. פתיחת הכרך ב־1864 היא כ־78 שנה אחרי שנת הלידה 1786 המיוחסת ליעקב וכ־40 שנה אחרי לידת אייזיק (1824). התאמת 1786 לדף 200 (1836–1841) מחזקת את עקביות הרישום, אך ייתכן שהנתון הועתק ולכן אין שני מקורות בלתי תלויים. לגבי אייזיק נרשם כאן יום לידה מלא, אולם תעודת לידה מתאימה טרם אותרה; לגבי פנחס ומושק וולק יש תעודות לידה ישירות 63/1855 ו־78/1860, והן עדיפות ליום הלידה ולהורים. אין להסיק שהאנשים מסרו את הפרטים אישית בעת פתיחת הכרך.",
-    "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act. The volume opened in 1864, about 78 years after Jakub’s indicated birth in 1786 and 40 after Eyzyk’s birth in 1824. Agreement with page 200 (1836–1841) supports consistency but may reflect copying, not two independent sources. Eyzyk’s full birth date appears here but the matching birth act is not yet found; for Pinkus and Moszek Wolf the contemporary birth acts 63/1855 and 78/1860 take precedence for date and parents. Do not infer the individuals personally supplied details when the volume opened."
+    "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה. פתיחת הכרך ב־1864 היא כ־78 שנה אחרי שנת הלידה 1786 המיוחסת ליעקב וכ־40 שנה אחרי לידת אייזיק (1824). התאמת 1786 לדף 200 (1836–1841) מחזקת את עקביות הרישום, אך ייתכן שהנתון הועתק ולכן אין שני מקורות בלתי תלויים. לגבי אייזיק נרשם כאן יום לידה מלא, אולם תעודת לידה מתאימה טרם אותרה; לגבי פנחס ומושק וולק יש תעודות לידה ישירות 63/1855 ו־78/1860, והן עדיפות ליום הלידה ולהורים. אין להסיק שהאנשים מסרו את הפרטים אישית בעת פתיחת הכרך.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.",
+    "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act. The volume opened in 1864, about 78 years after Jakub’s indicated birth in 1786 and 40 after Eyzyk’s birth in 1824. Agreement with page 200 (1836–1841) supports consistency but may reflect copying, not two independent sources. Eyzyk’s full birth date appears here but the matching birth act is not yet found; for Pinkus and Moszek Wolf the contemporary birth acts 63/1855 and 78/1860 take precedence for date and parents. Do not infer the individuals personally supplied details when the volume opened.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence."
    ]
   }
  },
@@ -2435,7 +2446,8 @@ const RECORDS = [
    "WA-1935-A147",
    "WA-1944-T23",
    "WA-press-011",
-   "WA-press-012"
+   "WA-press-012",
+   "WA-1915-D1220"
   ],
   "links": {
    "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610",
@@ -2583,8 +2595,8 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
-   "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
+   "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+   "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
   ],
   "related": [
    "WA-1860-B78",
@@ -2595,7 +2607,8 @@ const RECORDS = [
    "WA-press-007",
    "WA-press-008",
    "WA-press-009",
-   "WA-press-010"
+   "WA-press-010",
+   "WA-1926-M469"
   ],
   "links": {
    "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
@@ -2660,8 +2673,8 @@ const RECORDS = [
     "Volume 1903–1931 according to the catalogue. No single reporting date; closure 31 December 1930 and administrative signature in 1931. Individual update intervals unknown."
    ],
    "evidence": [
-    "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים. כרך 1903–1931 נפתח כ־43 שנה אחרי לידת מושק וולק (1860) ואף אחרי פטירתו ב־1902. לפיכך רישומו בכרך המאוחר הוא בוודאות לא עדות שנערכה במועד לידתו, וייתכן שהועתק ממרשם קודם. לידה 78/1860 ודף 353 הם מקורות עדיפים לתאריך הלידה. פרטי ילדיו ילידי 1891–1899 קדמו אף הם לפתיחת הכרך; יש לאמת אותם בתעודות המקור. פטירת פייגה ב־1913 היא עדכון בתוך תקופת הכרך ותעודה 84 מתעדת אותה יומיים לאחר האירוע.",
-    "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage. The 1903–1931 volume opened about 43 years after Moszek Wolf’s birth (1860) and after his death in 1902; this later volume is not a birth-time account and may copy an earlier register. Birth 78/1860 and page 353 are preferable for his birth date. His children born 1891–1899 also predate this volume; verify with individual acts. Fajga’s 1913 death falls within its coverage and act 84 was recorded two days afterward."
+    "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים. כרך 1903–1931 נפתח כ־43 שנה אחרי לידת מושק וולק (1860) ואף אחרי פטירתו ב־1902. לפיכך רישומו בכרך המאוחר הוא בוודאות לא עדות שנערכה במועד לידתו, וייתכן שהועתק ממרשם קודם. לידה 78/1860 ודף 353 הם מקורות עדיפים לתאריך הלידה. פרטי ילדיו ילידי 1891–1899 קדמו אף הם לפתיחת הכרך; יש לאמת אותם בתעודות המקור. פטירת פייגה ב־1913 היא עדכון בתוך תקופת הכרך ותעודה 84 מתעדת אותה יומיים לאחר האירוע.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+    "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage. The 1903–1931 volume opened about 43 years after Moszek Wolf’s birth (1860) and after his death in 1902; this later volume is not a birth-time account and may copy an earlier register. Birth 78/1860 and page 353 are preferable for his birth date. His children born 1891–1899 also predate this volume; verify with individual acts. Fajga’s 1913 death falls within its coverage and act 84 was recorded two days afterward.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
    ]
   }
  },
@@ -2746,11 +2759,14 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
-   "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
+   "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.",
+   "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence."
   ],
   "related": [
-   "WA-9893-R353"
+   "WA-9893-R353",
+   "WA-1921-D598",
+   "WA-1915-D1647",
+   "WA-1915-D1220"
   ],
   "links": {
    "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
@@ -2820,8 +2836,8 @@ const RECORDS = [
     "Volume 1903–1931 according to the catalogue. Cumulative register: Mordka died 21 April 1921, confirmation 9 October 1921 (171 days); deletion probably 17 November 1921. Deaths in 1915 annotated in 1918. These are not civil death reporting dates."
    ],
    "evidence": [
-    "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665). כרך 1903–1931 נפתח כ־47 שנה אחרי לידת מרדקה (1856), כ־48 שנה אחרי לידת פרימטה (1855), ולאחר לידת חמשת ילדיהם הרשומים. זהו תיעוד מינהלי מאוחר, ייתכן מועתק; דף 353 משמר את הדור הקודם אך אינו בהכרח ראיה עצמאית. תאריכי הפטירה והמעבר נמסרים בהערות מתוארכות, אולם אין כאן תעודות הלידה או הנישואין המקוריות של כולם. עד לאיתורן יש לתת לנתונים מעמד של תאריכים מתועדים במרשם, לא אימות ודאי מפי ההורים.",
-    "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665). The 1903–1931 volume opened about 47 years after Mordka’s birth (1856), 48 after Prymeta’s (1855), and after the five listed children were born. This is later administrative evidence, potentially copied; page 353 preserves the earlier generation but is not necessarily independent. Dated annotations report deaths and moves, but not all original birth or marriage acts are available. Treat these as register-reported dates, not confirmed firsthand parental testimony."
+    "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665). כרך 1903–1931 נפתח כ־47 שנה אחרי לידת מרדקה (1856), כ־48 שנה אחרי לידת פרימטה (1855), ולאחר לידת חמשת ילדיהם הרשומים. זהו תיעוד מינהלי מאוחר, ייתכן מועתק; דף 353 משמר את הדור הקודם אך אינו בהכרח ראיה עצמאית. תאריכי הפטירה והמעבר נמסרים בהערות מתוארכות, אולם אין כאן תעודות הלידה או הנישואין המקוריות של כולם. עד לאיתורן יש לתת לנתונים מעמד של תאריכים מתועדים במרשם, לא אימות ודאי מפי ההורים.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.",
+    "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665). The 1903–1931 volume opened about 47 years after Mordka’s birth (1856), 48 after Prymeta’s (1855), and after the five listed children were born. This is later administrative evidence, potentially copied; page 353 preserves the earlier generation but is not necessarily independent. Dated annotations report deaths and moves, but not all original birth or marriage acts are available. Treat these as register-reported dates, not confirmed firsthand parental testimony.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence."
    ]
   }
  },
@@ -3161,11 +3177,12 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "שולי העמוד חסרים. אין זיהוי משפחתי. זליג בן השלוש ב־1824 אינו אביו של יעקב.",
-   "The margin is missing. Kinship unknown. Zelig aged three in 1824 cannot be Jakub’s father."
+   "25.12.2026: תעודה 61/1824 מוכיחה שזליג בן השלוש היה בנם של יעקב ודובריש וגובסקי. הפטירה ב־8 באפריל, הרישום ב־9 באפריל, היום המופיע גם בספר. הוא אינו אביו של יעקב.",
+   "25 Dec 2026: Act 61/1824 proves that three-year-old Zelek was the son of Jakub and Dobrys Wagowski. Death 8 April, recorded 9 April, the date also appearing in the book. He was not Jakub’s father."
   ],
   "related": [
-   "WA-9880-R200"
+   "WA-9880-R200",
+   "WA-1824-D61"
   ],
   "links": {
    "JewishGen · Zelig Wagowski 1824 (transcribed index)": "https://groups.jewishgen.org/g/main/message/273430",
@@ -3192,8 +3209,8 @@ const RECORDS = [
     "Published in 1938, decades after events. Initial reporting date unknown."
    ],
    "evidence": [
-    "ספר היסטורי משנת 1938, לא פנקס בן זמנו של האירוע. דף 200 מספק הקשר לדורות הראשונים, אך אינו קושר את זליג בן השלוש לשושלת. לפטירה והורות עדיפים מסמכי המעמד האזרחי בני הזמן.",
-    "Historical book from 1938, not a contemporary register. Page 200 gives early family context but does not link the three-year-old Zelig to the lineage. Contemporary civil acts take priority for death and parentage."
+    "25.12.2026: תעודה 61/1824 מוכיחה שזליג בן השלוש היה בנם של יעקב ודובריש וגובסקי. הפטירה ב־8 באפריל, הרישום ב־9 באפריל, היום המופיע גם בספר. הוא אינו אביו של יעקב.",
+    "25 Dec 2026: Act 61/1824 proves that three-year-old Zelek was the son of Jakub and Dobrys Wagowski. Death 8 April, recorded 9 April, the date also appearing in the book. He was not Jakub’s father."
    ]
   }
  },
@@ -3229,8 +3246,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "הספר מסייג את הזיהוי במילה Prawdopodobnie. הקטע נמשך בעמוד הבא. פנקס הקהילות מזכיר את הנהגת החייטים ב־1843. אתר השטעטל הווירטואלי מזכיר את קבורת יעקב. אלו מקורות משניים.",
-   "The book qualifies the identification with Prawdopodobnie. Continued on the next page. Pinkas Poland discusses the tailors’ leadership in 1843. Virtual Shtetl mentions Jakub’s burial. Both are secondary sources."
+   "הספר מסייג את הזיהוי במילה Prawdopodobnie. הקטע נמשך בעמוד הבא. פנקס הקהילות מזכיר את הנהגת החייטים ב־1843. אתר השטעטל הווירטואלי מזכיר את קבורת יעקב. אלו מקורות משניים.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+   "The book qualifies the identification with Prawdopodobnie. Continued on the next page. Pinkas Poland discusses the tailors’ leadership in 1843. Virtual Shtetl mentions Jakub’s burial. Both are secondary sources.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
   ],
   "related": [
    "WA-9880-R200",
@@ -3262,8 +3279,8 @@ const RECORDS = [
     "Published in 1938: about 110 years after the 1828 episode and 95 after 1843."
    ],
    "evidence": [
-    "עמ׳ 208 ממשיך את אותה הערה, אינו ראיה עצמאית. דף 200 מחזק את מקצוע החייט ובעלות הבית; פנקס הקהילות מוסיף הנהגה ב־1843. כיוון שהספר כותב 'ככל הנראה', אין להפוך את הזיהוי לוודאי או להעדיף אותו על מרשם מקורי.",
-    "Page 208 continues the same note and is not independent. Register 200 supports tailoring and house ownership; Pinkas adds the 1843 leadership. The book says 'probably', so the identification must remain qualified and not override original registers."
+    "עמ׳ 208 ממשיך את אותה הערה, אינו ראיה עצמאית. דף 200 מחזק את מקצוע החייט ובעלות הבית; פנקס הקהילות מוסיף הנהגה ב־1843. כיוון שהספר כותב 'ככל הנראה', אין להפוך את הזיהוי לוודאי או להעדיף אותו על מרשם מקורי.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+    "Page 208 continues the same note and is not independent. Register 200 supports tailoring and house ownership; Pinkas adds the 1843 leadership. The book says 'probably', so the identification must remain qualified and not override original registers.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
    ]
   }
  },
@@ -3299,8 +3316,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "הערה 543 מפנה לפרידמן. אין הוכחה לקשר בין רחל אנגל בהערה אחרת למשפחה זו.",
-   "Note 543 cites Friedman. A link to Rachel Engel in another note is unproved."
+   "הערה 543 מפנה לפרידמן. אין הוכחה לקשר בין רחל אנגל בהערה אחרת למשפחה זו.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+   "Note 543 cites Friedman. A link to Rachel Engel in another note is unproved.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
   ],
   "related": [
    "WA-book-L207"
@@ -3329,8 +3346,8 @@ const RECORDS = [
     "Published in 1938; continuation of the same note on nineteenth-century events, not a contemporary report."
    ],
    "evidence": [
-    "המשך עמ׳ 207 ותלות במקור פרידמן. דף 200 מחזק את ההקשר של חייט ובעל בית. אין מידע חדש עצמאי על הורות או תאריך לידה; אין לקשור משפחת אנגל מן הסמיכות.",
-    "Continuation of page 207, dependent on Friedman. Register 200 corroborates tailoring and house ownership. No independent new evidence on parentage or birth date; adjacent Engel material does not establish kinship."
+    "המשך עמ׳ 207 ותלות במקור פרידמן. דף 200 מחזק את ההקשר של חייט ובעל בית. אין מידע חדש עצמאי על הורות או תאריך לידה; אין לקשור משפחת אנגל מן הסמיכות.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
+    "Continuation of page 207, dependent on Friedman. Register 200 corroborates tailoring and house ownership. No independent new evidence on parentage or birth date; adjacent Engel material does not establish kinship.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
    ]
   }
  },
@@ -4250,10 +4267,11 @@ const RECORDS = [
  {
   "id": "WA-1913-D84",
   "title": [
-   "פייגה מחלה בלומנשטיין",
-   "Fajga Machla Blumenstein"
+   "פטירת פייגה מחלה וגובסקה לבית בלומנשטיין",
+   "Death of Fajga Machla Wagowska née Blumenstein"
   ],
   "type": "D",
+  "kind": "primary",
   "number": "84",
   "event": "1913-01-24",
   "written": "1913-01-26",
@@ -4271,48 +4289,50 @@ const RECORDS = [
    {
     "person": "he",
     "role": "w",
-    "probable": true
+    "probable": false
    }
+  ],
+  "relations": [],
+  "source": "Łódź State Archive · 39/1568/0 · 1913ca · act 84 · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נרשם בלודז׳ ב־13/26 בינואר 1913 בשעה 11 בבוקר. התייצב רב המקום יוסק/יושקו מנחם סגל (קריאה מסויגת) בנוכחות אברהם הבר בן 63 וברקו מונש מילגרם בן 39, סוחרים תושבי לודז׳. הצהיר כי ב־11/24 בינואר בשעה 9 בערב נפטרה בלודז׳ פייגה מחלה וגובסקה, בת 83, ילידת העיירה אויאזד, בת קלמן ורבקה לאה לבית בלומנשטיין (קריאת קלמן מסויגת), אלמנת אייזיק וגובסקי, שחיה עם ילדיה, תושבת קבע לודז׳. לאחר אימות הפטירה נכתב, הוקרא ונחתם המסמך בידי הפקיד והמשתתפים.",
+   "Registered in Łódź on 13/26 January 1913 at 11 a.m. Local rabbi Josek/Joszko Menachem Segal (tentative given name) appeared with Abram Heber (63) and Berek Munesh Milgram (39), local merchants. He declared that at 9 p.m. on 11/24 January Fajga Machla Wagowska, aged 83, born Ujazd, daughter of Kalman and Rywka Laja Blumenstein (Kalman reading tentative), widow of Eyzyk Wagowski and living with her children, a permanent Łódź resident, died in Łódź. After confirming death, the act was drawn up, read and signed by the registrar and participants."
+  ],
+  "notes": [
+   "תאריך הפטירה, מקום הלידה והאלמנות תואמים מרשמי 353 (1864–1902) ו־3 (1903–1931). שם האב קלמן בתעודה (קריאה מסויגת) סותר את וולף בשני המרשמים; שם האם רבקה לאה מוסיף שם שני אפשרי. בנוסף, תעודת פטירת בנה מרדכי יוסף 598/1921 נותנת שם נעורים אחר לאמו ולרעייתו. אין לשנות הורות או שמות נעורים על סמך תעודות פטירה מאוחרות בלבד.",
+   "Death date, birthplace and widowhood agree with registers 353 (1864–1902) and 3 (1903–1931). Father Kalman (tentative reading) conflicts with Wolf in both registers; mother Rywka Laja adds possible second name. Death act 598/1921 for her son also gives conflicting maiden names for his mother and wife. Do not overwrite parentage or maiden names solely on later death reports."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0083-0086.jpg&sy=1913ca",
+   "JRI-Poland": "https://jri-poland.org/record?id=7c9cad99-1224-45c5-8ec6-56f5fb2d0e79"
+  },
+  "related": [
+   "WA-9893-R353",
+   "WA-26-R3",
+   "WA-1921-D598",
+   "WA-1855-B63"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יומיים בין הפטירה לרישום.",
+    "Two days from death to registration."
+   ],
+   "evidence": [
+    "המקור מאמת פטירה ומחזק זיהוי מול מרשמי האוכלוסין; הרב והעדים דיווחו לאחר המוות ולא היו בעלי הדבר לגבי הלידה לפני 83 שנה. מרשמי האוכלוסין והמקורות הקדומים עדיפים לבירור שמות ההורים.",
+    "Original confirms death and identity compared with population registers. Rabbi and witnesses report after death, not firsthand participants in birth 83 years earlier. Earlier records and population registers are stronger for parents’ names."
+   ]
+  },
+  "places": [
+   "Łódź",
+   "Ujazd"
   ],
   "families": [
    "Wagowski",
    "Blumenstein"
   ],
-  "places": [
-   "Łódź",
-   "Ujazd"
-  ],
   "scan": "scans/WA-1913-D84.jpg",
-  "source": "Łódź · 1913-D84",
-  "kind": "summary",
-  "text": [
-   "פייגה מחלה וגובסקי לבית בלומנשטיין, כבת 83, ילידת אויאזד, אלמנת אייזיק וגובסקי, נפטרה ב־11/24 בינואר 1913. התעודה נרשמה ב־13/26 בינואר בשעה 11 בבוקר. שמות הוריה נקראים אולי קלמן ורבקה לאה בלומנשטיין.",
-   "Fajga Machla Wagowska née Blumenstein, about 83, born in Ujazd, widow of Ajzyk Wagowski, died on 11/24 January 1913. Registration took place on 13/26 January at 11 a.m. Her parents’ names may read Kalman and Rywka Lea Blumenstein."
-  ],
-  "signatures": "A. Heber (?) · ✒",
-  "notes": [
-   "שם האב האפשרי קלמן סותר את וולף בפנקסים. פענוח השמות טרם הוכרע. תאריך הפטירה תואם לדף 3. בתחתית חתימות הפקיד, הרב ושני עדים. הבר הוא קריאה משוערת.",
-   "The possible reading Kalman conflicts with Wolf in the registers. Names unresolved. Date of death matches folio 3. The official, rabbi and two witnesses signed. Heber is tentative."
-  ],
-  "related": [
-   "WA-9893-R353",
-   "WA-26-R3"
-  ],
-  "links": {
-   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0083-0086.jpg&sy=1913ca",
-   "JRI-Poland": "https://jri-poland.org/record?id=7c9cad99-1224-45c5-8ec6-56f5fb2d0e79"
-  },
   "transcript": null,
-  "researchAssessment": {
-   "delay": [
-    "2 ימים לאחר האירוע ועד הרישום.",
-    "2 days from event to registration."
-   ],
-   "evidence": [
-    "סיכום תעודת פטירה סמוכה לאירוע. דף 3 חוזר על 24.1.1913, ודף 353 מחזק את שם הנעורים ועיר הלידה. שם האב האפשרי קלמן סותר את וולף בשני המרשמים; הפטירה אינה עדות מפי פייגה עצמה. יש להעדיף תעודת לידה/נישואין שלה אם תימצא, ולא להכריע לפי קריאה מסופקת.",
-    "Summary of a death act close to the event. Page 3 repeats 24 January 1913; page 353 supports maiden name and birthplace. Tentative father Kalman conflicts with Wolf in both registers; death is not testimony from Fajga herself. Prefer her own birth/marriage record if found, not an uncertain reading."
-   ]
-  }
+  "signatures": "Civil registrar · Menachem Segal · Abram Heber · Berek Munesh Milgram"
  },
  {
   "id": "WA-1911-M443",
@@ -5203,8 +5223,8 @@ const RECORDS = [
    "Izrael, also called Ezriel Józef Wagowski, and wife Gitla née Wołkowicz agreed to separate existing assets and share acquisitions. Jeżewski deed 1600. Business at 50 Piotrkowska."
   ],
   "notes": [
-   "התאמה חזקה לשני שמות בדף 3. יום הפרסום לא הוכרע. ההודעה נפרדת מהחוזה.",
-   "Strong match to both names on folio 3. Publication day unknown. Notice distinct from deed."
+   "התאמה חזקה לשני שמות בדף 3. יום הפרסום לא הוכרע. ההודעה נפרדת מהחוזה.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+   "Strong match to both names on folio 3. Publication day unknown. Notice distinct from deed.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
   ],
   "links": {
    "Obwieszczenia publiczne": "https://jbc.bj.uj.edu.pl/Content/430624/PDF/NDIGCZAS019313_67776878.pdf#page=18",
@@ -5240,7 +5260,8 @@ const RECORDS = [
   ],
   "related": [
    "WA-26-R3",
-   "WA-press-005"
+   "WA-press-005",
+   "WA-1926-M469"
   ],
   "scan": null,
   "kind": "ocr",
@@ -5262,8 +5283,8 @@ const RECORDS = [
     "Agreement dated 23 June 1926; publication day unverified, exact interval unknown."
    ],
    "evidence": [
-    "דף 3 נותן את עזריאל יוסף וגיטלה לבית וולקוביץ׳, ושני שמותיהם בהסכם מחזקים את הזוגיות יותר מאשר סמיכות שורות במרשם. ההודעה אינה החוזה עצמו. 005 אינה הוכחה לאותו עסק בגלל כתובת אחרת.",
-    "Page 3 lists Ezriel Josek and Gitla née Wolkowicz; matching both names in the agreement supports marriage more strongly than adjacent register rows. The notice is not the contract itself. Notice 005 does not establish the same firm because the address differs."
+    "דף 3 נותן את עזריאל יוסף וגיטלה לבית וולקוביץ׳, ושני שמותיהם בהסכם מחזקים את הזוגיות יותר מאשר סמיכות שורות במרשם. ההודעה אינה החוזה עצמו. 005 אינה הוכחה לאותו עסק בגלל כתובת אחרת.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+    "Page 3 lists Ezriel Josek and Gitla née Wolkowicz; matching both names in the agreement supports marriage more strongly than adjacent register rows. The notice is not the contract itself. Notice 005 does not establish the same firm because the address differs.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
    ]
   }
  },
@@ -5450,8 +5471,8 @@ const RECORDS = [
    "The Józef Wagowski clothing manufacturer and retailer at 37 Wrocławska was registered to Ezriel Józef Wagowski."
   ],
   "notes": [
-   "שם מלא נדיר וקשר עסקי. הורי הבעלים אינם מצוינים.",
-   "Rare full name and business connection. Owner’s parents unspecified."
+   "שם מלא נדיר וקשר עסקי. הורי הבעלים אינם מצוינים.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+   "Rare full name and business connection. Owner’s parents unspecified.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
   ],
   "links": {
    "Monitor Polski": "https://dziennikustaw.gov.pl/M1938122000000.pdf#page=5"
@@ -5482,7 +5503,8 @@ const RECORDS = [
    "WA-26-R3",
    "WA-press-007",
    "WA-press-008",
-   "WA-press-009"
+   "WA-press-009",
+   "WA-1926-M469"
   ],
   "scan": null,
   "kind": "ocr",
@@ -5494,8 +5516,8 @@ const RECORDS = [
     "41 days from event to publication."
    ],
    "evidence": [
-    "007–009 מחזקות את שם העסק, העיר והכתובת; דף 3 נותן שם משפחתי נדיר תואם אך אין כאן הורים. הודעת הרישום עדיפה על מודעות לשם הבעלים, לא מוכיחה זהות גנאלוגית.",
-    "Notices 007–009 support trade name, city and address; page 3 gives a matching rare family name but no parents in this notice. Registration outranks advertising for ownership, not proof of genealogical identity."
+    "007–009 מחזקות את שם העסק, העיר והכתובת; דף 3 נותן שם משפחתי נדיר תואם אך אין כאן הורים. הודעת הרישום עדיפה על מודעות לשם הבעלים, לא מוכיחה זהות גנאלוגית.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+    "Notices 007–009 support trade name, city and address; page 3 gives a matching rare family name but no parents in this notice. Registration outranks advertising for ownership, not proof of genealogical identity.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
    ]
   }
  },
@@ -10806,8 +10828,8 @@ const RECORDS = [
    "Moshe Halpern, son of Henoch and Mala née Szulmajster, aged four per the testimony, was in Warsaw during the war and perished in the Holocaust. No exact date or place of death is recorded."
   ],
   "notes": [
-   "25.12.2026: שם הילד מופיע גם בעץ Geni לפי בדיקת ענף מלה. אין להסיק שנת לידה מדויקת מגיל ללא תאריך פטירה. בתעודת 680/1932 נזכר בן בשם משה אליהו, שנולד 10.5.1931. אין לזהות אותו אוטומטית עם משה בן ה־4 שנספה, משום שהגיל אינו מתיישב עם לידה ב־1931 ופטירה בתקופת השואה.",
-   "25 Dec 2026: He also appears in Mala’s Geni branch. Do not derive an exact birth year from an age without a death date. Act 680/1932 names a son Mojżesz Eljasz born 10 May 1931. Do not automatically identify him with four-year-old Moshe who perished, because the age is incompatible with a 1931 birth and a Holocaust death."
+   "25.12.2026: שם הילד מופיע גם בעץ Geni לפי בדיקת ענף מלה. אין להסיק שנת לידה מדויקת מגיל ללא תאריך פטירה. בתעודת 680/1932 נזכר ילד שתאריך לידתו אינו מתיישב עם הגיל שבדף העד; אין לזהותם אוטומטית. פרטיו נשמרים בפרטי עד בירור גורלו.",
+   "25 Dec 2026: He also appears in Mala’s Geni branch. Do not derive a birth year from an age without a death date. Act 680/1932 names a child whose birth date is inconsistent with the age in the Page of Testimony; do not merge them. The child's identifying details remain private pending confirmation of fate."
   ],
   "related": [
    "WA-YV-Halpern-Mala647128",
@@ -11023,7 +11045,7 @@ const RECORDS = [
   ],
   "type": "M",
   "number": "680",
-  "kind": "primary",
+  "kind": "summary",
   "event": "1932-05-06",
   "written": "1932-07-13",
   "years": [
@@ -11060,11 +11082,6 @@ const RECORDS = [
     "person": "dvora-perel-szulmajster",
     "role": "mBride",
     "probable": true
-   },
-   {
-    "person": "halpern-mojzesz-eljasz-1931",
-    "role": "child",
-    "probable": false
    }
   ],
   "families": [
@@ -11078,15 +11095,15 @@ const RECORDS = [
    "Lublin",
    "Tomaszów Mazowiecki"
   ],
-  "scan": "scans/WA-1932-M680-Halpern.jpg",
+  "scan": null,
   "source": "Archiwum Państwowe w Łodzi · Metryki/Skanoteka PTG · fonds 1568, unit 1932bc, 680-681.jpg, act 680 (cropped view with archive credit)",
   "text": [
-   "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי הילד משה אליהו, שנולד להם בלודז׳ ב־10.5.1931, מוכר כבנם לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).\n\nלנישואין קדמו שלוש הכרזות בבית הכנסת המקומי בימים 5, 12 ו־19 במרץ 1932. הטקס נערך בידי חבר הרבנות המקומית [שם לא פוענח במלואו]. העד שמואל מנחם אוסקוטה היה עובד מסחרי, ויצחק מאיר אייבנשיץ עסק בסריגים, שניהם תושבי לודז׳. בני הזוג הצהירו שלפי סעיף 291 לקודקס האזרחי הפולני הם מבטיחים לילד את זכויותיו הקנייניות והאישיות כילד שנולד בנישואין. המסמך הוקרא, התקבל ונחתם.",
-   "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading).\n\nThree banns were announced in the local synagogue on 5, 12 and 19 March 1932. The religious marriage was performed by a member of the local rabbinate [name not fully deciphered]. Witness Szmul Menachem Oskota was a commercial employee, and Izaak Majer Ejbenszyc a knitwear worker, both of Łódź. Under article 291 of the Polish civil code, the spouses declared that they secured their child’s property and personal rights as a child born in wedlock. The document was read, accepted and signed."
+   "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי ילד קודם שלהם מוכר כבנם (פרטיו אינם מוצגים מטעמי פרטיות) לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).\n\nלנישואין קדמו שלוש הכרזות בבית הכנסת המקומי בימים 5, 12 ו־19 במרץ 1932. הטקס נערך בידי חבר הרבנות המקומית [שם לא פוענח במלואו]. העד שמואל מנחם אוסקוטה היה עובד מסחרי, ויצחק מאיר אייבנשיץ עסק בסריגים, שניהם תושבי לודז׳. בני הזוג הצהירו שלפי סעיף 291 לקודקס האזרחי הפולני הם מבטיחים לילד את זכויותיו הקנייניות והאישיות כילד שנולד בנישואין. המסמך הוקרא, התקבל ונחתם.",
+   "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that a previously born child was recognized as their son (identifying details withheld for privacy) under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading).\n\nThree banns were announced in the local synagogue on 5, 12 and 19 March 1932. The religious marriage was performed by a member of the local rabbinate [name not fully deciphered]. Witness Szmul Menachem Oskota was a commercial employee, and Izaak Majer Ejbenszyc a knitwear worker, both of Łódź. Under article 291 of the Polish civil code, the spouses declared that they secured their child’s property and personal rights as a child born in wedlock. The document was read, accepted and signed."
   ],
   "notes": [
-   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום באתר הוא תקריב עם קרדיט הארכיון, והקישור מפנה לדף המלא. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.",
-   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The displayed scan is cropped with archive credit; the link leads to the full spread. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May."
+   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. תאריכי הלידה והגיל של ילד שנזכר במקור אינם מתיישבים עם הגיל בדף העד; לא ניתן לזהות בוודאות את שני הרישומים כמתייחסים לאותו אדם. פרטי הילד מוסתרים עד אימות גורלו. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום נשמר בארכיון הפרטי בלבד מחשש לפרסום פרטי אדם שייתכן שהוא עדיין בחיים. ניתן לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.",
+   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The child named in the original has a birth date inconsistent with the age on a Page of Testimony; the two entries cannot yet be identified as the same person. The child’s identifying details are withheld pending verification of fate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The scan is retained only in the private archive because a person named in it could still be alive; contact Aviv Matsa to view it subject to source rights. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May."
   ],
   "related": [
    "WA-YV-Halpern-Mala647128",
@@ -11095,8 +11112,7 @@ const RECORDS = [
    "WA-YV-Szulmajster-Dvora800743"
   ],
   "links": {
-   "תעודת המקור · Skanoteka": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
-   "Geneteka · אינדקס / marriage index": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld"
+   "Skanoteka – Łódź Jewish marriage register catalogue": "https://skanoteka.genealodzy.pl/id3860"
   },
   "signatures": "Civil registrar · Newlyweds (signatures partly unclear) · Sz. M. Oskota · Izaak Majer Ejbenszyc (surname reading tentative)",
   "transcript": null,
@@ -11120,16 +11136,6 @@ const RECORDS = [
      "mala-szulmajster-halpern"
     ],
     "probable": true
-   },
-   {
-    "pair": [
-     "henoch-halpern",
-     "mala-szulmajster-halpern"
-    ],
-    "children": [
-     "halpern-mojzesz-eljasz-1931"
-    ],
-    "probable": true
    }
   ],
   "researchAssessment": {
@@ -11138,10 +11144,11 @@ const RECORDS = [
     "68 days elapsed from the religious ceremony to civil registration; the child was acknowledged approximately 430 days after the stated birth date."
    ],
    "evidence": [
-    "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה צורפה וקישור ישיר למקור המלא נשמר.",
-    "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan attached; full source linked."
+    "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה נשמרה באוסף הפרטי; קישור לקטלוג הציבורי בלבד מטעמי פרטיות.",
+    "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan retained privately; public catalogue link only for privacy."
    ]
-  }
+  },
+  "withheld": true
  },
  {
   "id": "WA-GENI-Perel-Children",
@@ -12037,5 +12044,628 @@ const RECORDS = [
   "scan": "scans/WA-1917-B2098-Bankier.jpg",
   "transcript": null,
   "signatures": "R. Banker · L. Szumiraj · J. Lewkowicz · civil registrar"
+ },
+ {
+  "id": "WA-1822-B74",
+  "title": [
+   "לידת ראצה (רייצה) וגובסקה",
+   "Birth of Race (Rayca) Wagowska"
+  ],
+  "type": "B",
+  "kind": "primary",
+  "number": "74",
+  "event": "1822-06-05?",
+  "written": "1822-06-07?",
+  "people": [
+   {
+    "person": "race",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "race"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · 39/1562/0 · 1822 · mixed civil register · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "קריאה חלקית של צילום כהה מאוד. לודז׳, כנראה 7 ביוני 1822. בפני כומר הקהילה בתפקיד פקיד המעמד האזרחי התייצב יעקב [שם משפחה נקרא בקירוב Wakowski], חייט יהודי המתגורר בלודז׳. הציג ילדה שנולדה בביתו, ככל הנראה ב־5 ביוני, מאשתו דובריש בת אברהם (Dobrysi z Abrahamów). ניתן לה השם רייצה (Rayca). עדים: איצק [שם משפחה לא ודאי] ולווק הבר (Lewek H[e]ber, קריאה משוערת), בן 40; שמות ופרטים נוספים מוסתרים בצל הצילום. הפקיד פרנצישק זנסטפקֶל/Zenfteller (קריאה מסויגת) חתום. על פי המפתח המקורי, תעודה 74, רייצה בת יעקב ודובריש.",
+   "Partial reading of a very dark scan. Łódź, apparently 7 June 1822. Jakub [surname approximately Wakowski], a Jewish tailor resident in Łódź, appeared before the parish priest acting as civil registrar. He presented a girl born at his home, apparently on 5 June, to his wife Dobrys daughter of Abraham (Dobrysi z Abrahamów). She was named Rayca. Witnesses: Icek [surname uncertain] and Lewek H(e)ber (tentative reading), aged 40; other details obscured by the scan. Signed by registrar Franciszek Zenfteller (tentative reading). Original index act 74 lists Rayca, daughter of Jakub and Dobrys."
+  ],
+  "notes": [
+   "התאמה חזקה מאוד למרשם בית 90A (1836–1841): ראצה ילידת לודז׳ 1822, בת יעקב החייט ודובריש; תעודת פטירת דובריש 4/1858 מציינת אותה בין ארבעה ילדים חיים. גם 61/1824 ו־159/1824 מחזקים את זיהוי המשפחה. האיות המוקדם Wakowski שונה מהאיות המאוחר; החלק השמאלי של הצילום כהה ביותר, ולכן תאריכי הימים מסויגים. פנקס אזרחי מעורב, לא עדות להמרת דת.",
+   "Very strong match to house 90A register (1836–1841): Race born Łódź 1822 to Jakub the tailor and Dobrys; mother’s death act 4/1858 names Race among four surviving children. Acts 61/1824 and 159/1824 further corroborate the family. Early spelling Wakowski differs from later form; left side very dark, exact days tentative. Mixed civil register, not evidence of conversion."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1822&kt=1&plik=074-083.jpg",
+   "Metryki – original index #74": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1822&kt=1&plik=SkU-2.jpg"
+  },
+  "related": [
+   "WA-9880-R200",
+   "WA-1858-D4",
+   "WA-1824-B159",
+   "WA-1824-D61",
+   "WA-1826-B21"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "כנראה יומיים, אם הקריאה של 5 ו־7 ביוני נכונה.",
+    "Apparently two days, if 5 and 7 June are read correctly."
+   ],
+   "evidence": [
+    "אב הילדה התייצב. המפתח המקורי והמרשם המאוחר (1836–1841), יחד עם פטירת האם, מחזקים את הזיהוי; איכות הצילום מגבילה פענוח מלא.",
+    "Father appeared. Original index and later register (1836–1841), together with mother’s death act, corroborate identity; poor image quality limits full transcription."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "scan": "scans/WA-1822-B74.jpg",
+  "transcript": null,
+  "signatures": "Franciszek Zenfteller (?) · civil registrar"
+ },
+ {
+  "id": "WA-1824-B159",
+  "title": [
+   "לידת אייזיק (יעקב הייזיק) וגובסקי",
+   "Birth of Eyzyk (Jakob Heyzyk) Wagowski"
+  ],
+  "type": "B",
+  "kind": "primary",
+  "number": "159",
+  "event": "1824-10-24",
+  "written": "1824-10-25",
+  "people": [
+   {
+    "person": "ey",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "ey"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · 39/1562/0 · 1824 · mixed civil register · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נרשם בעיר לודז׳ ב־25 באוקטובר 1824, בפני כומר הקהילה בתפקיד פקיד המעמד האזרחי של לודז׳ במחוז זגייז׳, פרובינציית מזוביה. התייצב יעקב [האיות נראה Walkowski/Wałkowski], בן 30, חייט יהודי, תושב לודז׳ בבית מס׳ 26. הציג ילד שנולד בביתו אתמול [24 באוקטובר], זמן מדויק אינו קריא בשל הצל, מאשתו היהודייה, בת אברהם (z Abramowny), בת 28; שמה הפרטי מוסתר בשוליים הכהים. לילד ניתנו השמות יעקב הייזיק (Jakób Heyzyk). בין העדים שם שנראה H[e]ber, בן 40, ושמואל ליטמן (קריאה מסויגת), בן 38, יהודים תושבי לודז׳. העדים אינם יודעים לכתוב. חתימת פקיד המעמד האזרחי. במפתח נכתב Heyzyk Jakób, יהודי, באיות המשפחה Walkowski לערך.",
+   "Recorded in Łódź on 25 October 1824 before the parish priest acting as civil registrar for Łódź, Zgierz county, Mazovia province. Jakub [spelling appears Walkowski/Wałkowski], aged 30, Jewish tailor, resident at house no. 26, appeared and presented a child born at his home yesterday [24 October], exact time obscured by shadow, to his Jewish wife, daughter of Abraham (z Abramowny), aged 28; her given name obscured. Child named Jakób Heyzyk. Witnesses include a name appearing H(e)ber (40) and Szmul Litman (tentative, 38), Jewish residents of Łódź. Witnesses unable to write; signed by civil registrar. Index lists Heyzyk Jakób, Jewish, surname approximately Walkowski."
+  ],
+  "notes": [
+   "תאריך הלידה 24.10.1824 תואם בדיוק למרשם 353 (1864–1902), כמו גם השם אייזיק, האב יעקב החייט בלודז׳ והפטרונים אברהם של האם דובריש. 74/1822 ו־61/1824 קושרות את אותם הורים במישרין. איות שונה של שם המשפחה וכתם צילום אינם מבטלים את צירוף הראיות. השם הכפול יעקב הייזיק מופיע במקור ובמפתח. האב דיווח על גיל 30: תומך ביליד אמצע שנות ה־1790, ולא ב־1786 שבמרשם המאוחר. גם 1855/63 מציינת יעקב החייט בן 62. הגיל המדויק נותר פתוח.",
+   "Exact birth date agrees with folio 353 (1864–1902), as do Eyzyk’s name, father Jakub the tailor in Łódź and the mother’s Abram patronymic. Acts 74/1822 and 61/1824 directly connect the same parents. Variant surname spelling and dark edge do not negate this combined evidence. Double given name Jakób Heyzyk occurs in both original and index. Father's reported age 30 supports mid-1790s birth rather than 1786 in the later register; act 63/1855 also records Jakub the tailor aged 62. Exact year remains open."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=1&plik=157-161.jpg",
+   "Metryki – original index #159": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg"
+  },
+  "related": [
+   "WA-9880-R200",
+   "WA-9893-R353",
+   "WA-1855-B63",
+   "WA-1822-B74",
+   "WA-1824-D61",
+   "WA-1826-B21"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד בין הלידה לרישום.",
+    "One day between birth and registration."
+   ],
+   "evidence": [
+    "האב הציג את הילד ודיווח על הלידה למחרת; התאריך תואם בדיוק למרשם המאוחר. שם האם לא קריא במלואו, אך פטרונים אברהם וחיבור לתעודות האחים תומכים בזיהוי. העדות העצמית על גיל יעקב מוקדמת ממרשם 353, ולכן חשובה להכרעת שנת לידתו.",
+    "Father reported and presented child the following day; date exactly agrees with later register. Mother’s given name obscured, but Abram patronymic and siblings’ acts corroborate identity. Jakub’s own age report predates folio 353, so is significant for his birth-year conflict."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "scan": "scans/WA-1824-B159.jpg",
+  "transcript": null,
+  "signatures": "Franciszek Zenfteller (?) · civil registrar"
+ },
+ {
+  "id": "WA-1824-D61",
+  "title": [
+   "פטירת זליג וגובסקי בן השלוש, בנו של יעקב",
+   "Death of Zelek Wagowski, aged three, Jakub’s son"
+  ],
+  "type": "D",
+  "kind": "primary",
+  "number": "61",
+  "event": "1824-04-08",
+  "written": "1824-04-09",
+  "people": [
+   {
+    "person": "ze",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "j",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "d",
+    "role": "m",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "j",
+     "d"
+    ],
+    "children": [
+     "ze"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · 39/1562/0 · 1824 · mixed civil register · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נערך בעיר לודז׳ ב־9 באפריל 1824 בפני כומר הקהילה בתפקיד פקיד המעמד האזרחי. התייצב היהודי יעקב וגובסקי, בן 29, אבי המנוח, חייט; ועמו איצק [שם המשפחה מוצלל], סוחר בן 53. שניהם תושבי העיר. הצהירו כי אתמול [8 באפריל] בשעה 11 בלילה נפטר בבית מס׳ 21 זליק (Zelek), בן שלוש, בנם של יעקב ודובריש וגובסקי, חייטים. אחרי קריאת התעודה והסתכלות במנוח חתם הפקיד, שכן המצהירים אינם יודעים לכתוב. החלק השמאלי כהה; הפרטים הנקראים נותרים מסויגים במקום הצורך.",
+   "Drawn up in Łódź on 9 April 1824 before the parish priest acting as civil registrar. Jewish Jakub Wagowski, 29, the deceased’s father and tailor, appeared with Icek [surname obscured], a merchant aged 53, both city residents. They stated that yesterday [8 April] at 11 p.m. Zelek, aged three, son of Jakub and Dobrys Wagowski, tailors, died in house no. 21. After reading the act and viewing the deceased, the official signed, since the declarants could not write. Left edge is dark; uncertain details identified."
+  ],
+  "notes": [
+   "הוכחה ישירה שזליג בן השלוש אינו אביו של יעקב, אלא בנו של יעקב ודובריש ואחיו המנוח של אייזיק. ספר בית העלמין עמ׳ 26 מציין 9.4.1824 וגיל שלוש; התעודה מבחינה בין פטירה ב־8 באפריל לרישום ולמועד המוזכר בספר למחרת. גיל האב 29, וב־159/1824 מאוקטובר דיווח שהוא בן 30, עקבי עם לידה סביב 1794–1795. אין בכך הוכחה שהילד נקרא על שם סבו.",
+   "Direct evidence that three-year-old Zelek was not Jakub’s father but his and Dobrys’s son, Eyzyk’s deceased brother. Cemetery book p.26 lists 9 Apr 1824 and age three; death on 8 Apr is distinct from registration and date in book the following day. Father's age 29, compared with age 30 in October act 159/1824, fits birth circa 1794–95. Does not establish that the boy was named for his grandfather."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=3&plik=060-067.jpg",
+   "Metryki – original index #61": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg"
+  },
+  "related": [
+   "WA-book-L26",
+   "WA-9880-R200",
+   "WA-9893-R353",
+   "WA-1822-B74",
+   "WA-1824-B159"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד ממועד הפטירה ועד הרישום.",
+    "One day from death to registration."
+   ],
+   "evidence": [
+    "האב עצמו דיווח על פטירת בנו. ספר 1938 מוסיף הקשר לקבורה; המקור האזרחי מעדיף את ההבחנה פטירה/רישום. לידות 74/1822 ו־159/1824 מספקות ראיות משפחתיות עצמאיות.",
+    "Father personally reported the death. The 1938 cemetery book gives burial context; civil act distinguishes death from record date. Births 74/1822 and 159/1824 give independent family evidence."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski"
+  ],
+  "scan": "scans/WA-1824-D61.jpg",
+  "transcript": null,
+  "signatures": "Franciszek Zenfteller (?) · civil registrar"
+ },
+ {
+  "id": "WA-1921-D598",
+  "title": [
+   "פטירת מרדכי יוסף וגובסקי, אח פנחס מאיר",
+   "Death of Mordka Josef Wagowski, Pinkus Majer’s brother"
+  ],
+  "type": "D",
+  "kind": "primary",
+  "number": "598",
+  "event": "1921-04-21",
+  "written": "1921-04-22",
+  "people": [
+   {
+    "person": "mo",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "ey",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fm",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "pr",
+    "role": "v",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "ey",
+     "fm"
+    ],
+    "children": [
+     "mo"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · 39/1568/0 · 1921cc · p.299 · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נרשם בלודז׳ 22 באפריל 1921. התייצבו מיכאל רונדברג (Rundberg, קריאה מסויגת) בן 35 ופינקוס אדל (Adel, בן 25), שניהם עובדי הקהילה הדתית המקומית. הצהירו כי אתמול, בשעה 12 בלילה, נפטר בלודז׳ מרדכי יוסף וגובסקי (Mordka-Josef Wagowski), בן 65, מתווך, יליד ותושב קבע לודז׳, בן אייזיק ופייגה מחלה לבית בנדרמכר (Bendermacher, כך נראה שנכתב), בני הזוג וגובסקי; אלמן של פרימטה/פרימצה לבית בלוש/בלומשטיין (Blusztajn, קריאה מסויגת). הוקרא, התקבל ונחתם.",
+   "Registered in Łódź on 22 April 1921. Michał Rundberg (tentative reading), aged 35, and Pinkus Adel (25), both employees of the local religious community, appeared and declared that yesterday at midnight Mordka-Josef Wagowski, aged 65, broker, born and permanently registered in Łódź, died there. Son of Ajzyk and Fajga Machla née Bendermacher (as apparently written), the Wagowski spouses; widower of Frymeta/Frymeca née Blusztajn (tentative reading). Read, accepted and signed."
+  ],
+  "notes": [
+   "השם הכפול מרדכי יוסף מאומת במפורש בתעודה ובמפתח, תואם Geni; גיל 65, הורים, שם האישה ותאריך הפטירה תואמים את המרשם 12 (1903–1931). שם נעוריה של האם בתעודת הפטירה שונה מבלומנשטיין בתעודות הלידה וברשומה 84/1913. שם נעורי רעייתו שונה מליברמן בתעודת פטירתה 1647/1915 ובפטירת הבן 1220/1915. סביר שזו שגיאת דיווח או רישום; אין להסיק נישואין נוספים או לשנות שמות לפני ראיה עצמאית.",
+   "Double name Mordka-Josef is explicit in act and index and agrees with Geni; age 65, parents’ given names, wife’s given name and death date match folio 12 (1903–1931). The mother’s maiden name conflicts with Blumenstein in birth acts and 84/1913. Wife’s maiden name conflicts with Liberman in her 1647/1915 death and son’s 1220/1915 death. Likely reporting or clerical error; do not infer extra marriages or change maiden surnames without independent proof."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921cc&kt=1&plik=0595-0598.jpg",
+   "Metryki – original index #598": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ce&kt=1&plik=SkZ-70.JPG",
+   "Geni – Mordka Yosef": "https://www.geni.com/people/Mordka-Yosef-Wagowski/6000000014291720447"
+  },
+  "related": [
+   "WA-26-R12",
+   "WA-9893-R353",
+   "WA-1913-D84",
+   "WA-1915-D1647",
+   "WA-1915-D1220"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לפי יום המוות הרשום כאתמול; שעת חצות כפי שנכתבה.",
+    "One day as death given as yesterday; midnight as written."
+   ],
+   "evidence": [
+    "עובדי הקהילה דיווחו, לא קרובים שהצהירו על ההורות. תאריך הפטירה מאומת גם במרשם, ושם כפול מופיע באינדקס. מקורות מוקדמים יותר ושני מסמכי 1915 עדיפים לבירור שמות נעורי האם והרעיה.",
+    "Community employees reported, not relatives with direct parental knowledge. Death date corroborated by register; double name in original index. Earlier sources and both 1915 acts are stronger for mother’s and wife’s maiden surnames."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski",
+   "Liberman",
+   "Blumenstein"
+  ],
+  "scan": "scans/WA-1921-D598.jpg",
+  "transcript": null,
+  "signatures": "Civil registrar · Michał Rundberg (?) · Pinkus Adel"
+ },
+ {
+  "id": "WA-1915-D1647",
+  "title": [
+   "פטירת פרימטה וגובסקה לבית ליברמן",
+   "Death of Frymeta Wagowska née Liberman"
+  ],
+  "type": "D",
+  "kind": "primary",
+  "number": "1647",
+  "event": "1915-06-26",
+  "written": "1915-06-27",
+  "people": [
+   {
+    "person": "pr",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "mo",
+    "role": "h",
+    "probable": false
+   },
+   {
+    "person": "he",
+    "role": "w",
+    "probable": false
+   },
+   {
+    "person": "fiszel-liberman",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "minka-liberman",
+    "role": "m",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "fiszel-liberman",
+     "minka-liberman"
+    ],
+    "children": [
+     "pr"
+    ],
+    "probable": true
+   }
+  ],
+  "source": "Łódź State Archive · 39/1568/0 · 1915cb · p.60 · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נרשם בלודז׳ ב־14/27 ביוני 1915 בשעה עשר בבוקר. רב המקום לייזר לייב טרייסטמן התייצב עם אברהם הבר בן 65 וברקו מונש מילגרם בן 41, סוחרים תושבי לודז׳. הצהיר כי אתמול בשעה 5 אחר הצהריים נפטרה בלודז׳ פרימטה וגובסקה, בת 59, ילידת פיוטרקוב, בת פישל ומינקה (קריאה מסויגת) בני הזוג ליברמן, שהותירה אחריה את בעלה האלמן מרדכי וגובסקי, סוחר תושב קבע לודז׳. לאחר אימות הפטירה נכתב, הוקרא ונחתם המסמך.",
+   "Registered in Łódź on 14/27 June 1915 at 10 a.m. Local rabbi Leizer Lejb Treistman appeared with Abram Heber (65) and Berek Munesh Milgram (41), local merchants. He declared that yesterday at 5 p.m. Frymeta Wagowska, aged 59, born Piotrków, daughter of Fiszel and Minka (tentative reading), spouses Liberman, died in Łódź leaving her widowed husband Mordka Wagowski, merchant permanently resident in Łódź. Following confirmation of death, the act was written, read and signed."
+  ],
+  "notes": [
+   "המקור תואם את תאריך הפטירה, מקום הלידה, שם האב ושם נעוריה במרשם 12 (1903–1931), שבו שם האם נראה מושקה לבית טונברג, קריאה מסויגת. 1220/1915 מאשר גם את שם נעוריה ליברמן ואת בעלה מרדכי. תעודה 598/1921 רושמת שם נעורים אחר; אין להעדיף אותה על התעודה של פרימטה עצמה. שמה של האם דורש תעודת לידה או נישואין.",
+   "Original agrees with death date, birthplace, father and maiden surname in folio 12 (1903–1931), whose mother’s name looks Moszka née Tonberg (tentative). Act 1220/1915 also confirms her maiden name Liberman and husband Mordka. Act 598/1921 records a different maiden name; prioritize her own death record rather than the later one. Mother's given and maiden names need birth or marriage evidence."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915cb&kt=1&plik=1647-1650.jpg",
+   "Metryki – original index #1647": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1912cd&kt=1&plik=SkZ-037.JPG"
+  },
+  "related": [
+   "WA-26-R12",
+   "WA-1915-D1220",
+   "WA-1921-D598"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד ממועד הפטירה לרישום.",
+    "One day from death to registration."
+   ],
+   "evidence": [
+    "תעודה בת הזמן, אך לא דיווח ישיר על לידתה; המרשם 1903–1931 ותעודת הבן מחזקים את השם ליברמן. אין ודאות ביחס לשם האם המלא.",
+    "Contemporary death act, not firsthand account of birth; 1903–1931 register and son's act corroborate Liberman surname. Mother's full name remains uncertain."
+   ]
+  },
+  "places": [
+   "Łódź",
+   "Piotrków"
+  ],
+  "families": [
+   "Wagowski",
+   "Liberman",
+   "Blumenstein"
+  ],
+  "scan": "scans/WA-1915-D1647.jpg",
+  "transcript": null,
+  "signatures": "Civil registrar · Leizer Lejb Treistman · Abram Heber · Berek Munesh Milgram"
+ },
+ {
+  "id": "WA-1915-D1220",
+  "title": [
+   "פטירת גרשון חנוך וגובסקי, בן מרדכי ופרימטה",
+   "Death of Gerszon Henoch Wagowski, son of Mordka and Frymeta"
+  ],
+  "type": "D",
+  "kind": "primary",
+  "number": "1220",
+  "event": "1915-05-09",
+  "written": "1915-05-10",
+  "people": [
+   {
+    "person": "g9",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "mo",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "pr",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "he",
+    "role": "w",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "mo",
+     "pr"
+    ],
+    "children": [
+     "g9"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · 39/1568/0 · 1915ca · p.610 · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נרשם בלודז׳ ב־27 באפריל/10 במאי 1915 בשעה 10 בבוקר. התייצב רב המקום לייזר לייב טרייסטמן עם אברהם הבר בן 65 וברקו מונש מילגרם בן 41, סוחרים תושבי העיר. הצהיר כי אתמול בשעה שבע בבוקר נפטר בלודז׳ גרשון חנוך וגובסקי, בן 23, יליד לודז׳, בן מרדכי ופרימטה לבית ליברמן, בני הזוג וגובסקי, רווק, חי עם הוריו ותושב קבע לודז׳. לאחר אימות הפטירה נכתב, הוקרא ונחתם המסמך.",
+   "Registered in Łódź on 27 April/10 May 1915 at 10 a.m. Local rabbi Leizer Lejb Treistman appeared with Abram Heber (65) and Berek Munesh Milgram (41), local merchants. He declared that yesterday at 7 a.m. Gerszon Henoch Wagowski, aged 23, born Łódź, son of Mordka and Frymeta née Liberman, bachelor living with his parents and permanently registered in Łódź, died there. Following confirmation of death, act was written, read and signed."
+  ],
+  "notes": [
+   "תואם במדויק לרישום הפטירה במרשם 12 (1903–1931) וללידה 15/27.12.1891. מאמת את שם הנעורים ליברמן של אמו מול 1647/1915; נבדל מגרשון חנוך יליד 1896, בן פנחס וחינדה במרשם 665 (1887–1931).",
+   "Matches death in folio 12 (1903–1931) and reported birth 15/27 Dec 1891. Confirms mother’s maiden name Liberman with 1647/1915; distinct from Gerszon Henoch born 1896 to Pinkus and Hinda in folio 665 (1887–1931)."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915ca&kt=1&plik=1219-1222.jpg",
+   "Metryki – original index #1220": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1912cd&kt=1&plik=SkZ-037.JPG"
+  },
+  "related": [
+   "WA-26-R12",
+   "WA-78-R665",
+   "WA-1915-D1647",
+   "WA-1921-D598"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד ממועד הפטירה לרישום.",
+    "One day from death to registration."
+   ],
+   "evidence": [
+    "גיל, שמות הורים ומועד פטירה מתאימים למרשם. אישור הפטירה של הרב והעדים באותו יום לאחר המוות הוא מקור ראשוני לתאריך; אין סיבת מוות בתעודה.",
+    "Age, parental names and death date agree with register. Rabbi’s report with witnesses the next day is contemporary primary evidence for death date; no cause of death recorded."
+   ]
+  },
+  "places": [
+   "Łódź"
+  ],
+  "families": [
+   "Wagowski",
+   "Liberman",
+   "Blumenstein"
+  ],
+  "scan": "scans/WA-1915-D1220.jpg",
+  "transcript": null,
+  "signatures": "Civil registrar · Leizer Lejb Treistman · Abram Heber · Berek Munesh Milgram"
+ },
+ {
+  "id": "WA-1926-M469",
+  "title": [
+   "נישואי עזריאל יוסף וגובסקי וגיטלה וולקוביץ׳",
+   "Marriage of Ezriel Józef Wagowski and Gitla Wołkowicz"
+  ],
+  "type": "M",
+  "kind": "primary",
+  "number": "469",
+  "event": "1926-06-27",
+  "written": "1926-08-02",
+  "people": [
+   {
+    "person": "az",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "git",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "mw",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "eng",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "hersz-wolkowicz",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "fajgel-ludka-morgensztejn",
+    "role": "mBride",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "mw",
+     "eng"
+    ],
+    "children": [
+     "az"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "hersz-wolkowicz",
+     "fajgel-ludka-morgensztejn"
+    ],
+    "children": [
+     "git"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "az",
+     "git"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · 39/1568/0 · 1926ba · p.469 · Metryki / PTG · accessed 2026-12-25 · cropped original",
+  "text": [
+   "נרשם בלודז׳ ב־2 באוגוסט 1926 בשעה אחת אחר הצהריים. העדים הרש סוקול, טכנאי חשמל, ומושק איצק קלובסקי (קריאה מסויגת), סוחר, שניהם בגירים תושבי לודז׳, הצהירו כי ב־27 ביוני בשעה 10 בערב נערכו נישואין דתיים בין עזריאל יוסף וגובסקי, רווק בן 29, תעשיין, יליד ותושב קבע לודז׳, יהודי, בן מושק וולק וחיה לבית אנגל; לבין גיטלה וולקוביץ׳, בתולה בת 31, ילידת אושנציני (Osięciny), תושבת לודז׳ ותושבת קבע בקומונת אושנציני במחוז ניישבה, יהודייה, בת הרש ופייגל לודקה לבית מורגנשטיין (Morgensztejn). הכרזות: 5, 12 ו־19 ביוני בבית הכנסת המקומי. את החופה ערך חבר הרבנות יוסף פייגר (Fajer, קריאה מסויגת). הסכם קדם־נישואין נערך ב־23 ביוני 1926 אצל הנוטריון ולדיסלב יז׳בסקי, מס׳ 1600. הערה מתקנת/משלימה את השם יוסף. בני הזוג והעדים חתמו.",
+   "Recorded in Łódź on 2 August 1926 at 1 p.m. Witnesses Hersz Sokoł, electrical technician, and Moszek Icek Klubski (tentative), merchant, both adults resident in Łódź, declared that on 27 June at 10 p.m. a religious marriage took place between Ezriel Józef Wagowski, bachelor, 29, industrialist, Jewish, born and permanently registered in Łódź, son of Moszek Wolek and Chaja née Engel; and Gitla Wołkowicz, maiden, 31, Jewish, born Osięciny, residing Łódź and permanently registered in Osięciny commune, Nieszawa district, daughter of Hersz and Fajgel Ludka née Morgensztejn. Banns 5, 12, 19 June at local synagogue. Officiant rabbinical board member Józef Fajer (tentative reading). Prenuptial agreement 23 June 1926 before notary Władysław Jeżewski no.1600. A note corrects/adds Józef. Both spouses and witnesses signed."
+  ],
+  "notes": [
+   "התעודה מאשרת את בני הזוג ותאריך החופה, שמות ההורים ומקום לידת גיטלה. גיל החתן והוריו תואמים מרשם 3 (1903–1931). האזכור העיתונאי 3511/A מתאריך 23.6.1926 לגבי הסכם 1600 מזהה במדויק את ההסכם והזוג ואף משייכם לעסק ברח׳ פיוטרקובסקה 50; מקור ההסכם המלא עדיין חסר. בשנת 1938 נרשם עסק ביגוד בפוזנן על שם אותו שם כפול נדיר, זיהוי סביר. חופה נוספת באותו ערב תועדה בתעודה 468 בשעה 20:00, אותו רב, עדים איצק רייזמן ויענקל שנקר, בני הזוג איזר ז׳וראב וחיה רוזנוביץ׳ (קריאות מסויגות); אין קשר משפחתי מוכח. נסרקו תעודות 468–471; שתי הבאות מתעדות תאריכים אחרים. אין זו סריקה מלאה של כלל הטקסים באותו ערב.",
+   "Act confirms spouses, ceremony date, parents and Gitla’s birthplace. Groom's age and parents match folio 3 (1903–1931). Press notice 3511/A for deed 1600 dated 23 June 1926 exactly matches agreement and couple, associating them with business at Piotrkowska 50; full deed still missing. 1938 Poznań clothing business is a likely match by unusual double name. Another wedding same evening appears in act 468 at 8 p.m., same rabbi, witnesses Icek Rajzman and Jankiel Szenker, Iser Żuraw and Chaja Rozynowicz (tentative readings), no established family link. Reviewed acts 468–471; later two recorded other ceremony dates. Not exhaustive of all ceremonies that evening."
+  ],
+  "links": {
+   "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1926ba&kt=1&plik=468-469.jpg",
+   "Public notice on agreement 1600": "https://jbc.bj.uj.edu.pl/Content/430624/PDF/NDIGCZAS019313_67776878.pdf#page=18",
+   "Metryki – acts 470–471": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1926ba&kt=1&plik=470-471.jpg"
+  },
+  "related": [
+   "WA-26-R3",
+   "WA-press-006",
+   "WA-press-010"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "36 ימים בין החופה לרישום.",
+    "36 days between ceremony and registration."
+   ],
+   "evidence": [
+    "נישואין מקוריים בחתימת בני הזוג והעדים, מקור חזק במיוחד להורים, מקום לידה ושם מלא. תואם מרשם 3 (1903–1931) ומודעה נוטריונית על הסכם 1600. טרם אותר פרופיל Geni ודאי לזוג או רישום שואה שמזהה אותם חד־משמעית.",
+    "Original marriage act signed by spouses and witnesses, strong for parents, birthplace and names. Corroborated by folio 3 (1903–1931) and published notice of deed 1600. No verified Geni profile for the couple or conclusive Holocaust record identified."
+   ]
+  },
+  "places": [
+   "Łódź",
+   "Osięciny",
+   "Nieszawa"
+  ],
+  "families": [
+   "Wagowski",
+   "Wołkowicz",
+   "Engel",
+   "Morgensztejn"
+  ],
+  "scan": "scans/WA-1926-M469.jpg",
+  "transcript": null,
+  "signatures": "Ezriel Józef Wagowski · G. Wołkowiczówna · Hersz Sokoł · M. Klubski (?) · civil registrar"
  }
 ];

@@ -70,5 +70,17 @@ const MISSING = [
  [
   "הסכם קדם־הנישואין המלא של לאה וגובסקי ויצחק אייזיק טוביאש, 29.5.1911 · נוטריון ריברסקי 3638 (המפתח המקורי אותר, ההסכם טרם נמצא)",
   "Full prenuptial agreement of Laja Wagowska and Icek Ajzyk Tobiasz, 29 May 1911 · Rybarski 3638 (original index found, deed not yet located)"
+ ],
+ [
+  "הסכם קדם־הנישואין מס׳ 1600 של עזריאל וגיטלה וגובסקי, 23.6.1926 אצל יז׳בסקי; תעודת נישואין 469 ומודעה 3511/A נמצאו.",
+  "Full prenuptial agreement 1600 of Ezriel and Gitla Wagowski, 23 Jun 1926, Jeżewski; marriage act 469 and notice 3511/A found."
+ ],
+ [
+  "שנת לידת יעקב וגובסקי: תעודות 1824 תומכות בסביבות 1794–1795, מול 1786 במרשם; חיפוש נישואיו לדובריש בטרם 1822.",
+  "Jakub Wagowski birth year: 1824 acts support circa 1794–95 vs 1786 in register; seek marriage to Dobrys before 1822."
+ ],
+ [
+  "שמות הורי פייגה מחלה ופרימטה ליברמן ושמות הנעורים הסותרים בתעודת מרדכי יוסף 598/1921.",
+  "Fajga Machla and Frymeta Liberman parents; maiden-name discrepancies in Mordka Josef death act 598/1921."
  ]
 ];

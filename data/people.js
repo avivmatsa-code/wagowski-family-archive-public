@@ -4,7 +4,7 @@ const PEOPLE = {
    "יעקב וגובסקי",
    "Jakub Wagowski"
   ],
-  "aliases": "Jakob Jacob Jacub Jakób",
+  "aliases": "Jakob Jacob Jacub Jakób Wakowski Walkowski Wałkowski Wągowski",
   "geni": "https://www.geni.com/people/96-Jacub-Wagowski/6000000014291503548"
  },
  "d": {
@@ -92,7 +92,7 @@ const PEOPLE = {
    "ראצה וגובסקה",
    "Race Wagowska"
   ],
-  "aliases": "",
+  "aliases": " Rayca Raca רייצה",
   "geni": null
  },
  "ruda": {
@@ -116,7 +116,7 @@ const PEOPLE = {
    "אייזיק וגובסקי",
    "Eyzyk Wagowski"
   ],
-  "aliases": "Ayzyk Ajzyk Icek Izik איזיק",
+  "aliases": "Ayzyk Ajzyk Icek Izik איזיק Jakób Heyzyk Heyzyk Jakób Walkowski Wałkowski יעקב הייזיק",
   "geni": null
  },
  "fm": {
@@ -193,10 +193,10 @@ const PEOPLE = {
  },
  "mo": {
   "name": [
-   "מרדקה וגובסקי",
-   "Mordka Wagowski"
+   "מרדכי יוסף וגובסקי",
+   "Mordka Josef Wagowski"
   ],
-  "aliases": "Mordka Yosef מרדכי יוסף",
+  "aliases": "Mordka Yosef מרדכי יוסף Mordka מרדקה",
   "geni": "https://www.geni.com/people/Mordka-Yosef-Wagowski/6000000014291720447"
  },
  "ls": {
@@ -500,7 +500,7 @@ const PEOPLE = {
    "זליג וגובסקי",
    "Zelig Wagowski"
   ],
-  "aliases": "",
+  "aliases": " Zelek Zelik",
   "geni": null
  },
  "ma": {
@@ -1463,14 +1463,6 @@ const PEOPLE = {
   "aliases": "Eibenschütz Ejbenszyc",
   "geni": "https://www.geni.com/people/%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%90%D7%99%D7%99%D7%91%D7%99%D7%A5/6000000009344755481"
  },
- "halpern-mojzesz-eljasz-1931": {
-  "name": [
-   "משה אליהו הלפרן (יליד 1931)",
-   "Mojżesz Eljasz Halpern (b. 1931)"
-  ],
-  "aliases": "Moshe Eliyahu",
-  "geni": null
- },
  "perel-dawid-grandfather": {
   "name": [
    "דוד פרל (אב שלמה)",
@@ -1565,6 +1557,38 @@ const PEOPLE = {
    "Rajzla Perel née Gerszt"
   ],
   "aliases": "Herszt",
+  "geni": null
+ },
+ "fiszel-liberman": {
+  "name": [
+   "פישל ליברמן",
+   "Fiszel Liberman"
+  ],
+  "aliases": "Fiszel Fishel",
+  "geni": null
+ },
+ "minka-liberman": {
+  "name": [
+   "מינקה (מושקה?) ליברמן",
+   "Minka (Moszka?) Liberman"
+  ],
+  "aliases": "Minka Moszka Tonberg?",
+  "geni": null
+ },
+ "hersz-wolkowicz": {
+  "name": [
+   "הרש וולקוביץ׳",
+   "Hersz Wołkowicz"
+  ],
+  "aliases": "Hersz Hirsz Wolkowicz",
+  "geni": null
+ },
+ "fajgel-ludka-morgensztejn": {
+  "name": [
+   "פייגל לודקה וולקוביץ׳ לבית מורגנשטיין",
+   "Fajgel Ludka Wołkowicz née Morgensztejn"
+  ],
+  "aliases": "Feigel Ludka Morgenstein Wolkowicz",
   "geni": null
  }
 };
