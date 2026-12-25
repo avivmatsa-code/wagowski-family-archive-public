@@ -13,7 +13,7 @@ const PEOPLE = {
       "Dobrys Wagowska"
     ],
     "aliases": "Dobrysz Abram Szmulowicz",
-    "geni": null
+    "geni": "https://www.geni.com/people/Dobrysz-Wagowska/6000000084324697146"
   },
   "cy": {
     "name": [
@@ -117,7 +117,7 @@ const PEOPLE = {
       "Eyzyk Wagowski"
     ],
     "aliases": "Ayzyk Ajzyk Icek Izik איזיק Jakób Heyzyk Heyzyk Jakób Walkowski Wałkowski יעקב הייזיק",
-    "geni": null
+    "geni": "https://www.geni.com/people/Ajzyk-Wagowski/6000000013716179003"
   },
   "fm": {
     "name": [
@@ -125,7 +125,7 @@ const PEOPLE = {
       "Fajga Machla Blumenstein"
     ],
     "aliases": "Wagowska Blumensztajn וגובסקה",
-    "geni": null
+    "geni": "https://www.geni.com/people/Fajgla-Machela-Wagowska/6000000013715567952"
   },
   "ab": {
     "name": [
@@ -133,7 +133,7 @@ const PEOPLE = {
       "Abram Wagowski"
     ],
     "aliases": "אברהם",
-    "geni": null
+    "geni": "https://www.geni.com/people/Abram-Wagowski/6000000014292984198"
   },
   "gi": {
     "name": [
@@ -205,7 +205,7 @@ const PEOPLE = {
       "Lajzer Szyje Wagowski"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Lajzer-Wagowski/6000000229067169849"
   },
   "hs": {
     "name": [
@@ -213,7 +213,7 @@ const PEOPLE = {
       "Haja Sura Wagowska"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Haja-Wagowska/6000000217491285828"
   },
   "ar": {
     "name": [
@@ -613,7 +613,7 @@ const PEOPLE = {
       "Prymeta Liberman"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Frymeta-Wagowska/6000000003930805687"
   },
   "jf": {
     "name": [
@@ -653,7 +653,7 @@ const PEOPLE = {
       "Gerszon Henoch Wagowski (1891)"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Gerszon-Wagowski/6000000229065495133"
   },
   "mal": {
     "name": [
@@ -829,7 +829,7 @@ const PEOPLE = {
       "Jonas Turner"
     ],
     "aliases": "Torner Jonas",
-    "geni": null
+    "geni": "https://www.geni.com/people/Jonas-Torner/6000000080084858284"
   },
   "moshe-cymerman": {
     "name": [
@@ -853,7 +853,7 @@ const PEOPLE = {
       "Frida Goldberg"
     ],
     "aliases": "Fryda Freida Frajda",
-    "geni": null
+    "geni": "https://www.geni.com/people/Frajda-Cymerman/6000000008434669237"
   },
   "kiwa-cymerman": {
     "name": [
@@ -1013,7 +1013,7 @@ const PEOPLE = {
       "Szyia Goldberg (1885)"
     ],
     "aliases": "Szaja Shaya",
-    "geni": null
+    "geni": "https://www.geni.com/people/Szyia-Goldberg/6000000109833627115"
   },
   "hersz-aba-bankier": {
     "name": [
@@ -1053,7 +1053,7 @@ const PEOPLE = {
       "Lejb Szumiraj"
     ],
     "aliases": "Leib Szumeraj",
-    "geni": null
+    "geni": "https://www.geni.com/people/Lajb-Szumiraj/6000000229065438005"
   },
   "chaja-sura-jakubowicz": {
     "name": [
@@ -1061,7 +1061,7 @@ const PEOPLE = {
       "Chaja Sura Szumiraj née Jakubowicz"
     ],
     "aliases": "Haja Sura Chaja Sara Jakubowicz",
-    "geni": null
+    "geni": "https://www.geni.com/people/Chaja-Szumiraj/6000000229067197914"
   },
   "szyja-salek-bankier": {
     "name": [
@@ -1157,7 +1157,7 @@ const PEOPLE = {
       "Juchweta Goldberg"
     ],
     "aliases": "Jochewed Yocheved Juchweta יוכווטה",
-    "geni": null
+    "geni": "https://www.geni.com/people/Jochwet-Zajd/6000000009346381002"
   },
   "abram-zajd": {
     "name": [
@@ -1165,7 +1165,7 @@ const PEOPLE = {
       "Abram Zajd"
     ],
     "aliases": "Abraham Zeid Zaid",
-    "geni": null
+    "geni": "https://www.geni.com/people/Abram-Zajd/6000000009347622331"
   },
   "szaja-zajd": {
     "name": [
@@ -1197,7 +1197,7 @@ const PEOPLE = {
       "Abram Ber Szumraj"
     ],
     "aliases": "Szumeraj Szumiraj Schumiraj",
-    "geni": null
+    "geni": "https://www.geni.com/people/Abram-Szumiraj/6000000229067202050"
   },
   "szajna-sura-gerkenwald": {
     "name": [
@@ -1597,7 +1597,7 @@ const PEOPLE = {
       "Szmul Icek Torner"
     ],
     "aliases": "Szmul-Icek Samuel Isaac Turner",
-    "geni": null
+    "geni": "https://www.geni.com/people/Szmul-Icek-Torner/6000000080084960161"
   },
   "torner-chaja-majerczyk": {
     "name": [
