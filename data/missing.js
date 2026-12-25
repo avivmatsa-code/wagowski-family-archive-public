@@ -66,5 +66,9 @@ const MISSING = [
  [
   "ברוך ומוטל פרל, זיסלה אייבנשוץ וטובה שולמייסטר · רשומות פטירה או תיעוד השואה; הגורל לא אומת",
   "Boruch and Motel Perel, Zysla Eibenschutz, Tova Szulmajster · death/Holocaust records; fate unverified"
+ ],
+ [
+  "הסכם קדם־הנישואין המלא של לאה וגובסקי ויצחק אייזיק טוביאש, 29.5.1911 · נוטריון ריברסקי 3638 (המפתח המקורי אותר, ההסכם טרם נמצא)",
+  "Full prenuptial agreement of Laja Wagowska and Icek Ajzyk Tobiasz, 29 May 1911 · Rybarski 3638 (original index found, deed not yet located)"
  ]
 ];

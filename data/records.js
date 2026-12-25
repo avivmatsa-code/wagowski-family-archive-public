@@ -4384,8 +4384,8 @@ const RECORDS = [
   ],
   "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
   "notes": [
-   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.",
-   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration."
+   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, מפתח נוטריוני אותר (ראו עדכון להלן). הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.\n\nעדכון 25.12.2026 בשעה 22:24: אותר במפתח הנוטריוני המקורי כרך 47, סריקה 055, רישום 3638 על לאה וגובסקה ויצק אייזיק טוביאש. זהו אימות עצמאי נוסף לרישום ההסכם, לא ההסכם עצמו.",
+   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, notarial index located (see update below). The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration.\n\nUpdate 25 Dec 2026, 22:24: original notarial index unit 47, scan 055, contains number 3638 naming Laja Wagowska and Icek Ajzyk Tobiasz. This is additional independent corroboration of the indexed agreement, not the agreement itself."
   ],
   "related": [
    "WA-78-R664",
@@ -4394,14 +4394,16 @@ const RECORDS = [
    "WA-1915-B152",
    "WA-1944-T111",
    "WA-1925-M539",
-   "WA-1947-A19-Orbach"
+   "WA-1947-A19-Orbach",
+   "WA-1911-A3638-Rybarski"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
    "39/145/0": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/72100",
    "Metryki · acts 438–439": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1911ba&kt=1&plik=438-439.jpg",
    "Metryki · acts 440–441": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1911ba&kt=1&plik=440-441.jpg",
-   "JRI · כיוון מחקר 1875/5 / candidate marriage abstract": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-2-No-4_Autumn-1998.pdf#page=38"
+   "JRI · כיוון מחקר 1875/5 / candidate marriage abstract": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-2-No-4_Autumn-1998.pdf#page=38",
+   "Skanoteka · notarial index 3638": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4411&se=&sy=47&kt=&plik=055.jpg"
   },
   "transcript": "Тайх · И. А. Тобіяшъ · Л. Ваговская",
   "relations": [
@@ -4430,8 +4432,8 @@ const RECORDS = [
     "One day after the event."
    ],
    "evidence": [
-    "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.",
-    "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship."
+    "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nהמפתח הנוטריוני (3638) מאשש את קיום הרישום הנפרד, אך אינו מוסיף פרטי לידה או הורים.",
+    "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nThe notarial index (3638) corroborates a separate deed entry but adds no birth or parental data."
    ]
   }
  },
@@ -11825,5 +11827,68 @@ const RECORDS = [
     "Contemporary original act, with a statement that the death was ascertained. Widow and parent identification corroborated by 247/1921 and register 170; 22/1878 gives a different reading of the mother's name. Do not infer different parentage or residence changes absent other evidence."
    ]
   }
+ },
+ {
+  "id": "WA-1911-A3638-Rybarski",
+  "title": [
+   "לאה וגובסקי ויצחק אייזיק טוביאש · רישום הסכם קדם־נישואין",
+   "Laja Wagowska and Icek Ajzyk Tobiasz · prenuptial agreement index"
+  ],
+  "type": "A",
+  "number": "3638",
+  "event": "1911-05-29",
+  "written": "1911",
+  "people": [
+   {
+    "person": "la",
+    "role": "a",
+    "probable": false
+   },
+   {
+    "person": "it",
+    "role": "a",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Wagowski",
+   "Tobiasz"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": null,
+  "source": "Archiwum Państwowe w Łodzi · 39/145/0/-/47 · Skorowidz 1901–1913 · 055.jpg, right-hand page, entry 3638 · PTG / Skanoteka · accessed 25.12.2026",
+  "kind": "summary",
+  "text": [
+   "בשנת 1911, במפתח פעולותיו של הנוטריון בלודז׳ פליקס ריברסקי, נרשמו לאה וגובסקה ויצק אייזיק טוביאש. סוג הפעולה מופיע בקיצור ברוסית כשנראה «пред. дог.» (הסכם מקדים); מספר המרשם 3638. בתעודת הנישואין 443/1911 נכתב כי הסכם קדם־הנישואין נערך ב־29 במאי 1911 בפני נוטריון זה.",
+   "In the 1911 portion of the Łódź notary Feliks Rybarski’s register index, Laja Wagowska and Icek Ajzyk Tobiasz are listed. The act type is abbreviated in Russian, apparently «пред. дог.» (preliminary agreement); register number 3638. Marriage act 443/1911 specifies that the prenuptial agreement was made before this notary on 29 May 1911."
+  ],
+  "signatures": null,
+  "notes": [
+   "זהו צילום מפתח נוטריוני מקורי, לא צילום ההסכם עצמו. השמות ומספר 3638 נקראו בהגדלה ומאששים את האמור בתעודת הנישואין. יום החתימה נלמד מתעודה 443; במפתח עצמו נראית שנת 1911 בלבד, ללא תאריך יומי. ההסכם המלא עשוי לכלול מידע על רכוש ובני משפחה אך אין להסיק תוכן שלא נראה. קטלוג ארכיון המדינה מציין 50 יחידות בחטיבה 39/145/0 וללא סריקות באתרו; סריקות המפתח נמצאו ב־Skanoteka. נדרש לאתר את כרך ההסכמים עצמו. הסריקה זמינה בקישור למקור; ניתן לפנות למחבר האוסף לצפייה בעותק הפרטי, בכפוף לזכויות המקור.",
+   "This is a photograph of the original notarial index, not the agreement itself. Both names and number 3638 were read at high resolution and corroborate the marriage act. The precise day comes from act 443; only the year 1911 is visible in this index, with no day stated. The complete deed may contain property and family details, but none should be inferred without the document. The state archive catalogue lists 50 files in fonds 39/145/0 and no scans at its site; index scans are available through Skanoteka. The actual deed volume remains to be located. The scan is available via the source link; contact the archive curator to view the private copy subject to source rights."
+  ],
+  "related": [
+   "WA-1911-M443"
+  ],
+  "links": {
+   "Skanoteka · original notarial index · 055.jpg": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4411&se=&sy=47&kt=&plik=055.jpg",
+   "State Archive · fonds 39/145/0": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/72100",
+   "Skanoteka · unit 47": "https://skanoteka.genealodzy.pl/id4411-sy47-se"
+  },
+  "transcript": "Ваговская Лая, Тобіашъ Ицекъ Айзыкъ · пред. дог. · 3638",
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "מועד ההסכם 29.5.1911 לפי תעודה 443. תאריך הרישום המדויק במפתח אינו מצוין, ולכן אין לחשב את הפער.",
+    "Agreement date 29 May 1911 per act 443. Exact index entry date is not stated, so reporting delay cannot be calculated."
+   ],
+   "evidence": [
+    "מקור מנהלי נוסף מאותה תקופה: התאמה של שני השמות, שנת 1911 ומספר ההסכם בתעודה 443. המפתח אינו ראיה חדשה להורים, לגילים או לנוכחות החותמים, ואינו יכול לפתור את הסתירות לגבי שנות הלידה. הוא מאשש את קיומו של רישום נוטריוני נפרד.",
+    "Additional contemporary administrative evidence: both names, year and agreement number match act 443. The index does not independently prove parentage, ages or signatories’ attendance and cannot resolve birth-year discrepancies. It corroborates the existence of a separate notarial entry."
+   ]
+  },
+  "withheld": true
  }
 ];
