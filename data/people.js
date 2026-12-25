@@ -865,10 +865,10 @@ const PEOPLE = {
  },
  "chaya-cymerman": {
   "name": [
-   "חיה צימרמן",
-   "Chaya Cymerman"
+   "חיה צימרמן לבית ליבהבר (?)",
+   "Chaja Cymerman née Liebhaber (?)"
   ],
-  "aliases": "Khaia Chaja Haja",
+  "aliases": "Khaia Chaja Haja Libhaber Liebhaber ליבהבר",
   "geni": null
  },
  "frajda-zelda-cymerman": {
@@ -892,15 +892,15 @@ const PEOPLE = {
    "משה גולדברג",
    "Moshe Goldberg"
   ],
-  "aliases": "Moszek Moses",
+  "aliases": "Moszek Moses Mosiek Berek משה ברק",
   "geni": null
  },
  "chana-goldberg-mother": {
   "name": [
-   "חנה גולדברג",
-   "Chana Goldberg"
+   "חנה גולדברג לבית בנקייר",
+   "Chana Goldberg née Bankier"
   ],
-  "aliases": "Khana Hana",
+  "aliases": "Khana Hana Banker Bankier בנקר בנקייר",
   "geni": null
  },
  "zalma-cymerman": {
@@ -941,6 +941,78 @@ const PEOPLE = {
    "Mosze Cymerman (1898)"
   ],
   "aliases": "Moshe Moszek",
+  "geni": null
+ },
+ "cyrla-cymerman-1890": {
+  "name": [
+   "צירלה צימרמן (1890)",
+   "Cyrla Cymerman (1890)"
+  ],
+  "aliases": "Tzirel",
+  "geni": null
+ },
+ "kiwa-cymerman-young": {
+  "name": [
+   "קיבא צימרמן (בן אוריש)",
+   "Kiwa Cymerman (son of Urisz)"
+  ],
+  "aliases": "Akiva Kiba",
+  "geni": null
+ },
+ "shlomo-cymerman-son": {
+  "name": [
+   "שלמה צימרמן (בן אוריש)",
+   "Shlomo Cymerman (son of Urisz)"
+  ],
+  "aliases": "Szlomo",
+  "geni": null
+ },
+ "michal-goldberg": {
+  "name": [
+   "מיכאל גולדברג",
+   "Michal Goldberg"
+  ],
+  "aliases": "Michał",
+  "geni": null
+ },
+ "ester-goldberg": {
+  "name": [
+   "אסתר גולדברג",
+   "Ester Goldberg"
+  ],
+  "aliases": "Esther Tanur?",
+  "geni": null
+ },
+ "szaja-bankier": {
+  "name": [
+   "שייע בנקייר",
+   "Szaja Bankier"
+  ],
+  "aliases": "Shaya Szyja Banker",
+  "geni": null
+ },
+ "rywka-bankier": {
+  "name": [
+   "רבקה בנקייר",
+   "Rywka Bankier"
+  ],
+  "aliases": "Rivka Ryfka",
+  "geni": null
+ },
+ "chaja-goldberg-1882": {
+  "name": [
+   "חיה גולדברג (1882)",
+   "Chaja Goldberg (1882)"
+  ],
+  "aliases": "Haja Chaya",
+  "geni": null
+ },
+ "szyia-goldberg-1885": {
+  "name": [
+   "שייע גולדברג (1885)",
+   "Szyia Goldberg (1885)"
+  ],
+  "aliases": "Szaja Shaya",
   "geni": null
  }
 };

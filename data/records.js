@@ -3899,7 +3899,8 @@ const RECORDS = [
    "WA-1915-D207",
    "WA-1915-B152",
    "WA-1911-M443",
-   "WA-Perel-Cymerman-Family"
+   "WA-Perel-Cymerman-Family",
+   "WA-1913-M728"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
@@ -4003,7 +4004,8 @@ const RECORDS = [
    "WA-1928-M667",
    "WA-1915-B151",
    "WA-1915-B152",
-   "WA-1878-M22"
+   "WA-1878-M22",
+   "WA-1913-M728"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0207-0210.jpg&sy=1915ca",
@@ -4091,7 +4093,8 @@ const RECORDS = [
    "WA-1915-B151",
    "WA-1915-D207",
    "WA-1911-M443",
-   "WA-Perel-Cymerman-Family"
+   "WA-Perel-Cymerman-Family",
+   "WA-1913-M728"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
@@ -6137,8 +6140,8 @@ const RECORDS = [
    "Family testimony dated 25 December 2026 identifies Sara Lea Perel, daughter of Moshe Perel and Chana Dina Wagowska, as the wife of Moshe Cymerman from Łódź, son of Motel Cymerman and Frida née Goldberg; they married in Israel. GENI identifies the couple as Sara Lea Zamir (Perel) and Moshe Zamir (Cymerman), with Moshe’s lifespan 1914–1959. Exact marriage date and place remain unknown."
   ],
   "notes": [
-   "עץ GENI הוא מקור משני; שמות הורי משה באים מעדות המשפחה, לא מתעודה מקורית. נבדק מפתח לידות לודז׳ 1913–1915, דפים SkU-149–151 באות Ц, ללא התאמה מוכחת בשנים 1914–1915. שני מועמדים מ־1913, תעודות 485 ו־646, אינם מתאימים בשמות ההורים. אין להסיק קרבה בין משפחות צימרמן או גולדברג על סמך שם בלבד. יש להמשיך לחפש רישומים מאוחרים, רישום משק בית ותעודת נישואין. עדכון: דפי העד של מוטל ופרידה שנמסרו בידי בנם ב־15.6.1956 ורשומות הגטו מחזקים את זיהוי ההורים באופן מהותי; תעודות לידה ונישואין עדיין חסרות.",
-   "GENI is secondary; Moshe’s parents’ names come from family testimony, not an original act. Łódź 1913–1915 birth index pages SkU-149–151 (Ц) were inspected; no confirmed match in 1914–1915. Two 1913 candidates, acts 485 and 646, have different parents. Do not infer kinship from the common surnames Cymerman or Goldberg alone. Search late registrations, household records and a marriage act next. Update: the parents' 15 June 1956 Pages of Testimony submitted by their son, plus the ghetto lists, substantially corroborate their identities; original birth and marriage acts remain missing."
+   "עץ GENI הוא מקור משני; שמות הורי משה באים מעדות המשפחה, לא מתעודה מקורית. נבדק מפתח לידות לודז׳ 1913–1915, דפים SkU-149–151 באות Ц, ללא התאמה מוכחת בשנים 1914–1915. שני מועמדים מ־1913, תעודות 485 ו־646, אינם מתאימים בשמות ההורים. אין להסיק קרבה בין משפחות צימרמן או גולדברג על סמך שם בלבד. יש להמשיך לחפש רישומים מאוחרים, רישום משק בית ותעודת נישואין. עדכון: דפי העד של מוטל ופרידה שנמסרו בידי בנם ב־15.6.1956 ורשומות הגטו מחזקים את זיהוי ההורים באופן מהותי; תעודות לידה ונישואין עדיין חסרות. נישואי ההורים בלודז׳ 28.9.1913 אומתו בתעודה 728, אך מועד נישואי משה ושרה לאה בישראל עדיין חסר.",
+   "GENI is secondary; Moshe’s parents’ names come from family testimony, not an original act. Łódź 1913–1915 birth index pages SkU-149–151 (Ц) were inspected; no confirmed match in 1914–1915. Two 1913 candidates, acts 485 and 646, have different parents. Do not infer kinship from the common surnames Cymerman or Goldberg alone. Search late registrations, household records and a marriage act next. Update: the parents' 15 June 1956 Pages of Testimony submitted by their son, plus the ghetto lists, substantially corroborate their identities; original birth and marriage acts remain missing. The parents' marriage in Łódź on 28 September 1913 is verified by act 728; Moshe and Sara Lea's Israeli marriage date is still unknown."
   ],
   "signatures": null,
   "transcript": null,
@@ -6165,7 +6168,8 @@ const RECORDS = [
    "WA-YV-Cymerman-Frajda",
    "WA-YV-LodzGhetto-Motel4477361",
    "WA-YV-LodzGhetto-Motel4477460",
-   "WA-YV-LodzGhetto-Frajda4477299"
+   "WA-YV-LodzGhetto-Frajda4477299",
+   "WA-1913-M728"
   ],
   "relations": [
    {
@@ -6279,14 +6283,16 @@ const RECORDS = [
    "On 1 September 1922 in Łódź, Markus Rapaport and Izydor Nadel, both adult employees of the religious community and residents of Łódź, declared that the previous day (31 August 1922) at 3 p.m., Kiwa Cymerman died in Łódź aged 69. He was born in and permanently registered in Gniewoszów, of the Jewish faith, son of Rachmil, widower of Frajda Zelda. No further details."
   ],
   "notes": [
-   "התעודה המקורית קובעת גיל 69, כלומר שנת לידה משוערת 1853, בהתאמה לתג קיבא צימרמן יליד 1853 בכרטיסי התושבים של לודז׳ (1916–1921). דפי העד של ששת הילדים מציינים קיבא וחיה; פריידה זלדה עשויה להיות רעיה אחרת או שם נוסף, אך אין לכך הוכחה. כיוון מחקר: JRI גנייבושוב, פטירת רחמיל 1854 מס׳ 40, אך אין עדיין תעודה הקושרת את הנפטר ההוא לקיבא.",
-   "The original gives age 69, implying birth circa 1853, consistent with the Kiwa Cymerman born 1853 tag in the Łódź resident-card unit (1916–1921). Six children’s Pages of Testimony name Kiwa and Chaya; Frajda Zelda may be a different spouse or additional name, but neither is proved. Research lead: Gniewoszów 1854 death act 40 for Rachmil; the deceased has not yet been tied to Kiwa."
+   "התעודה המקורית קובעת גיל 69, כלומר שנת לידה משוערת 1853, בהתאמה לתג קיבא צימרמן יליד 1853 בכרטיסי התושבים של לודז׳ (1916–1921). דפי העד של ששת הילדים מציינים קיבא וחיה; פריידה זלדה עשויה להיות רעיה אחרת או שם נוסף, אך אין לכך הוכחה. כיוון מחקר: JRI גנייבושוב, פטירת רחמיל 1854 מס׳ 40, אך אין עדיין תעודה הקושרת את הנפטר ההוא לקיבא. תעודה 728/1913 מאמתת את חיה כרעייתו ואם מוטל ב־1913; ייתכן שפריידה־זלדה הייתה רעיה אחרת. אין עדיין הוכחה לסדר הנישואין או לזהות משותפת.",
+   "The original gives age 69, implying birth circa 1853, consistent with the Kiwa Cymerman born 1853 tag in the Łódź resident-card unit (1916–1921). Six children’s Pages of Testimony name Kiwa and Chaya; Frajda Zelda may be a different spouse or additional name, but neither is proved. Research lead: Gniewoszów 1854 death act 40 for Rachmil; the deceased has not yet been tied to Kiwa. Act 728/1913 confirms Chaja was his wife and Motel's mother in 1913; Frajda Zelda may have been another wife. Marriage sequence or shared identity is unproved."
   ],
   "links": {
    "Metryki – original death act 1253": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1922cb&kt=1&plik=1251-1254.jpg",
    "JRI-Poland – death act 1253": "https://jri-poland.org/record?id=05c1e18d-7200-4b3b-8248-c7ded3599e1c",
    "State Archive – Łódź resident cards, 1916–1921": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208907",
-   "JRI – Rachmiel death 1854 (unconfirmed candidate)": "https://jri-poland.org/record?id=fe80595f-1499-4d97-b088-16f8bedfadaa"
+   "JRI – Rachmiel death 1854 (unconfirmed candidate)": "https://jri-poland.org/record?id=fe80595f-1499-4d97-b088-16f8bedfadaa",
+   "State Archive – Gniewoszów birth register 1853": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/2933983",
+   "State Archive – Gniewoszów death register 1854": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/2933984"
   },
   "related": [
    "WA-Perel-Cymerman-Family",
@@ -6295,7 +6301,8 @@ const RECORDS = [
    "WA-YV-Cymerman-Motel",
    "WA-YV-Cymerman-Berl",
    "WA-YV-Cymerman-Chana",
-   "WA-YV-Cymerman-Mosze1898"
+   "WA-YV-Cymerman-Mosze1898",
+   "WA-1913-M728"
   ],
   "milestones": [
    {
@@ -6313,8 +6320,8 @@ const RECORDS = [
     "One day between death and registration."
    ],
    "evidence": [
-    "מסמך רשמי חתום סמוך לאירוע; המצהירים היו עובדי הקהילה ולא בני משפחה מזוהים. לפיכך תאריך הפטירה חזק, ואילו ההורות, גיל ושם הרעיה נרשמו מפי אחרים. דפי העד מ־1956 מחזקים קשר לקיבא אך אינם מאמתים את רחמיל או את זהות פריידה זלדה.",
-    "Signed civil act close to the event. Declarants were community employees, not identified relatives. Death date is strong; age, parentage and spouse are reported by others. The 1956 Pages of Testimony support the connection to Kiwa but do not verify Rachmil or the identity of Frajda Zelda."
+    "מסמך רשמי חתום סמוך לאירוע; המצהירים היו עובדי הקהילה ולא בני משפחה מזוהים. לפיכך תאריך הפטירה חזק, ואילו ההורות, גיל ושם הרעיה נרשמו מפי אחרים. דפי העד מ־1956 מחזקים קשר לקיבא אך אינם מאמתים את רחמיל או את זהות פריידה זלדה. תעודה 728/1913 מאמתת את קשרו למוטל ולחיה.",
+    "Signed civil act close to the event. Declarants were community employees, not identified relatives. Death date is strong; age, parentage and spouse are reported by others. The 1956 Pages of Testimony support the connection to Kiwa but do not verify Rachmil or the identity of Frajda Zelda. Act 728/1913 confirms link to Motel and Chaja."
    ]
   }
  },
@@ -6478,8 +6485,8 @@ const RECORDS = [
    "Page of Testimony submitted by Moshe Zamir on 15 June 1956 for his relative Urisz Cymerman. According to the testimony, born in Garwolin in 1888, child of Kiwa and Chaya Cymerman. Tailor, resident of Lublin, father of six children according to the Page of Testimony."
   ],
   "notes": [
-   "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים.",
-   "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes."
+   "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. דף העד של רעייתו צירלה ואימות דפי העד של שני הבנים, קיבא ושלמה, נוספים למחקר.",
+   "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. Wife Cyrla’s Page of Testimony and two sons' separate memorial entries, Kiwa and Shlomo, add supporting family evidence."
   ],
   "links": {
    "Yad Vashem – individual digital record": "https://collections.yadvashem.org/en/names/778396"
@@ -6492,7 +6499,10 @@ const RECORDS = [
    "WA-YV-Cymerman-Berl",
    "WA-YV-Cymerman-Chana",
    "WA-YV-Cymerman-Mosze1898",
-   "WA-YV-Cymerman-Frajda"
+   "WA-YV-Cymerman-Frajda",
+   "WA-YV-Cymerman-Cyrla",
+   "WA-YV-Cymerman-KiwaYoung",
+   "WA-YV-Cymerman-Shlomo"
   ],
   "milestones": [
    {
@@ -6532,7 +6542,7 @@ const RECORDS = [
     "children": [
      "motel-cymerman"
     ],
-    "probable": true
+    "probable": false
    },
    {
     "pair": [
@@ -6568,12 +6578,12 @@ const RECORDS = [
    {
     "person": "kiwa-cymerman",
     "role": "f",
-    "probable": true
+    "probable": false
    },
    {
     "person": "chaya-cymerman",
     "role": "m",
-    "probable": true
+    "probable": false
    },
    {
     "person": "moshe-cymerman",
@@ -6592,8 +6602,8 @@ const RECORDS = [
    "Page of Testimony submitted by Moshe Zamir on 15 June 1956 for his father Motel Cymerman. According to the testimony, born in Garwolin in 1890, child of Kiwa and Chaya Cymerman. Tailor, resident of Łódź, father of two. The Page of Testimony reports death in the Łódź ghetto in 1941."
   ],
   "notes": [
-   "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. בתמלול הדיגיטלי של דף העד האב נקרא Riva, אולם במקור בכתב יד כתוב קיבא; בעברית שם הרחוב פיוטרקובסקה 46 בלודז׳, ולא העיר פיוטרקוב טריבונלסקי המופיעה בתמלול. רשימות הגטו 4477361 ו־4477460 דווחו בכתובות חופפות לפרידה (4477299), אך תאריך המוות 15.5.1943 ברשימה סותר 1941 בדף העד; נדרש מקור מקורי לאימות.",
-   "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. The digital transcription reads father Riva, but the original handwritten form reads Kiwa; the address is Piotrkowska 46 in Łódź, not the city Piotrków Trybunalski in the transcription. Ghetto entries 4477361 and 4477460 overlap Frajda's addresses (4477299); death in the list on 15 May 1943 conflicts with 1941 in the testimony. Original records are needed."
+   "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. בתמלול הדיגיטלי של דף העד האב נקרא Riva, אולם במקור בכתב יד כתוב קיבא; בעברית שם הרחוב פיוטרקובסקה 46 בלודז׳, ולא העיר פיוטרקוב טריבונלסקי המופיעה בתמלול. רשימות הגטו 4477361 ו־4477460 דווחו בכתובות חופפות לפרידה (4477299), אך תאריך המוות 15.5.1943 ברשימה סותר 1941 בדף העד; נדרש מקור מקורי לאימות. תעודה 728/1913 מאמתת את קיבא וחיה ואת מקום הלידה גרבולין.",
+   "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. The digital transcription reads father Riva, but the original handwritten form reads Kiwa; the address is Piotrkowska 46 in Łódź, not the city Piotrków Trybunalski in the transcription. Ghetto entries 4477361 and 4477460 overlap Frajda's addresses (4477299); death in the list on 15 May 1943 conflicts with 1941 in the testimony. Original records are needed. Act 728/1913 confirms Kiwa and Chaja and birthplace Garwolin."
   ],
   "links": {
    "Yad Vashem – individual digital record": "https://collections.yadvashem.org/en/names/743505",
@@ -6611,7 +6621,8 @@ const RECORDS = [
    "WA-YV-Cymerman-Frajda",
    "WA-YV-LodzGhetto-Motel4477361",
    "WA-YV-LodzGhetto-Motel4477460",
-   "WA-YV-LodzGhetto-Frajda4477299"
+   "WA-YV-LodzGhetto-Frajda4477299",
+   "WA-1913-M728"
   ],
   "milestones": [
    {
@@ -6629,8 +6640,8 @@ const RECORDS = [
     "Testimony submitted 15 June 1956, about 66 years after reported birth year. About 15 years after reported year of death."
    ],
    "evidence": [
-    "למשה צמיר הייתה קרבה משפחתית ישירה, אך תאריכי הלידה והאירועים בשואה נמסרו בדיעבד. תעודה 1253 מאמתת את קיומו של קיבא, גיל ומוצא, אך אינה מונה ילדים. דפי העד האחרים מחזקים את עקביות עדותו על ההורים ואינם עדויות בלתי תלויות; תעודות לידה טרם נמצאו. בתמלול הדיגיטלי של דף העד האב נקרא Riva, אולם במקור בכתב יד כתוב קיבא; בעברית שם הרחוב פיוטרקובסקה 46 בלודז׳, ולא העיר פיוטרקוב טריבונלסקי המופיעה בתמלול. רשימות הגטו 4477361 ו־4477460 דווחו בכתובות חופפות לפרידה (4477299), אך תאריך המוות 15.5.1943 ברשימה סותר 1941 בדף העד; נדרש מקור מקורי לאימות.",
-    "Moshe Zamir was a close relative, but birth and Holocaust events were reported retrospectively. Act 1253 anchors Kiwa’s existence, age and origin but does not list children. Other Pages of Testimony show consistent parentage from the same informant, not independent evidence; birth acts are still missing. The digital transcription reads father Riva, but the original handwritten form reads Kiwa; the address is Piotrkowska 46 in Łódź, not the city Piotrków Trybunalski in the transcription. Ghetto entries 4477361 and 4477460 overlap Frajda's addresses (4477299); death in the list on 15 May 1943 conflicts with 1941 in the testimony. Original records are needed."
+    "למשה צמיר הייתה קרבה משפחתית ישירה, אך תאריכי הלידה והאירועים בשואה נמסרו בדיעבד. תעודה 1253 מאמתת את קיומו של קיבא, גיל ומוצא, אך אינה מונה ילדים. דפי העד האחרים מחזקים את עקביות עדותו על ההורים ואינם עדויות בלתי תלויות; תעודות לידה טרם נמצאו. בתמלול הדיגיטלי של דף העד האב נקרא Riva, אולם במקור בכתב יד כתוב קיבא; בעברית שם הרחוב פיוטרקובסקה 46 בלודז׳, ולא העיר פיוטרקוב טריבונלסקי המופיעה בתמלול. רשימות הגטו 4477361 ו־4477460 דווחו בכתובות חופפות לפרידה (4477299), אך תאריך המוות 15.5.1943 ברשימה סותר 1941 בדף העד; נדרש מקור מקורי לאימות. תעודה 728/1913, בנוכחות מוטל, מאמתת את הוריו ואת גרבולין.",
+    "Moshe Zamir was a close relative, but birth and Holocaust events were reported retrospectively. Act 1253 anchors Kiwa’s existence, age and origin but does not list children. Other Pages of Testimony show consistent parentage from the same informant, not independent evidence; birth acts are still missing. The digital transcription reads father Riva, but the original handwritten form reads Kiwa; the address is Piotrkowska 46 in Łódź, not the city Piotrków Trybunalski in the transcription. Ghetto entries 4477361 and 4477460 overlap Frajda's addresses (4477299); death in the list on 15 May 1943 conflicts with 1941 in the testimony. Original records are needed. Act 728/1913, with Motel present, independently confirms his parents and Garwolin."
    ]
   },
   "withheld": true
@@ -6958,7 +6969,7 @@ const RECORDS = [
     "children": [
      "frida-goldberg"
     ],
-    "probable": true
+    "probable": false
    }
   ],
   "kind": "testimony",
@@ -6984,12 +6995,12 @@ const RECORDS = [
    {
     "person": "moshe-goldberg-father",
     "role": "f",
-    "probable": true
+    "probable": false
    },
    {
     "person": "chana-goldberg-mother",
     "role": "m",
-    "probable": true
+    "probable": false
    },
    {
     "person": "motel-cymerman",
@@ -7008,8 +7019,8 @@ const RECORDS = [
    "Moshe Zamir submitted a Page of Testimony for his mother Frajda Cymerman née Goldberg: born in Łódź in 1888, daughter of Moshe and Chana, married to Motel, mother of two children. She lived in Łódź and its ghetto. The Page of Testimony appears to give death year 1944, whereas the ghetto list gives 7 August 1942."
   ],
   "notes": [
-   "דף העד המקורי נבדק; רישום הגטו עם שם נעורים גולדברג ושנת לידה 1888 מספק חיזוק בלתי תלוי. כתובות הגטו ומגורי הקבע ברשומה 4477299 זהות לרשומת מוטל 4477361 (Zgierska 72; Wróbla 12 דירה 26). שנת הלידה וההורים אינם תעודת לידה; תאריך המוות בדף העד דורש אימות במקור הרישום.",
-   "The original Page of Testimony was read; the ghetto list with maiden name Goldberg and birth year 1888 is independent corroboration. Permanent and ghetto addresses in entry 4477299 match Motel entry 4477361 (Zgierska 72; Wróbla 12 apt. 26). Birth year and parentage are not a birth act; the death date needs primary-register confirmation."
+   "דף העד המקורי נבדק; רישום הגטו עם שם נעורים גולדברג ושנת לידה 1888 מספק חיזוק בלתי תלוי. כתובות הגטו ומגורי הקבע ברשומה 4477299 זהות לרשומת מוטל 4477361 (Zgierska 72; Wróbla 12 דירה 26). שנת הלידה וההורים אינם תעודת לידה; תאריך המוות בדף העד דורש אימות במקור הרישום. תעודה מקורית 728/1913 מציינת ילידת פשדבוז׳, ולא לודז׳ כפי שנכתב בדף העד; המקור בן הזמן עדיף. אם הכלה חנה לבית בנקייר.",
+   "The original Page of Testimony was read; the ghetto list with maiden name Goldberg and birth year 1888 is independent corroboration. Permanent and ghetto addresses in entry 4477299 match Motel entry 4477361 (Zgierska 72; Wróbla 12 apt. 26). Birth year and parentage are not a birth act; the death date needs primary-register confirmation. Contemporary act 728/1913 gives birthplace Przedbórz, not Łódź in this testimony; prefer the contemporary act. Bride's mother Chana née Bankier."
   ],
   "links": {
    "Yad Vashem – testimony and ghetto entry": "https://collections.yadvashem.org/en/names/15336190"
@@ -7019,7 +7030,11 @@ const RECORDS = [
    "WA-YV-Cymerman-Motel",
    "WA-YV-LodzGhetto-Frajda4477299",
    "WA-YV-LodzGhetto-Motel4477361",
-   "WA-YV-LodzGhetto-Motel4477460"
+   "WA-YV-LodzGhetto-Motel4477460",
+   "WA-1913-M728",
+   "WA-1881-M12-Goldberg",
+   "WA-1882-B119-Goldberg",
+   "WA-1885-B4-Goldberg"
   ],
   "milestones": [
    {
@@ -7037,8 +7052,8 @@ const RECORDS = [
     "Testimony dated 15 June 1956, approximately 68 years after birth year and 12–14 years after the conflicting death years (1944/1942)."
    ],
    "evidence": [
-    "בנה כתב וחתם; מקור קרוב למשפחה אך רטרוספקטיבי. רישום הגטו מספק עדות נוספת לשנת הלידה, שם נעורים, כתובת ותאריך פטירה, אך יש לעיין במסמך המקורי לפני הכרעה בסתירה.",
-    "Her son signed the testimony, a close but retrospective witness. The ghetto list independently supports birth year, maiden name and address and adds a death date; inspect the original register before resolving the conflict."
+    "בנה כתב וחתם; מקור קרוב למשפחה אך רטרוספקטיבי. רישום הגטו מספק עדות נוספת לשנת הלידה, שם נעורים, כתובת ותאריך פטירה, אך יש לעיין במסמך המקורי לפני הכרעה בסתירה. תעודה 728/1913 מאמתת את ההורים וסותרת את מקום הלידה בעדות.",
+    "Her son signed the testimony, a close but retrospective witness. The ghetto list independently supports birth year, maiden name and address and adds a death date; inspect the original register before resolving the conflict. Act 728/1913 independently confirms parentage and contradicts the testimony's birthplace."
    ]
   },
   "withheld": true
@@ -7215,6 +7230,658 @@ const RECORDS = [
    "evidence": [
     "כתובת מגורים וגטו משותפת למוטל 4477361 ולפרידה 4477299 מחזקת את זיהוי הזוג, בנוסף לעדות הבן. הרשומה 4477460 חולקת כתובות מעבר עם מוטל, אך תאריך המוות שלה 15.5.1943 סותר את דף העד 1941. פרידה 7.8.1942 מול 1944 בדף העד. יש להעדיף מקור מקורי סמוך לאירוע אם יאותר; הרשימה היא תמצית מאוחרת ולא ראיה עצמאית מלאה לכל פרט.",
     "Matching residence and ghetto addresses of Motel 4477361 and Frajda 4477299 corroborate the couple alongside the son's testimony. Entry 4477460 shares successive addresses but its 15 May 1943 death date conflicts with the 1941 testimony; Frajda's 7 August 1942 conflicts with 1944 in the testimony. Prefer a contemporary original record if found; the late published list is not full independent proof of each detail."
+   ]
+  }
+ },
+ {
+  "number": "728",
+  "event": "1913-09-28",
+  "written": "1913-09-29",
+  "scan": "scans/WA-1913-M728.jpg",
+  "signatures": "Icek Menachem Segal · Abram Heber · Berek Munesh Milgram · civil registrar",
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "kiwa-cymerman",
+     "chaya-cymerman"
+    ],
+    "children": [
+     "motel-cymerman"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "moshe-goldberg-father",
+     "chana-goldberg-mother"
+    ],
+    "children": [
+     "frida-goldberg"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "motel-cymerman",
+     "frida-goldberg"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "kind": "primary",
+  "type": "M",
+  "families": [
+   "Cymerman",
+   "Goldberg",
+   "Bankier",
+   "Liebhaber"
+  ],
+  "places": [
+   "Łódź",
+   "Garwolin",
+   "Przedbórz"
+  ],
+  "id": "WA-1913-M728",
+  "title": [
+   "נישואי מוטל צימרמן ופרידה גולדברג",
+   "Marriage of Motek Cymerman and Frajda Goldberg"
+  ],
+  "people": [
+   {
+    "person": "motel-cymerman",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "frida-goldberg",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "kiwa-cymerman",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "chaya-cymerman",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "moshe-goldberg-father",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "chana-goldberg-mother",
+    "role": "mBride",
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · fonds 1568 · 1913ba · act 728 · Metryki / PTG",
+  "text": [
+   "נרשם בלודז׳ ב־16/29 בספטמבר 1913 בשעה 11 בבוקר. הרב המקומי המשני יצחק מנחם סגל, בנוכחות העדים אברהם הבר בן 63 וברקו מונש מילגרם בן 39, שניהם סוחרים תושבי לודז׳, הצהיר כי בערב הקודם, 15/28 בספטמבר, בשעה 8 נערכה חתונה דתית בין מוטק צימרמן, רווק בן 23, סוחר יליד ותושב קבע גרבולין, שהתגורר בפועל בלודז׳, בן קיבא (שם שני נקרא בהיסוס Mela) וחיה לבית ליבהבר (Liebhaber/Libhaber, קריאה משוערת), לבין פריידה גולדברג, רווקה בת 24, ילידת ותושבת קבע פשדבוז׳, המתגוררת בלודז׳ אצל אמה, בת משה המנוח וחנה לבית בנקר (Bankier). שלוש הכרזות נרשמו ב־10, 17 ו־24 באוגוסט, ולא נערך הסכם טרום־נישואין.",
+   "Recorded in Łódź on 16/29 September 1913 at 11 a.m. Deputy rabbi Icek Menachem Segal, with witnesses Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, declared that the previous evening, 15/28 September at 8 p.m., a religious wedding was solemnized between Motek Cymerman, bachelor aged 23, merchant born and permanently registered in Garwolin, living in Łódź, son of Kiwa (second given name tentatively Mela) and Chaja née Liebhaber/Libhaber (tentative reading), and Frajda Goldberg, maiden aged 24, born and permanently registered in Przedbórz and living in Łódź with her mother, daughter of the late Moszek and Chana née Bankier. Banns recorded on 10, 17 and 24 August. No prenuptial agreement."
+  ],
+  "notes": [
+   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה.",
+   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing."
+  ],
+  "links": {
+   "Metryki – original act 728": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=728-729.jpg",
+   "JRI-Poland – marriage index": "https://jri-poland.org/record?id=32a2fcd7-4c07-49f2-996c-0fb8a099856e",
+   "JRI – Przedbórz project (migration)": "https://jri-poland.org/project-explorer/all/vital--records--project--0565/"
+  },
+  "related": [
+   "WA-YV-Cymerman-Motel",
+   "WA-YV-Cymerman-Frajda",
+   "WA-1922-D1253",
+   "WA-Perel-Cymerman-Family",
+   "WA-1881-M12-Goldberg",
+   "WA-1915-B151",
+   "WA-1915-B152",
+   "WA-1915-D207"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד בין החופה לרישום.",
+    "One day from ceremony to registration."
+   ],
+   "evidence": [
+    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור.",
+    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected."
+   ]
+  }
+ },
+ {
+  "number": "12",
+  "event": "1881",
+  "written": null,
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "michal-goldberg",
+     "ester-goldberg"
+    ],
+    "children": [
+     "moshe-goldberg-father"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "szaja-bankier",
+     "rywka-bankier"
+    ],
+    "children": [
+     "chana-goldberg-mother"
+    ],
+    "probable": true
+   }
+  ],
+  "kind": "index",
+  "type": "M",
+  "families": [
+   "Goldberg",
+   "Bankier"
+  ],
+  "places": [
+   "Przedbórz"
+  ],
+  "id": "WA-1881-M12-Goldberg",
+  "title": [
+   "נישואי משה ברק גולדברג וחנה בנקייר",
+   "Marriage of Mosiek Berek Goldberg and Hana Bankier"
+  ],
+  "people": [
+   {
+    "person": "moshe-goldberg-father",
+    "role": "g",
+    "probable": true
+   },
+   {
+    "person": "chana-goldberg-mother",
+    "role": "b",
+    "probable": true
+   },
+   {
+    "person": "michal-goldberg",
+    "role": "fGroom",
+    "probable": true
+   },
+   {
+    "person": "ester-goldberg",
+    "role": "mGroom",
+    "probable": true
+   },
+   {
+    "person": "szaja-bankier",
+    "role": "fBride",
+    "probable": true
+   },
+   {
+    "person": "rywka-bankier",
+    "role": "mBride",
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · marriage 1881 #12; Kielce-Radom SIG Journal Vol. 5 no. 2 (2001) p.57",
+  "text": [
+   "רשומת JRI מס׳ 12 לשנת 1881 בפשדבוז׳: משה ברק גולדברג נשא את חנה בנקייר. באינדקס שמות הוריו מיכאל ואסתר, והוריה שייע ורבקה. טבלת התמלול המורחבת מוסיפה גיל 21 לחתן ו־22 לכלה, אב החתן בחיים ואב הכלה נפטר; שם נעוריה של אסתר נקרא TANUR? ושל רבקה SPEREN? (סימני השאלה בתמלול).",
+   "JRI index entry 12, Przedbórz, 1881: Mosiek Berek Goldberg married Hana Bankier. His parents are Michal and Ester; hers Szaja and Rywka. The expanded published transcription gives groom age 21 and bride 22, groom's father living and bride's father deceased; Ester’s maiden name is transcribed TANUR? and Rywka's SPEREN? (question marks in the source)."
+  ],
+  "notes": [
+   "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה.",
+   "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified."
+  ],
+  "links": {
+   "JRI-Poland – 1881 marriage index": "https://jri-poland.org/record?id=790693e4-d0f9-4fcb-afd5-3d9c547c042c",
+   "Kielce-Radom SIG Journal – p.57": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=57",
+   "State Archive – 1881 register": "https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/10043281",
+   "JRI – Hinda Tauba marriage 1874 (candidate)": "https://jri-poland.org/record?id=4fce1b1a-4302-411d-856b-59daf88f89bb",
+   "JRI – Hana Goldberg 1866 birth (candidate)": "https://jri-poland.org/record?id=ebc5e3e5-8959-4295-bb62-d2b8a9b5ca77",
+   "JRI – Hana Goldberg 1886 marriage (candidate)": "https://jri-poland.org/record?id=61763966-99b3-4344-9cee-4c01dee84e5f"
+  },
+  "related": [
+   "WA-1913-M728",
+   "WA-YV-Cymerman-Frajda",
+   "WA-1882-B119-Goldberg",
+   "WA-1885-B4-Goldberg"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת רישום 1881 בלבד; תאריך חופה ורישום מדויק אינם ידועים.",
+    "Only the registration year 1881 is known; exact ceremony/registration dates are unavailable."
+   ],
+   "evidence": [
+    "תעודה 728/1913 מחזקת את זיהוי בני הזוג והעיר; אינדקס JRI וטבלת התמלול מוסיפים ארבעה שמות של סבים וגילים, אך המקור המקורי לא נבדק ותעתיקי שמות נעורים אינם ודאיים.",
+    "Act 728/1913 corroborates the couple and town; JRI and the published transcription add four grandparents and ages, but the original was not inspected and maiden names remain tentative."
+   ]
+  }
+ },
+ {
+  "number": "119",
+  "event": "1882",
+  "written": null,
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "moshe-goldberg-father",
+     "chana-goldberg-mother"
+    ],
+    "children": [
+     "chaja-goldberg-1882"
+    ],
+    "probable": true
+   }
+  ],
+  "kind": "index",
+  "type": "B",
+  "families": [
+   "Goldberg",
+   "Bankier"
+  ],
+  "places": [
+   "Przedbórz"
+  ],
+  "id": "WA-1882-B119-Goldberg",
+  "title": [
+   "לידת חיה גולדברג",
+   "Birth of Chaja Goldberg"
+  ],
+  "people": [
+   {
+    "person": "chaja-goldberg-1882",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "moshe-goldberg-father",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "chana-goldberg-mother",
+    "role": "m",
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · Birth 1882 #119",
+  "text": [
+   "אינדקס לידה בפשדבוז׳ משנת 1882, תעודה 119: חיה גולדברג, הורים משה ברק וחנה. שמות ההורים תואמים את הזוג שנישא ב־1881 ואת הוריה של פריידה ב־1913.",
+   "Przedbórz birth index 1882, act 119: Chaja Goldberg, parents Mosiek Berek and Hana. Parents match the 1881 couple and Frajda’s parents in 1913."
+  ],
+  "notes": [
+   "אינדקס בלבד, אין תמונת המקור. התאמת שני שמות ההורים, המקום והתקופה מחזקת מאוד את ההשערה כי מדובר באח/ות של פריידה; שם נעורי האם לא צוין כאן.",
+   "Index only, without the original image. Matching both parents, town and dates makes the sibling identification strong, but the mother’s maiden name is not supplied here."
+  ],
+  "links": {
+   "JRI-Poland – birth index": "https://jri-poland.org/record?id=77627276-0317-4911-8db1-32b76c92757e",
+   "State Archive – 1882 birth register": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10043282"
+  },
+  "related": [
+   "WA-1881-M12-Goldberg",
+   "WA-1913-M728",
+   "WA-1885-B4-Goldberg"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "אין תאריך אירוע ורישום מלא; אין לחשב עיכוב.",
+    "No complete event and registration dates; delay cannot be calculated."
+   ],
+   "evidence": [
+    "נישואי 1881/12 ונישואי פריידה 1913/728 מחזקים כי מדובר באותו זוג הורים; תעודת הלידה המקורית נדרשת להכרעה.",
+    "Marriage index 1881/12 and Frajda's 1913/728 marriage strongly support the same parents; seek the original birth act."
+   ]
+  }
+ },
+ {
+  "number": "4",
+  "event": "1885",
+  "written": null,
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "moshe-goldberg-father",
+     "chana-goldberg-mother"
+    ],
+    "children": [
+     "szyia-goldberg-1885"
+    ],
+    "probable": true
+   }
+  ],
+  "kind": "index",
+  "type": "B",
+  "families": [
+   "Goldberg",
+   "Bankier"
+  ],
+  "places": [
+   "Przedbórz"
+  ],
+  "id": "WA-1885-B4-Goldberg",
+  "title": [
+   "לידת שייע גולדברג",
+   "Birth of Szyia Goldberg"
+  ],
+  "people": [
+   {
+    "person": "szyia-goldberg-1885",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "moshe-goldberg-father",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "chana-goldberg-mother",
+    "role": "m",
+    "probable": true
+   }
+  ],
+  "source": "JRI-Poland · Przedbórz · Birth 1885 #4",
+  "text": [
+   "אינדקס לידה בפשדבוז׳ משנת 1885, תעודה 4: שייע גולדברג, הורים משה ברק וחנה. שמות ההורים תואמים את הזוג שנישא ב־1881 ואת הוריה של פריידה ב־1913.",
+   "Przedbórz birth index 1885, act 4: Szyia Goldberg, parents Mosiek Berek and Hana. Parents match the 1881 couple and Frajda’s parents in 1913."
+  ],
+  "notes": [
+   "אינדקס בלבד, אין תמונת המקור. התאמת שני שמות ההורים, המקום והתקופה מחזקת מאוד את ההשערה כי מדובר באח/ות של פריידה; שם נעורי האם לא צוין כאן.",
+   "Index only, without the original image. Matching both parents, town and dates makes the sibling identification strong, but the mother’s maiden name is not supplied here."
+  ],
+  "links": {
+   "JRI-Poland – birth index": "https://jri-poland.org/record?id=31613bc7-c396-4f6b-99f8-e39f65e715ef"
+  },
+  "related": [
+   "WA-1881-M12-Goldberg",
+   "WA-1913-M728",
+   "WA-1882-B119-Goldberg"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "אין תאריך אירוע ורישום מלא; אין לחשב עיכוב.",
+    "No complete event and registration dates; delay cannot be calculated."
+   ],
+   "evidence": [
+    "נישואי 1881/12 ונישואי פריידה 1913/728 מחזקים כי מדובר באותו זוג הורים; תעודת הלידה המקורית נדרשת להכרעה.",
+    "Marriage index 1881/12 and Frajda's 1913/728 marriage strongly support the same parents; seek the original birth act."
+   ]
+  }
+ },
+ {
+  "number": "",
+  "event": null,
+  "written": "1956-06-15",
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "urish-cymerman",
+     "cyrla-cymerman-1890"
+    ],
+    "children": [
+     "kiwa-cymerman-young",
+     "shlomo-cymerman-son"
+    ],
+    "probable": true
+   }
+  ],
+  "kind": "testimony",
+  "type": "D",
+  "families": [
+   "Cymerman"
+  ],
+  "places": [
+   "Lublin"
+  ],
+  "id": "WA-YV-Cymerman-Cyrla",
+  "title": [
+   "דף עד · צירלה צימרמן",
+   "Page of Testimony · Cyrla Cymerman"
+  ],
+  "people": [
+   {
+    "person": "cyrla-cymerman-1890",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "urish-cymerman",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "kiwa-cymerman-young",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "shlomo-cymerman-son",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "source": "Yad Vashem · Page of Testimony · 1981933 · 15.6.1956",
+  "text": [
+   "צירלה צימרמן נולדה ב־1890 בלובלין, נשואה לאוריש צימרמן (בתמלול Virish). דף העד שמסר אחיינה משה צמיר מציין שישה ילדים; שלמה בן 14 וקיבא בן 16 נזכרים כנספים. מגורים בלובלין לפני המלחמה ובמהלכה.",
+   "Cyrla Cymerman was born 1890 in Lublin, married Urisz (transcribed Virish). Her nephew Moshe Zamir's Page of Testimony reports six children; Shlomo aged 14 and Kiwa aged 16 are named as murdered. She resided in Lublin prewar and during the war."
+  ],
+  "notes": [
+   "צילום דף העד המקורי נבדק בעותק המשפחתי. שני דפי העד של הילדים תואמים את שמות ההורים וגיליהם. ארבעת הילדים האחרים, שם נעוריה ותאריכי נישואין/פטירה אינם ידועים.",
+   "Family copy of the original Page of Testimony inspected. Separate memorial entries agree on parents and ages. The other four children, her maiden name, marriage and death dates remain unknown."
+  ],
+  "links": {
+   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/1981933"
+  },
+  "related": [
+   "WA-YV-Cymerman-Urisz",
+   "WA-YV-Cymerman-KiwaYoung",
+   "WA-YV-Cymerman-Shlomo",
+   "WA-1913-M728"
+  ],
+  "milestones": [
+   {
+    "person": "cyrla-cymerman-1890",
+    "date": "1890",
+    "label": [
+     "שנת לידה בעדות",
+     "Birth year per testimony"
+    ]
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "עדות מ־1956, כ־66 שנים לאחר שנת הלידה; אין תאריך פטירה מדויק.",
+    "Testimony in 1956 about 66 years after reported birth year; death date unknown."
+   ],
+   "evidence": [
+    "דף העד של אוריש ושל הילדים תומכים בהרכב המשפחה, אך נמסרו על ידי אותו עד; יש לחפש תעודות אזרחיות בלובלין.",
+    "Other Pages of Testimony agree on family composition, but originate with the same informant; seek Lublin civil acts."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "number": "",
+  "event": null,
+  "written": null,
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "urish-cymerman",
+     "cyrla-cymerman-1890"
+    ],
+    "children": [
+     "kiwa-cymerman-young"
+    ],
+    "probable": true
+   }
+  ],
+  "kind": "testimony",
+  "type": "D",
+  "families": [
+   "Cymerman"
+  ],
+  "places": [
+   "Lublin"
+  ],
+  "id": "WA-YV-Cymerman-KiwaYoung",
+  "title": [
+   "דף עד · קיבא צימרמן (בן אוריש)",
+   "Page of Testimony · Kiwa Cymerman (son of Urisz)"
+  ],
+  "people": [
+   {
+    "person": "kiwa-cymerman-young",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "urish-cymerman",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "cyrla-cymerman-1890",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "source": "Yad Vashem · digital Page of Testimony · 8644808",
+  "text": [
+   "לפי רשומת דף העד, קיבא צימרמן, בן אוריש וצירלה, היה בן 16 כאשר נספה בשואה. גר בלובלין לפני המלחמה ובמהלכה. מוסר העדות: משה צמיר.",
+   "The digital Page of Testimony identifies Kiwa Cymerman, son of Urisz and Cyrla, aged 16 at his murder in the Shoah. He lived in Lublin prewar and during the war. Submitter: Moshe Zamir."
+  ],
+  "notes": [
+   "תואם את דף העד של האם. אין שנת לידה או פטירה מדויקת, ואין להסיק תאריך מן הגיל בלבד. כאן רשומה דיגיטלית של הילד.",
+   "Matches the mother’s Page of Testimony. No exact birth or death date; do not infer dates from age alone. This is the child's digital entry."
+  ],
+  "links": {
+   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/8644808"
+  },
+  "related": [
+   "WA-YV-Cymerman-Cyrla",
+   "WA-YV-Cymerman-Urisz",
+   "WA-YV-Cymerman-Shlomo"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "מועד מסירת דף העד הזה לא אומת; תאריך פטירה מדויק אינו ידוע.",
+    "Submission date and exact death date are not verified."
+   ],
+   "evidence": [
+    "דף העד של האם מונה את שם הילד וגילו; עקבי עם רשומה זו, אך אותה עדות משפחתית ולא מקור אזרחי בלתי תלוי.",
+    "The mother's Page of Testimony lists the child's name and age; consistent but from the same family witness, not an independent civil source."
+   ]
+  }
+ },
+ {
+  "number": "",
+  "event": null,
+  "written": null,
+  "scan": null,
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "urish-cymerman",
+     "cyrla-cymerman-1890"
+    ],
+    "children": [
+     "shlomo-cymerman-son"
+    ],
+    "probable": true
+   }
+  ],
+  "kind": "testimony",
+  "type": "D",
+  "families": [
+   "Cymerman"
+  ],
+  "places": [
+   "Lublin"
+  ],
+  "id": "WA-YV-Cymerman-Shlomo",
+  "title": [
+   "דף עד · שלמה צימרמן (בן אוריש)",
+   "Page of Testimony · Shlomo Cymerman (son of Urisz)"
+  ],
+  "people": [
+   {
+    "person": "shlomo-cymerman-son",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "urish-cymerman",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "cyrla-cymerman-1890",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "source": "Yad Vashem · digital Page of Testimony · 8644807",
+  "text": [
+   "לפי רשומת דף העד, שלמה צימרמן, בן אוריש וצירלה, היה בן 14 כאשר נספה בשואה. גר בלובלין לפני המלחמה ובמהלכה. מוסר העדות: משה צמיר.",
+   "The digital Page of Testimony identifies Shlomo Cymerman, son of Urisz and Cyrla, aged 14 at his murder in the Shoah. He lived in Lublin prewar and during the war. Submitter: Moshe Zamir."
+  ],
+  "notes": [
+   "תואם את דף העד של האם. אין שנת לידה או פטירה מדויקת, ואין להסיק תאריך מן הגיל בלבד. כאן רשומה דיגיטלית של הילד.",
+   "Matches the mother’s Page of Testimony. No exact birth or death date; do not infer dates from age alone. This is the child's digital entry."
+  ],
+  "links": {
+   "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/8644807"
+  },
+  "related": [
+   "WA-YV-Cymerman-Cyrla",
+   "WA-YV-Cymerman-Urisz",
+   "WA-YV-Cymerman-KiwaYoung"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "מועד מסירת דף העד הזה לא אומת; תאריך פטירה מדויק אינו ידוע.",
+    "Submission date and exact death date are not verified."
+   ],
+   "evidence": [
+    "דף העד של האם מונה את שם הילד וגילו; עקבי עם רשומה זו, אך אותה עדות משפחתית ולא מקור אזרחי בלתי תלוי.",
+    "The mother's Page of Testimony lists the child's name and age; consistent but from the same family witness, not an independent civil source."
    ]
   }
  }
