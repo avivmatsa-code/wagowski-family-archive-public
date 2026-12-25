@@ -14,5 +14,13 @@ const MISSING = [
  [
   "לידת יצחק אייזיק טוביאש",
   "Birth of Icek Ajzyk Tobiasz"
+ ],
+ [
+  "שרה לאה פרל ויונאס טורנר · תעודת נישואין; תעודות לידה, הורים, ילדים ופטירה; מרשם לודז׳ 6208118",
+  "Sara Laja Perel and Jonas Turner · marriage act; birth, parents, children and death records; Łódź register 6208118"
+ ],
+ [
+  "שרה לאה פרל · פער 1900 בכרטיס המפקד מול 1903 ב־GENI",
+  "Sara Laja Perel · 1900 census-card birth vs 1903 on GENI"
  ]
 ];
