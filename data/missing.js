@@ -20,7 +20,7 @@ const MISSING = [
   "Sara Laja Perel and Jonas Turner · marriage act; birth, parents, children and death records; Łódź register 6208118"
  ],
  [
-  "שרה לאה פרל · פער 1900 בכרטיס המפקד מול 1903 ב־GENI",
-  "Sara Laja Perel · 1900 census-card birth vs 1903 on GENI"
+  "שרה לאה פרל · פער 1900 בכרטיס המפקד (סביב 1916, משוער) מול 1903 ב־GENI",
+  "Sara Laja Perel · 1900 census-card birth (circa 1916, estimated) vs 1903 on GENI"
  ]
 ];

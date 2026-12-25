@@ -2337,8 +2337,8 @@ const RECORDS = [
     "Most birth reporting intervals unknown. Chana Dina’s age correction is dated 1906; her 1913 and Laja’s 1925 transfers are later residence annotations."
    ],
    "evidence": [
-    "לידה 63/1855 ודף 353 מחזקים את פנחס; 16/1874, 421/1894 ו־980/1898 מוסיפים אינדקסים. שורה 7 מתיישבת עם נישואין 440/1912 ו־667/1928, המועדפים לגבי זהות ומקום לידת חנה דינה על כרטיס 224 השונה, משום שנכחה בחתונתה הראשונה. 443/1911 עדיפה למקום לידת לאה; מכתב 1925 מעיד על העברת תושבות, לא על מועד חתונה. שורה 2 בוטלה.",
-    "Birth 63/1855 and page 353 corroborate Pinkus; indexes 16/1874, 421/1894 and 980/1898 add later events. Row 7 is consistent with marriages 440/1912 and 667/1928, preferable for Chana Dina’s identity and birthplace over conflicting card 224, since she attended her first wedding. Act 443/1911 takes priority for Laja’s birthplace; the 1925 letter is a residence transfer, not a wedding date. Row 2 was cancelled."
+    "לידה 63/1855 ודף 353 מחזקים את פנחס; 16/1874, 421/1894 ו־980/1898 מוסיפים אינדקסים. שורה 7 מתיישבת עם נישואין 440/1912 ו־667/1928, המועדפים לגבי זהות ומקום לידת חנה דינה על כרטיס מפקד 224 (סביב 1916, תיארוך משוער) השונה, משום שנכחה בחתונתה הראשונה. 443/1911 עדיפה למקום לידת לאה; מכתב 1925 מעיד על העברת תושבות, לא על מועד חתונה. שורה 2 בוטלה.",
+    "Birth 63/1855 and page 353 corroborate Pinkus; indexes 16/1874, 421/1894 and 980/1898 add later events. Row 7 is consistent with marriages 440/1912 and 667/1928, preferable for Chana Dina’s identity and birthplace over conflicting census card 224 (circa 1916, estimated), since she attended her first wedding. Act 443/1911 takes priority for Laja’s birthplace; the 1925 letter is a residence transfer, not a wedding date. Row 2 was cancelled."
    ]
   }
  },
@@ -2868,8 +2868,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "המפקד מיוחס בקירוב ל־1916. 10.7.1890 בלודז׳ סותר את לוטומיירסק 1886–1887. התאריך של פלה תואם ל־152. אצל שרה לאה רק השנה 1914 מפורשת. אין תאריך עריכה מפורש.",
-   "Census tentatively dated to 1916. Łódź, 10 July 1890 conflicts with Lutomiersk circa 1886–87. Fela’s date matches 152. Only the year 1914 is explicit for Sara Lea. No explicit preparation date."
+   "המפקד מיוחס בקירוב ל־1916. 10.7.1890 בלודז׳ סותר את לוטומיירסק 1886–1887. התאריך של פלה תואם ל־152. אצל שרה לאה רק השנה 1914 מפורשת. אין תאריך עריכה מפורש. תיארוך משוער: הארכיון בלודז׳ מתאר את הנהגת כרטיסי התושבות הדו־לשוניים (Personenblatt / karta meldunkowa) ב־1916 ואת החלפתם בטפסים בפולנית ב־1919. לכן מדובר בכרטיסים שיוחסו לסביבות 1916, לא במפקד שנערך ביום ידוע; תאריך המילוי או העדכון של הכרטיס המסוים לא נרשם.",
+   "Census tentatively dated to 1916. Łódź, 10 July 1890 conflicts with Lutomiersk circa 1886–87. Fela’s date matches 152. Only the year 1914 is explicit for Sara Lea. No explicit preparation date. Estimated dating: the Łódź State Archive describes the introduction of bilingual residence cards (Personenblatt / karta meldunkowa) in 1916 and replacement with Polish-only forms in 1919. Therefore these cards are provisionally dated circa 1916, not a census on a known day; the particular card's completion or update date is not recorded."
   ],
   "related": [
    "WA-78-R664",
@@ -2884,7 +2884,8 @@ const RECORDS = [
   ],
   "links": {
    "JRI-Poland · Łódź Registration Cards project (not individual card)": "https://jri-poland.org/project/Lodz/Registration-Cards-Project/",
-   "State Archive · guide to population registers": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6"
+   "State Archive · guide to population registers": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6",
+   "State Archive · population registration guide (p. 6)": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6"
   },
   "transcript": null,
   "milestones": [
@@ -2892,8 +2893,8 @@ const RECORDS = [
     "person": "cd",
     "date": "1890-07-10",
     "label": [
-     "לידה בלודז׳ לפי המפקד, סתירה לפנקס",
-     "Birth in Łódź per census, conflicts with register"
+     "לידה בלודז׳ לפי כרטיס המפקד (סביב 1916, משוער), סתירה לפנקס",
+     "Birth in Łódź per census card (circa 1916, estimated), conflicts with register"
     ]
    }
   ],
@@ -2952,8 +2953,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "התאמה סבירה לדוד יוסק לפי ז׳ארקי, שם האב והגיל ב־247 וב־22. שרה לאיה ילידת 1900 שונה מבת חנה דינה. הקרבה אינה מפורשת. המחוז הועתק כפי שנכתב. התאריך המשוער נוגע למפקד. אין תאריך עריכה מפורש. לא הוכח כי זו שרה לאה שנישאה ליונאס טורנר; ראו עדות המשפחה.",
-   "Żarki, father and age in 247 and 22 support a match to Dawid Josek. Sara Laja born 1900 is distinct from Chana Dina’s daughter. Kinship unspecified. District retained as written. The estimated date refers to the census. No explicit preparation date. It is not established that this is Sara Laja who married Jonas Turner; see the family testimony."
+   "התאמה סבירה לדוד יוסק לפי ז׳ארקי, שם האב והגיל ב־247 וב־22. שרה לאיה ילידת 1900 שונה מבת חנה דינה. הקרבה אינה מפורשת. המחוז הועתק כפי שנכתב. התאריך המשוער נוגע למפקד. אין תאריך עריכה מפורש. לא הוכח כי זו שרה לאה שנישאה ליונאס טורנר; ראו עדות המשפחה. תיארוך משוער: הארכיון בלודז׳ מתאר את הנהגת כרטיסי התושבות הדו־לשוניים (Personenblatt / karta meldunkowa) ב־1916 ואת החלפתם בטפסים בפולנית ב־1919. לכן מדובר בכרטיסים שיוחסו לסביבות 1916, לא במפקד שנערך ביום ידוע; תאריך המילוי או העדכון של הכרטיס המסוים לא נרשם.",
+   "Żarki, father and age in 247 and 22 support a match to Dawid Josek. Sara Laja born 1900 is distinct from Chana Dina’s daughter. Kinship unspecified. District retained as written. The estimated date refers to the census. No explicit preparation date. It is not established that this is Sara Laja who married Jonas Turner; see the family testimony. Estimated dating: the Łódź State Archive describes the introduction of bilingual residence cards (Personenblatt / karta meldunkowa) in 1916 and replacement with Polish-only forms in 1919. Therefore these cards are provisionally dated circa 1916, not a census on a known day; the particular card's completion or update date is not recorded."
   ],
   "related": [
    "WA-lodz-C224",
@@ -2964,7 +2965,8 @@ const RECORDS = [
   ],
   "links": {
    "JRI-Poland · Łódź Registration Cards project (not individual card)": "https://jri-poland.org/project/Lodz/Registration-Cards-Project/",
-   "State Archive · guide to population registers": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6"
+   "State Archive · guide to population registers": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6",
+   "State Archive · population registration guide (p. 6)": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6"
   },
   "transcript": null,
   "milestones": [
@@ -2972,8 +2974,8 @@ const RECORDS = [
     "person": "dp",
     "date": "1858-07-07",
     "label": [
-     "לידת יוסק בז׳ארקי, זיהוי משוער",
-     "Birth of Josek in Żarki, tentative match"
+     "לידת יוסק בז׳ארקי לפי כרטיס המפקד (סביב 1916, משוער), זיהוי משוער",
+     "Birth of Josek in Żarki per census card (circa 1916, estimated), tentative match"
     ]
    }
   ],
@@ -3599,8 +3601,8 @@ const RECORDS = [
     "Transport/list dated 22 October 1944; compilation and birth-report dates unknown."
    ],
    "evidence": [
-    "רשימת שילוח מנהלית מוסיפה פרטי פיילה ורגינה טוביאש; 443/1911 מספקת הקשר משפחתי אך הרשימה אינה מוכיחה הורות. השם פוזנרסון מתיישב עם 667/1928, אך 1895 סותר את 1886 בדף 664 ונישואי 440, ואת 1890 בכרטיס 224. אין להעדיף גיל ברשימה מנהלית על מסמכים מוקדמים או לזהות את האישה בוודאות; פיילה טוביאש אינה פלה פרל.",
-    "Administrative transport list adds details on Feila and Regina Tobiasz; marriage 443/1911 provides family context but does not prove parentage. Posnersohn fits 667/1928, but 1895 conflicts with 1886 on page 664 and marriage 440, and 1890 on card 224. Do not prefer late administrative birth data over earlier records or treat identity as certain; Feila Tobiasz is distinct from Fela Perel."
+    "רשימת שילוח מנהלית מוסיפה פרטי פיילה ורגינה טוביאש; 443/1911 מספקת הקשר משפחתי אך הרשימה אינה מוכיחה הורות. השם פוזנרסון מתיישב עם 667/1928, אך 1895 סותר את 1886 בדף 664 ונישואי 440, ואת 1890 בכרטיס מפקד 224 (סביב 1916, תיארוך משוער). אין להעדיף גיל ברשימה מנהלית על מסמכים מוקדמים או לזהות את האישה בוודאות; פיילה טוביאש אינה פלה פרל.",
+    "Administrative transport list adds details on Feila and Regina Tobiasz; marriage 443/1911 provides family context but does not prove parentage. Posnersohn fits 667/1928, but 1895 conflicts with 1886 on page 664 and marriage 440, and 1890 on census card 224 (circa 1916, estimated). Do not prefer late administrative birth data over earlier records or treat identity as certain; Feila Tobiasz is distinct from Fela Perel."
    ]
   }
  },
@@ -3723,8 +3725,8 @@ const RECORDS = [
     "One day after the event."
    ],
    "evidence": [
-    "מקוריות גבוהה: תעודות 438–439 נרשמו ב־11.6.1912, ו־440–443 ב־12.6.1912, בפנקס הרציף. הרב שערך את הטקס דיווח למחרת; שני בני הזוג חתמו ואב החתן הסכים בנוכחותו. 207/1915 מחזקת זוגיות, הורים, גיל וסטטוס; 151–152 ו־667/1928 מוסיפות ילדים ונישואין שניים. לגבי מקום לידתו של משה, קוז׳יגלובי כאן עדיפה על לודז׳ בפטירה שבה הוא לא יכול היה להעיד. לגבי חנה דינה, לוטומיירסק כאן וב־667 ודף 664 עדיפים על כרטיס 224, עד איתור תעודת לידה. ברוך ב־646/1921 חולק אותם הורים.",
-    "High authenticity: acts 438–439 were registered on 11 June and 440–443 on 12 June 1912 in sequence. The officiating rabbi reported the next day; both spouses signed and the groom’s father consented. Death 207/1915 confirms marriage, parents, age and status; births 151–152 and marriage 667/1928 add children and remarriage. Prefer Koziegłowy here over Łódź in the death act, where Moshe could not speak. For Chana Dina prefer Lutomiersk here, in 667 and page 664 over card 224 pending her birth act. Baruch in 646/1921 shares his parents."
+    "מקוריות גבוהה: תעודות 438–439 נרשמו ב־11.6.1912, ו־440–443 ב־12.6.1912, בפנקס הרציף. הרב שערך את הטקס דיווח למחרת; שני בני הזוג חתמו ואב החתן הסכים בנוכחותו. 207/1915 מחזקת זוגיות, הורים, גיל וסטטוס; 151–152 ו־667/1928 מוסיפות ילדים ונישואין שניים. לגבי מקום לידתו של משה, קוז׳יגלובי כאן עדיפה על לודז׳ בפטירה שבה הוא לא יכול היה להעיד. לגבי חנה דינה, לוטומיירסק כאן וב־667 ודף 664 עדיפים על כרטיס מפקד 224 (סביב 1916, תיארוך משוער), עד איתור תעודת לידה. ברוך ב־646/1921 חולק אותם הורים.",
+    "High authenticity: acts 438–439 were registered on 11 June and 440–443 on 12 June 1912 in sequence. The officiating rabbi reported the next day; both spouses signed and the groom’s father consented. Death 207/1915 confirms marriage, parents, age and status; births 151–152 and marriage 667/1928 add children and remarriage. Prefer Koziegłowy here over Łódź in the death act, where Moshe could not speak. For Chana Dina prefer Lutomiersk here, in 667 and page 664 over census card 224 (circa 1916, estimated) pending her birth act. Baruch in 646/1921 shares his parents."
    ]
   }
  },
@@ -3785,8 +3787,8 @@ const RECORDS = [
   ],
   "signatures": "Szlama Poznerson · Chana Dina Perel · Wolek Toporek (?) · Dawid Lederbaum · ✒",
   "notes": [
-   "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס 224.",
-   "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with card 224."
+   "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).",
+   "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated)."
   ],
   "related": [
    "WA-78-R664",
@@ -3817,8 +3819,8 @@ const RECORDS = [
     "877 days (2 years, 4 months and 24 days) from religious ceremony to civil registration."
    ],
    "evidence": [
-    "רישום מאוחר של טקס 1926; תאריך ההסכם 1416 מצוין במסמך אך המקור הנוטריוני טרם אומת. 440/1912, 207/1915 ודף 664 מחזקים את זהות חנה דינה ואלמנותה. 341/1926 עדיין נוקבת בשם פרל, אך זה לפני הרישום האזרחי ואינו סותר טקס דתי. לוטומיירסק תואמת לנישואיה הראשונים וסותרת כרטיס 224. עדיפות ל־440 שבה חתמה בעצמה; 667 מוסיפה מידע ואינה עדות עצמאית לתאריך הלידה.",
-    "Late registration of the 1926 ceremony; agreement 1416 is cited but its original is not verified. Marriage 440/1912, death 207/1915 and page 664 establish Chana Dina’s identity and widowhood. Notice 341/1926 still uses Perel, before civil registration, not a contradiction of the religious ceremony. Lutomiersk agrees with her first marriage and conflicts with card 224. Prefer act 440, which she signed; 667 adds information but is not independent birth evidence."
+    "רישום מאוחר של טקס 1926; תאריך ההסכם 1416 מצוין במסמך אך המקור הנוטריוני טרם אומת. 440/1912, 207/1915 ודף 664 מחזקים את זהות חנה דינה ואלמנותה. 341/1926 עדיין נוקבת בשם פרל, אך זה לפני הרישום האזרחי ואינו סותר טקס דתי. לוטומיירסק תואמת לנישואיה הראשונים וסותרת כרטיס מפקד 224 (סביב 1916, תיארוך משוער). עדיפות ל־440 שבה חתמה בעצמה; 667 מוסיפה מידע ואינה עדות עצמאית לתאריך הלידה.",
+    "Late registration of the 1926 ceremony; agreement 1416 is cited but its original is not verified. Marriage 440/1912, death 207/1915 and page 664 establish Chana Dina’s identity and widowhood. Notice 341/1926 still uses Perel, before civil registration, not a contradiction of the religious ceremony. Lutomiersk agrees with her first marriage and conflicts with census card 224 (circa 1916, estimated). Prefer act 440, which she signed; 667 adds information but is not independent birth evidence."
    ]
   }
  },
@@ -3882,8 +3884,8 @@ const RECORDS = [
   ],
   "signatures": "Хана Дына Перель · Treistman · И. А. Тобіяш · H. W. Taube · ✒",
   "notes": [
-   "תאריך הלידה 3/16 ביולי 1914 סותר את המסורת המשפחתית 15 ביולי 1915. כרטיס 224 תומך בשנה בלבד. חנה דינה, האם והמצהירה, רשמה את שתי האחיות באותה שעה אחרי פטירת האב. העד טוביאש כנראה גיסה, בכפוף לפער הגילים בתעודה 443. הנוסח והחתימה מאשרים שהמצהירה היא אם הילדה. בדיקה חוזרת ב־25.12.2026: כל תעודות הלידה 147–158 בשלושה צילומי הפנקס הרצופים נרשמו ב־1/14 בפברואר 1915. בתעודה 151 נקרא במפורש 3/16 ביולי 1914, והאם הציגה את הילדה לפני הרשם. לכן תאריך הרישום אינו מאוחר מיולי 1915, ותאריך הלידה המתועד נותר 16.7.1914. לפי עדותו של אביב מצא מפי שרה לאה עצמה, היא סיפרה שנולדה ב־15.7.1915; עדות זו נשמרת לצד התיעוד הסותר.",
-   "Birth on 3/16 July 1914 conflicts with the family date of 15 July 1915. Card 224 supports only the year. Chana Dina, mother and declarant, registered both sisters at the same hour after their father’s death. Witness Tobiasz was probably her brother-in-law, subject to the age conflict in 443. The text and signature identify Chana Dina as mother, correcting the earlier midwife reading. Rechecked on 25 December 2026: birth acts 147–158 across three consecutive register openings are all dated 1/14 February 1915. Act 151 explicitly states 3/16 July 1914 and that the mother presented the child. Thus registration did not take place after July 1915; the documented birth date remains 16 July 1914. Aviv Matsa recalls Sara Lea herself saying she was born on 15 July 1915; her testimony is retained alongside the conflicting record."
+   "תאריך הלידה 3/16 ביולי 1914 סותר את המסורת המשפחתית 15 ביולי 1915. כרטיס מפקד 224 (סביב 1916, תיארוך משוער) תומך בשנה בלבד. חנה דינה, האם והמצהירה, רשמה את שתי האחיות באותה שעה אחרי פטירת האב. העד טוביאש כנראה גיסה, בכפוף לפער הגילים בתעודה 443. הנוסח והחתימה מאשרים שהמצהירה היא אם הילדה. בדיקה חוזרת ב־25.12.2026: כל תעודות הלידה 147–158 בשלושה צילומי הפנקס הרצופים נרשמו ב־1/14 בפברואר 1915. בתעודה 151 נקרא במפורש 3/16 ביולי 1914, והאם הציגה את הילדה לפני הרשם. לכן תאריך הרישום אינו מאוחר מיולי 1915, ותאריך הלידה המתועד נותר 16.7.1914. לפי עדותו של אביב מצא מפי שרה לאה עצמה, היא סיפרה שנולדה ב־15.7.1915; עדות זו נשמרת לצד התיעוד הסותר.",
+   "Birth on 3/16 July 1914 conflicts with the family date of 15 July 1915. Census card 224 (circa 1916, estimated) supports only the year. Chana Dina, mother and declarant, registered both sisters at the same hour after their father’s death. Witness Tobiasz was probably her brother-in-law, subject to the age conflict in 443. The text and signature identify Chana Dina as mother, correcting the earlier midwife reading. Rechecked on 25 December 2026: birth acts 147–158 across three consecutive register openings are all dated 1/14 February 1915. Act 151 explicitly states 3/16 July 1914 and that the mother presented the child. Thus registration did not take place after July 1915; the documented birth date remains 16 July 1914. Aviv Matsa recalls Sara Lea herself saying she was born on 15 July 1915; her testimony is retained alongside the conflicting record."
   ],
   "related": [
    "WA-lodz-C224",
@@ -3920,8 +3922,8 @@ const RECORDS = [
     "213 days (6 months and 29 days) from birth to registration."
    ],
    "evidence": [
-    "מקוריות גבוהה מאוד: תעודות 146–160 ברצף נרשמו ב־14.2.1915; הרישומים הסמוכים 10, 11, 12 ו־15, 16, 18 בפברואר 1915 מאמתים את מקומה. האם הציגה את הילדה וחתמה; 152 נרשמה איתה באותה שעה, ו־207 מעידה על פטירת האב 16 ימים לפני הרישום. כרטיס 224 מחזק את שנת 1914 בלבד (ייתכן שהועתק). העדות האישית המאוחרת 15.7.1915 נשמרת אך אינה מתיישבת עם הצגת הילדה בפברואר; 16.7.1914 עדיף כתאריך מתועד, יום אחד נותר אפשרי לטעות. אין הוכחה לכוונת דיווח שגוי.",
-    "Very high authenticity: acts 146–160 were registered on 14 February 1915; surrounding dates 10, 11, 12 and 15, 16, 18 February place it in sequence. Mother presented the child and signed; act 152 was registered in the same session and 207 confirms father’s death 16 days before registration. Card 224 supports only 1914 (possibly copied). Later personal testimony of 15 July 1915 is preserved but incompatible with presentation in February. Prefer 16 July 1914 as documented, with a possible one-day error. There is no evidence of intentional misreporting."
+    "מקוריות גבוהה מאוד: תעודות 146–160 ברצף נרשמו ב־14.2.1915; הרישומים הסמוכים 10, 11, 12 ו־15, 16, 18 בפברואר 1915 מאמתים את מקומה. האם הציגה את הילדה וחתמה; 152 נרשמה איתה באותה שעה, ו־207 מעידה על פטירת האב 16 ימים לפני הרישום. כרטיס מפקד 224 (סביב 1916, תיארוך משוער) מחזק את שנת 1914 בלבד (ייתכן שהועתק). העדות האישית המאוחרת 15.7.1915 נשמרת אך אינה מתיישבת עם הצגת הילדה בפברואר; 16.7.1914 עדיף כתאריך מתועד, יום אחד נותר אפשרי לטעות. אין הוכחה לכוונת דיווח שגוי.",
+    "Very high authenticity: acts 146–160 were registered on 14 February 1915; surrounding dates 10, 11, 12 and 15, 16, 18 February place it in sequence. Mother presented the child and signed; act 152 was registered in the same session and 207 confirms father’s death 16 days before registration. Census card 224 (circa 1916, estimated) supports only 1914 (possibly copied). Later personal testimony of 15 July 1915 is preserved but incompatible with presentation in February. Prefer 16 July 1914 as documented, with a possible one-day error. There is no evidence of intentional misreporting."
    ]
   }
  },
@@ -4072,8 +4074,8 @@ const RECORDS = [
   ],
   "signatures": "Chana Dina Perel (Cyrillic) · Treistman · Icek Ajzyk Tobiasz · Henoch Wolf Taube · ✒",
   "notes": [
-   "פלה פרל מזוהה עם פייגה מרים. תאריך הלידה תואם לכרטיס 224. האם, הרב והעדים משותפים לרישום אחותה. סיבת האיחור נמסרה רק כנסיבות משפחתיות.",
-   "Fela Perel is identified as Fajga Marjem. Birth agrees with card 224. Mother, rabbi and witnesses match her sister’s entry. The delay is attributed only to family circumstances."
+   "פלה פרל מזוהה עם פייגה מרים. תאריך הלידה תואם לכרטיס מפקד 224 (סביב 1916, תיארוך משוער). האם, הרב והעדים משותפים לרישום אחותה. סיבת האיחור נמסרה רק כנסיבות משפחתיות.",
+   "Fela Perel is identified as Fajga Marjem. Birth agrees with census card 224 (circa 1916, estimated). Mother, rabbi and witnesses match her sister’s entry. The delay is attributed only to family circumstances."
   ],
   "related": [
    "WA-lodz-C224",
@@ -4106,8 +4108,8 @@ const RECORDS = [
     "790 days (2 years, 1 month, 29 days) from birth to registration."
    ],
    "evidence": [
-    "מקוריות גבוהה מאוד, באותה ישיבה כמו 151, עם האם החתומה והעדים המשותפים. גם ברישומים סמוכים נרשמו אחים יחד שנים לאחר לידתם. כרטיס 224 חוזר על 16.12.1912, ייתכן מתוך התעודה. 440/1912 ו־207/1915 מחזקות את ההורים ואת האלמנות. האם היא מקור ראשון אף שהדיווח מאוחר, ולכן עדיף על מסורת מאוחרת; אין לזהות את פלה עם פיילה טוביאש ברשימה 111.",
-    "Very high authenticity, same session as 151 with mother signing and the same witnesses. Nearby records also register siblings together years after birth. Card 224 repeats 16 December 1912, possibly copied. Marriage 440/1912 and death 207/1915 corroborate parents and widowhood. The mother is a firsthand source despite delay, so preferable to later tradition; Fela is not Feila Tobiasz on list 111."
+    "מקוריות גבוהה מאוד, באותה ישיבה כמו 151, עם האם החתומה והעדים המשותפים. גם ברישומים סמוכים נרשמו אחים יחד שנים לאחר לידתם. כרטיס מפקד 224 (סביב 1916, תיארוך משוער) חוזר על 16.12.1912, ייתכן מתוך התעודה. 440/1912 ו־207/1915 מחזקות את ההורים ואת האלמנות. האם היא מקור ראשון אף שהדיווח מאוחר, ולכן עדיף על מסורת מאוחרת; אין לזהות את פלה עם פיילה טוביאש ברשימה 111.",
+    "Very high authenticity, same session as 151 with mother signing and the same witnesses. Nearby records also register siblings together years after birth. Census card 224 (circa 1916, estimated) repeats 16 December 1912, possibly copied. Marriage 440/1912 and death 207/1915 corroborate parents and widowhood. The mother is a firsthand source despite delay, so preferable to later tradition; Fela is not Feila Tobiasz on list 111."
    ]
   }
  },
@@ -4509,8 +4511,8 @@ const RECORDS = [
     "92 days from event to publication."
    ],
    "evidence": [
-    "הודעה רשמית שמוסיפה את שמות השותפים והכתובת, לעומת ראשי תיבות בלבד במודעות. 230 מוסיפה פירוק קודם; 341 ו־67/1927 מאששות שם וענף, וכרטיסים 224/333 נותנים הקשר. אין הוכחה שחנה דינה הייתה שותפה או שדוד הוא בהכרח האב; מסמכי רישום עסקי עדיפים לכך.",
-    "Official notice adds named partners and address, unlike initials in advertisements. Notice 230 adds a prior dissolution; 341 and 67/1927 support name and trade, cards 224/333 give context. Neither Chana Dina’s partnership nor Dawid’s identity as the father is proven; original business filings take priority."
+    "הודעה רשמית שמוסיפה את שמות השותפים והכתובת, לעומת ראשי תיבות בלבד במודעות. 230 מוסיפה פירוק קודם; 341 ו־67/1927 מאששות שם וענף, וכרטיסי מפקד 224 ו־333 (סביב 1916, תיארוך משוער) נותנים הקשר. אין הוכחה שחנה דינה הייתה שותפה או שדוד הוא בהכרח האב; מסמכי רישום עסקי עדיפים לכך.",
+    "Official notice adds named partners and address, unlike initials in advertisements. Notice 230 adds a prior dissolution; 341 and 67/1927 support name and trade, census cards 224 and 333 (circa 1916, estimated) give context. Neither Chana Dina’s partnership nor Dawid’s identity as the father is proven; original business filings take priority."
    ]
   }
  },
@@ -4589,8 +4591,8 @@ const RECORDS = [
     "Notice 12 December 1926, four and five days ahead of planned auctions on 16–17 December; execution unverified."
    ],
    "evidence": [
-    "כרטיס 224 מחזק את השם והכתובת; 231 מתעדת את העסק ו־667 את הנישואין הדתיים לפני הרישום האזרחי. השימוש בשם פרל אינו סתירה לטקס 1926. הודעת מכירה מתוכננת אינה הוכחת ביצוע; אין להשתמש בה כעדות ישירה לחובות האישיים.",
-    "Card 224 corroborates name and address; notice 231 supports the business and 667 dates a religious wedding before civil registration. Use of Perel does not contradict the 1926 ceremony. A planned auction notice does not prove execution or personal indebtedness."
+    "כרטיס מפקד 224 (סביב 1916, תיארוך משוער) מחזק את השם והכתובת; 231 מתעדת את העסק ו־667 את הנישואין הדתיים לפני הרישום האזרחי. השימוש בשם פרל אינו סתירה לטקס 1926. הודעת מכירה מתוכננת אינה הוכחת ביצוע; אין להשתמש בה כעדות ישירה לחובות האישיים.",
+    "Census card 224 (circa 1916, estimated) corroborates name and address; notice 231 supports the business and 667 dates a religious wedding before civil registration. Use of Perel does not contradict the 1926 ceremony. A planned auction notice does not prove execution or personal indebtedness."
    ]
   }
  },
@@ -6032,8 +6034,8 @@ const RECORDS = [
    "Family testimony confirmed on 25 December 2026 that Sara Laja, sister of Moshe Jakub Perel, was married to Jonas Turner. Dawid Josek Perel’s GENI tree lists Sara Laja Torner as his daughter. Genealogie Online also lists the couple. The marriage date and place have not yet been located."
   ],
   "notes": [
-   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.",
-   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified."
+   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.",
+   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified."
   ],
   "signatures": null,
   "transcript": null,
@@ -6072,8 +6074,8 @@ const RECORDS = [
     "Family testimony dated 25 December 2026; marriage date unknown, so interval cannot be calculated."
    ],
    "evidence": [
-    "עדות אביב מצא מחזקת את GENI ו־Genealogie Online ביחס לזוגיות, אך עצי משפחה עשויים לשתף מקור. כרטיס 333 נותן ילידת 1900 מול 1903 ב־GENI; 22/1878 ו־440/1912 מספקות הקשר הורי אך אינן מאמתות את אמה. אין תעודת נישואין, לכן אין להעדיף תאריך כלשהו או לאחד עם שרה לאה בת משה.",
-    "Aviv Matsa’s family testimony supports GENI and Genealogie Online for the marriage, but trees may share a source. Card 333 gives 1900 versus GENI’s 1903; marriages 22/1878 and 440/1912 provide family context but do not establish the mother. No marriage act: do not prefer a date or conflate with Moshe’s daughter Sara Lea."
+    "עדות אביב מצא מחזקת את GENI ו־Genealogie Online ביחס לזוגיות, אך עצי משפחה עשויים לשתף מקור. כרטיס מפקד 333 (סביב 1916, תיארוך משוער) נותן ילידת 1900 מול 1903 ב־GENI; 22/1878 ו־440/1912 מספקות הקשר הורי אך אינן מאמתות את אמה. אין תעודת נישואין, לכן אין להעדיף תאריך כלשהו או לאחד עם שרה לאה בת משה.",
+    "Aviv Matsa’s family testimony supports GENI and Genealogie Online for the marriage, but trees may share a source. Census card 333 (circa 1916, estimated) gives 1900 versus GENI’s 1903; marriages 22/1878 and 440/1912 provide family context but do not establish the mother. No marriage act: do not prefer a date or conflate with Moshe’s daughter Sara Lea."
    ]
   }
  }
