@@ -1794,8 +1794,8 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "יעקב יליד סטריקוב 1786 לפי הפנקס. 20 בינואר 1835 משותף למאיר בינם ולהודס, אולי תאומים. אין כאן תעודות לידה.",
-   "The register places Jakub’s birth in Stryków in 1786. Majer Binem and Hudes share 20 January 1835, possibly twins. These are register entries."
+   "יעקב יליד סטריקוב 1786 לפי הפנקס. 20 בינואר 1835 משותף למאיר בינם ולהודס, אולי תאומים. אין כאן תעודות לידה. טווח השנים בקטלוג הארכיון: 1836–1841 (לודז׳, העיר העתיקה, 39/221/0/3.2.3/9880). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
+   "The register places Jakub’s birth in Stryków in 1786. Majer Binem and Hudes share 20 January 1835, possibly twins. These are register entries. Archival catalogue coverage: 1836–1841 (Łódź, Old Town, 39/221/0/3.2.3/9880). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
   ],
   "related": [
    "WA-1837-D27",
@@ -1812,7 +1812,8 @@ const RECORDS = [
    "WA-1893-D1085"
   ],
   "links": {
-   "Szukaj w Archiwach · 39/221/0/3.2.3/9880 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207945"
+   "Szukaj w Archiwach · 39/221/0/3.2.3/9880 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207945",
+   "State Archive · catalogue dates 1836–1841": "https://www.szukajwarchiwach.gov.pl/pl/seria?_Seria_cur=61&_Seria_delta=20&_Seria_id_serii=308575&_Seria_nameofjsp=jednostki"
   },
   "transcript": null,
   "relations": [
@@ -1856,8 +1857,8 @@ const RECORDS = [
   "withheld": true,
   "researchAssessment": {
    "delay": [
-    "לא ניתן לחשב: אין תאריך עריכת הדף או מועד מסירת כל פרט.",
-    "Cannot calculate: no compilation or individual reporting date."
+    "כרך 1836–1841 לפי קטלוג הארכיון. לא ניתן לחשב: אין תאריך עריכת הדף או מועד מסירת כל פרט.",
+    "Volume 1836–1841 according to the catalogue. Cannot calculate: no compilation or individual reporting date."
    ],
    "evidence": [
     "המרשם מחזק את משפחת יעקב ואת לידות חנה, הודס, מאיר ורבקה ביחס לתעודות 22/1830, 27–28/1837, 12/1853 ו־5/1838. דף 353 חוזר על שנת יעקב ומוסיף הורים. זהו מרשם מצטבר: תעודות לידה/פטירה סמוכות לאירוע עדיפות; גיל אברם בפטירה 1085/1893 סותר את 1832, ונשאר במחלוקת.",
@@ -1961,8 +1962,8 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה.",
-   "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda."
+   "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה. טווח השנים בקטלוג הארכיון: 1864–1902 (לודז׳, רובע I, 39/221/0/3.2.3/9893). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
+   "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda. Archival catalogue coverage: 1864–1902 (Łódź, district I, 39/221/0/3.2.3/9893). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
   ],
   "related": [
    "WA-1839-D6",
@@ -1975,7 +1976,8 @@ const RECORDS = [
    "WA-1913-D84"
   ],
   "links": {
-   "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959"
+   "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959",
+   "State Archive · catalogue dates 1864–1902": "https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=62&_Seria_delta=20&_Seria_id_serii=308575&_Seria_nameofjsp=jednostki"
   },
   "transcript": null,
   "relations": [
@@ -2079,8 +2081,8 @@ const RECORDS = [
   "withheld": true,
   "researchAssessment": {
    "delay": [
-    "לא ניתן לחשב פער יחיד: מרשם מתעדכן לאורך שנים, עד 1900 לפחות.",
-    "No single interval: register updated over years, through at least 1900."
+    "כרך 1864–1902 לפי קטלוג הארכיון. לא ניתן לחשב פער יחיד: מרשם מתעדכן לאורך שנים, עד 1900 לפחות.",
+    "Volume 1864–1902 according to the catalogue. No single interval: register updated over years, through at least 1900."
    ],
    "evidence": [
     "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה.",
@@ -2196,8 +2198,8 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "כרך V, סימול 39/2153/0/6/78. שורה 2 בוטלה כרישום שגוי. ארלה נולדה ב־13 ביוני 1852. לפי תמצית הנישואין שם אמה קופפרמינץ. שורה 7 מתקנת את 5. מכתב 345 מ־31.1.1925 מתעד את העברת לאה לבעלה בראווה. תעודה 443 מתעדת נישואין ב־1911 ולידה בלוטומיירסק מול לודז׳ כאן. אין להסיק משורה 2 נישואין נוספים לפנחס. אשתו הרשומה הבאה היא חינדה.",
-   "Vol. V, 39/2153/0/6/78. Row 2 was an erroneous household assignment. Erlya was born 13 June 1852. The marriage abstract gives her mother’s maiden name as Kupferminc. Row 7 corrects 5. Letter 345 of 31 January 1925 concerns Laja’s transfer to her husband in Rawa. Act 443 records their marriage in 1911 and gives her birthplace as Lutomiersk versus Łódź here. Row 2 does not establish another marriage for Pinkus. Chinda is the next wife listed."
+   "כרך V, סימול 39/2153/0/6/78. שורה 2 בוטלה כרישום שגוי. ארלה נולדה ב־13 ביוני 1852. לפי תמצית הנישואין שם אמה קופפרמינץ. שורה 7 מתקנת את 5. מכתב 345 מ־31.1.1925 מתעד את העברת לאה לבעלה בראווה. תעודה 443 מתעדת נישואין ב־1911 ולידה בלוטומיירסק מול לודז׳ כאן. אין להסיק משורה 2 נישואין נוספים לפנחס. אשתו הרשומה הבאה היא חינדה. טווח השנים בקטלוג הארכיון: 1887–1931 (לוטומיירסק, כרך V, 39/2153/0/6/78). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
+   "Vol. V, 39/2153/0/6/78. Row 2 was an erroneous household assignment. Erlya was born 13 June 1852. The marriage abstract gives her mother’s maiden name as Kupferminc. Row 7 corrects 5. Letter 345 of 31 January 1925 concerns Laja’s transfer to her husband in Rawa. Act 443 records their marriage in 1911 and gives her birthplace as Lutomiersk versus Łódź here. Row 2 does not establish another marriage for Pinkus. Chinda is the next wife listed. Archival catalogue coverage: 1887–1931 (Lutomiersk, volume V, 39/2153/0/6/78). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
   ],
   "related": [
    "WA-1855-B63",
@@ -2213,7 +2215,8 @@ const RECORDS = [
    "WA-1898-D980"
   ],
   "links": {
-   "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610"
+   "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610",
+   "State Archive · catalogue dates 1887–1931": "https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_delta=200&_Seria_id_serii=486236&_Seria_nameofjsp=jednostki"
   },
   "transcript": null,
   "relations": [
@@ -2333,8 +2336,8 @@ const RECORDS = [
   "withheld": true,
   "researchAssessment": {
    "delay": [
-    "לא ניתן לחשב לרוב הלידות. תיקון גילה של חנה דינה מתועד ב־1906; העברת חנה דינה ב־1913 ולאה ב־1925 הן הערות תושבות מאוחרות.",
-    "Most birth reporting intervals unknown. Chana Dina’s age correction is dated 1906; her 1913 and Laja’s 1925 transfers are later residence annotations."
+    "כרך 1887–1931 לפי קטלוג הארכיון. לא ניתן לחשב לרוב הלידות. תיקון גילה של חנה דינה מתועד ב־1906; העברת חנה דינה ב־1913 ולאה ב־1925 הן הערות תושבות מאוחרות.",
+    "Volume 1887–1931 according to the catalogue. Most birth reporting intervals unknown. Chana Dina’s age correction is dated 1906; her 1913 and Laja’s 1925 transfers are later residence annotations."
    ],
    "evidence": [
     "לידה 63/1855 ודף 353 מחזקים את פנחס; 16/1874, 421/1894 ו־980/1898 מוסיפים אינדקסים. שורה 7 מתיישבת עם נישואין 440/1912 ו־667/1928, המועדפים לגבי זהות ומקום לידת חנה דינה על כרטיס מפקד 224 (סביב 1916, תיארוך משוער) השונה, משום שנכחה בחתונתה הראשונה. 443/1911 עדיפה למקום לידת לאה; מכתב 1925 מעיד על העברת תושבות, לא על מועד חתונה. שורה 2 בוטלה.",
@@ -2423,8 +2426,8 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "שורה 14 מפנה לאותה חנה דינה. לידות הלנה וצלל רשומות בהפרש שישה חודשים. וולף נולד עשרה ימים אחרי מות פנחס. קריאת שם בעלה של הלנה מסופקת כאן. בתעודה 539 הוא וקסלר.",
-   "Row 14 refers back to the same Chana Dina. Helena and Calel are recorded six months apart. Wolf was born ten days after Pinkus died. Helena’s husband’s surname is unclear here. Act 539 gives Weksler."
+   "שורה 14 מפנה לאותה חנה דינה. לידות הלנה וצלל רשומות בהפרש שישה חודשים. וולף נולד עשרה ימים אחרי מות פנחס. קריאת שם בעלה של הלנה מסופקת כאן. בתעודה 539 הוא וקסלר. טווח השנים בקטלוג הארכיון: 1887–1931 (לוטומיירסק, כרך V, 39/2153/0/6/78). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
+   "Row 14 refers back to the same Chana Dina. Helena and Calel are recorded six months apart. Wolf was born ten days after Pinkus died. Helena’s husband’s surname is unclear here. Act 539 gives Weksler. Archival catalogue coverage: 1887–1931 (Lutomiersk, volume V, 39/2153/0/6/78). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
   ],
   "related": [
    "WA-78-R664",
@@ -2435,7 +2438,8 @@ const RECORDS = [
    "WA-press-012"
   ],
   "links": {
-   "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610"
+   "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610",
+   "State Archive · catalogue dates 1887–1931": "https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_delta=200&_Seria_id_serii=486236&_Seria_nameofjsp=jednostki"
   },
   "transcript": null,
   "relations": [
@@ -2493,8 +2497,8 @@ const RECORDS = [
   "withheld": true,
   "researchAssessment": {
    "delay": [
-    "עדכונים מצטברים; סגירת המרשם 31.12.1930 ואישור 11.10.1931, לא תאריכי רישום הלידות.",
-    "Cumulative updates; register closed 31 December 1930 and certified 11 October 1931, not the birth-reporting dates."
+    "כרך 1887–1931 לפי קטלוג הארכיון. עדכונים מצטברים; סגירת המרשם 31.12.1930 ואישור 11.10.1931, לא תאריכי רישום הלידות.",
+    "Volume 1887–1931 according to the catalogue. Cumulative updates; register closed 31 December 1930 and certified 11 October 1931, not the birth-reporting dates."
    ],
    "evidence": [
     "המשך דף 664, לא מקור עצמאי לחנה דינה. 539/1925 מחזק את אם הלנה ומבהיר את שם החתן ועדיף לרישום הנישואין. 147/1935 ו־XXIII/1944 מחזקים את לידת וולף. הערת אזרחות 1930 מול בקשה 1935 דורשת בירור, לא הוכחה לאזרחות. פער חצי שנה בין לידות הלנה וצלל מצריך את שתי תעודות הלידה.",
@@ -2579,8 +2583,8 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות.",
-   "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names."
+   "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
+   "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
   ],
   "related": [
    "WA-1860-B78",
@@ -2594,7 +2598,8 @@ const RECORDS = [
    "WA-press-010"
   ],
   "links": {
-   "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102"
+   "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
+   "State Archive · catalogue dates 1903–1931": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/6208102?refererPlid=20136"
   },
   "transcript": null,
   "relations": [
@@ -2651,8 +2656,8 @@ const RECORDS = [
   "withheld": true,
   "researchAssessment": {
    "delay": [
-    "אין מועד יחיד לכל שורה; סגירה 31.12.1930, חתימה מנהלית ב־1931. פערי עדכון פרטניים אינם ידועים.",
-    "No single reporting date; closure 31 December 1930 and administrative signature in 1931. Individual update intervals unknown."
+    "כרך 1903–1931 לפי קטלוג הארכיון. אין מועד יחיד לכל שורה; סגירה 31.12.1930, חתימה מנהלית ב־1931. פערי עדכון פרטניים אינם ידועים.",
+    "Volume 1903–1931 according to the catalogue. No single reporting date; closure 31 December 1930 and administrative signature in 1931. Individual update intervals unknown."
    ],
    "evidence": [
     "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים.",
@@ -2741,14 +2746,15 @@ const RECORDS = [
   ],
   "signatures": "✒",
   "notes": [
-   "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5.",
-   "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5."
+   "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.",
+   "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths."
   ],
   "related": [
    "WA-9893-R353"
   ],
   "links": {
-   "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102"
+   "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
+   "State Archive · catalogue dates 1903–1931": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/6208102?refererPlid=20136"
   },
   "transcript": null,
   "relations": [
@@ -2810,8 +2816,8 @@ const RECORDS = [
   "withheld": true,
   "researchAssessment": {
    "delay": [
-    "מרשם מצטבר: פטירת מרדקה 21.4.1921, אישור 9.10.1921 (171 ימים); מחיקה כנראה 17.11.1921. פטירות ב־1915 הוערכו/עודכנו ב־1918. אין להשוות למועד רישום פטירה אזרחי.",
-    "Cumulative register: Mordka died 21 April 1921, confirmation 9 October 1921 (171 days); deletion probably 17 November 1921. Deaths in 1915 annotated in 1918. These are not civil death reporting dates."
+    "כרך 1903–1931 לפי קטלוג הארכיון. מרשם מצטבר: פטירת מרדקה 21.4.1921, אישור 9.10.1921 (171 ימים); מחיקה כנראה 17.11.1921. פטירות ב־1915 הוערכו/עודכנו ב־1918. אין להשוות למועד רישום פטירה אזרחי.",
+    "Volume 1903–1931 according to the catalogue. Cumulative register: Mordka died 21 April 1921, confirmation 9 October 1921 (171 days); deletion probably 17 November 1921. Deaths in 1915 annotated in 1918. These are not civil death reporting dates."
    ],
    "evidence": [
     "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665).",
