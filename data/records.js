@@ -68,7 +68,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "6 ימים לאחר האירוע ועד הרישום.",
+    "6 days from event to registration."
+   ],
+   "evidence": [
+    "האב יעקב הציג את הילד בחלוף שישה ימים; מקור ראשון לשם ולהורים, עדיף על שחזור מגילים מאוחרים. תעודה 11/1828 מחזקת את זוג ההורים, אך משנה את גיליהם. פטירה 1/1827 אינה מוכיחה שזה אותו ילד; השם שונה.",
+    "Father Jakub presented the child six days later: firsthand evidence for the name and parents, stronger than age-derived estimates. Act 11/1828 confirms the parental pair but reports different ages. Death 1/1827 does not establish the same child; the name differs."
+   ]
+  }
  },
  {
   "id": "WA-1827-D1",
@@ -137,7 +147,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "שני מצהירים ואימות הפטירה בידי הרשם מחזקים את תאריך המוות. ההורים משותפים ללידה 21/1826, אך שם התינוק שונה; אין לאחד אותם על סמך הגיל בלבד.",
+    "Two declarants and the registrar’s verification support the death date. The parents match birth 21/1826, but the infant’s name differs; age alone cannot establish identity."
+   ]
+  }
  },
  {
   "id": "WA-1828-B11",
@@ -206,7 +226,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "באותו יום (לפי התאריכים המתועדים).",
+    "Same day (according to recorded dates)."
+   ],
+   "evidence": [
+    "האב הציג את בתו באותו יום: עדות ישירה חזקה לתאריך ולשם. לידה 21/1826 מחזקת את זהות ההורים; גילי יעקב ודובריש אינם עקביים, ולכן אין להעדיף אחד מהם כשנת לידה מדויקת.",
+    "Father presented his daughter the same day: strong firsthand evidence of date and name. Birth 21/1826 corroborates the parents; their ages are inconsistent, so neither age establishes an exact birth year."
+   ]
+  }
  },
  {
   "id": "WA-1830-B22",
@@ -265,7 +295,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לפי המילה 'אתמול'; היום והחודש לא פוענחו.",
+    "One day (‘yesterday’); calendar day and month unreadable."
+   ],
+   "evidence": [
+    "האב הציג את הילדה למחרת לידתה; למרות היום המטושטש, זהו מקור קרוב לאירוע. דף 200 ופטירה 28/1837 מחזקים את הזיהוי; גיל הפטירה אינו מתאים בדיוק, ולכן שנת 1830 מתעודת הלידה עדיפה.",
+    "Father presented the child the day after birth. Though the calendar date is illegible, the source is near the event. Register 200 and death 28/1837 corroborate identity; the death age differs slightly, so the birth act takes priority for the year."
+   ]
+  }
  },
  {
   "id": "WA-1837-D27",
@@ -324,7 +364,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לפי המילה 'אתמול'; ימי החודש משוערים.",
+    "One day (‘yesterday’); dates of month tentative."
+   ],
+   "evidence": [
+    "האב דיווח על פטירת בתו והפקיד אימת אותה; עדיפות לזיהוי ולפטירה לעומת הערת המרשם. דף 200 מחזק את שם הודס ומוסיף תאריך לידה משותף למאיר בינם; תאומות אפשרית בלבד. 28/1837 מתעדת אחות אחרת.",
+    "The father reported his daughter’s death and the registrar verified it; stronger for the death than the register annotation. Page 200 confirms Udes and adds a birth date shared with Maier Binem; twinship remains possible only. Act 28/1837 concerns another sister."
+   ]
+  }
  },
  {
   "id": "WA-1837-D28",
@@ -383,7 +433,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "יעקב האב דיווח למחרת והפקיד אימת את הפטירה. לידה 22/1830 ודף 200 מחזקים את הזהות; שנת הלידה בתעודת הלידה עדיפה על גיל שמונה שנרשם בפטירה. 27/1837 מתעדת את הודס בנפרד.",
+    "Father Jakub reported the next day and the registrar verified the death. Birth 22/1830 and page 200 support identity; the birth record takes precedence over the reported death age of eight. Act 27/1837 concerns Udes separately."
+   ]
+  }
  },
  {
   "id": "WA-1838-B5",
@@ -461,7 +521,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לפי המילה 'אתמול'; היום המדויק אינו ודאי.",
+    "One day (‘yesterday’); exact calendar day uncertain."
+   ],
+   "evidence": [
+    "האב הציג את הילדה יום לאחר הלידה; המקור הראשוני עדיף לשם ההורים, אך היום מטושטש. נישואין 10/1854 מצטטים מרשם לידה מקומי (29.3.1838) ומוסיפים שם שרה; יחד עם דף 200 זה חיזוק משמעותי, לא זהות מוכחת. פטירה 4/1858 מוסיפה את השם רודה רבקה; שם נעורי דובריש ב־21/1826 שונה מן הקריאה כאן.",
+    "Father presented the child the day after birth; primary evidence for parentage, but the day is faint. Marriage 10/1854 cites a local birth record (29 March 1838) and adds Sara; with register 200 this strongly supports, but does not prove, identity. Death 4/1858 adds Rhoda Rywka; Dobrys’s maiden name in 21/1826 differs from the reading here."
+   ]
+  }
  },
  {
   "id": "WA-1839-D6",
@@ -520,7 +590,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "כנראה יום אחד; יום הרישום משוער.",
+    "Likely one day; registration day tentative."
+   ],
+   "evidence": [
+    "יעקב עצמו זיהה את המנוחה כאמו. זו עדות ישירה וחזקה יותר ממסורת מאוחרת ליחסי אם–בן; דף 353 מחזק את שם צירל ומוסיף את שם האב זלק. המסמך אינו נותן את שמות שני הילדים האחרים או הבעל המנוח.",
+    "Jakub himself identified the deceased as his mother. This is firsthand evidence stronger than later tradition for the relationship; page 353 corroborates Cyrl and adds father Zelka. Neither the other two children nor the deceased husband is named here."
+   ]
+  }
  },
  {
   "id": "WA-1851-B17",
@@ -598,7 +678,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "אברם הציג את בתו למחרת; לידות 110/1852, 38/1855 ו־128/1865 מחזקות את זוג ההורים ושם הנעורים זילברשץ. פטירה 240/1891 משלימה את השם גינדה שיינדל, אך גילה בה אינו תואם. לשנת לידה משוערת עדיף רצף תעודות הילדים על גיל בפטירה; אין תאריך לידה מוכח.",
+    "Abram presented his daughter the next day; births 110/1852, 38/1855 and 128/1865 corroborate the parents and maiden name Zylberszatz. Death 240/1891 adds Ginda Szajndla but its age differs. The earlier child records are preferable for approximate age; no exact birth date is established."
+   ]
+  }
  },
  {
   "id": "WA-1852-B110",
@@ -679,7 +769,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "2 ימים לאחר האירוע ועד הרישום.",
+    "2 days from event to registration."
+   ],
+   "evidence": [
+    "האב הציג את הילד כעבור יומיים. 17/1851 ו־38/1855 מחזקות את המשפחה ואת שם נעורי האם; העובדה שהאב חתם רק ב־1855 אינה מעידה על שינוי זהות. אין מקור עצמאי נוסף ליום הלידה עצמו.",
+    "Father presented the child two days later. Acts 17/1851 and 38/1855 corroborate the parental pair and mother’s maiden name; signing only in 1855 does not imply a different father. No independent second source confirms the birth day."
+   ]
+  }
  },
  {
   "id": "WA-1853-D12",
@@ -747,7 +847,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "באותו יום לפי הטקסט; התאריך המדויק דהוי.",
+    "Same day per text; exact date faint."
+   ],
+   "evidence": [
+    "הפטירה אומתה באותו יום לפי נוסח הרישום. דף 200 נותן ילד בן יעקב ודובריש משנת 1835, תואם לגיל 18. לידה 38/1855 מתייחסת לילד אחר, בן אברם, ואין סתירה בשם הזהה.",
+    "Death was verified the same day according to the text. Register 200 lists a son of Jakub and Dobrys born in 1835, consistent with age 18. Birth 38/1855 concerns a different child, son of Abram; the matching name is not a contradiction."
+   ]
+  }
  },
  {
   "id": "WA-1854-M10",
@@ -828,7 +938,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לפי הטקסט; התאריכים מסופקים בחלקם.",
+    "One day per text; dates partly tentative."
+   ],
+   "evidence": [
+    "הרב שערך את הנישואין וההורים שנכחו נותנים משקל גבוה לזוגיות ולהורים; תאריך לידת הכלה נמסר לפי רישום מקומי. 5/1838 ודף 200 תומכים בזיהוי, אך היום בתעודת הלידה ושם שרה מחייבים זהירות. 4/1858 מוסיפה שם רודה רבקה בלי להוכיח זהות מלאה.",
+    "The officiating rabbi and attending parents give strong weight to marriage and parentage; the bride’s birth date is cited from a local register. Birth 5/1838 and page 200 support identity but the faint day and added Sara require caution. Death 4/1858 adds Rhoda Rywka without proving identity."
+   ]
+  }
  },
  {
   "id": "WA-1855-B38",
@@ -901,7 +1021,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "האב התייצב וחתם למחרת. לידות 17/1851, 110/1852 ו־128/1865 מחזקות את ההורים. פטירה 12/1853 ודף 200 מבהירים שמאיר בן יעקב הוא אדם אחר, לא הילד הזה.",
+    "The father appeared and signed the next day. Births 17/1851, 110/1852 and 128/1865 corroborate parentage. Death 12/1853 and page 200 distinguish the earlier Maier, son of Jakub."
+   ]
+  }
  },
  {
   "id": "WA-1855-B63",
@@ -983,7 +1113,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "באותו יום (לפי התאריכים המתועדים).",
+    "Same day (according to recorded dates)."
+   ],
+   "evidence": [
+    "אייזיק האב התייצב וחתם ביום הלידה. דפים 353 ו־664 מחזקים את התאריך וההורים; 78/1860 מחזקת את הזוג. לכן תעודת הלידה עדיפה לתאריך; גיל יעקב העד סותר את 1786 במרשם ואינו מוכיח שזה הסב. אינדקסי הנישואין והפטירה מוסיפים רצף מאוחר.",
+    "Father Eyzyk appeared and signed on the birth day. Pages 353 and 664 corroborate date and parentage; birth 78/1860 confirms the couple. The birth act takes priority for date; witness Jakub’s age conflicts with 1786 in the register and does not prove he was the grandfather. Marriage/death indexes add later events."
+   ]
+  }
  },
  {
   "id": "WA-1858-D4",
@@ -1067,7 +1207,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "באותו יום לפי הטקסט; התאריך דהוי.",
+    "Same day per text; date faint."
+   ],
+   "evidence": [
+    "שני מצהירים ורישום אימות הפטירה סמוך לאירוע; המקור חזק לפטירה ולבעל. דף 200 מחזק את הילדים ומוסיף את פטירת הודס וחנה קודם לכן; 10/1854 ו־5/1838 תומכות באופן חלקי בזיהוי רבקה. גיל המוות משוער, לא תעודת לידה.",
+    "Two declarants and recorded verification close to the event make this strong for death and spouse. Page 200 corroborates children and the earlier deaths of Udes and Hana; 10/1854 and 5/1838 partly support Rywka’s identity. Death age is approximate, not a birth record."
+   ]
+  }
  },
  {
   "id": "WA-1860-B78",
@@ -1137,7 +1287,17 @@ const RECORDS = [
    "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "האב הציג את בנם למחרת. דפים 353 ו־3 חוזרים על התאריך וההורים, ולכן חיזוק משמעותי. 63/1855 ו־391/1862 מחזקות את הזוג אך הגילים אינם עקביים; יש להעדיף תעודות לידה אם יימצאו לגיל ההורים.",
+    "Father presented the child the next day. Pages 353 and 3 repeat date and parents, strong corroboration. Births 63/1855 and 391/1862 confirm the couple but disagree on ages; parental birth records would take priority."
+   ]
+  }
  },
  {
   "id": "WA-1862-B391",
@@ -1218,7 +1378,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "האב הציג את הילד למחרת וחתם. 78/1860 ו־386/1864 מחזקות את זהות ההורים; גיליהם משתנים באופן לא סביר. אינדקס פטירה 1864 עשוי להוסיף את מותו של לייזר שייע; דרושה הסריקה לקביעה סופית.",
+    "Father presented the child the next day and signed. Births 78/1860 and 386/1864 corroborate parentage; ages change implausibly. A 1864 death index may add his death; the original is needed for confirmation."
+   ]
+  }
  },
  {
   "id": "WA-1864-B386",
@@ -1289,7 +1459,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "8 ימים לאחר האירוע ועד הרישום.",
+    "8 days from event to registration."
+   ],
+   "evidence": [
+    "האב התייצב וחתם כעבור שמונה ימים. פטירה 135/1870 מחזקת שם, הורים ועיר; גיל שש הוא מעוגל. תאריך הלידה כאן עדיף על אומדן מהפטירה; 391/1862 מחזקת את הזוג.",
+    "Father appeared and signed eight days later. Death 135/1870 corroborates name, parents and city; age six is rounded. This birth act takes priority over a death-age estimate; 391/1862 confirms parentage."
+   ]
+  }
  },
  {
   "id": "WA-1865-B128",
@@ -1360,7 +1540,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "כ־5 ימים (תאריך הרישום מסופק).",
+    "About five days (registration date tentative)."
+   ],
+   "evidence": [
+    "האב הציג את אהרן סמוך ללידה. 17/1851 ו־38/1855 מחזקות את זהות ההורים ואת זילברשץ; אין מקור נוסף ליום הלידה, והכתיב בתעודה מסופק.",
+    "Father presented Aharon soon after birth. Births 17/1851 and 38/1855 support parentage and Zylberszatz; no separate source confirms the birth day and the spelling here is tentative."
+   ]
+  }
  },
  {
   "id": "WA-1870-B73",
@@ -1440,7 +1630,17 @@ const RECORDS = [
     "probable": true
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "7 ימים לאחר האירוע ועד הרישום.",
+    "7 days from event to registration."
+   ],
+   "evidence": [
+    "האב הציג את הילדה כעבור שבוע; תעודה זו עדיפה לשמה ולשם אמה. דף 353 מצביע על אברם הרש אפשרי, אך רושם יעקב כאביו, תעודה 73 אינה נותנת את אבי האב. אין להכריע את הקשר לפי שם ומקום בלבד.",
+    "Father presented the child one week later; this act is strongest for her name and mother. Page 353 suggests a possible Abram Hersz but names Jakub as his father; birth 73 does not name the paternal grandfather. Name and location alone cannot settle kinship."
+   ]
+  }
  },
  {
   "id": "WA-1870-D135",
@@ -1508,7 +1708,17 @@ const RECORDS = [
    "JRI-Poland · film inventory": "https://jri-poland.org/wp-content/uploads/2023/06/ldsstat.pdf#page=54"
   },
   "transcript": null,
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "שני שמשי בית כנסת דיווחו למחרת והפקיד אימת את הפטירה. 386/1864 תואמת בשם ובהורים, ולכן תאריך הלידה המפורש בה עדיף על גיל שש המעוגל כאן. אין ראיה לסיבת המוות.",
+    "Two synagogue attendants reported the next day and the registrar verified the death. Birth 386/1864 matches name and parents, so its explicit birth date takes priority over the rounded age six here. Cause of death is not established."
+   ]
+  }
  },
  {
   "id": "WA-9880-R200",
@@ -1643,7 +1853,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "לא ניתן לחשב: אין תאריך עריכת הדף או מועד מסירת כל פרט.",
+    "Cannot calculate: no compilation or individual reporting date."
+   ],
+   "evidence": [
+    "המרשם מחזק את משפחת יעקב ואת לידות חנה, הודס, מאיר ורבקה ביחס לתעודות 22/1830, 27–28/1837, 12/1853 ו־5/1838. דף 353 חוזר על שנת יעקב ומוסיף הורים. זהו מרשם מצטבר: תעודות לידה/פטירה סמוכות לאירוע עדיפות; גיל אברם בפטירה 1085/1893 סותר את 1832, ונשאר במחלוקת.",
+    "This register supports Jakub’s household and Hana, Udes, Maier and Rywka against acts 22/1830, 27–28/1837, 12/1853 and 5/1838. Page 353 repeats Jakub’s year and adds his parents. It is cumulative: contemporary civil acts take priority; Abram’s age in death 1085/1893 conflicts with 1832 and remains unresolved."
+   ]
+  }
  },
  {
   "id": "WA-9893-R353",
@@ -1856,7 +2076,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "לא ניתן לחשב פער יחיד: מרשם מתעדכן לאורך שנים, עד 1900 לפחות.",
+    "No single interval: register updated over years, through at least 1900."
+   ],
+   "evidence": [
+    "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה.",
+    "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act."
+   ]
+  }
  },
  {
   "id": "WA-78-R664",
@@ -2100,7 +2330,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "לא ניתן לחשב לרוב הלידות. תיקון גילה של חנה דינה מתועד ב־1906; העברת חנה דינה ב־1913 ולאה ב־1925 הן הערות תושבות מאוחרות.",
+    "Most birth reporting intervals unknown. Chana Dina’s age correction is dated 1906; her 1913 and Laja’s 1925 transfers are later residence annotations."
+   ],
+   "evidence": [
+    "לידה 63/1855 ודף 353 מחזקים את פנחס; 16/1874, 421/1894 ו־980/1898 מוסיפים אינדקסים. שורה 7 מתיישבת עם נישואין 440/1912 ו־667/1928, המועדפים לגבי זהות ומקום לידת חנה דינה על כרטיס 224 השונה, משום שנכחה בחתונתה הראשונה. 443/1911 עדיפה למקום לידת לאה; מכתב 1925 מעיד על העברת תושבות, לא על מועד חתונה. שורה 2 בוטלה.",
+    "Birth 63/1855 and page 353 corroborate Pinkus; indexes 16/1874, 421/1894 and 980/1898 add later events. Row 7 is consistent with marriages 440/1912 and 667/1928, preferable for Chana Dina’s identity and birthplace over conflicting card 224, since she attended her first wedding. Act 443/1911 takes priority for Laja’s birthplace; the 1925 letter is a residence transfer, not a wedding date. Row 2 was cancelled."
+   ]
+  }
  },
  {
   "id": "WA-78-R665",
@@ -2250,7 +2490,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "עדכונים מצטברים; סגירת המרשם 31.12.1930 ואישור 11.10.1931, לא תאריכי רישום הלידות.",
+    "Cumulative updates; register closed 31 December 1930 and certified 11 October 1931, not the birth-reporting dates."
+   ],
+   "evidence": [
+    "המשך דף 664, לא מקור עצמאי לחנה דינה. 539/1925 מחזק את אם הלנה ומבהיר את שם החתן ועדיף לרישום הנישואין. 147/1935 ו־XXIII/1944 מחזקים את לידת וולף. הערת אזרחות 1930 מול בקשה 1935 דורשת בירור, לא הוכחה לאזרחות. פער חצי שנה בין לידות הלנה וצלל מצריך את שתי תעודות הלידה.",
+    "Continuation of page 664, not an independent source for Chana Dina. Marriage 539/1925 supports Helena’s mother and clarifies the groom, preferred for marriage details. Report 147/1935 and transport XXIII/1944 corroborate Wolf’s birth. The 1930 citizenship annotation versus 1935 application needs investigation, not proof of citizenship. Helena and Calel’s six-month birth interval requires original birth acts."
+   ]
+  }
  },
  {
   "id": "WA-26-R3",
@@ -2398,7 +2648,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "אין מועד יחיד לכל שורה; סגירה 31.12.1930, חתימה מנהלית ב־1931. פערי עדכון פרטניים אינם ידועים.",
+    "No single reporting date; closure 31 December 1930 and administrative signature in 1931. Individual update intervals unknown."
+   ],
+   "evidence": [
+    "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים.",
+    "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage."
+   ]
+  }
  },
  {
   "id": "WA-26-R12",
@@ -2547,7 +2807,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "מרשם מצטבר: פטירת מרדקה 21.4.1921, אישור 9.10.1921 (171 ימים); מחיקה כנראה 17.11.1921. פטירות ב־1915 הוערכו/עודכנו ב־1918. אין להשוות למועד רישום פטירה אזרחי.",
+    "Cumulative register: Mordka died 21 April 1921, confirmation 9 October 1921 (171 days); deletion probably 17 November 1921. Deaths in 1915 annotated in 1918. These are not civil death reporting dates."
+   ],
+   "evidence": [
+    "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665).",
+    "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665)."
+   ]
+  }
  },
  {
   "id": "WA-lodz-C224",
@@ -2627,7 +2897,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "הכרטיס מיוחס בקירוב ל־1916; תאריך מילוי חסר, לכן אין לחשב ימים מדויקים.",
+    "Card tentatively circa 1916; compilation date absent, so exact intervals cannot be calculated."
+   ],
+   "evidence": [
+    "כרטיס מנהלי מאוחר מאשש את האלמנות ואת שתי הבנות: 207/1915, 151/1915 ו־152/1915. תאריך פלה תואם בדיוק; אצל שרה לאה רק 1914 מפורשת. ייתכן שהכרטיס נשען על התעודות ולכן אינו אימות עצמאי ודאי. 440/1912 ו־667/1928 ודף 664 סותרים את תאריך ומקום לידת חנה דינה; עדיפות לנישואין שבהם נכחה ולשורה המתוקנת, בכפוף לאיתור תעודת לידה.",
+    "A later administrative card corroborates widowhood and both daughters: 207/1915, 151/1915 and 152/1915. Fela’s date matches exactly; only 1914 is explicit for Sara Lea. The card may derive from the acts, so independence is uncertain. Marriages 440/1912 and 667/1928 and page 664 conflict with Chana Dina’s birth details; prefer the first marriage she attended and corrected row pending birth record."
+   ]
+  }
  },
  {
   "id": "WA-lodz-C333",
@@ -2697,7 +2977,17 @@ const RECORDS = [
     ]
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "הכרטיס מיוחס בקירוב ל־1916; אין תאריך עריכה מדויק.",
+    "Card tentatively circa 1916; exact compilation date absent."
+   ],
+   "evidence": [
+    "22/1878 ו־247/1921 תומכות בזיהוי דוד יוסק לפי מקום מוצא, גיל ואב; 646/1921 מוסיפה את ברוך. כרטיס זה אינו מוכיח שהילדה שרה לאיה היא אשת יונאס טורנר: GENI נותן שנת 1903 לעומת 1900 בכרטיס. אין להעדיף אינדקס משפחתי או לכפות התאמה בלי תעודה.",
+    "Marriage acts 22/1878 and 247/1921 support Dawid Josek’s identification by origin, age and father; 646/1921 adds Baruch. The card does not prove the girl Sara Laja married Jonas Turner: GENI gives 1903 versus 1900 here. Do not prefer a family tree or force the match without a record."
+   ]
+  }
  },
  {
   "id": "WA-1878-M22",
@@ -2805,7 +3095,17 @@ const RECORDS = [
     "probable": false
    }
   ],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "באותו יום (לפי התאריכים המתועדים).",
+    "Same day (according to recorded dates)."
+   ],
+   "evidence": [
+    "הטקס נרשם באותו יום, הורי בני הזוג היו נוכחים והסכימו; מקור חזק לנישואין ולהורים. 440/1912 ו־646/1921 מציינות אורבך כאם משה וברוך; 247/1921 מזהה אותה כאשתו הראשונה ומסביר את ביילה הופמן השנייה. שם אם דוד בתעודה זו נקרא פריידלה/פריילה מול פייגלה ב־1921; נדרשת תעודת לידה, לא איחוד שמות אוטומטי.",
+    "Registered on the wedding day with both sets of parents present and consenting: strong for marriage and parentage. Acts 440/1912 and 646/1921 name Orbach as mother of Moshe and Baruch; 247/1921 identifies her as first wife and explains second wife Bajla Hofman. Dawid’s mother here reads Frajdla/Frajla versus Fajgla in 1921; seek the birth act, do not merge readings automatically."
+   ]
+  }
  },
  {
   "id": "WA-book-L26",
@@ -2869,7 +3169,17 @@ const RECORDS = [
   "scanCreditLabel": [
    "מהדורה דיגיטלית ומעמד הזכויות",
    "Digital edition and rights status"
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "פורסם ב־1938, עשרות שנים אחרי האירועים. אין מועד דיווח ראשוני.",
+    "Published in 1938, decades after events. Initial reporting date unknown."
+   ],
+   "evidence": [
+    "ספר היסטורי משנת 1938, לא פנקס בן זמנו של האירוע. דף 200 מספק הקשר לדורות הראשונים, אך אינו קושר את זליג בן השלוש לשושלת. לפטירה והורות עדיפים מסמכי המעמד האזרחי בני הזמן.",
+    "Historical book from 1938, not a contemporary register. Page 200 gives early family context but does not link the three-year-old Zelig to the lineage. Contemporary civil acts take priority for death and parentage."
+   ]
+  }
  },
  {
   "id": "WA-book-L207",
@@ -2929,7 +3239,17 @@ const RECORDS = [
   "scanCreditLabel": [
    "מהדורה דיגיטלית ומעמד הזכויות",
    "Digital edition and rights status"
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "פורסם ב־1938: כ־110 שנים אחרי אירוע 1828 וכ־95 אחרי אירוע 1843.",
+    "Published in 1938: about 110 years after the 1828 episode and 95 after 1843."
+   ],
+   "evidence": [
+    "עמ׳ 208 ממשיך את אותה הערה, אינו ראיה עצמאית. דף 200 מחזק את מקצוע החייט ובעלות הבית; פנקס הקהילות מוסיף הנהגה ב־1843. כיוון שהספר כותב 'ככל הנראה', אין להפוך את הזיהוי לוודאי או להעדיף אותו על מרשם מקורי.",
+    "Page 208 continues the same note and is not independent. Register 200 supports tailoring and house ownership; Pinkas adds the 1843 leadership. The book says 'probably', so the identification must remain qualified and not override original registers."
+   ]
+  }
  },
  {
   "id": "WA-book-L208",
@@ -2986,7 +3306,17 @@ const RECORDS = [
   "scanCreditLabel": [
    "מהדורה דיגיטלית ומעמד הזכויות",
    "Digital edition and rights status"
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "פורסם ב־1938; המשך אותה הערה על אירועי המאה ה־19, לא רישום בזמן אמת.",
+    "Published in 1938; continuation of the same note on nineteenth-century events, not a contemporary report."
+   ],
+   "evidence": [
+    "המשך עמ׳ 207 ותלות במקור פרידמן. דף 200 מחזק את ההקשר של חייט ובעל בית. אין מידע חדש עצמאי על הורות או תאריך לידה; אין לקשור משפחת אנגל מן הסמיכות.",
+    "Continuation of page 207, dependent on Friedman. Register 200 corroborates tailoring and house ownership. No independent new evidence on parentage or birth date; adjacent Engel material does not establish kinship."
+   ]
+  }
  },
  {
   "id": "WA-1893-D1085",
@@ -3045,7 +3375,17 @@ const RECORDS = [
    "WA-1880-MF"
   ],
   "links": {},
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "2 ימים לאחר האירוע ועד הרישום.",
+    "2 days from event to registration."
+   ],
+   "evidence": [
+    "התוכן מתאר אימות פטירה סמוך לאירוע, אך מה שנמצא בידינו הוא תרגום אנגלי. 240/1891 ו־1880-MF מחזקות את הזוג; דף 200 מציין לידה 1832 מול גיל 66 (בערך 1827). אין להכריע בלי סריקת המקור ותעודת לידה.",
+    "The text reports verified death soon after the event, but the available item is an English translation. Death 240/1891 and marriage 1880-MF corroborate the couple; register 200 gives 1832 versus age 66 (about 1827). Resolve using the original and a birth act."
+   ]
+  }
  },
  {
   "id": "WA-1891-D240",
@@ -3099,7 +3439,17 @@ const RECORDS = [
    "WA-1880-MF"
   ],
   "links": {},
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "תרגום בלבד, אף שהטקסט מציין אימות פטירה למחרת. 1085/1893 ו־1880-MF מחזקות את הזוג, ולידות 17/1851, 110/1852, 38/1855 ו־128/1865 את שם הנעורים. גיל הפטירה סותר את הגילים הקודמים; הם קרובים יותר ללידה אך גם משוערים. צריך מקור לידה.",
+    "Translation only, although the text reports verification the next day. Death 1085/1893 and marriage 1880-MF corroborate the couple; births 17/1851, 110/1852, 38/1855 and 128/1865 support the maiden name. Death age conflicts with earlier ages, which are closer to birth but still estimates. A birth source is needed."
+   ]
+  }
  },
  {
   "id": "WA-1880-MF",
@@ -3184,7 +3534,17 @@ const RECORDS = [
     "children": [],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "לפי התרגום הרב דיווח למחרת, והזוג והאם נכחו; משקל גבוה לזיהוי ההורים אילו המקור יאומת. פטירות 240/1891 ו־1085/1893 מחזקות את זוג ההורים. מספר התעודה ושמות בתרגום אינם ודאיים; עדיפות למקור הסרוק שטרם אותר.",
+    "According to the translation the rabbi reported the next day and the couple and mother attended; strong for parentage if the original is verified. Deaths 240/1891 and 1085/1893 support the parental pair. Act number and some names remain uncertain; the original scan takes priority."
+   ]
+  }
  },
  {
   "id": "WA-1944-T111",
@@ -3232,7 +3592,17 @@ const RECORDS = [
   },
   "transcript": null,
   "milestones": [],
-  "withheld": true
+  "withheld": true,
+  "researchAssessment": {
+   "delay": [
+    "מועד השילוח/הרשימה 22.10.1944; מועד עריכת הרשימה ותאריך הדיווח על לידות אינם ידועים.",
+    "Transport/list dated 22 October 1944; compilation and birth-report dates unknown."
+   ],
+   "evidence": [
+    "רשימת שילוח מנהלית מוסיפה פרטי פיילה ורגינה טוביאש; 443/1911 מספקת הקשר משפחתי אך הרשימה אינה מוכיחה הורות. השם פוזנרסון מתיישב עם 667/1928, אך 1895 סותר את 1886 בדף 664 ונישואי 440, ואת 1890 בכרטיס 224. אין להעדיף גיל ברשימה מנהלית על מסמכים מוקדמים או לזהות את האישה בוודאות; פיילה טוביאש אינה פלה פרל.",
+    "Administrative transport list adds details on Feila and Regina Tobiasz; marriage 443/1911 provides family context but does not prove parentage. Posnersohn fits 667/1928, but 1895 conflicts with 1886 on page 664 and marriage 440, and 1890 on card 224. Do not prefer late administrative birth data over earlier records or treat identity as certain; Feila Tobiasz is distinct from Fela Perel."
+   ]
+  }
  },
  {
   "id": "WA-1912-M440",
@@ -3322,7 +3692,9 @@ const RECORDS = [
    "WA-Perel-Turner-Family"
   ],
   "links": {
-   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba"
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba",
+   "Metryki · acts 438–439": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1912ba&kt=1&plik=438-439.jpg",
+   "Metryki · acts 442–443": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1912ba&kt=1&plik=442-443.jpg"
   },
   "transcript": null,
   "relations": [
@@ -3344,7 +3716,17 @@ const RECORDS = [
     "children": [],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "מקוריות גבוהה: תעודות 438–439 נרשמו ב־11.6.1912, ו־440–443 ב־12.6.1912, בפנקס הרציף. הרב שערך את הטקס דיווח למחרת; שני בני הזוג חתמו ואב החתן הסכים בנוכחותו. 207/1915 מחזקת זוגיות, הורים, גיל וסטטוס; 151–152 ו־667/1928 מוסיפות ילדים ונישואין שניים. לגבי מקום לידתו של משה, קוז׳יגלובי כאן עדיפה על לודז׳ בפטירה שבה הוא לא יכול היה להעיד. לגבי חנה דינה, לוטומיירסק כאן וב־667 ודף 664 עדיפים על כרטיס 224, עד איתור תעודת לידה. ברוך ב־646/1921 חולק אותם הורים.",
+    "High authenticity: acts 438–439 were registered on 11 June and 440–443 on 12 June 1912 in sequence. The officiating rabbi reported the next day; both spouses signed and the groom’s father consented. Death 207/1915 confirms marriage, parents, age and status; births 151–152 and marriage 667/1928 add children and remarriage. Prefer Koziegłowy here over Łódź in the death act, where Moshe could not speak. For Chana Dina prefer Lutomiersk here, in 667 and page 664 over card 224 pending her birth act. Baruch in 646/1921 shares his parents."
+   ]
+  }
  },
  {
   "id": "WA-1928-M667",
@@ -3428,7 +3810,17 @@ const RECORDS = [
     "children": [],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "877 ימים (שנתיים, 4 חודשים ו־24 ימים) מהטקס הדתי ועד הרישום האזרחי.",
+    "877 days (2 years, 4 months and 24 days) from religious ceremony to civil registration."
+   ],
+   "evidence": [
+    "רישום מאוחר של טקס 1926; תאריך ההסכם 1416 מצוין במסמך אך המקור הנוטריוני טרם אומת. 440/1912, 207/1915 ודף 664 מחזקים את זהות חנה דינה ואלמנותה. 341/1926 עדיין נוקבת בשם פרל, אך זה לפני הרישום האזרחי ואינו סותר טקס דתי. לוטומיירסק תואמת לנישואיה הראשונים וסותרת כרטיס 224. עדיפות ל־440 שבה חתמה בעצמה; 667 מוסיפה מידע ואינה עדות עצמאית לתאריך הלידה.",
+    "Late registration of the 1926 ceremony; agreement 1416 is cited but its original is not verified. Marriage 440/1912, death 207/1915 and page 664 establish Chana Dina’s identity and widowhood. Notice 341/1926 still uses Perel, before civil registration, not a contradiction of the religious ceremony. Lutomiersk agrees with her first marriage and conflicts with card 224. Prefer act 440, which she signed; 667 adds information but is not independent birth evidence."
+   ]
+  }
  },
  {
   "id": "WA-1915-B151",
@@ -3502,7 +3894,12 @@ const RECORDS = [
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
    "Metryki · acts 147–150": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0147-0150.jpg",
-   "Metryki · acts 155–158": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0155-0158.jpg"
+   "Metryki · acts 155–158": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0155-0158.jpg",
+   "Metryki · acts 127–130": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0127-0130.jpg",
+   "Metryki · acts 143–146": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0143-0146.jpg",
+   "Metryki · acts 159–162": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0159-0162.jpg",
+   "Metryki · acts 171–174": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0171-0174.jpg",
+   "Metryki · acts 175–178": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0175-0178.jpg"
   },
   "transcript": null,
   "relations": [
@@ -3516,7 +3913,17 @@ const RECORDS = [
     ],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "213 ימים (6 חודשים ו־29 ימים) מהלידה לרישום.",
+    "213 days (6 months and 29 days) from birth to registration."
+   ],
+   "evidence": [
+    "מקוריות גבוהה מאוד: תעודות 146–160 ברצף נרשמו ב־14.2.1915; הרישומים הסמוכים 10, 11, 12 ו־15, 16, 18 בפברואר 1915 מאמתים את מקומה. האם הציגה את הילדה וחתמה; 152 נרשמה איתה באותה שעה, ו־207 מעידה על פטירת האב 16 ימים לפני הרישום. כרטיס 224 מחזק את שנת 1914 בלבד (ייתכן שהועתק). העדות האישית המאוחרת 15.7.1915 נשמרת אך אינה מתיישבת עם הצגת הילדה בפברואר; 16.7.1914 עדיף כתאריך מתועד, יום אחד נותר אפשרי לטעות. אין הוכחה לכוונת דיווח שגוי.",
+    "Very high authenticity: acts 146–160 were registered on 14 February 1915; surrounding dates 10, 11, 12 and 15, 16, 18 February place it in sequence. Mother presented the child and signed; act 152 was registered in the same session and 207 confirms father’s death 16 days before registration. Card 224 supports only 1914 (possibly copied). Later personal testimony of 15 July 1915 is preserved but incompatible with presentation in February. Prefer 16 July 1914 as documented, with a possible one-day error. There is no evidence of intentional misreporting."
+   ]
+  }
  },
  {
   "id": "WA-1915-D207",
@@ -3589,9 +3996,21 @@ const RECORDS = [
    "WA-1878-M22"
   ],
   "links": {
-   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0207-0210.jpg&sy=1915ca"
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0207-0210.jpg&sy=1915ca",
+   "Metryki · acts 203–206": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915ca&kt=1&plik=0203-0206.jpg",
+   "Metryki · acts 211–214": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915ca&kt=1&plik=0211-0214.jpg"
   },
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "2 ימים לאחר האירוע ועד הרישום.",
+    "2 days from event to registration."
+   ],
+   "evidence": [
+    "מקוריות גבוהה: תעודות 203–214 באותו פנקס נושאות 31.1.1915 וחתימות דומות. הרב ושני עדים דיווחו לאחר יומיים והרשם מציין אימות פטירה. 440/1912 מחזקת את זהות משה: גיל 20 מול 23, אותו עד אברהם הבר בן 62 מול 65, אותם הורים ואישה. 151–152 ו־667/1928 מחזקות את האלמנות. מקום הלידה לודז׳ סותר את קוז׳יגלובי ב־440; שם עדיף לדיווח על מקום הלידה משום שמשה נכח וחתם. אין תיעוד סיבת המוות.",
+    "High authenticity: acts 203–214 in the same register bear 31 January 1915 and similar signatures. Rabbi and two witnesses reported two days later; the registrar records verification. Marriage 440/1912 confirms identity: age 20 vs 23, witness Abram Heber 62 vs 65, same parents and wife. Births 151–152 and marriage 667/1928 confirm widowhood. Łódź birthplace conflicts with Koziegłowy in 440; prefer the marriage for birthplace because Moshe attended and signed. Cause of death not recorded."
+   ]
+  }
  },
  {
   "id": "WA-1915-B152",
@@ -3664,7 +4083,9 @@ const RECORDS = [
    "WA-1911-M443"
   ],
   "links": {
-   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa"
+   "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
+   "Metryki · acts 147–150": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0147-0150.jpg",
+   "Metryki · acts 155–158": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1915aa&kt=1&plik=0155-0158.jpg"
   },
   "transcript": null,
   "relations": [
@@ -3678,7 +4099,17 @@ const RECORDS = [
     ],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "790 ימים (שנתיים, חודש ו־29 ימים) מהלידה לרישום.",
+    "790 days (2 years, 1 month, 29 days) from birth to registration."
+   ],
+   "evidence": [
+    "מקוריות גבוהה מאוד, באותה ישיבה כמו 151, עם האם החתומה והעדים המשותפים. גם ברישומים סמוכים נרשמו אחים יחד שנים לאחר לידתם. כרטיס 224 חוזר על 16.12.1912, ייתכן מתוך התעודה. 440/1912 ו־207/1915 מחזקות את ההורים ואת האלמנות. האם היא מקור ראשון אף שהדיווח מאוחר, ולכן עדיף על מסורת מאוחרת; אין לזהות את פלה עם פיילה טוביאש ברשימה 111.",
+    "Very high authenticity, same session as 151 with mother signing and the same witnesses. Nearby records also register siblings together years after birth. Card 224 repeats 16 December 1912, possibly copied. Marriage 440/1912 and death 207/1915 corroborate parents and widowhood. The mother is a firsthand source despite delay, so preferable to later tradition; Fela is not Feila Tobiasz on list 111."
+   ]
+  }
  },
  {
   "id": "WA-1925-M539",
@@ -3744,7 +4175,17 @@ const RECORDS = [
     "children": [],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "8 ימים לאחר האירוע ועד הרישום.",
+    "8 days from event to registration."
+   ],
+   "evidence": [
+    "סיכום תעודת נישואין קרוב לטקס. דפים 664–665 מחזקים את האם הינדה לבית ישראלביץ׳; שם החתן בתעודה (וקסלר) עדיף על הקריאה המסופקת בהערת העברת התושבות. יש לאמת את פרטי הנוכחים מהתמונה לפני קביעה נוספת.",
+    "Summary of a marriage act recorded near the ceremony. Pages 664–665 support mother Hinda née Izraelivicz; the marriage act’s groom name Weksler takes priority over the uncertain transfer annotation. Verify attendees from the scan before further claims."
+   ]
+  }
  },
  {
   "id": "WA-1913-D84",
@@ -3801,7 +4242,17 @@ const RECORDS = [
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0083-0086.jpg&sy=1913ca",
    "JRI-Poland": "https://jri-poland.org/record?id=7c9cad99-1224-45c5-8ec6-56f5fb2d0e79"
   },
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "2 ימים לאחר האירוע ועד הרישום.",
+    "2 days from event to registration."
+   ],
+   "evidence": [
+    "סיכום תעודת פטירה סמוכה לאירוע. דף 3 חוזר על 24.1.1913, ודף 353 מחזק את שם הנעורים ועיר הלידה. שם האב האפשרי קלמן סותר את וולף בשני המרשמים; הפטירה אינה עדות מפי פייגה עצמה. יש להעדיף תעודת לידה/נישואין שלה אם תימצא, ולא להכריע לפי קריאה מסופקת.",
+    "Summary of a death act close to the event. Page 3 repeats 24 January 1913; page 353 supports maiden name and birthplace. Tentative father Kalman conflicts with Wolf in both registers; death is not testimony from Fajga herself. Prefer her own birth/marriage record if found, not an uncertain reading."
+   ]
+  }
  },
  {
   "id": "WA-1911-M443",
@@ -3907,7 +4358,17 @@ const RECORDS = [
     "children": [],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר האירוע.",
+    "One day after the event."
+   ],
+   "evidence": [
+    "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.",
+    "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters."
+   ]
+  }
  },
  {
   "id": "WA-1926-P230",
@@ -3968,6 +4429,16 @@ const RECORDS = [
    "issue": "304",
    "page": "11",
    "date": "1926-11-05"
+  },
+  "researchAssessment": {
+   "delay": [
+    "127 ימים לאחר האירוע ועד הפרסום.",
+    "127 days from event to publication."
+   ],
+   "evidence": [
+    "הודעת פירוק עוסקת בפעולה משפטית קודמת, לא בעסק שנסגר בהכרח. 231 מתעדת שותפות חדשה ו־341 ו־67/1927 מחזקות את ההמשכיות לפי שמות וסחורה. הכתובת כאן מסופקת; אין להעדיף OCR על הנוטריון או מרשם המסחר המקורי.",
+    "The notice reports a previous legal dissolution, not necessarily business closure. Act 231 reports a new partnership; notices 341 and 67/1927 support continuity by names and merchandise. Address here is uncertain; prefer notarial or commercial-register originals over OCR."
+   ]
   }
  },
  {
@@ -4031,6 +4502,16 @@ const RECORDS = [
    "issue": "305",
    "page": "11",
    "date": "1926-11-06"
+  },
+  "researchAssessment": {
+   "delay": [
+    "92 ימים לאחר האירוע ועד הפרסום.",
+    "92 days from event to publication."
+   ],
+   "evidence": [
+    "הודעה רשמית שמוסיפה את שמות השותפים והכתובת, לעומת ראשי תיבות בלבד במודעות. 230 מוסיפה פירוק קודם; 341 ו־67/1927 מאששות שם וענף, וכרטיסים 224/333 נותנים הקשר. אין הוכחה שחנה דינה הייתה שותפה או שדוד הוא בהכרח האב; מסמכי רישום עסקי עדיפים לכך.",
+    "Official notice adds named partners and address, unlike initials in advertisements. Notice 230 adds a prior dissolution; 341 and 67/1927 support name and trade, cards 224/333 give context. Neither Chana Dina’s partnership nor Dawid’s identity as the father is proven; original business filings take priority."
+   ]
   }
  },
  {
@@ -4101,7 +4582,17 @@ const RECORDS = [
    "page": "11",
    "date": "1926-12-12"
   },
-  "planned": true
+  "planned": true,
+  "researchAssessment": {
+   "delay": [
+    "הודעה ב־12.12.1926, ארבעה וחמישה ימים לפני המכירות המיועדות 16–17 בדצמבר; ביצוע לא אומת.",
+    "Notice 12 December 1926, four and five days ahead of planned auctions on 16–17 December; execution unverified."
+   ],
+   "evidence": [
+    "כרטיס 224 מחזק את השם והכתובת; 231 מתעדת את העסק ו־667 את הנישואין הדתיים לפני הרישום האזרחי. השימוש בשם פרל אינו סתירה לטקס 1926. הודעת מכירה מתוכננת אינה הוכחת ביצוע; אין להשתמש בה כעדות ישירה לחובות האישיים.",
+    "Card 224 corroborates name and address; notice 231 supports the business and 667 dates a religious wedding before civil registration. Use of Perel does not contradict the 1926 ceremony. A planned auction notice does not prove execution or personal indebtedness."
+   ]
+  }
  },
  {
   "id": "WA-1927-P67",
@@ -4163,7 +4654,17 @@ const RECORDS = [
    "page": "9",
    "date": "1927-03-09"
   },
-  "planned": true
+  "planned": true,
+  "researchAssessment": {
+   "delay": [
+    "הודעה נערכה 11 ימים ופורסמה 7 ימים לפני המכירה המיועדת; אין רישום ביצוע.",
+    "Notice prepared 11 days and published 7 days before planned auction; no record of execution."
+   ],
+   "evidence": [
+    "231, 341 ו־230 מחזקות שותפות, כתובת וסחורה; זו הודעה לפני מכירה, לא תיעוד מכירה שהתקיימה. לנושא בעלות או חוב יש להעדיף מרשם עסקי/תיק מס מקורי.",
+    "Notices 231, 341 and 230 corroborate partnership, address and trade; this is advance notice, not proof the sale took place. Prefer original business registry/tax files for ownership or debt."
+   ]
+  }
  },
  {
   "id": "WA-1935-A147",
@@ -4218,7 +4719,17 @@ const RECORDS = [
      "Residence in Belgium per 1935 report"
     ]
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "דוח 17.4.1935, כ־16 שנים אחרי תחילת המגורים בבלגיה (9.7.1919). מועד הבקשה עצמה אינו ידוע.",
+    "Report dated 17 April 1935, about 16 years after Belgian residence began (9 July 1919). Application date unknown."
+   ],
+   "evidence": [
+    "דף 665 ורשימת XXIII/1944 מחזקים במדויק את תאריך לידתו של וולף. הדוח הרשמי משקף בקשת אזרחות, לא החלטה, ומוסיף מגורים מ־1919 ומקצוע. הערה בדף 665 על רכישת אזרחות ב־1930 אינה מוכרעת מול בקשה ב־1935; נדרש תיק האזרחות.",
+    "Page 665 and transport XXIII/1944 corroborate Wolf’s exact birth date. The official report concerns an application, not a decision, adding residence from 1919 and occupation. The 1930 citizenship annotation versus 1935 application remains unresolved; seek the naturalization file."
+   ]
+  }
  },
  {
   "id": "WA-1944-T23",
@@ -4258,7 +4769,17 @@ const RECORDS = [
    "Transport XXIII": "https://kazernedossin.memorial/transport/transport-23-en/?lang=en"
   },
   "transcript": null,
-  "relations": []
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "מועד שילוח 15.1.1944; כותרת הדף 23.11.1943 (רישום קודם), לא תאריך פטירה. אין פער דיווח אחד.",
+    "Transport 15 January 1944; page heading 23 November 1943 (earlier registration), not death date. No single reporting interval."
+   ],
+   "evidence": [
+    "רשימת הארכיון הרשמית מחזקת את תאריך לידת וולף מול דף 665 ודוח 147/1935; מוסיפה את ז׳אן, עם הערות זוגיות. לתאריך השילוח יש להעדיף את הרשימה והכרונולוגיה הרשמית (15.1.1944) על תאריך ינואר 1943 בספרות. אין בה תאריך פטירה.",
+    "The official archive list confirms Wolf’s birth date against page 665 and report 147/1935; it adds Jeanne with spousal annotations. For transport date prefer the official list and chronology (15 January 1944) over January 1943 in literature. It does not establish death date."
+   ]
+  }
  },
  {
   "id": "WA-press-001",
@@ -4319,7 +4840,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "פורסם ב־19.8.1922, 101 ימים אחרי משיכת השטר (10.5) ו־70 אחרי הפירעון המתוכנן (10.6); מועד האובדן לא ידוע.",
+    "Published 19 August 1922, 101 days after issue (10 May) and 70 after scheduled maturity (10 June); loss date unknown."
+   ],
+   "evidence": [
+    "תעודות העסק 230–231 ו־341/1926 מחזקות השם פרל ושולמייסטר אך לא את זהות המסבים בראשי תיבות. המקור המאונדקס הוא הודעת אזהרה, לא הוכחת חובות הפרטים. לשטר ולמסבים עדיף מסמך השטר המקורי.",
+    "Notices 230–231 and 341/1926 support the business name but not identification of endorsers by initials. Indexed warning is not proof of individual debt. The original bill takes priority."
+   ]
+  }
  },
  {
   "id": "WA-press-002",
@@ -4381,7 +4912,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "מדריך משנת 1924; מועד איסוף הנתונים לא ידוע.",
+    "Directory dated 1924; data collection date unknown."
+   ],
+   "evidence": [
+    "הכתובת והשמות תואמים ל־231/1926 ולמדריך 003; מדריך מסחרי יכול להיות מועתק או מיושן. הודעת רישום 231 עם שמות מלאים עדיפה לזיהוי בעלים.",
+    "Address and names match notice 231/1926 and directory 003; a directory may be copied or out of date. Registration notice 231 with full names is preferable for ownership identification."
+   ]
+  }
  },
  {
   "id": "WA-press-003",
@@ -4442,7 +4983,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "מדריך משנת 1926; מועד איסוף הנתונים לא ידוע.",
+    "Directory dated 1926; data collection date unknown."
+   ],
+   "evidence": [
+    "מדריך 002 וההודעות 230–231 תומכים בשם ובכתובת; הודעת הרישום המפורטת 231 עדיפה על ראשי התיבות לקביעת השותפים. אין קשר משפחתי מוכח מעצם העסק.",
+    "Directory 002 and notices 230–231 support trade name and address; detailed notice 231 outranks abbreviated initials for identifying partners. Business ties alone do not prove kinship."
+   ]
+  }
  },
  {
   "id": "WA-press-004",
@@ -4503,7 +5054,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "הודעה פורסמה 23.10.1926; מועד העיקול והביצוע אינם ידועים.",
+    "Notice published 23 October 1926; seizure and execution dates unknown."
+   ],
+   "evidence": [
+    "230–231 ו־341/1926, 67/1927 מחזקים את העסק והכתובת. הודעה מתוכננת אינה אישור שבוצעה מכירה; לקריאת ראשי תיבות ותאריך עדיף צילום המקור על OCR.",
+    "Notices 230–231, 341/1926 and 67/1927 corroborate the business and address. Advance notice does not establish a completed auction; the scan takes priority over OCR for initials and date."
+   ]
+  }
  },
  {
   "id": "WA-press-005",
@@ -4548,7 +5109,17 @@ const RECORDS = [
   "kind": "ocr",
   "signatures": null,
   "transcript": null,
-  "planned": true
+  "planned": true,
+  "researchAssessment": {
+   "delay": [
+    "הודעה נערכה 18 ימים ופורסמה 15 ימים לפני המכירה המיועדת; ביצוע לא אומת.",
+    "Notice prepared 18 days and published 15 days before planned auction; execution unverified."
+   ],
+   "evidence": [
+    "הודעה 006 מזכירה עסק וגובסקי בכתובת אחרת, ודף 3 מכיל בני משפחה אפשריים. אין ראיה שהעסקים או הבעלים זהים. הודעת מכירה אינה ראיה לביצוע; דרוש רישום עסקי בשם מלא.",
+    "Notice 006 mentions a business at a different address and page 3 lists possible relatives. No proof the owners or firms were identical. Auction notice is not proof of sale; seek a full-name business filing."
+   ]
+  }
  },
  {
   "id": "WA-press-006",
@@ -4615,7 +5186,17 @@ const RECORDS = [
     "children": [],
     "probable": true
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "הסכם מתוארך 23.6.1926; יום הפרסום לא אומת, אין לחשב פער מדויק.",
+    "Agreement dated 23 June 1926; publication day unverified, exact interval unknown."
+   ],
+   "evidence": [
+    "דף 3 נותן את עזריאל יוסף וגיטלה לבית וולקוביץ׳, ושני שמותיהם בהסכם מחזקים את הזוגיות יותר מאשר סמיכות שורות במרשם. ההודעה אינה החוזה עצמו. 005 אינה הוכחה לאותו עסק בגלל כתובת אחרת.",
+    "Page 3 lists Ezriel Josek and Gitla née Wolkowicz; matching both names in the agreement supports marriage more strongly than adjacent register rows. The notice is not the contract itself. Notice 005 does not establish the same firm because the address differs."
+   ]
+  }
  },
  {
   "id": "WA-press-007",
@@ -4661,7 +5242,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "14 ימים לאחר האירוע ועד הפרסום.",
+    "14 days from event to publication."
+   ],
+   "evidence": [
+    "008 מוסיפה סגירת הליך לאחר הסדר; 009 ו־010 מחזקות המשך עסק בכתובת/עיר, ו־010 מוסיפה שם בעלים מלא. אין לקבוע פשיטת רגל מהדחייה; לרישום בעלות עדיפה 010 על כותרת מודעה.",
+    "Notice 008 adds closure after settlement; 009 and 010 support business continuity and 010 adds full owner name. A postponement is not bankruptcy; registration notice 010 outranks advertisements for ownership."
+   ]
+  }
  },
  {
   "id": "WA-press-008",
@@ -4707,7 +5298,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "14 ימים לאחר האירוע ועד הפרסום.",
+    "14 days from event to publication."
+   ],
+   "evidence": [
+    "007 מספקת את ההליך הקודם; 009 ו־010 מחזקות המשך הפעילות, אך שם עסק ועיר בלבד אינם הוכחת אדם זהה. יש להעדיף החלטת בית המשפט עצמה על הודעה מקוצרת או OCR.",
+    "Notice 007 gives the earlier proceeding; 009 and 010 support business continuity, but name and city alone do not prove identical owner. Prefer the court decision over an abbreviated notice or OCR."
+   ]
+  }
  },
  {
   "id": "WA-press-009",
@@ -4755,7 +5356,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "מודעה פורסמה 25.12.1932; לא ידוע מועד תחילת העסק או עריכת המודעה.",
+    "Ad published 25 December 1932; business start and preparation date unknown."
+   ],
+   "evidence": [
+    "007–008 ו־010 מספקות הקשר משפטי ועסקי; מודעה מסחרית היא מקור חלש לתאריכים ולבעלות, והטענות על מחיר הן פרסומיות. 010 עדיפה לשם הבעלים.",
+    "Notices 007–008 and 010 give legal and business context; advertising is weak evidence for dates and ownership and price claims are promotional. Notice 010 is preferable for ownership."
+   ]
+  }
  },
  {
   "id": "WA-press-010",
@@ -4807,7 +5418,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "41 ימים לאחר האירוע ועד הפרסום.",
+    "41 days from event to publication."
+   ],
+   "evidence": [
+    "007–009 מחזקות את שם העסק, העיר והכתובת; דף 3 נותן שם משפחתי נדיר תואם אך אין כאן הורים. הודעת הרישום עדיפה על מודעות לשם הבעלים, לא מוכיחה זהות גנאלוגית.",
+    "Notices 007–009 support trade name, city and address; page 3 gives a matching rare family name but no parents in this notice. Registration outranks advertising for ownership, not proof of genealogical identity."
+   ]
+  }
  },
  {
   "id": "WA-press-011",
@@ -4858,7 +5479,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "105 ימים לאחר האירוע ועד הפרסום.",
+    "105 days from event to publication."
+   ],
+   "evidence": [
+    "דף 665 נותן צלל בן פנחס, ו־012 תומכת בשם הנדיר וברחוב. אין הורים בהודעה ומספרי הבתים 163, 19, 162 שונים. ההודעה הרשמית עדיפה לכתובת המפעל, אך לא מוכיחה כתובת מגורים או זהות.",
+    "Page 665 records Calel son of Pinkus; notice 012 supports the unusual name and street. No parents here and street numbers 163, 19, 162 differ. Official registration is preferable for factory address, not residential address or identity."
+   ]
+  }
  },
  {
   "id": "WA-press-012",
@@ -4908,7 +5539,17 @@ const RECORDS = [
   "scan": null,
   "kind": "ocr",
   "signatures": null,
-  "transcript": null
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "פורסם 13.6.1939; מועד מסירת התרומה לא ידוע.",
+    "Published 13 June 1939; donation date unknown."
+   ],
+   "evidence": [
+    "011 נותנת מפעל באותו רחוב ודף 665 שם נדיר; מספר הבית שונה. אין להעתיק את כתובת התורם ככתובת מפעל או לזהות אותו ללא מסמך נוסף. הודעת תרומה אינה ראיה להורות.",
+    "Notice 011 gives a factory on the same street and page 665 the rare name, but house numbers differ. Donor address should not replace factory address or prove identity without another record. Donation notice does not establish parentage."
+   ]
+  }
  },
  {
   "id": "WA-1874-M16",
@@ -4967,7 +5608,17 @@ const RECORDS = [
   ],
   "years": [
    "1874"
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת 1874 בלבד; אינדקס ללא יום ומועד רישום.",
+    "1874 only; index lacks event and registration day."
+   ],
+   "evidence": [
+    "תמצית אינדקס בלבד, לא סריקה; 63/1855 ודפים 353, 664 תומכים בהורים ובזוג. שם נעורי סורה קופפרמינץ עשוי להבהיר את קריאת קופרשמיטץ במרשם; אין לקבוע העדפה סופית עד עיון במקור ובנוכחים.",
+    "Index abstract only, not a scan. Birth 63/1855 and pages 353, 664 support parentage and the couple. Sura’s maiden name Kupferminc may clarify the register’s Kuperschmitz reading; no definitive preference before seeing the original and attendees."
+   ]
+  }
  },
  {
   "id": "WA-1894-M421",
@@ -5013,7 +5664,17 @@ const RECORDS = [
   ],
   "years": [
    "1894"
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת 1894 בלבד; אינדקס ללא יום ומועד רישום.",
+    "1894 only; index lacks event and registration day."
+   ],
+   "evidence": [
+    "אינדקס JRI המאשר מועמד מתאים לנישואין שניים; דף 664 מזהה הינדה אחרי ארלה, ודף 665 ותעודה 539/1925 מחזקים את שם נעוריה. סריקה חסרה; תאריך מדויק, נוכחות ופרטי הטקס אינם מאומתים.",
+    "JRI index supports a candidate second marriage; page 664 identifies Hinda after Erlya and page 665 and marriage 539/1925 corroborate her maiden name. Scan missing; exact date, presence and ceremony details unverified."
+   ]
+  }
  },
  {
   "id": "WA-1898-D980",
@@ -5061,7 +5722,17 @@ const RECORDS = [
   ],
   "years": [
    "1898"
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "שנת 1898 באינדקס; יום פטירה לפי מרשם, לא מועד דיווח.",
+    "1898 in the index; death day from household register, not reporting date."
+   ],
+   "evidence": [
+    "אינדקס JRI ותאריך בדף 664 תומכים בפטירת פנחס בשנת 1898. לידת וולף בדף 665 תוארכה ל־13.9.1898, עשרה ימים לאחר התאריך במרשם. עדיפות לתעודת פטירה מקורית אם תימצא; האינדקס אינו מוכיח כשלעצמו יום, גיל או סיבה.",
+    "JRI index and page 664 support Pinkus’s death in 1898. Wolf’s birth on page 665 is 13 September, ten days after the register death date. Prefer original death act if found; index alone does not establish day, age or cause."
+   ]
+  }
  },
  {
   "id": "WA-1921-M247",
@@ -5194,7 +5865,17 @@ const RECORDS = [
      "Death in Tomaszów according to Dawid’s 1921 marriage"
     ]
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "4 ימים לאחר האירוע ועד הרישום.",
+    "4 days from event to registration."
+   ],
+   "evidence": [
+    "הדיווח ארבעה ימים לאחר הטקס; שני עדים, רב והסכם 422 נזכרים. 22/1878 מחזקת את האישה הראשונה; 440/1912 ו־646/1921 מאמתות את אורבך כאמם של הילדים. שתי נשים בשם ביילה מסבירות את הופמן ברישום הפטירה. מותה של אורבך ב־1915 נמסר בדיעבד שש שנים לאחר מכן; דרושה תעודת פטירה ישירה. שם אם דוד כאן פייגלה מול הקריאה פריידלה ב־1878, שם נכחו הוריו; עדיפות אינה מוחלטת עד תעודת לידה.",
+    "Reported four days after the wedding with two witnesses, rabbi and agreement 422 cited. Marriage 22/1878 establishes the first wife; 440/1912 and 646/1921 identify Orbach as mother of the children. Two Bajlas explain Hofman in the death entry. First wife’s 1915 death is retrospective by six years; seek direct death act. Dawid’s mother here Fajgla versus Frajdla in 1878 when his parents attended; preference remains provisional pending birth act."
+   ]
+  }
  },
  {
   "id": "WA-1921-M646",
@@ -5288,7 +5969,17 @@ const RECORDS = [
     "children": [],
     "probable": false
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "7 ימים לאחר האירוע ועד הרישום.",
+    "7 days from event to registration."
+   ],
+   "evidence": [
+    "שני עדים, חופה שבוע קודם, ומסמך חתום. 440/1912 ו־22/1878 מחזקים את אותם הורים; לכן אחאות מלאה של משה וברוך עדיפה על GENI שמסמן אח למחצה. 247/1921 מבהירה שהופמן היא אשתו השנייה. שתי אימהות בשם אורבך אינן מוכיחות קרבה; יש לאתר תעודת לידה של רבקה.",
+    "Two witnesses, ceremony a week earlier and signed act. Marriage 440/1912 and 22/1878 corroborate the same parents; full brotherhood of Moshe and Baruch is better supported than GENI’s half-brother entry. Act 247/1921 clarifies Hofman as the second wife. Shared Orbach maiden name does not prove kinship; seek Rywka’s birth act."
+   ]
+  }
  },
  {
   "id": "WA-Perel-Turner-Family",
@@ -5374,6 +6065,16 @@ const RECORDS = [
     ],
     "probable": true
    }
-  ]
+  ],
+  "researchAssessment": {
+   "delay": [
+    "עדות משפחתית מ־25.12.2026; מועד הנישואין אינו ידוע, לכן פער הדיווח לא ניתן לחישוב.",
+    "Family testimony dated 25 December 2026; marriage date unknown, so interval cannot be calculated."
+   ],
+   "evidence": [
+    "עדות אביב מצא מחזקת את GENI ו־Genealogie Online ביחס לזוגיות, אך עצי משפחה עשויים לשתף מקור. כרטיס 333 נותן ילידת 1900 מול 1903 ב־GENI; 22/1878 ו־440/1912 מספקות הקשר הורי אך אינן מאמתות את אמה. אין תעודת נישואין, לכן אין להעדיף תאריך כלשהו או לאחד עם שרה לאה בת משה.",
+    "Aviv Matsa’s family testimony supports GENI and Genealogie Online for the marriage, but trees may share a source. Card 333 gives 1900 versus GENI’s 1903; marriages 22/1878 and 440/1912 provide family context but do not establish the mother. No marriage act: do not prefer a date or conflate with Moshe’s daughter Sara Lea."
+   ]
+  }
  }
 ];
