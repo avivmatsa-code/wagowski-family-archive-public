@@ -3071,7 +3071,9 @@ const RECORDS = [
    "WA-Tomaszow-R312-Arbach",
    "WA-Tomaszow-R312-Denkier",
    "WA-1947-A19-Orbach",
-   "WA-YV-Szulmajster-Dvora800743"
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-Kozieglowy-R170-Perel",
+   "WA-1928-D1826-Perel"
   ],
   "links": {
    "Szukaj w Archiwach · 1878 register, 48/340/0/-/12 · act 22": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10043850",
@@ -3706,7 +3708,8 @@ const RECORDS = [
    "WA-1921-M646",
    "WA-Perel-Turner-Family",
    "WA-YV-Szulmajster-Dvora800743",
-   "WA-GENI-Perel-Children"
+   "WA-GENI-Perel-Children",
+   "WA-Kozieglowy-R170-Perel"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba",
@@ -4381,8 +4384,8 @@ const RECORDS = [
   ],
   "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
   "notes": [
-   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.",
-   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only."
+   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.",
+   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration."
   ],
   "related": [
    "WA-78-R664",
@@ -4397,7 +4400,8 @@ const RECORDS = [
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
    "39/145/0": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/72100",
    "Metryki · acts 438–439": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1911ba&kt=1&plik=438-439.jpg",
-   "Metryki · acts 440–441": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1911ba&kt=1&plik=440-441.jpg"
+   "Metryki · acts 440–441": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1911ba&kt=1&plik=440-441.jpg",
+   "JRI · כיוון מחקר 1875/5 / candidate marriage abstract": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-2-No-4_Autumn-1998.pdf#page=38"
   },
   "transcript": "Тайх · И. А. Тобіяшъ · Л. Ваговская",
   "relations": [
@@ -5885,7 +5889,9 @@ const RECORDS = [
    "WA-Tomaszow-R312-Arbach",
    "WA-1947-A19-Orbach",
    "WA-YV-LodzGhetto-BajlaPerel15776979",
-   "WA-YV-BajlaPerel-1020699"
+   "WA-YV-BajlaPerel-1020699",
+   "WA-Kozieglowy-R170-Perel",
+   "WA-1928-D1826-Perel"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
@@ -6012,7 +6018,8 @@ const RECORDS = [
    "WA-1921-M247",
    "WA-1921-M645",
    "WA-Tomaszow-R312-Arbach",
-   "WA-GENI-Perel-Children"
+   "WA-GENI-Perel-Children",
+   "WA-Kozieglowy-R170-Perel"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg",
@@ -7218,14 +7225,16 @@ const RECORDS = [
    "Born 1890, address Wróbla 12, ghetto address Limanowskiego 13 apt. 36; death 15 May 1943. Address continuity suggests the same Motel but original-document identification is not established."
   ],
   "notes": [
-   "רשומה דיגיטלית מתוך רשימת הגטו לשנים 1940–1944, שפורסמה ב־1994; לא צילום כרטיס מקורי. מועדי עריכת הכרטיס ועדכוניו לא ידועים. אין לאחד את שתי רשומות מוטל בוודאות או להכריע בין מועדי המוות בדפי העד וברישומי הגטו לפני איתור מקור ראשוני.",
-   "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records."
+   "רשומה דיגיטלית מתוך רשימת הגטו לשנים 1940–1944, שפורסמה ב־1994; לא צילום כרטיס מקורי. מועדי עריכת הכרטיס ועדכוניו לא ידועים. אין לאחד את שתי רשומות מוטל בוודאות או להכריע בין מועדי המוות בדפי העד וברישומי הגטו לפני איתור מקור ראשוני.\n\nבדיקת מלאי 25.12.2026: רשימת פטירות בתי החולים כוללת את השבוע שהחל ב־10 במאי 1943 (4 עמודים); התאריך 15.5.1943 נכלל בטווח, אך טרם אותרה שורה אישית. פנקס פטירות 1942–1944 הוא מקור נוסף לבדיקה.",
+   "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records.\n\nAudit 25 Dec 2026: Hospital death registers include the week beginning 10 May 1943 (4 pages); 15 May 1943 falls within it, but no individual line has been found. The 1942–1944 death ledger is another source to examine."
   ],
   "links": {
    "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/4477460",
    "ארכיון לודז׳ · כרטיסי רישום מקוריים / original ghetto registration cards": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
    "JewishGen · רשימת תושבי הגטו / Łódź ghetto database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
-   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html"
+   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html",
+   "JewishGen · רישומי פטירת בית חולים / coverage and database": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
+   "ארכיון לודז׳ · פנקס פטירות 1942–44 / original death ledger": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798146?refererPlid=20136"
   },
   "related": [
    "WA-YV-Cymerman-Motel",
@@ -7280,14 +7289,16 @@ const RECORDS = [
    "Born 1888, maiden name Goldberg, home Zgierska 72, ghetto address Wróbla 12 apt. 26; death 7 August 1942 according to the list."
   ],
   "notes": [
-   "רשומה דיגיטלית מתוך רשימת הגטו לשנים 1940–1944, שפורסמה ב־1994; לא צילום כרטיס מקורי. מועדי עריכת הכרטיס ועדכוניו לא ידועים. אין לאחד את שתי רשומות מוטל בוודאות או להכריע בין מועדי המוות בדפי העד וברישומי הגטו לפני איתור מקור ראשוני.",
-   "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records."
+   "רשומה דיגיטלית מתוך רשימת הגטו לשנים 1940–1944, שפורסמה ב־1994; לא צילום כרטיס מקורי. מועדי עריכת הכרטיס ועדכוניו לא ידועים. אין לאחד את שתי רשומות מוטל בוודאות או להכריע בין מועדי המוות בדפי העד וברישומי הגטו לפני איתור מקור ראשוני.\n\nבדיקת מלאי 25.12.2026: רשימת פטירות בתי החולים כוללת את השבוע שהחל ב־3 באוגוסט 1942 (11 עמודים); התאריך 7.8.1942 נכלל בטווח, אך טרם אותרה שורה אישית. פנקס פטירות 1942–1944 הוא מקור נוסף לבדיקה.",
+   "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records.\n\nAudit 25 Dec 2026: Hospital death registers include the week beginning 3 August 1942 (11 pages); 7 August 1942 falls within it, but no individual line has been found yet. The 1942–1944 death ledger is another source to examine."
   ],
   "links": {
    "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/15336190",
    "ארכיון לודז׳ · כרטיסי רישום מקוריים / original ghetto registration cards": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
    "JewishGen · רשימת תושבי הגטו / Łódź ghetto database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
-   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html"
+   "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html",
+   "JewishGen · רישומי פטירת בית חולים / coverage and database": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
+   "ארכיון לודז׳ · פנקס פטירות 1942–44 / original death ledger": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798146?refererPlid=20136"
   },
   "related": [
    "WA-YV-Cymerman-Motel",
@@ -9658,8 +9669,8 @@ const RECORDS = [
    "Summary of the entry on Szlama Poznerson, p. 167: it gives his birth as 4 March 1890. Before the war he lived at 65 Jaracza Street and in the ghetto at 25/16 Dworska Street with his wife Chana Bina (1886–1944?) and mother Dwojra Mariem (1860–1942). He was a co-manager of the ghetto carpentry workshop from 14 May 1941, first at 94 Zgierska Street and from 1 April 1943 at 24/26 Ciesielska Street. The entry cites the original ghetto records."
   ],
   "notes": [
-   "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.",
-   "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate."
+   "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.\n\nבדיקת מלאי 25.12.2026: אותר פנקס פטירות הגטו 1942–1944 כיעד להשלמת תאריך הפטירה של דבורה מרים ב־1942; טרם נמצאה רשומה אישית חדשה.",
+   "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate.\n\nAudit 25 Dec 2026: The 1942–1944 ghetto death ledger was located as a source to resolve Dwojra Mariem’s 1942 death date; no personal entry found yet."
   ],
   "related": [
    "WA-1928-M667",
@@ -9669,7 +9680,9 @@ const RECORDS = [
    "אנציקלופדיית הגטו, עמ׳ 167 / edited publication p. 167": "https://www.academia.edu/35070330/Encyclopedia_of_the_Ghetto_The_Unfinished_Project_of_the_%C5%81%C3%B3d%C5%BA_Ghetto_Archivists",
    "ארכיון לודז׳ · היחידה המקורית 39/278/0/14/1103 / original archival unit": "https://www.szukajwarchiwach.gov.pl/web/guest/jednostka/-/jednostka/2796816?refererPlid=678730",
    "מרשם תושבים · אינדקס א / population register index": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207962",
-   "מרשם תושבים · אינדקס ב / population register index": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208116"
+   "מרשם תושבים · אינדקס ב / population register index": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208116",
+   "JewishGen · רישומי פטירת בית חולים / coverage and database": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
+   "ארכיון לודז׳ · פנקס פטירות 1942–44 / original death ledger": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798146?refererPlid=20136"
   },
   "researchAssessment": {
    "delay": [
@@ -9723,8 +9736,8 @@ const RECORDS = [
    "The digital list records Bajla Perel born in 1856, addresses Rybna 16 apartment 3 and Gnieźnieńska 17, and death date 16 April 1942. The precise place of death is not specified. No parents, maiden surname or spouse appear in this record."
   ],
   "notes": [
-   "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.",
-   "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses."
+   "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\nבדיקת מלאי 25.12.2026: התאריך 16.4.1942 נופל בפער הכיסוי של רשימות פטירות בתי החולים בין 9.3 ל־21.6.1942. לכן היעדר תוצאה במאגר זה לא יפריך את ההשערה. יש לבדוק את פנקס פטירות הגטו ואת תיק תעודות פטירה פברואר–מאי 1942.",
+   "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\nAudit 25 Dec 2026: 16 April 1942 falls within the hospital-death register coverage gap between 9 March and 21 June 1942. A negative result there would not disprove the hypothesis. Check the death ledger and February–May 1942 death-act file."
   ],
   "related": [
    "WA-1921-M247",
@@ -9733,7 +9746,10 @@ const RECORDS = [
   "links": {
    "יד ושם · הרשומה האישית / individual digital record": "https://collections.yadvashem.org/en/names/15776979",
    "ארכיון לודז׳ · כרטיסי רישום ועבודה / original register-card collection": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796721",
-   "JewishGen · רשימת גטו לודז׳ / database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html"
+   "JewishGen · רשימת גטו לודז׳ / database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
+   "JewishGen · רישומי פטירת בית חולים / coverage and database": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
+   "ארכיון לודז׳ · פנקס פטירות 1942–44 / original death ledger": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798146?refererPlid=20136",
+   "ארכיון לודז׳ · תעודות פטירה פברואר–מאי 1942 / death acts": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798064?refererPlid=20136"
   },
   "researchAssessment": {
    "delay": [
@@ -10180,8 +10196,8 @@ const RECORDS = [
    "Digital Page of Testimony: Sara Laja Turner née Perel, born in Łódź in 1903, daughter of David Yosef and Bajla, wife of Jonas. Her prewar address was 1 Północna in Łódź and she was in the Łódź ghetto during the war. She was murdered in the Holocaust; exact date and location of death are not recorded. The form records two children; only Shlomo has been identified by name so far."
   ],
   "notes": [
-   "דף העד מחזק את העדות המשפחתית ואת שנת 1903 בעץ Geni לעומת 1900 במרשם 333; אין להעדיף עדות מאוחרת על רישום מוקדם לפני עיון בתעודת לידה. לפי שנת הלידה, ביילה האם היא ככל הנראה ביילה פריידלה אורבך, ולא ביילה הופמן שנישאה לדוד יוסק ב־1921. אין לבלבל עם אחייניתה שרה לאה פרל (ילידת 1914 לפי תעודה 151). דף העד המקורי נבדק חזותית.",
-   "The testimony corroborates the family account and 1903 in Geni versus 1900 in register 333; do not prefer retrospective testimony over an earlier record without the birth act. On chronology, the mother Bajla is likely Bajla Frajdla Auerbach, not Bajla Hofman who married Dawid Josek in 1921. She is distinct from her niece Sara Lea Perel (born 1914 per act 151). The original form was visually examined."
+   "דף העד מחזק את העדות המשפחתית ואת שנת 1903 בעץ Geni לעומת 1900 במרשם 333; אין להעדיף עדות מאוחרת על רישום מוקדם לפני עיון בתעודת לידה. לפי שנת הלידה, ביילה האם היא ככל הנראה ביילה פריידלה אורבך, ולא ביילה הופמן שנישאה לדוד יוסק ב־1921. אין לבלבל עם אחייניתה שרה לאה פרל (ילידת 1914 לפי תעודה 151). דף העד המקורי נבדק חזותית.\n\nבדיקת מלאי 25.12.2026: מאגר רשימות שילוח לחלמנו 1944 קיים אך טרם הושלם חיפוש פנימי לפי כל בני המשפחה; לא נמצא שילוח מאומת חדש בסבב זה.",
+   "The testimony corroborates the family account and 1903 in Geni versus 1900 in register 333; do not prefer retrospective testimony over an earlier record without the birth act. On chronology, the mother Bajla is likely Bajla Frajdla Auerbach, not Bajla Hofman who married Dawid Josek in 1921. She is distinct from her niece Sara Lea Perel (born 1914 per act 151). The original form was visually examined.\n\nAudit 25 Dec 2026: A 1944 Chełmno deportation-list database exists, but full in-database searches for all family members are still pending; no new verified transport found in this pass."
   ],
   "related": [
    "WA-Perel-Turner-Family",
@@ -10205,7 +10221,8 @@ const RECORDS = [
   ],
   "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 840116 · 15.6.1956; original form visually examined",
   "links": {
-   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/840116"
+   "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/840116",
+   "JewishGen · רשימות שילוח לחלמנו / 1944 deportations": "https://www.jewishgen.org/databases/holocaust/0114_Lodz-transports.html"
   },
   "researchAssessment": {
    "delay": [
@@ -10466,8 +10483,8 @@ const RECORDS = [
    "Mala Halpern was born in Łódź in 1909, daughter of Abraham and Dwora Szulmajster, wife of Henoch. According to the Page of Testimony, she perished in Warsaw; no death date is given."
   ],
   "notes": [
-   "25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.",
-   "25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation."
+   "25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.",
+   "25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist."
   ],
   "related": [
    "WA-YV-Szulmajster-Dvora800743",
@@ -10481,7 +10498,8 @@ const RECORDS = [
    "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647128",
    "Geni – Mala Halpern": "https://www.geni.com/people/Mala-Halpern/6000000009344411760",
    "Geneteka · נישואין 680/1932, מועמד / possible index match": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld",
-   "Skanoteka · תעודה מועמדת / possible act 680": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc"
+   "Skanoteka · תעודה מועמדת / possible act 680": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
+   "מאגר גטו ורשה / Warsaw ghetto database": "https://www.getto.pl/en"
   },
   "signatures": null,
   "transcript": null,
@@ -10830,8 +10848,8 @@ const RECORDS = [
    "Fela Warszawiak née Szulmajster, born Łódź 1912, daughter of Abraham and Dwora, wife of Nahum. She was in Warsaw during the war and perished in the Holocaust; exact place and death date not specified."
   ],
   "notes": [
-   "25.12.2026: דף העד תואם לפרופיל של פלה כאחת מחמשת ילדיהם ב־Geni. אין להסיק את מקום פטירתה ממקום שהייתה במלחמה.",
-   "25 Dec 2026: The testimony agrees with Fela being one of their five children in Geni. Do not infer her place of death from her wartime location."
+   "25.12.2026: דף העד תואם לפרופיל של פלה כאחת מחמשת ילדיהם ב־Geni. אין להסיק את מקום פטירתה ממקום שהייתה במלחמה.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.",
+   "25 Dec 2026: The testimony agrees with Fela being one of their five children in Geni. Do not infer her place of death from her wartime location.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist."
   ],
   "related": [
    "WA-YV-Szulmajster-Dvora800743",
@@ -10839,7 +10857,8 @@ const RECORDS = [
    "WA-GENI-Szulmajster-Children"
   ],
   "links": {
-   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878433"
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878433",
+   "מאגר גטו ורשה / Warsaw ghetto database": "https://www.getto.pl/en"
   },
   "signatures": null,
   "transcript": null,
@@ -11005,8 +11024,8 @@ const RECORDS = [
    "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading)."
   ],
   "notes": [
-   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.",
-   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked."
+   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.",
+   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora."
   ],
   "related": [
    "WA-YV-Halpern-Mala647128",
@@ -11284,6 +11303,526 @@ const RECORDS = [
    "evidence": [
     "השם ומספר הילדים תואמים את דפי העד, אך דפי העד נמסרו מאותו אדם והעץ עשוי להתבסס עליהם. טובה עודנה מועמדת המחייבת מקור נוסף.",
     "Names and child count agree with Pages of Testimony, but the forms share an informant and the tree may rely on them. Tova remains a lead requiring additional evidence."
+   ]
+  }
+ },
+ {
+  "id": "WA-Kozieglowy-R170-Perel",
+  "title": [
+   "משפחת פרל בקוז׳יגלובי · בית 170",
+   "Perel family in Koziegłowy · house 170"
+  ],
+  "type": "R",
+  "number": "170",
+  "kind": "secondary",
+  "event": null,
+  "written": null,
+  "years": [
+   "1832",
+   "1833",
+   "1851",
+   "1858",
+   "1867",
+   "1871",
+   "1873",
+   "1887",
+   "1891",
+   "1893",
+   "1895"
+  ],
+  "people": [
+   {
+    "person": "sp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "fg",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "dp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "ba",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "bp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "rk",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "mp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "cd",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "perel-dawid-grandfather",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "perel-hendla-siwek",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "goldwasser-icek",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "goldwasser-blima",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "aron-perel-1867",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "chana-perel-warszawska",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "aron-perel-dawid-icek",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "aron-perel-josek-lejzor",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "mordka-mendel-perel-1873",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "hudesa-perel-maliniak",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "judka-perel-1887",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "rajzla-perel-gerszt",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Goldwasser",
+   "Auerbach",
+   "Denker"
+  ],
+  "places": [
+   "Koziegłowy",
+   "Żarki",
+   "Tomaszów",
+   "Będzin",
+   "Wodzisław",
+   "Sosnowiec"
+  ],
+  "scan": null,
+  "source": "Andrzej Kuśnierczyk, Spis ludności miasteczka Koziegłowy z przełomu XIX i XX w., 30 Oct 2009; Gm Koziegłowy 4, vol III, no. 170, State Archive in Częstochowa",
+  "text": [
+   "תמצית מתעתיק מרשם התושבים, בית 170: שלמה פרל, יליד 1833 בז׳ארקי, בן דוד והנדלה לבית סיווק, ואשתו פייגלה גולדווסר ילידת 1832, בת איצק ובלימה. בניהם: דוד יוסק פרל, יליד 1858 בז׳ארקי, אשתו בייגלה פריידלה לבית אדרבך, ילידת 1851 בטומשוב, בת אברהם וצארנה דנקר; אהרן פרל יליד 1867, נשוי לחנה ורשבסקה ילידת 1858 בז׳ארקי, ולהם דוד איצק 1893 ויוסף לייזר 1895; מרדכי מנדל פרל יליד 1873 בז׳ארקי, יצא לשירות צבאי ב־1894 ולסוסנובייץ, נשוי להודסה לבית מליניאק, ילידת 1871 בוודז׳יסלב. ברוך פרל, יליד 1887, בן דוד וביילה לבית אורבך, נשוי לרבקה קנטור ילידת 1895 בטומשוב; יודקה פרל, יליד 1887, בן דוד וביילה, נשוי לרייזלה גרשט (או הרשׂט, לפי קריאת המעתיק), ילידת 1888 בבנדין; משה יעקב פרל, יליד 1891, בן דוד ובייגלה אורבך, נשוי לחנה דינה וגובסקה.",
+   "Summary of population-register transcription, house 170: Szlama Perel, born 1833 in Żarki, son of Dawid and Hendla née Siwek, and wife Fajgla Goldwaser, born 1832, daughter of Icyk and Blima. Their sons: Dawid Josek Perel, born 1858 in Żarki, wife Bajgla Frajdla née Aderbach, born 1851 in Tomaszów, daughter of Abram and Czarna Denker; Aron Perel, born 1867, wife Hana Warszawska, born 1858 in Żarki, sons Dawid Icyk (1893) and Josek Lejzor (1895); Mordka Mendel Perel, born 1873 in Żarki, military service 1894 and to Sosnowiec, wife Hudesa née Maliniak, born 1871 Wodzisław. Boruch Perel, born 1887, son of Dawid and Bajla née Orbach, wife Rywka Kantor born 1895 in Tomaszów; Judka Perel, born 1887, son of Dawid/Bajla, wife Rajzla Gerszt (or Herszt per transcription), born 1888 in Będzin; Moszek Jakub Perel, born 1891, son of Dawid/Bajgla Orbach, wife Hana Dyna Wagowska."
+  ],
+  "notes": [
+   "25.12.2026: תעתיק של מרשם, לא צילום מקור, מכסה את סוף המאה ה־19 ותחילת המאה ה־20; המועד המדויק של הרישום ועדכוניו אינו ידוע. תעודת 1878/22 ותעודות 440/1912, 247 ו־646/1921, מאמתות את שמות בני הזוג ואת קרבת ברוך ומשה. תעודת 22 קוראת את שם אם דוד 'פריידלה/פריילה' במקום פייגלה; ייתכן קריאה שונה של אותה אישה, אין לאחד את הרישומים ללא מקור. יודקה וברוך נרשמים שניהם ילידי 1887 עם בנות זוג שונות; אין לזהות אותם כאותו אדם, וגם אין להכריע אם היו תאומים. שמות וסוגי הקשרים הנוספים מסומנים לפי תעתיק עד לאימות במקור.",
+   "25 Dec 2026: a transcription rather than the original image, covering the turn of the 19th/20th century; exact compilation and update dates are unknown. Acts 22/1878, 440/1912, 247 and 646/1921 corroborate the spouses’ names and Boruch/Moshe kinship. Act 22 has Dawid’s mother read as Frejdla/Frajla rather than Fajgla; they may be alternate readings of one woman, not yet conclusively merged. Judka and Boruch are listed with the same 1887 birth year but different wives; do not merge or infer twins. Additional relationships remain qualified pending original verification."
+  ],
+  "related": [
+   "WA-1878-M22",
+   "WA-1921-M247",
+   "WA-1921-M646",
+   "WA-1912-M440",
+   "WA-1858-B54-Perel",
+   "WA-1867-B57-Perel",
+   "WA-1873-B32-Perel",
+   "WA-1928-D1826-Perel"
+  ],
+  "links": {
+   "תעתיק מרשם 170 / register transcript": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "perel-dawid-grandfather",
+     "perel-hendla-siwek"
+    ],
+    "children": [
+     "sp"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "goldwasser-icek",
+     "goldwasser-blima"
+    ],
+    "children": [
+     "fg"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "sp",
+     "fg"
+    ],
+    "children": [
+     "dp",
+     "aron-perel-1867",
+     "mordka-mendel-perel-1873"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [
+     "bp",
+     "mp",
+     "judka-perel-1887"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "bp",
+     "rk"
+    ],
+    "children": [],
+    "probable": true
+   },
+   {
+    "pair": [
+     "mp",
+     "cd"
+    ],
+    "children": [],
+    "probable": true
+   },
+   {
+    "pair": [
+     "judka-perel-1887",
+     "rajzla-perel-gerszt"
+    ],
+    "children": [],
+    "probable": true
+   },
+   {
+    "pair": [
+     "aron-perel-1867",
+     "chana-perel-warszawska"
+    ],
+    "children": [
+     "aron-perel-dawid-icek",
+     "aron-perel-josek-lejzor"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "mordka-mendel-perel-1873",
+     "hudesa-perel-maliniak"
+    ],
+    "children": [],
+    "probable": true
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "המרשם מתואר כסוף המאה ה־19 ותחילת המאה ה־20, והתעתיק פורסם ב־2009; אין מועד רישום מדויק של כל אדם.",
+    "Register described as turn of the 19th/20th century, transcription published 2009; individual entry dates are unknown."
+   ],
+   "evidence": [
+    "הצלבת תעתיק המרשם עם תעודות נישואין ועם אינדקסי JRI מחזקת את הדורות והקשרים. פרטים שנותרו בתעתיק בלבד דורשים קריאת הפנקס המקורי; אין להעדיף אותו על תעודה עצמאית בת הזמן בפרט סותר.",
+    "Cross-checking the transcript against civil marriage acts and JRI birth indexes supports generations and relationships. Transcript-only information requires original-register review; it should not override a contemporary independent record on conflicting details."
+   ]
+  }
+ },
+ {
+  "id": "WA-1858-B54-Perel",
+  "title": [
+   "לידת דוד יוסק פרל",
+   "Birth of Dawid Josek Perel"
+  ],
+  "type": "B",
+  "number": "54",
+  "kind": "index",
+  "event": null,
+  "written": null,
+  "year": "1858",
+  "years": [
+   "1858"
+  ],
+  "people": [
+   {
+    "person": "dp",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel"
+  ],
+  "places": [
+   "Żarki"
+  ],
+  "scan": null,
+  "source": "JRI-Poland · Żarki birth index 1858 no. 54",
+  "text": [
+   "רשומת לידה באינדקס JRI-Poland: דוד יוסק פרל, שנת 1858, מס׳ 54. סריקת תעודת המקור טרם אותרה.",
+   "JRI-Poland birth-index entry: Dawid Josek Perel, year 1858, act no. 54. The original birth image has not yet been located."
+  ],
+  "notes": [
+   "הרישום אותר בבדיקה קודמת של JRI ונבדק מול תעתיק מרשם בית 170. ההורים וקשרי המשפחה מבוססים בשלב זה על המרשם והתעודות הקשורות, לא על קריאה של תעודת הלידה עצמה.",
+   "The entry was found in earlier JRI research and compared to the house 170 register transcription. Parentage and family relationships at present come from the register and related acts, not a reading of the birth certificate itself."
+  ],
+  "related": [
+   "WA-Kozieglowy-R170-Perel"
+  ],
+  "links": {
+   "JRI-Poland · digital record": "https://jri-poland.org/record?id=a9653f26-4240-4025-acdd-0fbbe4ea773f",
+   "מרשם בית 170 / house 170": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "שנה בלבד באינדקס; מועד הלידה ויום הרישום לא נבדקו מול המקור.",
+    "Year only in this index summary; exact birth and registration dates have not been checked against the original."
+   ],
+   "evidence": [
+    "אינדקס ולא תעודת מקור; השם, השנה והמקום מתאימים לתעתיק מרשם בית 170. יש לאתר את הסריקה לפני קביעת פרטי הלידה המדויקים.",
+    "Index rather than original act; name, year and place align with the house 170 register transcript. Seek the image before establishing exact birth details."
+   ]
+  }
+ },
+ {
+  "id": "WA-1867-B57-Perel",
+  "title": [
+   "לידת אהרן פרל",
+   "Birth of Aron Perel"
+  ],
+  "type": "B",
+  "number": "57",
+  "kind": "index",
+  "event": null,
+  "written": null,
+  "year": "1867",
+  "years": [
+   "1867"
+  ],
+  "people": [
+   {
+    "person": "aron-perel-1867",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel"
+  ],
+  "places": [
+   "Żarki"
+  ],
+  "scan": null,
+  "source": "JRI-Poland · Żarki birth index 1867 no. 57",
+  "text": [
+   "רשומת לידה באינדקס JRI-Poland: אהרן פרל, שנת 1867, מס׳ 57. סריקת תעודת המקור טרם אותרה.",
+   "JRI-Poland birth-index entry: Aron Perel, year 1867, act no. 57. The original birth image has not yet been located."
+  ],
+  "notes": [
+   "הרישום אותר בבדיקה קודמת של JRI ונבדק מול תעתיק מרשם בית 170. ההורים וקשרי המשפחה מבוססים בשלב זה על המרשם והתעודות הקשורות, לא על קריאה של תעודת הלידה עצמה.",
+   "The entry was found in earlier JRI research and compared to the house 170 register transcription. Parentage and family relationships at present come from the register and related acts, not a reading of the birth certificate itself."
+  ],
+  "related": [
+   "WA-Kozieglowy-R170-Perel"
+  ],
+  "links": {
+   "JRI-Poland · digital record": "https://jri-poland.org/record?id=01d09adc-bed9-4e98-b694-d234c02b32be",
+   "מרשם בית 170 / house 170": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "שנה בלבד באינדקס; מועד הלידה ויום הרישום לא נבדקו מול המקור.",
+    "Year only in this index summary; exact birth and registration dates have not been checked against the original."
+   ],
+   "evidence": [
+    "אינדקס ולא תעודת מקור; השם, השנה והמקום מתאימים לתעתיק מרשם בית 170. יש לאתר את הסריקה לפני קביעת פרטי הלידה המדויקים.",
+    "Index rather than original act; name, year and place align with the house 170 register transcript. Seek the image before establishing exact birth details."
+   ]
+  }
+ },
+ {
+  "id": "WA-1873-B32-Perel",
+  "title": [
+   "לידת מרדכי מנדל פרל",
+   "Birth of Mordka Mendel Perel"
+  ],
+  "type": "B",
+  "number": "32",
+  "kind": "index",
+  "event": null,
+  "written": null,
+  "year": "1873",
+  "years": [
+   "1873"
+  ],
+  "people": [
+   {
+    "person": "mordka-mendel-perel-1873",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel"
+  ],
+  "places": [
+   "Żarki"
+  ],
+  "scan": null,
+  "source": "JRI-Poland · Żarki birth index 1873 no. 32",
+  "text": [
+   "רשומת לידה באינדקס JRI-Poland: מרדכי מנדל פרל, שנת 1873, מס׳ 32. סריקת תעודת המקור טרם אותרה.",
+   "JRI-Poland birth-index entry: Mordka Mendel Perel, year 1873, act no. 32. The original birth image has not yet been located."
+  ],
+  "notes": [
+   "הרישום אותר בבדיקה קודמת של JRI ונבדק מול תעתיק מרשם בית 170. ההורים וקשרי המשפחה מבוססים בשלב זה על המרשם והתעודות הקשורות, לא על קריאה של תעודת הלידה עצמה.",
+   "The entry was found in earlier JRI research and compared to the house 170 register transcription. Parentage and family relationships at present come from the register and related acts, not a reading of the birth certificate itself."
+  ],
+  "related": [
+   "WA-Kozieglowy-R170-Perel"
+  ],
+  "links": {
+   "JRI-Poland · digital record": "https://jri-poland.org/record?id=afe0649e-7b33-4093-b0eb-ee6d72d5619c",
+   "מרשם בית 170 / house 170": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "שנה בלבד באינדקס; מועד הלידה ויום הרישום לא נבדקו מול המקור.",
+    "Year only in this index summary; exact birth and registration dates have not been checked against the original."
+   ],
+   "evidence": [
+    "אינדקס ולא תעודת מקור; השם, השנה והמקום מתאימים לתעתיק מרשם בית 170. יש לאתר את הסריקה לפני קביעת פרטי הלידה המדויקים.",
+    "Index rather than original act; name, year and place align with the house 170 register transcript. Seek the image before establishing exact birth details."
+   ]
+  }
+ },
+ {
+  "id": "WA-1928-D1826-Perel",
+  "title": [
+   "פטירת דוד יוסק פרל",
+   "Death of Dawid Josek Perel"
+  ],
+  "type": "D",
+  "number": "1826",
+  "kind": "excerpt",
+  "event": null,
+  "written": null,
+  "year": "1928",
+  "years": [
+   "1928"
+  ],
+  "people": [
+   {
+    "person": "dp",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "sp",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "fg",
+    "role": "m",
+    "probable": true
+   },
+   {
+    "person": "bh",
+    "role": "v",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Perel",
+   "Hofman",
+   "Goldwasser"
+  ],
+  "places": [
+   "Łódź",
+   "Żarki"
+  ],
+  "scan": null,
+  "source": "Łódź Jewish civil registration death act 1826/1928 · Metryki fonds 1568, unit 1928cd, 1824-1827.jpg",
+  "text": [
+   "תמצית מקריאה קודמת של התעודה המקורית: דוד יוסק פרל, בן שבעים, יליד ז׳ארקי, בנם של חיים שלמה ופייגה; אלמנתו ביילה לבית הופמן. תאריך היום המדויק, כתובת ועדים עדיין לא נרשמו בתמצית.",
+   "Summary from an earlier reading of the original act: Dawid Josek Perel, age 70, born in Żarki, son of Chaim Szlama and Fajga; widow Bajla née Hofman. Exact day, address and witnesses have not yet been transcribed."
+  ],
+  "notes": [
+   "קריאת המקור מ־22.12.2026 זיהתה את אלמנתו כביילה לבית הופמן, דבר שנפתר בתעודת נישואיהם 247/1921. תעודת 22/1878 מציינת את ביילה אורבך כאשתו הראשונה. שם האב 'חיים שלמה' מרחיב את 'שלמה'; שם האם פייגה תואם ל־247/1921 ולמרשם קוז׳יגלובי. הסריקה לא הייתה זמינה לקריאה מחודשת בעת ביקורת המלאי ב־25.12.2026; הפרטים לעיל מן הקריאה הקודמת, ולא תרגום מלא. אין להמציא תאריך או עדים.",
+   "The 22 Dec 2026 reading identified his widow as Bajla Hofman, since explained by marriage act 247/1921. Act 22/1878 identifies his first wife as Bajla Auerbach. The father's double name Chaim Szlama expands Szlama; mother Fajga aligns with act 247/1921 and the Koziegłowy register. The scan could not be reopened during the 25 Dec audit; these details are from the earlier reading, not a complete translation. Do not invent a date or witnesses."
+  ],
+  "related": [
+   "WA-1921-M247",
+   "WA-1878-M22",
+   "WA-Kozieglowy-R170-Perel"
+  ],
+  "links": {
+   "Metryki · התעודה מימין למעלה / original upper-right act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1928cd&kt=1&plik=1824-1827.jpg"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "שנת 1928 ידועה; יום הפטירה והרישום טרם אומתו מחדש, ולכן אין פער מדויק.",
+    "The year 1928 is known; death and registration dates have not been reverified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "תעודה מקורית שנקראה בעבר; פרטי אלמנה והורים מחזקים את תעודת 247/1921 ואת תעתיק המרשם. נדרש להשלים קריאת המקור לפני הצמדת תאריך יום מדויק.",
+    "Original act previously read; widow and parent details corroborate act 247/1921 and register transcript. Complete original reading before assigning a precise day."
    ]
   }
  }

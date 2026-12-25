@@ -38,5 +38,37 @@ const MISSING = [
  [
   "לידת רחל שומיראי באוזורקוב או גלובנו, 1883 · סתירה בין מקור נישואין לעץ Ancestry",
   "Rachla Szumiraj birth Ozorków or Głowno, 1883 · marriage act vs Ancestry tree discrepancy"
+ ],
+ [
+  "לידות דוד יוסק פרל 54/1858, אהרן 57/1867 ומרדכי מנדל 32/1873 · סריקות מקור ז׳ארקי",
+  "Original Żarki birth acts: Dawid Josek 54/1858, Aron 57/1867 and Mordka Mendel 32/1873"
+ ],
+ [
+  "תעודת פטירת דוד יוסק פרל 1826/1928 · קריאה מחדש של תאריך, עדים וכתובת וצילום",
+  "Death act Dawid Josek Perel 1826/1928 · reread date, witnesses and address; obtain scan"
+ ],
+ [
+  "רישום פטירת פרידה צימרמן 7.8.1942 ומוטל 15.5.1943 (מועמד) · פנקסי פטירה ובתי חולים בגטו לודז׳, RG-05.008M",
+  "Frajda Cymerman death 7 Aug 1942 and Motel 15 May 1943 (candidate) · Łódź ghetto death/hospital records RG-05.008M"
+ ],
+ [
+  "ביילה פרל לבית הופמן · תעודת פטירה בגטו אפריל 1942 (זיהוי מסויג); כרטיס מקורי ושמות בני משפחה",
+  "Bajla Perl née Hofman · candidate April 1942 ghetto death and original resident card/family identifiers"
+ ],
+ [
+  "דבורה מרים פוזנרסון · תעודת פטירה 1942 וכרטיס גטו Dworska 25/16",
+  "Dwojra Mariem Poznerson · 1942 death act and original ghetto card, Dworska 25/16"
+ ],
+ [
+  "משפחות שולמייסטר, טורנר, הלפרן וורשביאק · כרטיסי גטו, אשפוזים, פטירה ושילוח; תשומת לב לוורשה ולודז׳",
+  "Szulmajster, Turner, Halpern, Warszawiak · ghetto cards, hospital, death and deportation registers; Warsaw and Łódź"
+ ],
+ [
+  "תעודת הנישואין של אברהם איצק ודבורה שולמייסטר · בירור Brener/Berner/Perel; מרשם קבע בטומשוב",
+  "Marriage of Abram Icek and Dwora Szulmajster · resolve Brener/Berner/Perel; Tomaszów permanent residence"
+ ],
+ [
+  "ברוך ומוטל פרל, זיסלה אייבנשוץ וטובה שולמייסטר · רשומות פטירה או תיעוד השואה; הגורל לא אומת",
+  "Boruch and Motel Perel, Zysla Eibenschutz, Tova Szulmajster · death/Holocaust records; fate unverified"
  ]
 ];

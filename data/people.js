@@ -444,7 +444,7 @@ const PEOPLE = {
    "שלמה פרל",
    "Szlama Perel"
   ],
-  "aliases": "",
+  "aliases": "Chaim Szlama",
   "geni": null
  },
  "fr": {
@@ -801,10 +801,10 @@ const PEOPLE = {
  },
  "fg": {
   "name": [
-   "פייגלה פרל",
-   "Fajgla Perel"
+   "פייגלה פרל לבית גולדווסר",
+   "Fajgla Perel née Goldwaser"
   ],
-  "aliases": "",
+  "aliases": "Fajga Goldwasser",
   "geni": null
  },
  "jlr": {
@@ -1469,6 +1469,102 @@ const PEOPLE = {
    "Mojżesz Eljasz Halpern (b. 1931)"
   ],
   "aliases": "Moshe Eliyahu",
+  "geni": null
+ },
+ "perel-dawid-grandfather": {
+  "name": [
+   "דוד פרל (אב שלמה)",
+   "Dawid Perel (father of Szlama)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "perel-hendla-siwek": {
+  "name": [
+   "הנדלה פרל לבית סיווק",
+   "Hendla Perel née Siwek"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "goldwasser-icek": {
+  "name": [
+   "איצק גולדווסר",
+   "Icyk Goldwaser"
+  ],
+  "aliases": "Goldwasser",
+  "geni": null
+ },
+ "goldwasser-blima": {
+  "name": [
+   "בלימה גולדווסר",
+   "Blima Goldwaser"
+  ],
+  "aliases": "Goldwasser",
+  "geni": null
+ },
+ "aron-perel-1867": {
+  "name": [
+   "אהרן פרל (יליד 1867)",
+   "Aron Perel (b. 1867)"
+  ],
+  "aliases": "Aharon",
+  "geni": null
+ },
+ "chana-perel-warszawska": {
+  "name": [
+   "חנה פרל לבית ורשבסקה",
+   "Hana Perel née Warszawska"
+  ],
+  "aliases": "Warszawska",
+  "geni": null
+ },
+ "aron-perel-dawid-icek": {
+  "name": [
+   "דוד יצחק פרל (יליד 1893)",
+   "Dawid Icyk Perel (b. 1893)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "aron-perel-josek-lejzor": {
+  "name": [
+   "יוסף לייזר פרל (יליד 1895)",
+   "Josek Lejzor Perel (b. 1895)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "mordka-mendel-perel-1873": {
+  "name": [
+   "מרדכי מנדל פרל (יליד 1873)",
+   "Mordka Mendel Perel (b. 1873)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "hudesa-perel-maliniak": {
+  "name": [
+   "הודסה פרל לבית מליניאק",
+   "Hudesa Perel née Maliniak"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "judka-perel-1887": {
+  "name": [
+   "יודקה פרל (יליד 1887)",
+   "Judka Perel (b. 1887)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "rajzla-perel-gerszt": {
+  "name": [
+   "רייזלה פרל לבית גרשט",
+   "Rajzla Perel née Gerszt"
+  ],
+  "aliases": "Herszt",
   "geni": null
  }
 };
