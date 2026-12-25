@@ -44,10 +44,6 @@ const MISSING = [
   "Original Żarki birth acts: Dawid Josek 54/1858, Aron 57/1867 and Mordka Mendel 32/1873"
  ],
  [
-  "תעודת פטירת דוד יוסק פרל 1826/1928 · קריאה מחדש של תאריך, עדים וכתובת וצילום",
-  "Death act Dawid Josek Perel 1826/1928 · reread date, witnesses and address; obtain scan"
- ],
- [
   "רישום פטירת פרידה צימרמן 7.8.1942 ומוטל 15.5.1943 (מועמד) · פנקסי פטירה ובתי חולים בגטו לודז׳, RG-05.008M",
   "Frajda Cymerman death 7 Aug 1942 and Motel 15 May 1943 (candidate) · Łódź ghetto death/hospital records RG-05.008M"
  ],

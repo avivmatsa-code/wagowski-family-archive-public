@@ -10962,7 +10962,7 @@ const RECORDS = [
   ],
   "type": "M",
   "number": "680",
-  "kind": "excerpt",
+  "kind": "primary",
   "event": "1932-05-06",
   "written": "1932-07-13",
   "years": [
@@ -11017,15 +11017,15 @@ const RECORDS = [
    "Lublin",
    "Tomaszów Mazowiecki"
   ],
-  "scan": null,
-  "source": "Łódź Jewish marriage act 680/1932 · State Archive / Skanoteka 1568, 1932bc, 680-681.jpg · original visually examined",
+  "scan": "scans/WA-1932-M680-Halpern.jpg",
+  "source": "Archiwum Państwowe w Łodzi · Metryki/Skanoteka PTG · fonds 1568, unit 1932bc, 680-681.jpg, act 680 (cropped view with archive credit)",
   "text": [
-   "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי הילד משה אליהו, שנולד להם בלודז׳ ב־10.5.1931, מוכר כבנם לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).",
-   "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading)."
+   "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי הילד משה אליהו, שנולד להם בלודז׳ ב־10.5.1931, מוכר כבנם לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).\n\nלנישואין קדמו שלוש הכרזות בבית הכנסת המקומי בימים 5, 12 ו־19 במרץ 1932. הטקס נערך בידי חבר הרבנות המקומית [שם לא פוענח במלואו]. העד שמואל מנחם אוסקוטה היה עובד מסחרי, ויצחק מאיר אייבנשיץ עסק בסריגים, שניהם תושבי לודז׳. בני הזוג הצהירו שלפי סעיף 291 לקודקס האזרחי הפולני הם מבטיחים לילד את זכויותיו הקנייניות והאישיות כילד שנולד בנישואין. המסמך הוקרא, התקבל ונחתם.",
+   "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading).\n\nThree banns were announced in the local synagogue on 5, 12 and 19 March 1932. The religious marriage was performed by a member of the local rabbinate [name not fully deciphered]. Witness Szmul Menachem Oskota was a commercial employee, and Izaak Majer Ejbenszyc a knitwear worker, both of Łódź. Under article 291 of the Polish civil code, the spouses declared that they secured their child’s property and personal rights as a child born in wedlock. The document was read, accepted and signed."
   ],
   "notes": [
-   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.",
-   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora."
+   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום באתר הוא תקריב עם קרדיט הארכיון, והקישור מפנה לדף המלא. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.",
+   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The displayed scan is cropped with archive credit; the link leads to the full spread. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May."
   ],
   "related": [
    "WA-YV-Halpern-Mala647128",
@@ -11037,7 +11037,7 @@ const RECORDS = [
    "תעודת המקור · Skanoteka": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
    "Geneteka · אינדקס / marriage index": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld"
   },
-  "signatures": null,
+  "signatures": "Civil registrar · Newlyweds (signatures partly unclear) · Sz. M. Oskota · Izaak Majer Ejbenszyc (surname reading tentative)",
   "transcript": null,
   "relations": [
    {
@@ -11077,8 +11077,8 @@ const RECORDS = [
     "68 days elapsed from the religious ceremony to civil registration; the child was acknowledged approximately 430 days after the stated birth date."
    ],
    "evidence": [
-    "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה טרם צורפה, קישור ישיר למקור.",
-    "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan not yet attached; direct source linked."
+    "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה צורפה וקישור ישיר למקור המלא נשמר.",
+    "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan attached; full source linked."
    ]
   }
  },
@@ -11756,9 +11756,9 @@ const RECORDS = [
   ],
   "type": "D",
   "number": "1826",
-  "kind": "excerpt",
-  "event": null,
-  "written": null,
+  "kind": "primary",
+  "event": "1928-11-27",
+  "written": "1928-11-28",
   "year": "1928",
   "years": [
    "1928"
@@ -11794,15 +11794,15 @@ const RECORDS = [
    "Łódź",
    "Żarki"
   ],
-  "scan": null,
-  "source": "Łódź Jewish civil registration death act 1826/1928 · Metryki fonds 1568, unit 1928cd, 1824-1827.jpg",
+  "scan": "scans/WA-1928-D1826-Perel.jpg",
+  "source": "Archiwum Państwowe w Łodzi · Metryki/Skanoteka PTG · fonds 1568, unit 1928cd, scan 1824-1827.jpg, act 1826, p. 415 (cropped view with archival credit)",
   "text": [
-   "תמצית מקריאה קודמת של התעודה המקורית: דוד יוסק פרל, בן שבעים, יליד ז׳ארקי, בנם של חיים שלמה ופייגה; אלמנתו ביילה לבית הופמן. תאריך היום המדויק, כתובת ועדים עדיין לא נרשמו בתמצית.",
-   "Summary from an earlier reading of the original act: Dawid Josek Perel, age 70, born in Żarki, son of Chaim Szlama and Fajga; widow Bajla née Hofman. Exact day, address and witnesses have not yet been transcribed."
+   "לודז׳, ביום 28 בנובמבר 1928. לפני פקיד המעמד האזרחי החתום מטה התייצבו שמואל פראגר (Szmul Prager) והרש [ליפשיצ׳ינובסקי? קריאה מסויגת], עובדים בגירים של הקהילה הדתית, תושבי לודז׳, והצהירו כי ביום 27 בנובמבר של השנה הנוכחית, בשעה שתיים אחר הצהריים, נפטר בלודז׳ דוד יוסק פרל, בן שבעים שנה, יליד ז׳ארקי, תושב קבע של העיר ז׳ארקי, בן הדת היהודית, בנם של חיים שלמה ופייגה, בני הזוג פרל. הנפטר הותיר אחריו אלמנה, ביילה לבית הופמן. לאחר שנוכחו במותו של דוד יוסק פרל, הוקרא המסמך, אושר ונחתם.",
+   "Łódź, 28 November 1928. Before the undersigned civil registrar appeared Szmul Prager and Hersz [Lifszycowski? uncertain reading], adult employees of the religious community residing in Łódź. They declared that on 27 November of the current year at two o’clock in the afternoon Dawid Josek Perel died in Łódź, aged seventy, born in Żarki, permanent resident of Żarki, of the Jewish faith, son of Chaim Szlama and Fajga, spouses Perel. The deceased left a widow, Bajla née Hofman. After personally ascertaining Dawid Josek Perel’s death, the act was read, approved and signed."
   ],
   "notes": [
-   "קריאת המקור מ־22.12.2026 זיהתה את אלמנתו כביילה לבית הופמן, דבר שנפתר בתעודת נישואיהם 247/1921. תעודת 22/1878 מציינת את ביילה אורבך כאשתו הראשונה. שם האב 'חיים שלמה' מרחיב את 'שלמה'; שם האם פייגה תואם ל־247/1921 ולמרשם קוז׳יגלובי. הסריקה לא הייתה זמינה לקריאה מחודשת בעת ביקורת המלאי ב־25.12.2026; הפרטים לעיל מן הקריאה הקודמת, ולא תרגום מלא. אין להמציא תאריך או עדים.",
-   "The 22 Dec 2026 reading identified his widow as Bajla Hofman, since explained by marriage act 247/1921. Act 22/1878 identifies his first wife as Bajla Auerbach. The father's double name Chaim Szlama expands Szlama; mother Fajga aligns with act 247/1921 and the Koziegłowy register. The scan could not be reopened during the 25 Dec audit; these details are from the earlier reading, not a complete translation. Do not invent a date or witnesses."
+   "25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.",
+   "25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan."
   ],
   "related": [
    "WA-1921-M247",
@@ -11812,17 +11812,17 @@ const RECORDS = [
   "links": {
    "Metryki · התעודה מימין למעלה / original upper-right act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1928cd&kt=1&plik=1824-1827.jpg"
   },
-  "signatures": null,
+  "signatures": "Civil registrar · Sz. Prager · H. [Lifszycowski?]",
   "transcript": null,
   "relations": [],
   "researchAssessment": {
    "delay": [
-    "שנת 1928 ידועה; יום הפטירה והרישום טרם אומתו מחדש, ולכן אין פער מדויק.",
-    "The year 1928 is known; death and registration dates have not been reverified, so reporting delay is unknown."
+    "יום אחד: פטירה 27.11.1928 בשעה 14:00, רישום 28.11.1928.",
+    "One day: death 27 Nov 1928 at 2 p.m., registered 28 Nov 1928."
    ],
    "evidence": [
-    "תעודה מקורית שנקראה בעבר; פרטי אלמנה והורים מחזקים את תעודת 247/1921 ואת תעתיק המרשם. נדרש להשלים קריאת המקור לפני הצמדת תאריך יום מדויק.",
-    "Original act previously read; widow and parent details corroborate act 247/1921 and register transcript. Complete original reading before assigning a precise day."
+    "תעודה מקורית שנערכה בסמוך לפטירה, כולל הצהרה על אימות המוות. זיהוי האלמנה וההורים מתחזק עם 247/1921 ומרשם 170; תעודת 22/1878 מציגה שם אם שקריאתו שונה. אין לקבוע זהות שונה או שינוי תושבות ללא ראיות נוספות.",
+    "Contemporary original act, with a statement that the death was ascertained. Widow and parent identification corroborated by 247/1921 and register 170; 22/1878 gives a different reading of the mother's name. Do not infer different parentage or residence changes absent other evidence."
    ]
   }
  }
