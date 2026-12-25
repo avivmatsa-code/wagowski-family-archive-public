@@ -501,7 +501,7 @@ const PEOPLE = {
       "Zelig Wagowski"
     ],
     "aliases": " Zelek Zelik",
-    "geni": null
+    "geni": "https://www.geni.com/people/Zelek-Wagowski/6000000229066837003"
   },
   "ma": {
     "name": [
@@ -1380,7 +1380,7 @@ const PEOPLE = {
       "הרשון חנוך הלפרן",
       "Herszon Enoch Halpern"
     ],
-    "aliases": "Heniek Henoch",
+    "aliases": "Heniek Henoch Hersz Henoch Gerszon Chanoch",
     "geni": null
   },
   "eli-halpern": {
@@ -1605,6 +1605,22 @@ const PEOPLE = {
       "Chaja Torner née Majerczyk"
     ],
     "aliases": "Chaja Chaya Majerczyków Majerczyk Turner",
+    "geni": null
+  },
+  "halpern-mojzesz-eljasz-1931": {
+    "name": [
+      "משה אליהו הלפרן (יליד 1931)",
+      "Mojżesz Eljasz Halpern (b. 1931)"
+    ],
+    "aliases": "Moshe Eliyahu",
+    "geni": null
+  },
+  "torner-jakub-szlama-1920": {
+    "name": [
+      "יעקב שלמה טורנר (יליד 1920)",
+      "Jakub Szlama Torner (b. 1920)"
+    ],
+    "aliases": "Jakob Shlomo Turner",
     "geni": null
   }
 };

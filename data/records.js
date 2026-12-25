@@ -8106,8 +8106,8 @@ const RECORDS = [
       "Recorded in Łódź on 16/29 September 1913 at ten in the morning. Deputy local rabbi Icek Menachem Segal appeared with Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, and declared that the preceding evening at seven a religious marriage was solemnized between Emanuel Banker, bachelor aged 27, born in Przedbórz, son of the late Hersz Aba and Frimet née Gutman (tentative reading), spouses Banker, permanently registered in Przedbórz and actually living in Łódź; and Rachla Szumeraj, maiden aged 30, born in Ozorków, daughter of Lejb and Chaja Sura née Jakubowicz, spouses Szumeraj, permanently registered in Ozorków and living in Łódź with her parents. Banns in the Łódź synagogue on 15, 22 and 29 July as written. No prenuptial agreement. Read and signed; a note at the end concerns a deletion in the ninth line."
     ],
     "notes": [
-      "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
-      "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
+      "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
+      "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
     ],
     "links": {
       "Metryki – original act 725": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=724-725.jpg",
@@ -8126,7 +8126,8 @@ const RECORDS = [
       "WA-1921-B2581-Bankier",
       "WA-1920-B3401A-Bankier",
       "WA-1921-M645",
-      "WA-1917-B2098-Bankier"
+      "WA-1917-B2098-Bankier",
+      "WA-1940-D-Szumiraj-PV654"
     ],
     "researchAssessment": {
       "delay": [
@@ -8134,8 +8135,8 @@ const RECORDS = [
         "One day from ceremony to registration."
       ],
       "evidence": [
-        "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
-        "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
+        "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
+        "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
       ]
     },
     "places": [
@@ -9107,12 +9108,13 @@ const RECORDS = [
     ],
     "signatures": "A. Szumraj · M. N. Król (?) · Maurycy [unclear] · Ch. Zelkowicz (?) · civil registrar",
     "notes": [
-      "שמות ההורים, שם נעורי האם ואוזורקוב זהים לרישום נישואי רחל שומיראי 725/1913: אחיה של רחל במידה גבוהה של ודאות. 646 נרשמה באותה שעה אך חופת ברוך פרל התקיימה ב־11.7, שלושה ימים לאחר חופה זו. קריאות השמות של משפחת הכלה מחייבות אימות נוסף.",
-      "Both parents, maternal maiden name and Ozorków match Rachla Szumiraj's marriage act 725/1913: very strong evidence Abram was her brother. Act 646 was registered at the same hour but Boruch Perel married three days later, 11 July. The bride's family names require further verification."
+      "שמות ההורים, שם נעורי האם ואוזורקוב זהים לרישום נישואי רחל שומיראי 725/1913: אחיה של רחל במידה גבוהה של ודאות. 646 נרשמה באותה שעה אך חופת ברוך פרל התקיימה ב־11.7, שלושה ימים לאחר חופה זו. קריאות השמות של משפחת הכלה מחייבות אימות נוסף.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
+      "Both parents, maternal maiden name and Ozorków match Rachla Szumiraj's marriage act 725/1913: very strong evidence Abram was her brother. Act 646 was registered at the same hour but Boruch Perel married three days later, 11 July. The bride's family names require further verification.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
     ],
     "related": [
       "WA-1913-M725",
-      "WA-1921-M646"
+      "WA-1921-M646",
+      "WA-1940-D-Szumiraj-PV654"
     ],
     "links": {
       "Metryki – original act 645 (right page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=644-645.jpg"
@@ -9156,8 +9158,8 @@ const RECORDS = [
         "Ten days after the wedding."
       ],
       "evidence": [
-        "נרשמה עשרה ימים אחרי החופה; החתן חתם, הכלה אינה יודעת לכתוב. זיהוי ההורים מבוסס על תעודת מקור מקבילה לרחל: שני שמות הורים, שם נעורים ומקום לידה. ההכרה בפנחס קובעת מועד לידה מדווח. סמיכות 646 היא של רישום בלבד.",
-        "Recorded ten days after the wedding; the groom signed, the bride could not write. Parentage corroborated by Rachla's original act: both names, mother's maiden surname and birthplace. Acknowledgement of Pinkus provides his reported birth date. Act 646 is adjacent in registration only."
+        "נרשמה עשרה ימים אחרי החופה; החתן חתם, הכלה אינה יודעת לכתוב. זיהוי ההורים מבוסס על תעודת מקור מקבילה לרחל: שני שמות הורים, שם נעורים ומקום לידה. ההכרה בפנחס קובעת מועד לידה מדווח. סמיכות 646 היא של רישום בלבד.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
+        "Recorded ten days after the wedding; the groom signed, the bride could not write. Parentage corroborated by Rachla's original act: both names, mother's maiden surname and birthplace. Acknowledgement of Pinkus provides his reported birth date. Act 646 is adjacent in registration only.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
       ]
     }
   },
@@ -10290,8 +10292,8 @@ const RECORDS = [
       "Digital Page of Testimony: Sara Laja Turner née Perel, born in Łódź in 1903, daughter of David Yosef and Bajla, wife of Jonas. Her prewar address was 1 Północna in Łódź and she was in the Łódź ghetto during the war. She was murdered in the Holocaust; exact date and location of death are not recorded. The form records two children; only Shlomo has been identified by name so far."
     ],
     "notes": [
-      "דף העד מחזק את העדות המשפחתית ואת שנת 1903 בעץ Geni לעומת 1900 במרשם 333; אין להעדיף עדות מאוחרת על רישום מוקדם לפני עיון בתעודת לידה. לפי שנת הלידה, ביילה האם היא ככל הנראה ביילה פריידלה אורבך, ולא ביילה הופמן שנישאה לדוד יוסק ב־1921. אין לבלבל עם אחייניתה שרה לאה פרל (ילידת 1914 לפי תעודה 151). דף העד המקורי נבדק חזותית.\n\nבדיקת מלאי 25.12.2026: מאגר רשימות שילוח לחלמנו 1944 קיים אך טרם הושלם חיפוש פנימי לפי כל בני המשפחה; לא נמצא שילוח מאומת חדש בסבב זה.\n\n25.12.2026: תעודה 887/1919 מאמתת ששרה לאה בת דוד וביילה אורבך, ילידת קוז׳יגלובי בת 21 (כ־1897–98), ולא לודז׳ 1903 לפי דף העד. הורי יונאס, שמואל יצחק וחיה לבית מאיירצ׳יק, נרשמו במקור. הודעת 1928 מאמתת פולנוצנה 1.",
-      "The testimony corroborates the family account and 1903 in Geni versus 1900 in register 333; do not prefer retrospective testimony over an earlier record without the birth act. On chronology, the mother Bajla is likely Bajla Frajdla Auerbach, not Bajla Hofman who married Dawid Josek in 1921. She is distinct from her niece Sara Lea Perel (born 1914 per act 151). The original form was visually examined.\n\nAudit 25 Dec 2026: A 1944 Chełmno deportation-list database exists, but full in-database searches for all family members are still pending; no new verified transport found in this pass.\n\n25 Dec 2026: Act 887/1919 establishes Sara Laja as daughter of Dawid and Bajla Orbach, born Koziegłowy aged 21 (c. 1897–98), rather than Łódź 1903 as in testimony. Jonas’s parents Szmul Icek and Chaja née Majerczyk are named in the original. 1928 notice corroborates 1 Północna."
+      "דף העד מחזק את העדות המשפחתית ואת שנת 1903 בעץ Geni לעומת 1900 במרשם 333; אין להעדיף עדות מאוחרת על רישום מוקדם לפני עיון בתעודת לידה. לפי שנת הלידה, ביילה האם היא ככל הנראה ביילה פריידלה אורבך, ולא ביילה הופמן שנישאה לדוד יוסק ב־1921. אין לבלבל עם אחייניתה שרה לאה פרל (ילידת 1914 לפי תעודה 151). דף העד המקורי נבדק חזותית.\n\nבדיקת מלאי 25.12.2026: מאגר רשימות שילוח לחלמנו 1944 קיים אך טרם הושלם חיפוש פנימי לפי כל בני המשפחה; לא נמצא שילוח מאומת חדש בסבב זה.\n\n25.12.2026: תעודה 887/1919 מאמתת ששרה לאה בת דוד וביילה אורבך, ילידת קוז׳יגלובי בת 21 (כ־1897–98), ולא לודז׳ 1903 לפי דף העד. הורי יונאס, שמואל יצחק וחיה לבית מאיירצ׳יק, נרשמו במקור. הודעת 1928 מאמתת פולנוצנה 1.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "The testimony corroborates the family account and 1903 in Geni versus 1900 in register 333; do not prefer retrospective testimony over an earlier record without the birth act. On chronology, the mother Bajla is likely Bajla Frajdla Auerbach, not Bajla Hofman who married Dawid Josek in 1921. She is distinct from her niece Sara Lea Perel (born 1914 per act 151). The original form was visually examined.\n\nAudit 25 Dec 2026: A 1944 Chełmno deportation-list database exists, but full in-database searches for all family members are still pending; no new verified transport found in this pass.\n\n25 Dec 2026: Act 887/1919 establishes Sara Laja as daughter of Dawid and Bajla Orbach, born Koziegłowy aged 21 (c. 1897–98), rather than Łódź 1903 as in testimony. Jonas’s parents Szmul Icek and Chaja née Majerczyk are named in the original. 1928 notice corroborates 1 Północna.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
     ],
     "related": [
       "WA-Perel-Turner-Family",
@@ -10301,7 +10303,11 @@ const RECORDS = [
       "WA-GENI-Perel-Children",
       "WA-1919-M887-Torner",
       "WA-1928-P14052-Torner",
-      "WA-1935-P14052-Torner"
+      "WA-1935-P14052-Torner",
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183017",
+      "WA-YV-1183016"
     ],
     "title": [
       "דף עד · שרה לאה טורנר לבית פרל",
@@ -10327,8 +10333,8 @@ const RECORDS = [
         "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
       ],
       "evidence": [
-        "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.\n\n25.12.2026: תעודה 887/1919 מאמתת ששרה לאה בת דוד וביילה אורבך, ילידת קוז׳יגלובי בת 21 (כ־1897–98), ולא לודז׳ 1903 לפי דף העד. הורי יונאס, שמואל יצחק וחיה לבית מאיירצ׳יק, נרשמו במקור. הודעת 1928 מאמתת פולנוצנה 1.",
-        "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts.\n\n25 Dec 2026: Act 887/1919 establishes Sara Laja as daughter of Dawid and Bajla Orbach, born Koziegłowy aged 21 (c. 1897–98), rather than Łódź 1903 as in testimony. Jonas’s parents Szmul Icek and Chaja née Majerczyk are named in the original. 1928 notice corroborates 1 Północna."
+        "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.\n\n25.12.2026: תעודה 887/1919 מאמתת ששרה לאה בת דוד וביילה אורבך, ילידת קוז׳יגלובי בת 21 (כ־1897–98), ולא לודז׳ 1903 לפי דף העד. הורי יונאס, שמואל יצחק וחיה לבית מאיירצ׳יק, נרשמו במקור. הודעת 1928 מאמתת פולנוצנה 1.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts.\n\n25 Dec 2026: Act 887/1919 establishes Sara Laja as daughter of Dawid and Bajla Orbach, born Koziegłowy aged 21 (c. 1897–98), rather than Łódź 1903 as in testimony. Jonas’s parents Szmul Icek and Chaja née Majerczyk are named in the original. 1928 notice corroborates 1 Północna.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
       ]
     },
     "withheld": true
@@ -10384,14 +10390,18 @@ const RECORDS = [
       "Digital Page of Testimony: Shlomo Turner, born in Łódź in 1922, son of Jonas and Sara Laja, unmarried. Prewar residence 17 Piłsudskiego Street, Łódź, and during the war in the Łódź ghetto. Murdered in the Holocaust; no exact date or place of death recorded."
     ],
     "notes": [
-      "אותה כתובת מוקדמת מופיעה בדף העד של ביילה פרל אשת דוד יוסף (1020699), ולפיכך מחזקת את זיהוי אלמנת דוד יוסק ואת הקשר המשפחתי. אין להסיק שכולם גרו שם באותו מועד או מה היה מקום המוות. הכתוב במקור מאשר שנרצח בידי הגרמנים, אך לא קובע מקום או תאריך. דף העד המקורי נבדק חזותית.",
-      "The same prewar address appears on Bajla Perl's Page of Testimony (1020699), wife of David Yosef, strengthening identification of his widow and family connection. This does not establish simultaneous residence or the place of death. The original confirms that German forces murdered him, but does not establish exact place or date. The original form was visually examined."
+      "אותה כתובת מוקדמת מופיעה בדף העד של ביילה פרל אשת דוד יוסף (1020699), ולפיכך מחזקת את זיהוי אלמנת דוד יוסק ואת הקשר המשפחתי. אין להסיק שכולם גרו שם באותו מועד או מה היה מקום המוות. הכתוב במקור מאשר שנרצח בידי הגרמנים, אך לא קובע מקום או תאריך. דף העד המקורי נבדק חזותית.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "The same prewar address appears on Bajla Perl's Page of Testimony (1020699), wife of David Yosef, strengthening identification of his widow and family connection. This does not establish simultaneous residence or the place of death. The original confirms that German forces murdered him, but does not establish exact place or date. The original form was visually examined.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
     ],
     "related": [
       "WA-YV-Turner-Sara840116",
       "WA-YV-Turner-Jonas1506332",
       "WA-YV-BajlaPerel-1020699",
-      "WA-Perel-Turner-Family"
+      "WA-Perel-Turner-Family",
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183017",
+      "WA-YV-1183016"
     ],
     "title": [
       "דף עד · שלמה טורנר (יליד 1922)",
@@ -10416,8 +10426,8 @@ const RECORDS = [
         "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
       ],
       "evidence": [
-        "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.",
-        "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts."
+        "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
       ]
     },
     "withheld": true
@@ -10466,8 +10476,8 @@ const RECORDS = [
       "Digital Page of Testimony: Jonas Turner, born in Łódź in 1900, a married merchant who lived in Łódź and the ghetto, murdered in the Holocaust with no exact date or place of death recorded. The father's name Moshe was entered but then crossed out on the original; it is not established. His prewar address was 1 Północna, with two children recorded."
     ],
     "notes": [
-      "דפי העד על אשתו שרה לאה ובנו שלמה מחזקים את זיהוי המשפחה. אין לקבוע את שם האב שנמחק או להסיק מקום פטירה מהשהות בגטו. דף העד המקורי נבדק חזותית.\n\n25.12.2026: נישואי 887/1919 מזהים האב שמואל יצחק, לא משה שנמחק בדף העד, והאם חיה לבית מאיירצ׳יק. גיל 20 מציע 1898–99 מול 1900 בדף העד. הודעת עסק 1928 מחזקת פולנוצנה 1, העסק חוסל ב־1935.",
-      "The Pages of Testimony for his wife Sara Laja and son Shlomo corroborate the family identification. Do not assign a father's name from the crossed-out entry or infer place of death from ghetto residence. The original form was visually examined.\n\n25 Dec 2026: Marriage 887/1919 names father Szmul Icek, not crossed-out Moshe, and mother Chaja née Majerczyk. Age 20 implies 1898–99 versus 1900 in testimony. Business notice 1928 corroborates 1 Północna; business liquidated 1935."
+      "דפי העד על אשתו שרה לאה ובנו שלמה מחזקים את זיהוי המשפחה. אין לקבוע את שם האב שנמחק או להסיק מקום פטירה מהשהות בגטו. דף העד המקורי נבדק חזותית.\n\n25.12.2026: נישואי 887/1919 מזהים האב שמואל יצחק, לא משה שנמחק בדף העד, והאם חיה לבית מאיירצ׳יק. גיל 20 מציע 1898–99 מול 1900 בדף העד. הודעת עסק 1928 מחזקת פולנוצנה 1, העסק חוסל ב־1935.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "The Pages of Testimony for his wife Sara Laja and son Shlomo corroborate the family identification. Do not assign a father's name from the crossed-out entry or infer place of death from ghetto residence. The original form was visually examined.\n\n25 Dec 2026: Marriage 887/1919 names father Szmul Icek, not crossed-out Moshe, and mother Chaja née Majerczyk. Age 20 implies 1898–99 versus 1900 in testimony. Business notice 1928 corroborates 1 Północna; business liquidated 1935.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
     ],
     "related": [
       "WA-YV-Turner-Sara840116",
@@ -10475,7 +10485,11 @@ const RECORDS = [
       "WA-Perel-Turner-Family",
       "WA-1919-M887-Torner",
       "WA-1928-P14052-Torner",
-      "WA-1935-P14052-Torner"
+      "WA-1935-P14052-Torner",
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183017",
+      "WA-YV-1183016"
     ],
     "title": [
       "דף עד · יונאס טורנר",
@@ -10500,8 +10514,8 @@ const RECORDS = [
         "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
       ],
       "evidence": [
-        "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.\n\n25.12.2026: נישואי 887/1919 מזהים האב שמואל יצחק, לא משה שנמחק בדף העד, והאם חיה לבית מאיירצ׳יק. גיל 20 מציע 1898–99 מול 1900 בדף העד. הודעת עסק 1928 מחזקת פולנוצנה 1, העסק חוסל ב־1935.",
-        "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts.\n\n25 Dec 2026: Marriage 887/1919 names father Szmul Icek, not crossed-out Moshe, and mother Chaja née Majerczyk. Age 20 implies 1898–99 versus 1900 in testimony. Business notice 1928 corroborates 1 Północna; business liquidated 1935."
+        "הנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.\n\n25.12.2026: נישואי 887/1919 מזהים האב שמואל יצחק, לא משה שנמחק בדף העד, והאם חיה לבית מאיירצ׳יק. גיל 20 מציע 1898–99 מול 1900 בדף העד. הודעת עסק 1928 מחזקת פולנוצנה 1, העסק חוסל ב־1935.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "The details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts.\n\n25 Dec 2026: Marriage 887/1919 names father Szmul Icek, not crossed-out Moshe, and mother Chaja née Majerczyk. Age 20 implies 1898–99 versus 1900 in testimony. Business notice 1928 corroborates 1 Północna; business liquidated 1935.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
       ]
     },
     "withheld": true
@@ -10583,8 +10597,8 @@ const RECORDS = [
       "Mala Halpern was born in Łódź in 1909, daughter of Abraham and Dwora Szulmajster, wife of Henoch. According to the Page of Testimony, she perished in Warsaw; no death date is given."
     ],
     "notes": [
-      "25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.",
-      "25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist."
+      "25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
     ],
     "related": [
       "WA-YV-Szulmajster-Dvora800743",
@@ -10592,7 +10606,11 @@ const RECORDS = [
       "WA-YV-Halpern-Eli8794339",
       "WA-YV-Halpern-Moshe8794340",
       "WA-1932-M680-Halpern",
-      "WA-GENI-Szulmajster-Children"
+      "WA-GENI-Szulmajster-Children",
+      "WA-YV-15770225",
+      "WA-YV-15770224",
+      "WA-YV-15770229",
+      "WA-YV-8789450"
     ],
     "links": {
       "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647128",
@@ -10609,8 +10627,8 @@ const RECORDS = [
         "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
       ],
       "evidence": [
-        "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
-        "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+        "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
       ]
     },
     "withheld": true
@@ -10672,14 +10690,18 @@ const RECORDS = [
       "Heniek Halpern, born in Poland in 1908, son of Moshe, merchant living in Łódź. According to the testimony he perished in Warsaw; no exact death date given."
     ],
     "notes": [
-      "25.12.2026: דף העד של מלה ושל שני בניהם מחזק את זיהוי הזוג. שם האב משה מופיע בדף העד; נישואין 680/1932 הם מועמדת להוספת פרטי אמו ושם כפול של אביו, אך נדרש אימות המקור.",
-      "25 Dec 2026: Mala’s testimony and their sons’ testimonies support the identification. Moshe is named as his father; candidate 680/1932 could add his mother’s name and father’s double name, but requires original verification."
+      "25.12.2026: דף העד של מלה ושל שני בניהם מחזק את זיהוי הזוג. שם האב משה מופיע בדף העד; נישואין 680/1932 הם מועמדת להוספת פרטי אמו ושם כפול של אביו, אך נדרש אימות המקור.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "25 Dec 2026: Mala’s testimony and their sons’ testimonies support the identification. Moshe is named as his father; candidate 680/1932 could add his mother’s name and father’s double name, but requires original verification.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
     ],
     "related": [
       "WA-YV-Halpern-Mala647128",
       "WA-YV-Halpern-Eli8794339",
       "WA-YV-Halpern-Moshe8794340",
-      "WA-1932-M680-Halpern"
+      "WA-1932-M680-Halpern",
+      "WA-YV-15770225",
+      "WA-YV-15770224",
+      "WA-YV-15770229",
+      "WA-YV-8789450"
     ],
     "links": {
       "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647049"
@@ -10692,8 +10714,8 @@ const RECORDS = [
         "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
       ],
       "evidence": [
-        "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
-        "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+        "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
       ]
     },
     "withheld": true
@@ -10845,14 +10867,18 @@ const RECORDS = [
       "Moshe Halpern, son of Henoch and Mala née Szulmajster, aged four per the testimony, was in Warsaw during the war and perished in the Holocaust. No exact date or place of death is recorded."
     ],
     "notes": [
-      "25.12.2026: שם הילד מופיע גם בעץ Geni לפי בדיקת ענף מלה. אין להסיק שנת לידה מדויקת מגיל ללא תאריך פטירה. בתעודת 680/1932 נזכר ילד שתאריך לידתו אינו מתיישב עם הגיל שבדף העד; אין לזהותם אוטומטית. פרטיו נשמרים בפרטי עד בירור גורלו.",
-      "25 Dec 2026: He also appears in Mala’s Geni branch. Do not derive a birth year from an age without a death date. Act 680/1932 names a child whose birth date is inconsistent with the age in the Page of Testimony; do not merge them. The child's identifying details remain private pending confirmation of fate."
+      "דף זה מציין בן 4; לא מאחדים ללא בירור הסתירה מול דף העד החדש.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "This record reports age four; do not merge before resolving the conflict with the newly found testimony.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
     ],
     "related": [
       "WA-YV-Halpern-Mala647128",
       "WA-YV-Halpern-Henoch647049",
       "WA-YV-Halpern-Eli8794339",
-      "WA-1932-M680-Halpern"
+      "WA-1932-M680-Halpern",
+      "WA-YV-15770225",
+      "WA-YV-15770224",
+      "WA-YV-15770229",
+      "WA-YV-8789450"
     ],
     "links": {
       "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794340"
@@ -10865,8 +10891,8 @@ const RECORDS = [
         "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
       ],
       "evidence": [
-        "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
-        "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+        "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
       ]
     },
     "withheld": true
@@ -11062,7 +11088,7 @@ const RECORDS = [
     ],
     "type": "M",
     "number": "680",
-    "kind": "summary",
+    "kind": "primary",
     "event": "1932-05-06",
     "written": "1932-07-13",
     "years": [
@@ -11099,6 +11125,11 @@ const RECORDS = [
         "person": "dvora-perel-szulmajster",
         "role": "mBride",
         "probable": true
+      },
+      {
+        "person": "halpern-mojzesz-eljasz-1931",
+        "role": "child",
+        "probable": false
       }
     ],
     "families": [
@@ -11112,24 +11143,29 @@ const RECORDS = [
       "Lublin",
       "Tomaszów Mazowiecki"
     ],
-    "scan": null,
+    "scan": "scans/WA-1932-M680-Halpern.jpg",
     "source": "Archiwum Państwowe w Łodzi · Metryki/Skanoteka PTG · fonds 1568, unit 1932bc, 680-681.jpg, act 680 (cropped view with archive credit)",
     "text": [
-      "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי ילד קודם שלהם מוכר כבנם (פרטיו אינם מוצגים מטעמי פרטיות) לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).\n\nלנישואין קדמו שלוש הכרזות בבית הכנסת המקומי בימים 5, 12 ו־19 במרץ 1932. הטקס נערך בידי חבר הרבנות המקומית [שם לא פוענח במלואו]. העד שמואל מנחם אוסקוטה היה עובד מסחרי, ויצחק מאיר אייבנשיץ עסק בסריגים, שניהם תושבי לודז׳. בני הזוג הצהירו שלפי סעיף 291 לקודקס האזרחי הפולני הם מבטיחים לילד את זכויותיו הקנייניות והאישיות כילד שנולד בנישואין. המסמך הוקרא, התקבל ונחתם.",
-      "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that a previously born child was recognized as their son (identifying details withheld for privacy) under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading).\n\nThree banns were announced in the local synagogue on 5, 12 and 19 March 1932. The religious marriage was performed by a member of the local rabbinate [name not fully deciphered]. Witness Szmul Menachem Oskota was a commercial employee, and Izaak Majer Ejbenszyc a knitwear worker, both of Łódź. Under article 291 of the Polish civil code, the spouses declared that they secured their child’s property and personal rights as a child born in wedlock. The document was read, accepted and signed."
+      "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי הילד משה אליהו, שנולד להם בלודז׳ ב־10.5.1931, מוכר כבנם לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).\n\nלנישואין קדמו שלוש הכרזות בבית הכנסת המקומי בימים 5, 12 ו־19 במרץ 1932. הטקס נערך בידי חבר הרבנות המקומית [שם לא פוענח במלואו]. העד שמואל מנחם אוסקוטה היה עובד מסחרי, ויצחק מאיר אייבנשיץ עסק בסריגים, שניהם תושבי לודז׳. בני הזוג הצהירו שלפי סעיף 291 לקודקס האזרחי הפולני הם מבטיחים לילד את זכויותיו הקנייניות והאישיות כילד שנולד בנישואין. המסמך הוקרא, התקבל ונחתם.",
+      "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading).\n\nThree banns were announced in the local synagogue on 5, 12 and 19 March 1932. The religious marriage was performed by a member of the local rabbinate [name not fully deciphered]. Witness Szmul Menachem Oskota was a commercial employee, and Izaak Majer Ejbenszyc a knitwear worker, both of Łódź. Under article 291 of the Polish civil code, the spouses declared that they secured their child’s property and personal rights as a child born in wedlock. The document was read, accepted and signed."
     ],
     "notes": [
-      "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. תאריכי הלידה והגיל של ילד שנזכר במקור אינם מתיישבים עם הגיל בדף העד; לא ניתן לזהות בוודאות את שני הרישומים כמתייחסים לאותו אדם. פרטי הילד מוסתרים עד אימות גורלו. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום נשמר בארכיון הפרטי בלבד מחשש לפרסום פרטי אדם שייתכן שהוא עדיין בחיים. ניתן לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.",
-      "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The child named in the original has a birth date inconsistent with the age on a Page of Testimony; the two entries cannot yet be identified as the same person. The child’s identifying details are withheld pending verification of fate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The scan is retained only in the private archive because a person named in it could still be alive; contact Aviv Matsa to view it subject to source rights. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May."
+      "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום באתר הוא תקריב עם קרדיט הארכיון, והקישור מפנה לדף המלא. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The displayed scan is cropped with archive credit; the link leads to the full spread. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
     ],
     "related": [
       "WA-YV-Halpern-Mala647128",
       "WA-YV-Halpern-Henoch647049",
       "WA-YV-Halpern-Moshe8794340",
-      "WA-YV-Szulmajster-Dvora800743"
+      "WA-YV-Szulmajster-Dvora800743",
+      "WA-YV-15770225",
+      "WA-YV-15770224",
+      "WA-YV-15770229",
+      "WA-YV-8789450"
     ],
     "links": {
-      "Skanoteka – Łódź Jewish marriage register catalogue": "https://skanoteka.genealodzy.pl/id3860"
+      "תעודת המקור · Skanoteka": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
+      "Geneteka · אינדקס / marriage index": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld"
     },
     "signatures": "Civil registrar · Newlyweds (signatures partly unclear) · Sz. M. Oskota · Izaak Majer Ejbenszyc (surname reading tentative)",
     "transcript": null,
@@ -11153,6 +11189,16 @@ const RECORDS = [
           "mala-szulmajster-halpern"
         ],
         "probable": true
+      },
+      {
+        "pair": [
+          "henoch-halpern",
+          "mala-szulmajster-halpern"
+        ],
+        "children": [
+          "halpern-mojzesz-eljasz-1931"
+        ],
+        "probable": true
       }
     ],
     "researchAssessment": {
@@ -11161,11 +11207,10 @@ const RECORDS = [
         "68 days elapsed from the religious ceremony to civil registration; the child was acknowledged approximately 430 days after the stated birth date."
       ],
       "evidence": [
-        "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה נשמרה באוסף הפרטי; קישור לקטלוג הציבורי בלבד מטעמי פרטיות.",
-        "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan retained privately; public catalogue link only for privacy."
+        "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה צורפה וקישור ישיר למקור המלא נשמר.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan attached; full source linked.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
       ]
-    },
-    "withheld": true
+    }
   },
   {
     "id": "WA-GENI-Perel-Children",
@@ -12270,12 +12315,14 @@ const RECORDS = [
       "Drawn up in Łódź on 9 April 1824 before the parish priest acting as civil registrar. Jewish Jakub Wagowski, 29, the deceased’s father and tailor, appeared with Icek [surname obscured], a merchant aged 53, both city residents. They stated that yesterday [8 April] at 11 p.m. Zelek, aged three, son of Jakub and Dobrys Wagowski, tailors, died in house no. 21. After reading the act and viewing the deceased, the official signed, since the declarants could not write. Left edge is dark; uncertain details identified."
     ],
     "notes": [
-      "הוכחה ישירה שזליג בן השלוש אינו אביו של יעקב, אלא בנו של יעקב ודובריש ואחיו המנוח של אייזיק. ספר בית העלמין עמ׳ 26 מציין 9.4.1824 וגיל שלוש; התעודה מבחינה בין פטירה ב־8 באפריל לרישום ולמועד המוזכר בספר למחרת. גיל האב 29, וב־159/1824 מאוקטובר דיווח שהוא בן 30, עקבי עם לידה סביב 1794–1795. אין בכך הוכחה שהילד נקרא על שם סבו.",
-      "Direct evidence that three-year-old Zelek was not Jakub’s father but his and Dobrys’s son, Eyzyk’s deceased brother. Cemetery book p.26 lists 9 Apr 1824 and age three; death on 8 Apr is distinct from registration and date in book the following day. Father's age 29, compared with age 30 in October act 159/1824, fits birth circa 1794–95. Does not establish that the boy was named for his grandfather."
+      "הוכחה ישירה שזליג בן השלוש אינו אביו של יעקב, אלא בנו של יעקב ודובריש ואחיו המנוח של אייזיק. ספר בית העלמין עמ׳ 26 מציין 9.4.1824 וגיל שלוש; התעודה מבחינה בין פטירה ב־8 באפריל לרישום ולמועד המוזכר בספר למחרת. גיל האב 29, וב־159/1824 מאוקטובר דיווח שהוא בן 30, עקבי עם לידה סביב 1794–1795. אין בכך הוכחה שהילד נקרא על שם סבו.\n\n26.12.2026: נוצר פרופיל Geni עם תעודת מקור ואסמכתאות; שם תצוגה באנגלית.",
+      "Direct evidence that three-year-old Zelek was not Jakub’s father but his and Dobrys’s son, Eyzyk’s deceased brother. Cemetery book p.26 lists 9 Apr 1824 and age three; death on 8 Apr is distinct from registration and date in book the following day. Father's age 29, compared with age 30 in October act 159/1824, fits birth circa 1794–95. Does not establish that the boy was named for his grandfather.\n\n26 Dec 2026: Geni profile created with original document and citations; English display name."
     ],
     "links": {
       "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=3&plik=060-067.jpg",
-      "Metryki – original index #61": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg"
+      "Metryki – original index #61": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg",
+      "Geni – profile": "https://www.geni.com/people/Zelek-Wagowski/6000000229066837003",
+      "Geni – source document": "https://www.geni.com/documents/view?doc_id=6000000229064883214"
     },
     "related": [
       "WA-book-L26",
@@ -12784,8 +12831,8 @@ const RECORDS = [
       "Recorded in Łódź on 23 October 1919 at 1 p.m. Witnesses Binem Probst (57) and Henoch Tempelhof (46), both local merchants, declared that on 19 October at 7 p.m. a religious marriage took place between Jonas Torner, a bachelor aged 20, an electrical technician, born and permanently residing in Łódź, of the Mosaic faith, son of Szmul Icek and Chaja née Majerczyk (mother's given-name reading tentative), spouses Torner; and Sura Laja Perel, maiden aged 21, born in Koziegłowy, residing in Łódź and permanently registered in the municipality of Koziegłowy, of the Mosaic faith, daughter of Dawid and Bajgla née Orbach, spouses Perel. Banns at the local synagogue on 27 September, 4 and 11 October 1919. Chief rabbi Lajzer Lajb Treistman officiated. No prenuptial agreement. The groom's father orally consented to the marriage. Read, accepted and signed."
     ],
     "notes": [
-      "תעודה מקורית חתומה: ההורים דוד וביילה אורבך מאומתים, ושרה לאה היא אחות מלאה של משה וברוך. גיל 21 משמעו בקירוב 1897–1898 ולא 1903 בעץ Geni ובדף העד 840116; מקום הלידה קוז׳יגלובי ולא לודז׳. בכרטיס 333 מסביבות 1916 מופיע 6.3.1900 בלודז׳, לכן זהות אותה רשומה נשארת השערה. גיל יונאס 20 מתאים ללידה סביב 1898–1899 (דף העד מציין 1900); שם אביו שמואל יצחק מוכח ולא משה שנמחק בדף העד. חתימות שני בני הזוג ואב החתן מצביעות על השתתפותם; אין תאריך לידה מדויק. הקשר היסטורי: בדקנו תעודות 882–893. גם 884 (הרשק רוזן ולאיה סקוצילס, קריאה מסויגת), 885 (משה הרש זמושץ׳ וטמה רוטנברג), 889 (מוטל לופטמן וגיטל אסתר), ו־890 (מאיר נלקן ורייזה רויטמן, קריאה מסויגת) מדווחות על חופות באותו ערב ובאותה שעה, 19.10.1919 בשעה 19:00, בידי אותו רב טרייסטמן, עם עדים אחרים בכל תעודה. 884 נרשמה ב־22.10 והיתר ב־23.10. אין ראיה לטקס משותף או לקשר משפחתי של הזוגות. החופות בתעודות האחרות שנבדקו נערכו בתאריכים אחרים.",
-      "Signed original act establishes Dawid and Bajla née Orbach as parents: Sura Laja is a full sister of Moshe and Boruch. Age 21 implies approximately 1897–98, rather than 1903 in Geni and Page of Testimony 840116; birthplace is Koziegłowy rather than Łódź. Card 333 (circa 1916, estimated) instead gives 6 March 1900 in Łódź, so that card's identification remains a hypothesis. Jonas's age 20 supports birth about 1898–99 (testimony says 1900); his father is Szmul Icek, not Moshe crossed out on the testimony. Signatures of both spouses and apparently the groom's father indicate participation; no exact birth days. Historical context: acts 882–893 reviewed. Acts 884 (Herszek Rozen and Laja Skoczylas, tentative names), 885 (Moszek Hersz Zamość and Tema Rutenberg), 889 (Motel Luftman and Gitla Ester), and 890 (Majer Nelken and Rojza Rojtman, tentative names) all report ceremonies on the same evening at the same recorded time, 19 Oct 1919 at 7 p.m., by rabbi Treistman and different witnesses. Act 884 was registered 22 Oct, the others 23 Oct. No proof of a shared celebration or family relationship. The other reviewed acts refer to different dates."
+      "תעודה מקורית חתומה: ההורים דוד וביילה אורבך מאומתים, ושרה לאה היא אחות מלאה של משה וברוך. גיל 21 משמעו בקירוב 1897–1898 ולא 1903 בעץ Geni ובדף העד 840116; מקום הלידה קוז׳יגלובי ולא לודז׳. בכרטיס 333 מסביבות 1916 מופיע 6.3.1900 בלודז׳, לכן זהות אותה רשומה נשארת השערה. גיל יונאס 20 מתאים ללידה סביב 1898–1899 (דף העד מציין 1900); שם אביו שמואל יצחק מוכח ולא משה שנמחק בדף העד. חתימות שני בני הזוג ואב החתן מצביעות על השתתפותם; אין תאריך לידה מדויק. הקשר היסטורי: בדקנו תעודות 882–893. גם 884 (הרשק רוזן ולאיה סקוצילס, קריאה מסויגת), 885 (משה הרש זמושץ׳ וטמה רוטנברג), 889 (מוטל לופטמן וגיטל אסתר), ו־890 (מאיר נלקן ורייזה רויטמן, קריאה מסויגת) מדווחות על חופות באותו ערב ובאותה שעה, 19.10.1919 בשעה 19:00, בידי אותו רב טרייסטמן, עם עדים אחרים בכל תעודה. 884 נרשמה ב־22.10 והיתר ב־23.10. אין ראיה לטקס משותף או לקשר משפחתי של הזוגות. החופות בתעודות האחרות שנבדקו נערכו בתאריכים אחרים.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "Signed original act establishes Dawid and Bajla née Orbach as parents: Sura Laja is a full sister of Moshe and Boruch. Age 21 implies approximately 1897–98, rather than 1903 in Geni and Page of Testimony 840116; birthplace is Koziegłowy rather than Łódź. Card 333 (circa 1916, estimated) instead gives 6 March 1900 in Łódź, so that card's identification remains a hypothesis. Jonas's age 20 supports birth about 1898–99 (testimony says 1900); his father is Szmul Icek, not Moshe crossed out on the testimony. Signatures of both spouses and apparently the groom's father indicate participation; no exact birth days. Historical context: acts 882–893 reviewed. Acts 884 (Herszek Rozen and Laja Skoczylas, tentative names), 885 (Moszek Hersz Zamość and Tema Rutenberg), 889 (Motel Luftman and Gitla Ester), and 890 (Majer Nelken and Rojza Rojtman, tentative names) all report ceremonies on the same evening at the same recorded time, 19 Oct 1919 at 7 p.m., by rabbi Treistman and different witnesses. Act 884 was registered 22 Oct, the others 23 Oct. No proof of a shared celebration or family relationship. The other reviewed acts refer to different dates.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
     ],
     "researchAssessment": {
       "delay": [
@@ -12793,8 +12840,8 @@ const RECORDS = [
         "4 days between religious ceremony and civil registration."
       ],
       "evidence": [
-        "מקור ראשוני שנחתם בידי בני הזוג והעדים, בתוספת הסכמת האב. עדיף על עדות מאוחרת ועץ משפחה ביחס להורים, מקום לידה וגיל. 22/1878, 440/1912 ו־646/1921 מחזקות את הזיהוי ההורי; כרטיס 333 מסביבות 1916 ודף העד 840116 סותרים את גיל/מקום הלידה, ללא הכרעה על יום לידה מדויק. המקור גם מסביר את ההבדל בין שני דורות של נשים בשם שרה לאה.",
-        "Primary act signed by spouses and witnesses, with father's consent. More direct evidence for parents, birthplace and age than retrospective testimony and a tree. Acts 22/1878, 440/1912 and 646/1921 corroborate parental identity; circa-1916 card 333 and testimony 840116 conflict on age/birthplace, leaving exact birthday unresolved. Distinguishes the two generations named Sara Laja."
+        "מקור ראשוני שנחתם בידי בני הזוג והעדים, בתוספת הסכמת האב. עדיף על עדות מאוחרת ועץ משפחה ביחס להורים, מקום לידה וגיל. 22/1878, 440/1912 ו־646/1921 מחזקות את הזיהוי ההורי; כרטיס 333 מסביבות 1916 ודף העד 840116 סותרים את גיל/מקום הלידה, ללא הכרעה על יום לידה מדויק. המקור גם מסביר את ההבדל בין שני דורות של נשים בשם שרה לאה.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "Primary act signed by spouses and witnesses, with father's consent. More direct evidence for parents, birthplace and age than retrospective testimony and a tree. Acts 22/1878, 440/1912 and 646/1921 corroborate parental identity; circa-1916 card 333 and testimony 840116 conflict on age/birthplace, leaving exact birthday unresolved. Distinguishes the two generations named Sara Laja.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
       ]
     },
     "links": {
@@ -12816,7 +12863,11 @@ const RECORDS = [
       "WA-YV-Turner-Jonas1506332",
       "WA-GENI-Perel-Children",
       "WA-1928-P14052-Torner",
-      "WA-1923-P-Torner-Szmul"
+      "WA-1923-P-Torner-Szmul",
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183017",
+      "WA-YV-1183016"
     ]
   },
   {
@@ -13002,6 +13053,603 @@ const RECORDS = [
       "evidence": [
         "שם כפול ועיר תואמים לאבי יונאס בתעודה 887/1919; השערה חזקה בלבד עד אימות פרטי משפחה/מרשם.",
         "Double name and town match Jonas's father in 887/1919; strong hypothesis pending family/register corroboration."
+      ]
+    }
+  },
+  {
+    "id": "WA-1921-B2712-Torner",
+    "type": "B",
+    "kind": "primary",
+    "number": "2712",
+    "title": [
+      "לידת יעקב שלמה טורנר",
+      "Birth of Jakub Szlama Torner"
+    ],
+    "event": "1920-11-17",
+    "written": "1921-10-20",
+    "people": [
+      {
+        "person": "torner-jakub-szlama-1920",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "jonas-turner",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "sara-turner",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "jonas-turner",
+          "sara-turner"
+        ],
+        "children": [
+          "torner-jakub-szlama-1920"
+        ],
+        "probable": false
+      }
+    ],
+    "source": "Archiwum Państwowe w Łodzi · fonds 1568 · 1921ac · p. 274 · act 2712 · Metryki/PTG · accessed 25 Dec 2026",
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Perel",
+      "Turner",
+      "Torner"
+    ],
+    "scan": "scans/WA-1921-B2712-Torner.jpg",
+    "text": [
+      "לודז׳, 20 באוקטובר 1921. בפני פקיד הרישום האזרחי התייצב יונאס טורנר, סוחר בן 24, יהודי ותושב קבע של לודז׳ המתגורר בעיר, בנוכחות משה חבס (Moszek Chabas, קריאה מסויגת), בן 26, ושייע סלומונוביץ׳, בן 24, שניהם סוחרים מקומיים. הציג ילד ממין זכר שנולד בלודז׳ ב־17 בנובמבר 1920 בשעה ארבע בבוקר מאשתו שרה לאה לבית פרל, בת 22. לילד ניתן השם יעקב שלמה. המסמך נערך באיחור בשל היעדרות האב, הוקרא ונחתם בידי הפקיד והמופיעים.",
+      "Łódź, 20 October 1921. Jonas Torner, merchant aged 24, Jewish and permanent resident of Łódź, appeared before the civil registrar in the presence of Moszek Chabas (surname reading tentative), 26, and Szyja Salomonowicz, 24, both local merchants. He presented a male child born in Łódź on 17 November 1920 at 4 a.m. to his wife Sura Laja née Perel, aged 22. The child was named Jakub Szlama. The act was delayed owing to the father's absence, read and signed by the registrar and the appearing parties."
+    ],
+    "notes": [
+      "הורים תואמים לתעודת נישואין 887/1919; גיל האם 22 מתאים לגילה 21 ב־1919, גיל האב 24 סותר גיל 20 ב־1919. התאריך מדווח באיחור של 337 ימים; מקור ראשוני עדיף על שנת 1922 בדף העד 832387.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "Parents match marriage act 887/1919; mother's age 22 agrees with 21 at marriage, father's age 24 differs from 20 in 1919. Birth was reported 337 days later; original act takes precedence over 1922 in testimony 832387.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+    ],
+    "researchAssessment": {
+      "delay": [
+        "337 ימים (11 חודשים ושלושה ימים); במקור נכתב במפורש שהאב נעדר.",
+        "337 days (11 months and three days); the father's absence is explicitly given as the reason."
+      ],
+      "evidence": [
+        "האב הציג את הילד וחתם. דף עד חדש של אחיו מחזק את השם הכפול, שנת הלידה וגורלו.\n\n26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "Father presented the child and signed. New testimony by his brother corroborates double given name, birth year and fate.\n\n26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+      ]
+    },
+    "links": {
+      "תעודה מקורית / original": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ac&kt=1&plik=2712.jpg",
+      "מפתח לידות / birth index": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ac&kt=1&plik=SkU-68.jpg",
+      "מרשם תושבים 1903–1931 (קטלוג בלבד)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208118?refererPlid=20136",
+      "Geni – ציר הזמן של האם / mother's timeline": "https://www.geni.com/people/Sura-Laja-Torner/6000000009344498717",
+      "Geni – אירוע הלידה של שלמה יעקב / birth event": "https://www.geni.com/profile/6000000009344755385/events/6000000009344755387"
+    },
+    "related": [
+      "WA-1919-M887-Torner",
+      "WA-Perel-Turner-Family",
+      "WA-YV-Turner-Shlomo832387",
+      "WA-YV-Turner-Sara840116",
+      "WA-YV-Turner-Jonas1506332",
+      "WA-1928-P14052-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183017",
+      "WA-YV-1183016"
+    ],
+    "signatures": "Jonas Torner · witnesses · civil registrar",
+    "transcript": null
+  },
+  {
+    "id": "WA-YV-15770225",
+    "title": [
+      "רישום גטו · משה אליהו הלפרן",
+      "Ghetto entry · Mojżesz Eljasz Halpern"
+    ],
+    "number": "15770225",
+    "kind": "summary",
+    "type": "R",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "halpern-mojzesz-eljasz-1931",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Halpern",
+      "Perel",
+      "Szulmajster"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Lodz Names · ghetto inhabitants 1940–1944 · Jerusalem 1994 · Yad Vashem 15770225 · accessed 26 Dec 2026",
+    "text": [
+      "יליד 10.5.1931, ילד; בגטו לודז׳ Gnesener Straße (Gnieźnieńska) 17 דירה 2. מסווג כמי שככל הנראה נרצח; המקור מעיד על כליאה, לא על מועד פטירה.",
+      "Born 10 May 1931, child; Łódź ghetto address Gnesener Straße (Gnieźnieńska) 17 apt. 2. Classified as presumably murdered; the entry attests to imprisonment, not a death date."
+    ],
+    "notes": [
+      "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+    ],
+    "related": [
+      "WA-1932-M680-Halpern",
+      "WA-YV-15770224",
+      "WA-YV-15770229",
+      "WA-YV-8789450"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/15770225"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "רישום הגטו לשנים 1940–1944 פורסם ב־1994; מועד עריכת הכרטיס או עדכונו לא ידוע.",
+        "Ghetto register 1940–1944 published in 1994; original card or update date unknown."
+      ],
+      "evidence": [
+        "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-15770224",
+    "title": [
+      "רישום גטו · הרש חנוך הלפרן",
+      "Ghetto entry · Hersz Henoch Halpern"
+    ],
+    "number": "15770224",
+    "kind": "summary",
+    "type": "R",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "henoch-halpern",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Halpern",
+      "Perel",
+      "Szulmajster"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Lodz Names · ghetto inhabitants 1940–1944 · Jerusalem 1994 · Yad Vashem 15770224 · accessed 26 Dec 2026",
+    "text": [
+      "יליד 19.12.1902; כתובת בגטו Gnesener Straße 17 דירה 2. מסווג כמי שככל הנראה נרצח.",
+      "Born 19 December 1902; ghetto address Gnesener Straße 17 apt. 2. Classified as presumably murdered."
+    ],
+    "notes": [
+      "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+    ],
+    "related": [
+      "WA-1932-M680-Halpern",
+      "WA-YV-15770225",
+      "WA-YV-15770229",
+      "WA-YV-8789450",
+      "WA-YV-Halpern-Henoch647049"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/15770224"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "רישום הגטו לשנים 1940–1944 פורסם ב־1994; מועד עריכת הכרטיס או עדכונו לא ידוע.",
+        "Ghetto register 1940–1944 published in 1994; original card or update date unknown."
+      ],
+      "evidence": [
+        "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-15770229",
+    "title": [
+      "רישום גטו · שרה מלכה הלפרן",
+      "Ghetto entry · Sura Malka Halpern"
+    ],
+    "number": "15770229",
+    "kind": "summary",
+    "type": "R",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "mala-szulmajster-halpern",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Halpern",
+      "Perel",
+      "Szulmajster"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Lodz Names · ghetto inhabitants 1940–1944 · Jerusalem 1994 · Yad Vashem 15770229 · accessed 26 Dec 2026",
+    "text": [
+      "ילידת 1911; כתובת בגטו Gnesener Straße 17 דירה 2. מסווגת כמי שככל הנראה נרצחה.",
+      "Born 1911; ghetto address Gnesener Straße 17 apt. 2. Classified as presumably murdered."
+    ],
+    "notes": [
+      "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+    ],
+    "related": [
+      "WA-1932-M680-Halpern",
+      "WA-YV-15770225",
+      "WA-YV-15770224",
+      "WA-YV-8789450",
+      "WA-YV-Halpern-Mala647128"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/15770229"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "רישום הגטו לשנים 1940–1944 פורסם ב־1994; מועד עריכת הכרטיס או עדכונו לא ידוע.",
+        "Ghetto register 1940–1944 published in 1994; original card or update date unknown."
+      ],
+      "evidence": [
+        "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-8789450",
+    "title": [
+      "דף עד · משה אליהו הלפרן, בן עשר",
+      "Page of Testimony · Moshe Eliahu Halpern, aged ten"
+    ],
+    "number": "8789450",
+    "kind": "testimony",
+    "type": "D",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "halpern-mojzesz-eljasz-1931",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "henoch-halpern",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "mala-szulmajster-halpern",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "henoch-halpern",
+          "mala-szulmajster-halpern"
+        ],
+        "children": [
+          "halpern-mojzesz-eljasz-1931"
+        ],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Halpern",
+      "Perel",
+      "Szulmajster"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Page of Testimony 8789450 · digital record · accessed 26 Dec 2026",
+    "text": [
+      "משה אליהו בן 10, בן גרשון חנוך ושרה לבית שולמייסטר, התגורר בלודז׳ לפני המלחמה ובמהלכה ונספה. עדות עדה זעירא. ללא מועד ומקום מוות.",
+      "Moshe Eliahu, age ten, son of Gershon Chanoch and Sara née Shulmeister, lived in Łódź before and during the war and was murdered. Testimony by Ada Zeira. No death date or place."
+    ],
+    "notes": [
+      "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+      "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+    ],
+    "related": [
+      "WA-1932-M680-Halpern",
+      "WA-YV-15770225",
+      "WA-YV-15770224",
+      "WA-YV-15770229",
+      "WA-YV-Halpern-Moshe8794340"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/8789450"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "עדות מאוחרת לאחר המלחמה; מועד מסירה מדויק לא נבדק, אין אפשרות לחשב את הפער.",
+        "Postwar testimony; exact submission date not verified, so reporting delay unknown."
+      ],
+      "evidence": [
+        "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.",
+        "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-1183018",
+    "title": [
+      "דף עד · יעקב שלמה טורנר (1920)",
+      "Page of Testimony · Yacob Shlomo Torner (1920)"
+    ],
+    "number": "1183018",
+    "kind": "testimony",
+    "type": "D",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "torner-jakub-szlama-1920",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Torner",
+      "Turner",
+      "Perel"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Page of Testimony 1183018 · digital record · accessed 26 Dec 2026",
+    "text": [
+      "יליד לודז׳ 1920, התגורר בעיר לפני המלחמה ובמהלכה ונספה; עדות אחיו. ללא מועד ומקום מוות מדויקים.",
+      "Born in Łódź in 1920, lived there before and during the war and was murdered; his brother submitted the testimony. No exact death date or place."
+    ],
+    "notes": [
+      "26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+    ],
+    "related": [
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183017",
+      "WA-YV-1183016",
+      "WA-1919-M887-Torner",
+      "WA-YV-Turner-Shlomo832387"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/1183018"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "עדות מאוחרת לאחר המלחמה; מועד מסירה מדויק לא נבדק, אין אפשרות לחשב את הפער.",
+        "Postwar testimony; exact submission date not verified, so reporting delay unknown."
+      ],
+      "evidence": [
+        "26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-1183017",
+    "title": [
+      "דף עד נוסף · יונאס טורנר",
+      "Additional Page of Testimony · Jonas Torner"
+    ],
+    "number": "1183017",
+    "kind": "testimony",
+    "type": "D",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "jonas-turner",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Torner",
+      "Turner",
+      "Perel"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Page of Testimony 1183017 · digital record · accessed 26 Dec 2026",
+    "text": [
+      "יליד לודז׳ 1896, סוחר, נספה בשואה לפי עדות בנו. ללא מועד ומקום מוות.",
+      "Born Łódź 1896, merchant, murdered in the Holocaust according to his son; no death date or place."
+    ],
+    "notes": [
+      "26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+    ],
+    "related": [
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183016",
+      "WA-1919-M887-Torner",
+      "WA-YV-Turner-Jonas1506332"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/1183017"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "עדות מאוחרת לאחר המלחמה; מועד מסירה מדויק לא נבדק, אין אפשרות לחשב את הפער.",
+        "Postwar testimony; exact submission date not verified, so reporting delay unknown."
+      ],
+      "evidence": [
+        "26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-1183016",
+    "title": [
+      "דף עד נוסף · לאה שרה טורנר לבית פרל",
+      "Additional Page of Testimony · Lea Sara Torner née Perl"
+    ],
+    "number": "1183016",
+    "kind": "testimony",
+    "type": "D",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "sara-turner",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "dp",
+        "role": "f",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Torner",
+      "Turner",
+      "Perel"
+    ],
+    "places": [
+      "Łódź",
+      "Auschwitz"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Page of Testimony 1183016 · digital record · accessed 26 Dec 2026",
+    "text": [
+      "לאה שרה לבית פרל, ילידת לודז׳ 1894 לפי העדות, בת דוד יוסף; התגוררה בלודז׳ ונספתה באושוויץ לפי בנה. אין תאריך פטירה.",
+      "Lea Sara née Perl, born Łódź 1894 according to testimony, daughter of David Josef; resided in Łódź and murdered at Auschwitz according to her son. Death date unknown."
+    ],
+    "notes": [
+      "26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+      "26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+    ],
+    "related": [
+      "WA-1921-B2712-Torner",
+      "WA-YV-1183018",
+      "WA-YV-1183017",
+      "WA-1919-M887-Torner",
+      "WA-YV-Turner-Sara840116"
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/1183016"
+    },
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "עדות מאוחרת לאחר המלחמה; מועד מסירה מדויק לא נבדק, אין אפשרות לחשב את הפער.",
+        "Postwar testimony; exact submission date not verified, so reporting delay unknown."
+      ],
+      "evidence": [
+        "26.12.2026: דף העד 1183018 שהגיש אחיו של יעקב שלמה טורנר מזהה את השם הכפול, יליד לודז׳ 1920, ומעיד כי נספה. אותו מוסר מסר דפי עד נפרדים על אביו יונאס ואמו לאה שרה פרל בת דוד יוסף (1183017, 1183016). תעודת לידה 2712/1921, נישואין 887/1919 ו־Geni מחזקים את הזיהוי; דף העד 832387 מציין 1922 ולכן אין לאחד רשומות לפני בירור. אין מועד ומקום פטירה של יעקב שלמה. שנת הלידה 1896 של יונאס ו־1894 של אמו בדפי העד החדשים אינן מתאימות בדיוק לגילי הנישואין; אין להכריע ללא תעודת לידה.",
+        "26 Dec 2026: Page of Testimony 1183018 submitted by his brother identifies Yacob Shlomo Torner, double name, born Łódź in 1920, and records his murder. The same informant reported his father Jonas and mother Lea Sara Perl daughter of David Josef (1183017, 1183016). Birth act 2712/1921, marriage act 887/1919 and Geni strongly corroborate identity; testimony 832387 reports 1922, so do not merge records before resolving the discrepancy. No exact death date or place for Yacob Shlomo. Jonas's 1896 and Lea Sara's 1894 birth years in the new testimonies conflict with marriage ages; no conclusion without birth acts."
+      ]
+    }
+  },
+  {
+    "id": "WA-1940-D-Szumiraj-PV654",
+    "type": "D",
+    "kind": "index",
+    "number": "PV-654",
+    "event": "1940-12-25",
+    "written": null,
+    "title": [
+      "רישום קבורה · אברהם בער שומיראי",
+      "Burial entry · Abram Ber Szumiraj"
+    ],
+    "people": [
+      {
+        "person": "abram-ber-szumiraj",
+        "role": "deceased",
+        "probable": true
+      },
+      {
+        "person": "lejb-szumiraj",
+        "role": "f",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Szumiraj",
+      "Bankier"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Museum of Family History · Łódź Ghetto Cemetery master burial list · Jewish community / Yad LeZehava · accessed 26 Dec 2026",
+    "text": [
+      "אברהם בער שומיראי בן לייב, נפטר 25.12.1940 בן 60, כ״ה בכסלו תש״א. חלקה P-V קבר 654.",
+      "Abram Ber Szumiraj son of Lajb, died 25 Dec 1940 age 60, 25 Kislev 5701. Section P-V grave 654."
+    ],
+    "notes": [
+      "הצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
+      "Very strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
+    ],
+    "links": {
+      "Museum of Family History – R–S burial list": "https://www.museumoffamilyhistory.com/ce/ghetto/lodz-ghetto-cemetery-R-S.htm",
+      "JewishGen – cemetery sections": "https://www.jewishgen.org/databases/cemetery/jowbrshow.php?ID=POL-02840"
+    },
+    "related": [
+      "WA-1921-M645",
+      "WA-1913-M725"
+    ],
+    "relations": [],
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "מועד הרישום המקורי אינו ידוע; הרשימה תומללה מאוחר יותר.",
+        "Original recording date unknown; list transcribed later."
+      ],
+      "evidence": [
+        "הצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
+        "Very strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
       ]
     }
   }
