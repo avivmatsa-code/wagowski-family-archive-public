@@ -854,5 +854,93 @@ const PEOPLE = {
   ],
   "aliases": "Fryda Freida Frajda",
   "geni": null
+ },
+ "kiwa-cymerman": {
+  "name": [
+   "קיבא (עקיבא) צימרמן",
+   "Kiwa (Akiva) Cymerman"
+  ],
+  "aliases": "Kiba Kiwe Akiba Zimmerman",
+  "geni": null
+ },
+ "chaya-cymerman": {
+  "name": [
+   "חיה צימרמן",
+   "Chaya Cymerman"
+  ],
+  "aliases": "Khaia Chaja Haja",
+  "geni": null
+ },
+ "frajda-zelda-cymerman": {
+  "name": [
+   "פריידה זלדה צימרמן",
+   "Frajda Zelda Cymerman"
+  ],
+  "aliases": "Frejda Zelda",
+  "geni": null
+ },
+ "rachmil-cymerman": {
+  "name": [
+   "רחמיל צימרמן",
+   "Rachmil Cymerman"
+  ],
+  "aliases": "Rachmiel Rakhmil",
+  "geni": null
+ },
+ "moshe-goldberg-father": {
+  "name": [
+   "משה גולדברג",
+   "Moshe Goldberg"
+  ],
+  "aliases": "Moszek Moses",
+  "geni": null
+ },
+ "chana-goldberg-mother": {
+  "name": [
+   "חנה גולדברג",
+   "Chana Goldberg"
+  ],
+  "aliases": "Khana Hana",
+  "geni": null
+ },
+ "zalma-cymerman": {
+  "name": [
+   "זלמה צימרמן",
+   "Zalma Cymerman"
+  ],
+  "aliases": "Zelma Zelman",
+  "geni": null
+ },
+ "urish-cymerman": {
+  "name": [
+   "אוריש צימרמן",
+   "Urisz Cymerman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "berl-cymerman": {
+  "name": [
+   "ברל צימרמן",
+   "Berl Cymerman"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "chana-cymerman": {
+  "name": [
+   "חנה צימרמן",
+   "Chana Cymerman"
+  ],
+  "aliases": "Cjmerman Hana",
+  "geni": null
+ },
+ "mosze-cymerman-1898": {
+  "name": [
+   "משה צימרמן (1898)",
+   "Mosze Cymerman (1898)"
+  ],
+  "aliases": "Moshe Moszek",
+  "geni": null
  }
 };
