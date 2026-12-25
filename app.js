@@ -35,7 +35,7 @@ const listNames=keys=>keys.sort((a,b)=>name(a).localeCompare(name(b),lang?'en':'
 function render(){
  [route,slug]=location.hash.slice(1).split('/');route=route||'records';
  document.documentElement.lang=lang?'en':'he';document.documentElement.dir=lang?'ltr':'rtl';
- $('header').innerHTML='<div class="bar"><a class="brand" href="#records"><span class="brand-mark" aria-hidden="true">✧</span><span class="brand-names">'+t('וגובסקי · פרל<br>צימרמן · גולדברג|Wagowski · Perel<br>Cymerman · Goldberg')+'</span></a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k===(byId[slug]?.type==='P'?'press':'records'))?'aria-current="page"':'')+' href="#'+k+'">'+t(v)+'</a>').join('')+'</nav><button id="lang">'+t('English|עברית')+'</button></div>';
+ $('header').innerHTML='<div class="bar"><a class="brand" href="#records"><span class="brand-mark" aria-hidden="true">✧</span><span class="brand-names">'+t('וגובסקי · פרל<br>צימרמן · גולדברג|Wagowski · Perel<br>Cymerman · Goldberg')+'</span></a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k===(byId[slug]?.type==='P'?'press':'records'))?'aria-current="page"':'')+' href="#'+(k==='tree'&&route==='person'&&Object.hasOwn(PEOPLE,slug)?'tree/'+esc(slug):k)+'">'+t(v)+'</a>').join('')+'</nav><button id="lang">'+t('English|עברית')+'</button></div>';
  $('#lang').onclick=()=>{lang=1-lang;try{localStorage.setItem('wagLang',lang)}catch{}render()};
  $('footer').innerHTML=''+t('וגובסקי · פרל · צימרמן · גולדברג|Wagowski · Perel · Cymerman · Goldberg')+' &nbsp; '+t('מהדורה ציבורית|Public edition')+' · <a href="#research">'+t('מקורות ושימוש|Sources and use')+'</a>';
  if(route==='doc'&&Object.hasOwn(byId,slug))documentPage(byId[slug]);
@@ -136,21 +136,30 @@ const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))
 function profile(k){
  const a=PEOPLE[k],origin=returnOrigins.get('#person/'+k),back=origin?.from||'#people',docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
  const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
- main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+(treeKeys().includes(k)?'<a class="ext" href="#tree/'+k+'">'+t('מיקום בעץ|View in tree')+'</a>':'')+'</div>'+
+ main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a>'+'</div>'+
  '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div>';
 }
 function tree(){
- const keys=treeKeys(),k=keys.includes(slug)?slug:'p';
+ const linked=treeKeys(),focused=!!slug&&Object.hasOwn(PEOPLE,slug),k=focused?slug:linked.includes('p')?'p':linked[0];
+ const keys=focused&&!linked.includes(k)?listNames([...linked,k]):linked;
  const node=id=>'<div class="node '+(k===id?'active':'')+'">'+person(id)+(id!==k?'<a class="branch" href="#tree/'+id+'">'+t('לענף|Explore')+' ↗</a>':'<small>'+t('במוקד|In focus')+'</small>')+'</div>';
  const branch=f=>'<section class="unit '+(f.probable?'doubt':'')+'"><div class="evidence">'+(f.probable?t('קשר משוער|Tentative link'):t('תימוכין|Evidence'))+' '+f.sources.map(id=>'<a href="#doc/'+id+'">'+code(byId[id])+'</a>').join(' ')+'</div><div class="couple">'+node(f.pair[0])+(f.pair[1]?'<i></i>'+node(f.pair[1]):'')+'</div>'+(f.children.length?'<div class="down"></div><div class="kids">'+f.children.map(id=>'<div>'+node(id)+'</div>').join('')+'</div>':'')+'</section>';
  const ancestors=families.filter(f=>f.children.includes(k)),unions=families.filter(f=>f.pair.includes(k));
- main.innerHTML='<h1>'+t('עץ המשפחה|Family tree')+'</h1><p>'+t('לחיצה על שם פותחת את דף האדם. בחרו ״לענף״ כדי לעבור דור. קו מקווקו מציין זיהוי משוער.|Select a name for records or Explore to change generations. Dashed lines mark tentative identifications.')+'</p>'+
+ main.innerHTML='<h1>'+t('עץ המשפחה|Family tree')+(focused?' · '+esc(name(k)):'')+'</h1>'+(focused?'<div class="line tree-return"><a class="return-link" href="#person/'+esc(k)+'">'+t('חזרה לאדם|Back to person')+'</a><a href="#tree">'+t('עץ המשפחה – מבט כללי|Family tree – overview')+'</a></div>':'')+'<p>'+t('לחיצה על שם פותחת את דף האדם. בחרו ״לענף״ כדי לעבור דור. קו מקווקו מציין זיהוי משוער.|Select a name for records or Explore to change generations. Dashed lines mark tentative identifications.')+'</p>'+
  '<div class="line controls">'+select('focus',t('ענף|Branch'),keys,name,k,false)+'<button id="less" aria-label="−">−</button><button id="actual"></button><button id="more">+</button>'+btnPrint()+'</div><div class="tree">'+
  (ancestors.length?'<h2>'+t('משפחת המוצא|Family of origin')+'</h2>'+ancestors.map(branch).join(''):'')+
- (unions.length?'<h2>'+t('זוגות וילדים|Couples and children')+'</h2>'+unions.map(branch).join(''):'')+'</div>';
+ (unions.length?'<h2>'+t('זוגות וילדים|Couples and children')+'</h2>'+unions.map(branch).join(''):'')+
+ (!ancestors.length&&!unions.length&&focused?'<section class="unit tree-isolated"><p>'+t('טרם תועד קשר משפחתי לאדם זה. אין להסיק מכך שלא היו קרובים.|No family relationships have been documented for this person yet. This does not mean they had no relatives.')+'</p>'+node(k)+'</section>':'')+'</div>';
  $('#focus').onchange=e=>location.hash='tree/'+e.target.value;
  const scale=n=>{zoom=Math.max(.55,Math.min(1.8,n));$('#actual').textContent=Math.round(zoom*100)+'%';$('.tree').style.zoom=zoom};
  $('#more').onclick=()=>scale(zoom+.15);$('#less').onclick=()=>scale(zoom-.15);$('#actual').onclick=()=>scale(1);scale(zoom);
+ if(focused)requestAnimationFrame(()=>{
+  if(route!=='tree'||slug!==k)return;
+  const box=$('.tree'),active=box?.querySelector('.node.active');
+  if(!active)return;
+  const bounds=box.getBoundingClientRect(),target=active.getBoundingClientRect();
+  if(target.left<bounds.left||target.right>bounds.right)box.scrollLeft+=(target.left+target.width/2-bounds.left-bounds.width/2)/zoom;
+ });
 }
 function research(){
  main.innerHTML='<h1>'+t('מחברת המחקר ומקורות|Research notebook')+'</h1><article><h2>'+t('אופן הקריאה|Reading the collection')+'</h2><p>'+t('התרגומים משמרים את הנוסח שנקרא, כולל סוגריים וספקות. רוב התרגומים לאנגלית נערכו מהעברית. בתאריכים כפולים מוצג בקטלוג התאריך הגרגוריאני. ≈ מציין תיארוך משוער, מקף מציין מידע חסר. כל דף פנקס מרכז עדכונים מתקופות שונות.|Translations preserve uncertain readings and brackets. Most English versions derive from the Hebrew. Catalogue dates use the Gregorian part of dual dates. ≈ indicates an estimate and a dash marks missing information. Registers span multiple updates.')+'</p><p>'+t('הערות המחקר מבוססות על השוואה בין הפריטים. זיהוי משוער בתפקיד אינו קביעה של זהות. קישורי GENI עוזרים בניווט ואינם תחליף למסמך. סינון שנה כולל גם שנים המוזכרות בפנקסים.|Research notes compare sources. A tentative role match does not establish identity. GENI links aid navigation. The year filter also includes selected register years.')+'</p><section class="terms"><h2>'+t('מקורות ושימוש|Sources and use')+'</h2><p>'+t('עשר התעודות המצולמות מלודז׳ הן קטעים מסריקות באדיבות החברה הגנאלוגית הפולנית וארכיון המדינה בלודז׳. הן מוצגות ללימוד ולחקר המשפחה. בכל דף יש ייחוס וקישור לסריקה המלאה. יש לבדוק את תנאי המקור לפני שימוש נוסף.|Ten Łódź records are shown as details from scans provided by the Polish Genealogical Society and the State Archive in Łódź for family research and education. Each record credits and links to the full source. Check the provider’s terms before further use.')+'</p><div class="links">'+ext('https://geneteka.genealodzy.pl/inscription/data/ogenetece.php','PTG · Metryki')+ext('https://www.szukajwarchiwach.gov.pl/ponowne-wykorzystanie','Archiwa Państwowe')+ext('https://articles.familysearch.org/hc/en-us/articles/41672056350235-Do-I-have-a-legal-right-to-use-images-I-find-on-FamilySearch','FamilySearch')+'</div><p>'+t('צילומי מיקרופילם, כרטיסי מפקד ומרשמים שהיתר פרסומם טרם אומת נשמרים באוסף הפרטי. שלושה עמודים מן הספר Stary cmentarz żydowski w Łodzi (1938) מוצגים כאן לאחר אימות סימון נחלת הכלל בקטלוגי הספריות. התרגומים, התמציות וההפניות מוצגים לפי סוג המקור. לרשימת קזרנה דוסין מובא קישור בלבד. תמציות מהעיתונות מבוססות על תקריבים או טקסט מאונדקס, כמסומן בכל פריט.|Microfilm, census and register images whose publication rights have not been verified remain in the private collection. Three pages of Stary cmentarz żydowski w Łodzi (1938) are reproduced following verification of the public-domain designation in library catalogues. Each entry identifies whether it presents a translation, a summary or a reference. The Kazerne Dossin list is linked only. Press summaries distinguish supplied clippings from indexed text.')+'</p></section><h2>'+t('תיקונים והצלבות|Revisions and comparisons')+'</h2>'+
@@ -169,7 +178,9 @@ document.addEventListener('click',e=>{
  if(!a)return;
  const to=a.getAttribute('href'),from=viewHash(),previous=returnOrigins.get(from);
  if(previous?.from===to)return;
- if(a.closest('#results,.timeline')&&(/^#(?:doc|person)\//).test(to)){
+ if(route==='person'&&to==='#tree/'+slug){
+  returnOrigins.set(to,{from,href:to,index:0,offset:0,y:scrollY});
+ }else if(a.closest('#results,.timeline')&&(/^#(?:doc|person)\//).test(to)){
   returnOrigins.set(to,{from,href:to,index:rowLinks(to).indexOf(a),offset:a.getBoundingClientRect().top,y:scrollY});
  }else if(route==='doc'&&to.startsWith('#doc/')&&previous){
   returnOrigins.set(to,previous);
