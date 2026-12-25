@@ -187,3 +187,13 @@ footer a,.terms a{text-decoration:underline;text-underline-offset:4px}
 .filter-panel .filters{margin:0;padding:12px 16px 16px;border-top:1px solid var(--line)}
 @media(max-width:700px){.filter-panel{margin-top:18px}.filter-panel summary{padding:10px 12px}.filter-panel .filters{padding:12px}}
 @media print{.filter-panel{display:none!important}}
+
+/* Clear active section and concise person record summaries */
+nav{gap:5px;padding:5px;border:1px solid var(--line);border-radius:10px;background:var(--sage)}
+nav a{display:block;text-align:center;padding:10px 15px;border:1px solid transparent;border-radius:7px;font-weight:700;line-height:1.25;white-space:nowrap}
+nav a:hover{background:var(--white);border-color:var(--line);color:var(--ink)}
+nav a[aria-current="page"]{background:var(--ink);color:var(--white);border-color:var(--ink);box-shadow:0 2px 5px rgba(25,61,59,.16)}
+nav a:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+.grid .person-docs{font-size:13px;font-weight:400;color:var(--ink);margin-top:9px;padding-top:8px;border-top:1px solid var(--line);margin-inline-end:-34px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:900px){nav{justify-content:space-between}nav a{flex:1 1 auto;padding:10px 8px}}
+@media(max-width:700px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}nav a{white-space:normal;min-width:0;padding:10px 4px;font-size:14px}.grid .person-docs{margin-inline-end:-33px}}
