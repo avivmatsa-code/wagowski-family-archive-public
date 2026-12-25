@@ -32,8 +32,8 @@ const MISSING = [
   "Hersz Aba Bankier · original 1850/99 birth and marriage to Frimet (Gutman?) · mother Rywka and maiden-name conflict"
  ],
  [
-  "לידת שעיה (סלק) בנקר 1917; מקורות לידות אברהם (3401A/1920) ואהרן (2581/1921) · בירור קשר מדויק לצמיר",
-  "Szyja (Salek) Bankier birth 1917; brothers’ original acts 3401A/1920 and 2581/1921 · confirm Zamir kinship"
+  "הקשר המדויק בנקר–צמיר · נישואי הרש אבא ופרימט ומקור לידה 99/1850; מקור נישואי 12/1881. שלוש לידות בני עמנואל אותרו.",
+  "Exact Bankier–Zamir kinship · Hersz Aba/Frimet marriage, original 99/1850 birth and original 12/1881 marriage; all three sons’ births found."
  ],
  [
   "לידת רחל שומיראי באוזורקוב או גלובנו, 1883 · סתירה בין מקור נישואין לעץ Ancestry",

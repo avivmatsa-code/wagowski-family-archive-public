@@ -7413,8 +7413,8 @@ const RECORDS = [
    "Recorded in Łódź on 16/29 September 1913 at 11 a.m. Deputy rabbi Icek Menachem Segal, with witnesses Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, declared that the previous evening, 15/28 September at 8 p.m., a religious wedding was solemnized between Motek Cymerman, bachelor aged 23, merchant born and permanently registered in Garwolin, living in Łódź, son of Kiwa (second given name tentatively Mela) and Chaja née Liebhaber/Libhaber (tentative reading), and Frajda Goldberg, maiden aged 24, born and permanently registered in Przedbórz and living in Łódź with her mother, daughter of the late Moszek and Chana née Bankier. Banns recorded on 10, 17 and 24 August. No prenuptial agreement."
   ],
   "notes": [
-   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.",
-   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta."
+   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
+   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
   ],
   "links": {
    "Metryki – original act 728": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=728-729.jpg",
@@ -7436,7 +7436,10 @@ const RECORDS = [
    "WA-1913-M725",
    "WA-1850-B99-Bankier",
    "WA-Bankier-Salek-Family",
-   "WA-1921-M246"
+   "WA-1921-M246",
+   "WA-1917-B2098-Bankier",
+   "WA-1920-B3401A-Bankier",
+   "WA-1921-B2581-Bankier"
   ],
   "researchAssessment": {
    "delay": [
@@ -7444,8 +7447,8 @@ const RECORDS = [
     "One day from ceremony to registration."
    ],
    "evidence": [
-    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.",
-    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta."
+    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
+    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
    ]
   }
  },
@@ -8070,8 +8073,8 @@ const RECORDS = [
    "Recorded in Łódź on 16/29 September 1913 at ten in the morning. Deputy local rabbi Icek Menachem Segal appeared with Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, and declared that the preceding evening at seven a religious marriage was solemnized between Emanuel Banker, bachelor aged 27, born in Przedbórz, son of the late Hersz Aba and Frimet née Gutman (tentative reading), spouses Banker, permanently registered in Przedbórz and actually living in Łódź; and Rachla Szumeraj, maiden aged 30, born in Ozorków, daughter of Lejb and Chaja Sura née Jakubowicz, spouses Szumeraj, permanently registered in Ozorków and living in Łódź with her parents. Banns in the Łódź synagogue on 15, 22 and 29 July as written. No prenuptial agreement. Read and signed; a note at the end concerns a deletion in the ninth line."
   ],
   "notes": [
-   "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.",
-   "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace."
+   "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
+   "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
   ],
   "links": {
    "Metryki – original act 725": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=724-725.jpg",
@@ -8089,7 +8092,8 @@ const RECORDS = [
    "WA-Bankier-Salek-Family",
    "WA-1921-B2581-Bankier",
    "WA-1920-B3401A-Bankier",
-   "WA-1921-M645"
+   "WA-1921-M645",
+   "WA-1917-B2098-Bankier"
   ],
   "researchAssessment": {
    "delay": [
@@ -8097,8 +8101,8 @@ const RECORDS = [
     "One day from ceremony to registration."
    ],
    "evidence": [
-    "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.",
-    "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace."
+    "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
+    "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
    ]
   },
   "places": [
@@ -8215,22 +8219,22 @@ const RECORDS = [
    {
     "person": "emanuel-bankier",
     "role": "f",
-    "probable": true
+    "probable": false
    },
    {
     "person": "rachla-szumiraj-bankier",
     "role": "m",
-    "probable": true
+    "probable": false
    },
    {
     "person": "hersz-abram-bankier",
     "role": "a",
-    "probable": true
+    "probable": false
    },
    {
     "person": "aron-bankier",
     "role": "a",
-    "probable": true
+    "probable": false
    }
   ],
   "relations": [
@@ -8244,17 +8248,17 @@ const RECORDS = [
      "hersz-abram-bankier",
      "aron-bankier"
     ],
-    "probable": true
+    "probable": false
    }
   ],
-  "source": "Geni · public historical family profile; Ancestry member tree; family testimony (December 2026); JRI-Poland",
+  "source": "Original Łódź birth acts 3401A/1920, 2098/1917, 2581/1921 · Geni historical tree · family recollection 25 Dec 2026",
   "text": [
-   "בעץ Geni שעיה בנקר נולד בפולין ב־1917 ונפטר בישראל ב־2000 בגיל 82. אמו רחל/רוזה שומיראי (1883–1942), ושני אחיו הרש אברהם (1914 לפי העץ) ואהרן (1921). עץ Ancestry מזהה את אבי השלושה כעמנואל בנקר (1885–1943). השם המלא שם נכתב Szyja Jehoszua Banker. זיכרון משפחתי ופרט מזהה שנבדק מחזקים את הזיהוי. פרטי צאצאים חיים אינם מוצגים.",
-   "The Geni tree lists Szyja Bankier born in Poland in 1917 and deceased in Israel in 2000 aged 82. Mother Rachla/Roza Szumiraj (1883–1942), brothers Hersz Abram (1914 according to the tree) and Aron (1921). The Ancestry tree identifies their father as Emanuel Banker (1885–1943) and names Szyja Jehoszua Banker. Family recollection and a corroborating identifying detail strengthen the identification. Living descendants are excluded."
+   "שלוש תעודות לידה מקוריות מזהות את שלושת בניהם של עמנואל בנקר ורחל לבית שומיראי: הרש אברהם (24.6.1914), שייע, המכונה סלק (2.4.1917), ואהרן (29.7.1921), כולם ילידי לודז׳. עץ Geni מציין פטירת שייע בישראל ב־2000. אביב זוכר את סלק כקרוב של משה צמיר ומאשר פרט מזהה נוסף, שאינו מוצג לצורך פרטיות צאצאים חיים.",
+   "Three original birth acts identify the sons of Emanuel Bankier and Rachla née Szumiraj: Hersz Abram (24 Jun 1914), Szyja, known as Salek (2 Apr 1917), and Aron (29 Jul 1921), all born in Łódź. Geni records Szyja's death in Israel in 2000. Aviv recalls Salek as a relative of Moshe Zamir and confirmed an additional identifying detail, omitted to protect living descendants."
   ],
   "notes": [
-   "נישואי 725/1913 מאמתים את הזוג; שני אינדקסי הלידה בלודז׳ קושרים את אברהם ואהרן לאב בשם עמנואל. תעודת לידת שעיה טרם נמצאה. אין להציג את תאריכי העץ כתאריכי מקור אזרחי.",
-   "Act 725/1913 confirms the couple; two Łódź birth indexes link Abram and Aron to a father named Emanuel. Szyja’s birth act remains missing. Tree dates are not civil-record dates."
+   "25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
+   "25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
   ],
   "links": {
    "Geni – Salek": "https://www.geni.com/people/Szyja-Bankier/6000000109833734981",
@@ -8267,16 +8271,17 @@ const RECORDS = [
    "WA-1850-B99-Bankier",
    "WA-1921-B2581-Bankier",
    "WA-1920-B3401A-Bankier",
-   "WA-1913-M728"
+   "WA-1913-M728",
+   "WA-1917-B2098-Bankier"
   ],
   "researchAssessment": {
    "delay": [
-    "העדות המשפחתית בשנת 2026; העצים נערכו מאוחר יותר. אין תאריך רישום אזרחי ללידה ולפטירה.",
-    "Family recollection reported in 2026; trees compiled later. No civil birth/death registration dates established."
+    "תעודות הלידה נרשמו באיחור של 2,329, 273 ו־64 ימים, בהתאמה. עדות משפחתית בשנת 2026.",
+    "Births registered after 2,329, 273 and 64 days respectively. Family recollection reported in 2026."
    ],
    "evidence": [
-    "העדות האישית מאשרת פרט מזהה; העצים עשויים להיות תלויים זה בזה, אינם ראיות עצמאיות. המסמכים 725/1913 ו־JRI לידות האחים מחזקים את זיהוי המשפחה; טרם הושלמה שרשרת הראיות לכל הדורות.",
-    "Family recollection confirms an identifying detail; trees may be dependent, not independent proof. Act 725/1913 and JRI birth indexes corroborate the family; chain not fully proven."
+    "25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
+    "25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
    ]
   },
   "places": [
@@ -8301,59 +8306,87 @@ const RECORDS = [
    "Birth of Aron Bankier"
   ],
   "type": "B",
-  "kind": "index",
+  "kind": "primary",
   "number": "2581",
-  "event": "1921",
-  "written": "1921",
+  "event": "1921-07-29",
+  "written": "1921-10-01",
   "people": [
    {
     "person": "aron-bankier",
     "role": "child",
-    "probable": true
+    "probable": false
    },
    {
     "person": "emanuel-bankier",
     "role": "f",
+    "probable": false
+   },
+   {
+    "person": "rachla-szumiraj-bankier",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "motel-cymerman",
+    "role": "w",
     "probable": true
    }
   ],
-  "relations": [],
-  "source": "JRI-Poland · Łódź · Birth register 1921 #2581 · accessed 2026-12-25",
+  "relations": [
+   {
+    "pair": [
+     "emanuel-bankier",
+     "rachla-szumiraj-bankier"
+    ],
+    "children": [
+     "aron-bankier"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · fonds 1568 · 1921ac · p.143 · act 2581 · Metryki / PTG · accessed 2026-12-25",
   "text": [
-   "אינדקס לידה מס׳ 2581 בפנקס לודז׳ משנת 1921; האב עמנואל בנקר. האם אינה מצוינת באינדקס. העץ המשפחתי נותן שנת לידה 1921.",
-   "Łódź birth register 1921 index no. 2581 lists father Emanuel Bankier; mother not indexed. Family tree gives birth year 1921."
+   "נרשם בלודז׳ ב־1 באוקטובר 1921. התייצב עמנואל בנקר, אורג בן 35, יהודי, תושב קבע פשדבוז׳ המתגורר בלודז׳. בנוכחות מיכאל שטרן (Sztern) בן 25 ומרדכה צימרמן (Mordka Cymerman) בן 30, שניהם סוחרים מקומיים, הציג בן שנולד בלודז׳ ב־29 ביולי 1921 בשעה שש בבוקר מאשתו רחל לבית שומיראי, בת 38. לילד ניתן השם אהרן (Aron). הרישום התעכב מסיבות משפחתיות, הוקרא ונחתם בידי הפקיד והמופיעים.",
+   "Registered in Łódź on 1 October 1921. Emanuel Bankier, a weaver (35), Jewish, permanently registered in Przedbórz and resident in Łódź, appeared before the registrar in the presence of Michał Sztern (25) and Mordka Cymerman (30), both local merchants. He presented a son born in Łódź on 29 July 1921 at 6 a.m. to his wife Rachla née Szumeraj (38). Named Aron. The act was delayed for family reasons, read and signed by registrar and appearing parties."
   ],
   "notes": [
-   "שנת הפנקס תואמת את שנת הלידה בעץ. יש לאתר את המקור.",
-   "Register year agrees with tree birth year; seek original."
+   "ממצא מרכזי: העד מרדכה צימרמן בן 30, סוחר בלודז׳, מתאים למוטל צימרמן יליד גרבולין סביב 1890, סוחר בלודז׳ בן 23 בנישואי 728/1913. חתימת העד נראית M. Cymerman. זהו קשר תיעודי משמעותי נוסף בין המשפחות, שמונה שנים לאחר החופות באותו ערב. זיהוי העד כמוטל סביר מאוד, אך שם, גיל ומקצוע אינם הוכחה מוחלטת. העדות אינה מכריעה את דרגת הקרבה; מקורות 99/1850 ו־12/1881 עדיין נדרשים.",
+   "Key discovery: witness Mordka Cymerman (30), a Łódź merchant, matches Motek Cymerman born Garwolin circa 1890, merchant aged 23 in marriage 728/1913. Signature appears M. Cymerman. A meaningful additional documentary link between the families eight years after their same-evening weddings. Identification as Motek is highly plausible, not proven by name, age and occupation alone. Witnessing does not establish exact degree of kinship; originals 99/1850 and 12/1881 still needed."
   ],
   "links": {
-   "JRI – direct birth index": "https://jri-poland.org/record?id=ff16ade5-29fd-440d-8be8-83f5e7fbba55"
+   "Metryki – original birth act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ac&kt=1&plik=2581.jpg",
+   "JRI – direct birth index": "https://jri-poland.org/record?id=ff16ade5-29fd-440d-8be8-83f5e7fbba55",
+   "Geni – Aron": "https://www.geni.com/people/Aron-Banker/6000000001072320012"
   },
   "related": [
    "WA-Bankier-Salek-Family",
    "WA-1913-M725",
+   "WA-1913-M728",
+   "WA-1917-B2098-Bankier",
    "WA-1920-B3401A-Bankier"
   ],
   "researchAssessment": {
    "delay": [
-    "שנת הפנקס בלבד; אין תאריכים מדויקים לקביעת עיכוב.",
-    "Register year only; exact dates unavailable for a delay calculation."
+    "64 ימים (חודשיים ושלושה ימים); סיבות משפחתיות נכתבו במפורש.",
+    "64 days (two months and three days); family reasons explicitly stated."
    ],
    "evidence": [
-    "שם האב והשנה מתאימים לענף; שם האם ומועד הלידה לא ידועים מהאינדקס.",
-    "Father’s name and chronology fit the branch; mother and exact event date are not supplied."
+    "האב הציג את הילד וחתם; ההורים תואמים את 725/1913 ואת לידות 2098/1917 ו־3401A/1920. העד מרדכה צימרמן מתאים בגילו, שמו ומקצועו למוטל מתעודה 728/1913; ראיה נוספת לקשר בין המשפחות. יש להשוות חתימות ותעודות קרבה לפני זיהוי סופי.",
+    "Father presented child and signed; parents match 725/1913 and births 2098/1917, 3401A/1920. Witness Mordka Cymerman matches Motek of 728/1913 by age, name and profession, additional evidence connecting the families. Compare signatures and kinship records before definitive identification."
    ]
   },
   "places": [
-   "Łódź"
+   "Łódź",
+   "Przedbórz"
   ],
   "families": [
-   "Bankier"
+   "Bankier",
+   "Szumiraj",
+   "Cymerman"
   ],
-  "scan": null,
+  "scan": "scans/WA-1921-B2581-Bankier.jpg",
   "transcript": null,
-  "signatures": null
+  "signatures": "E. Banker · M. Stern · M. Cymerman (reading) · civil registrar"
  },
  {
   "id": "WA-1920-B3401A-Bankier",
@@ -8362,59 +8395,85 @@ const RECORDS = [
    "Registration of birth of Hersz Abram Bankier"
   ],
   "type": "B",
-  "kind": "index",
+  "kind": "primary",
   "number": "3401A",
-  "event": null,
-  "written": "1920",
+  "event": "1914-06-24",
+  "written": "1920-11-08",
   "people": [
    {
     "person": "hersz-abram-bankier",
     "role": "child",
-    "probable": true
+    "probable": false
    },
    {
     "person": "emanuel-bankier",
     "role": "f",
+    "probable": false
+   },
+   {
+    "person": "rachla-szumiraj-bankier",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "lejb-szumiraj",
+    "role": "w",
     "probable": true
    }
   ],
-  "relations": [],
-  "source": "JRI-Poland · Łódź · Birth register 1920 #3401A · accessed 2026-12-25",
+  "relations": [
+   {
+    "pair": [
+     "emanuel-bankier",
+     "rachla-szumiraj-bankier"
+    ],
+    "children": [
+     "hersz-abram-bankier"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · fonds 1568 · 1920ag · p.897 · act 3401A · Metryki / PTG · accessed 2026-12-25",
   "text": [
-   "אינדקס לידה מס׳ 3401A בפנקס לודז׳ משנת 1920; האב עמנואל בנקר. האם אינה מצוינת באינדקס. העץ המשפחתי נותן שנת לידה 1914.",
-   "Łódź birth register 1920 index no. 3401A lists father Emanuel Bankier; mother not indexed. Family tree gives birth year 1914."
+   "נרשם בלודז׳ ב־8 בנובמבר 1920. התייצב עמנואל בנקר, פועל בן 35, יהודי, תושב קבע פשדבוז׳ המתגורר בלודז׳. בנוכחות אברהם בורנשטיין (Borensztajn, קריאה מסויגת) בן 35 ולייב שומיראי בן 65, שניהם פועלים תושבי לודז׳, הציג בן שנולד בלודז׳ ב־24 ביוני 1914 בשעה שש בבוקר מאשתו רחל לבית שומיראי, בת 37. לילד ניתנו השמות הרש אברהם. הרישום התעכב מסיבות משפחתיות, הוקרא ונחתם בידי הפקיד והמופיעים.",
+   "Registered in Łódź on 8 November 1920. Emanuel Bankier, worker (35), Jewish, permanently registered in Przedbórz and resident in Łódź, appeared before the civil registrar in the presence of Abram Borensztajn (tentative reading, 35) and Lajb Szumeraj (65), both local workers. He presented a son born in Łódź on 24 June 1914 at 6 a.m. to his wife Rachla née Szumeraj (37). Named Hersz Abram. The act was delayed for family reasons, read and signed by registrar and appearing parties."
   ],
   "notes": [
-   "פער בין שנת הלידה 1914 בעץ לשנת הפנקס 1920; ייתכן רישום מאוחר, אין לקבוע עיכוב בלי המקור.",
-   "Birth year 1914 in the tree versus 1920 register may reflect late registration, not confirmed without original."
+   "המקור מאמת שנת 1914 בעץ ומוסיף תאריך מדויק; שנת הפנקס 1920 אינה שנת לידה. שני ההורים תואמים את נישואי 725/1913 ולידות שייע ואהרן. לייב שומיראי, כנראה אבי רחל, עד גם בלידת שייע (בן 63 ב־1917 ו־65 ב־1920). זו דוגמה לרישום באיחור של יותר משש שנים.",
+   "Original confirms tree birth year 1914 and exact date; the 1920 register year is not birth year. Parents match marriage 725/1913 and Szyja/Aron births. Lajb Szumiraj, likely Rachla’s father, also witnessed Szyja’s registration (63 in 1917, 65 in 1920). A documented delay of over six years."
   ],
   "links": {
+   "Metryki – original birth act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1920ag&kt=1&plik=3401.jpg",
    "JRI – direct birth index": "https://jri-poland.org/record?id=8d27cbfc-179c-48a3-b7ef-0e485923d3a9"
   },
   "related": [
    "WA-Bankier-Salek-Family",
    "WA-1913-M725",
+   "WA-1913-M728",
+   "WA-1917-B2098-Bankier",
    "WA-1921-B2581-Bankier"
   ],
   "researchAssessment": {
    "delay": [
-    "לא ניתן לחשב; אפשרות לרישום מאוחר בכשש שנים, לא הוכחה.",
-    "Cannot calculate; possible late registration around six years, not proven."
+    "2,329 ימים (שש שנים, ארבעה חודשים ו־15 ימים); סיבות משפחתיות נכתבו במפורש.",
+    "2,329 days (six years, four months and 15 days); family reasons explicitly stated."
    ],
    "evidence": [
-    "שם האב והשנה מתאימים לענף; שם האם ומועד הלידה לא ידועים מהאינדקס.",
-    "Father’s name and chronology fit the branch; mother and exact event date are not supplied."
+    "האב הציג את הילד וחתם; ראיה ראשונית חזקה להורות, אך תאריך הלידה דווח יותר משש שנים לאחר מכן. 2098/1917 ו־2581/1921 מאמתות את צירוף ההורים. אינדקס JRI ועץ המשפחה אינם תחליף למקור.",
+    "Father presented child and signed, strong primary parentage evidence; birth date reported over six years later. Acts 2098/1917 and 2581/1921 corroborate the parental pair. Index and tree do not replace primary source."
    ]
   },
   "places": [
-   "Łódź"
+   "Łódź",
+   "Przedbórz"
   ],
   "families": [
-   "Bankier"
+   "Bankier",
+   "Szumiraj"
   ],
-  "scan": null,
+  "scan": "scans/WA-1920-B3401A-Bankier.jpg",
   "transcript": null,
-  "signatures": null
+  "signatures": "E. Banker · A. Borensztajn (?) · L. Szumeraj · civil registrar"
  },
  {
   "id": "WA-1864-M34-Bankier",
@@ -11890,5 +11949,93 @@ const RECORDS = [
    ]
   },
   "withheld": true
+ },
+ {
+  "id": "WA-1917-B2098-Bankier",
+  "title": [
+   "לידת שעיה (סלק) בנקר",
+   "Birth of Szyja (Salek) Bankier"
+  ],
+  "type": "B",
+  "kind": "primary",
+  "number": "2098",
+  "event": "1917-04-02",
+  "written": "1917-12-31",
+  "people": [
+   {
+    "person": "szyja-salek-bankier",
+    "role": "child",
+    "probable": false
+   },
+   {
+    "person": "emanuel-bankier",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "rachla-szumiraj-bankier",
+    "role": "motherDeclarant",
+    "probable": false
+   },
+   {
+    "person": "lejb-szumiraj",
+    "role": "w",
+    "probable": true
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "emanuel-bankier",
+     "rachla-szumiraj-bankier"
+    ],
+    "children": [
+     "szyja-salek-bankier"
+    ],
+    "probable": false
+   }
+  ],
+  "source": "Łódź State Archive · fonds 1568 · 1917af · vol. V · p.293 · act 2098 · Metryki / PTG · accessed 2026-12-25",
+  "text": [
+   "נרשם בלודז׳ ב־31 בדצמבר 1917. בפני פקיד המעמד האזרחי התייצבה רחל בנקר לבית שומיראי (Szumeraj), בת 34, יהודייה תושבת לודז׳, בנוכחות לייב שומיראי בן 63 ויונאס לבקוביץ׳ בן 37, שניהם סוחרים תושבי לודז׳. היא הציגה ילד שנולד בלודז׳ ב־2 באפריל 1917 בשעה 11 בבוקר, לה ולבעלה עמנואל בנקר, אורג בן 31, תושב קבע באוזורקוב, שנעדר מלודז׳ בזמן עריכת התעודה. לילד ניתן השם שייע (Szyja). הרישום התעכב מסיבות משפחתיות, הוקרא ונחתם בידי הפקיד והמופיעים. הערה בסוף הנוסח הפולני מתקנת את המילה ״נקבה״ ל״זכר״; הנוסח הגרמני מציין זכר.",
+   "Registered in Łódź on 31 December 1917. Rachla Bankier née Szumeraj (34), Jewish and resident in Łódź, appeared before the civil registrar in the presence of Lajb Szumiraj (63) and Jonas Lewkowicz (37), both merchants resident in Łódź. She presented a child born there on 2 April 1917 at 11 a.m. to her and her husband Emanuel Bankier, a weaver (31), permanently registered in Ozorków and absent from Łódź when the act was drawn up. Named Szyja. The act was delayed for family reasons, read and signed by registrar and appearing parties. A correction at the end of the Polish text replaces “female” with “male”; the German text states male."
+  ],
+  "notes": [
+   "מקור חתום שמזהה את הורי שייע כמו בנישואי 725/1913 ובעץ Geni. התעודה מדייקת את הלידה בלודז׳ ולא רק בפולין. האם התייצבה עם הילד; האב נעדר. לייב שומיראי הוא כנראה אבי רחל. בניגוד ל־725/1913 וללידות שני אחיו, האב מתואר כאן כתושב קבע באוזורקוב ולא בפשדבוז׳. לא ברור אם המרשם השתנה או הדיווח שגוי. הקרבה לצמיר טרם הוכרעה.",
+   "Signed original identifies parents as in marriage 725/1913 and Geni, specifies Łódź rather than simply Poland. Mother appeared with child, father absent. Lajb is likely Rachla’s father. Unlike marriage and brothers’ records, Emanuel’s permanent residence is Ozorków, not Przedbórz; change or reporting error unresolved. Exact kinship to Zamir remains open."
+  ],
+  "links": {
+   "Metryki – original birth act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1917af&kt=1&plik=2097-2098.jpg",
+   "Metryki – alphabetic index p.16": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1917al&kt=1&plik=SkU-009.jpg",
+   "Geni – Salek": "https://www.geni.com/people/Szyja-Bankier/6000000109833734981"
+  },
+  "related": [
+   "WA-Bankier-Salek-Family",
+   "WA-1913-M725",
+   "WA-1913-M728",
+   "WA-1920-B3401A-Bankier",
+   "WA-1921-B2581-Bankier"
+  ],
+  "researchAssessment": {
+   "delay": [
+    "273 ימים (כמעט תשעה חודשים); סיבות משפחתיות כתובות במפורש.",
+    "273 days (almost nine months); family reasons explicitly stated."
+   ],
+   "evidence": [
+    "דיווח ישיר של האם וחתימתה והצגת הילד. 3401A/1920 ו־2581/1921 מאמתות את האחים מאותם הורים; 725/1913 מאמתת נישואי ההורים. העץ מספק את זהותו המאוחרת של סלק, לא תאריך לידה מדויק.",
+    "Direct report and signature of the mother, child presented. Acts 3401A/1920 and 2581/1921 establish siblings from the same parents; 725/1913 establishes their marriage. Geni supplies Salek’s later identity, not the precise birth date."
+   ]
+  },
+  "places": [
+   "Łódź",
+   "Ozorków"
+  ],
+  "families": [
+   "Bankier",
+   "Szumiraj"
+  ],
+  "scan": "scans/WA-1917-B2098-Bankier.jpg",
+  "transcript": null,
+  "signatures": "R. Banker · L. Szumiraj · J. Lewkowicz · civil registrar"
  }
 ];
