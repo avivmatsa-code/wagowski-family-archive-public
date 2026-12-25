@@ -845,7 +845,7 @@ const PEOPLE = {
       "Motel Cymerman"
     ],
     "aliases": "Mordka Mordechaj Motek Zimmermann Zimmerman Cymmerman Cimerman",
-    "geni": null
+    "geni": "https://www.geni.com/people/Mordka-Motel-Cymerman/6000000008434482474"
   },
   "frida-goldberg": {
     "name": [
@@ -861,7 +861,7 @@ const PEOPLE = {
       "Kiwa (Akiva) Cymerman"
     ],
     "aliases": "Kiba Kiwe Akiba Zimmerman",
-    "geni": null
+    "geni": "https://www.geni.com/people/Kiwa-Cymerman/6000000008434789219"
   },
   "chaya-cymerman": {
     "name": [
@@ -885,7 +885,7 @@ const PEOPLE = {
       "Rachmil Cymerman"
     ],
     "aliases": "Rachmiel Rakhmil",
-    "geni": null
+    "geni": "https://www.geni.com/people/Rachmil-Cymerman/6000000108667259888"
   },
   "moshe-goldberg-father": {
     "name": [
@@ -1621,6 +1621,94 @@ const PEOPLE = {
       "Jakub Szlama Torner (b. 1920)"
     ],
     "aliases": "Jakob Shlomo Turner",
+    "geni": "https://www.geni.com/people/Szlomo-Torner/6000000009344755385"
+  },
+  "gitla-frajda-orbach": {
+    "name": [
+      "גיטלה פריידלה אורבך",
+      "Gitla Frajdla Orbach"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "litman-orbach": {
+    "name": [
+      "ליטמן אורבך",
+      "Litman Orbach"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "hanna-chawa-jakubowicz-orbach": {
+    "name": [
+      "חנה או חוה אורבך לבית יעקובוביץ׳",
+      "Hanna / Chawa Orbach née Jakubowicz"
+    ],
+    "aliases": "uncertain given name",
+    "geni": null
+  },
+  "mosiek-bankier-1849": {
+    "name": [
+      "משה בנקר (נישואין 1849)",
+      "Mosiek Bankier (married 1849)"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "fraydla-rezyla-fiszauff": {
+    "name": [
+      "פריידלה רייזלה פישאוף",
+      "Fraydla Rezyla Fiszauff"
+    ],
+    "aliases": "Fiszhof Fiszhauf",
+    "geni": null
+  },
+  "szlama-fiszauff": {
+    "name": [
+      "שלמה פישאוף",
+      "Szlama Fiszauff"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "szejndla-herszlikowicz": {
+    "name": [
+      "שיינדלה פישאוף לבית הרשלקוביץ׳",
+      "Szejndla Fiszauff née Herszlikowicz"
+    ],
+    "aliases": "Szajndla",
+    "geni": null
+  },
+  "mendel-lewkowicz-1822": {
+    "name": [
+      "מנדל לבקוביץ׳ (מועמד, אבי שייע)",
+      "Mendel Lewkowicz (candidate father of Szyia)"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "sora-1822-bankier": {
+    "name": [
+      "שרה (מועמדת, אם שייע)",
+      "Sora (candidate mother of Szyia)"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "abram-lewkowicz-1822": {
+    "name": [
+      "אברהם לבקוביץ׳ (?) (אבי מריה)",
+      "Abram Lewkowicz (?) (father of Marya)"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "gidla-wigdorowicz-1822": {
+    "name": [
+      "גיטלה ויגדורוביץ׳ (אם מריה)",
+      "Gidla Wigdorowicz (mother of Marya)"
+    ],
+    "aliases": "",
     "geni": null
   }
 };
