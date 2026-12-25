@@ -102,8 +102,8 @@ function row(r,p){
 }
 function info(k,v){return '<div><small>'+t(k)+'</small>'+v+'</div>'}
 function documentPage(r){
- const pub=r.publication;
- main.innerHTML='<div class="line"><a href="#'+(pub?'press':'records')+'">'+t('חזרה לקטלוג|Back to catalogue')+'</a>'+code(r)+btnPrint()+'</div><div class="kicker">'+t(types[r.type])+(r.number?' · <bdi>№ '+esc(r.number)+'</bdi>':'')+' · '+t(kind[r.kind])+'</div><h1>'+esc(title(r))+'</h1>'+
+ const pub=r.publication, origin=returnOrigins.get('#doc/'+r.id), back=origin?.from||'#'+(pub?'press':'records'), backLabel=back.startsWith('#person/')?t('חזרה לאדם|Back to person'):t('חזרה לקטלוג|Back to catalogue');
+ main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+backLabel+'</a>'+code(r)+btnPrint()+'</div><div class="kicker">'+t(types[r.type])+(r.number?' · <bdi>№ '+esc(r.number)+'</bdi>':'')+' · '+t(kind[r.kind])+'</div><h1>'+esc(title(r))+'</h1>'+
  '<div class="facts">'+info(r.planned?'מועד מתוכנן|Planned date':'מועד האירוע|Event date',date(r.event))+info('כתיבה או רישום|Written or registered',date(r.written))+ (pub?info('פרסום|Published',date(pub.date)):'')+(r.year?info('שנת האינדקס|Index year',date(r.year)):'')+info('ודאות ומקור|Evidence',t(({testimony:'עדות משפחתית, ללא תעודה מקורית|Family testimony, no original act',pressSummary:'תקריב ואינדקס|Clipping and index',primary:r.scan?'מקור מצולם|Scanned original':'על פי המקור|Based on original',ocr:'טעון אימות בצילום|Image check pending',index:'מקור עקיף|Indirect source',summary:'פענוח חלקי|Partial reading',book:'עדות משנית|Secondary account',secondary:'תרגום עקיף|Indirect translation',press:'קטע מאונדקס ותקריב|Index and clipping',excerpt:'קטע נבחר|Extract'})[r.kind]))+info('מקומות|Places',esc(r.places.map(city).join(' · ')||'—'))+info('מקור|Source','<bdi>'+esc(r.source)+'</bdi>')+'</div>'+
  '<div class="compare '+(r.scan?'':'noimg')+'">'+(r.scan?'<aside><div class="line"><b>'+t(r.kind==='book'?'צילום הספר|Book scan':'צילום המקור|Source scan')+'</b><button id="expand">'+t('הגדלה ⤢|Enlarge ⤢')+'</button></div><button class="sheet" aria-label="'+t('הגדלת צילום|Enlarge scan')+'"><img src="'+r.scan+'" alt="'+esc(title(r))+'"></button><small class="credit"><bdi>Archiwum Państwowe w Łodzi · Polskie Towarzystwo Genealogiczne</bdi><br>'+ext(r.links.Metryki,'Metryki · '+r.source)+' · '+t('קטע מן הסריקה|Scan detail')+'</small></aside>':'')+
  '<article><h2>'+t(({testimony:'עדות המשפחה|Family testimony',pressSummary:'סיכום ההודעה|Notice summary',secondary:'תמצית מתרגום אנגלי|Summary of an English translation',summary:'סיכום הממצא|Record summary',index:'פרטי ההפניה|Index details',ocr:'סיכום לפי טקסט מאונדקס|Summary from indexed text',book:'תמצית היסטורית|Historical summary',press:'תרגום הקטע הרלוונטי|Relevant excerpt',excerpt:'תקציר נבחר|Selected summary'})[r.kind]||'תרגום לעברית|English translation')+'</h2>'+
@@ -134,9 +134,9 @@ for(const a of RECORDS)for(const rel of a.relations||[]){
 }
 const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))));
 function profile(k){
- const a=PEOPLE[k],docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
+ const a=PEOPLE[k],origin=returnOrigins.get('#person/'+k),back=origin?.from||'#people',docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
  const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
- main.innerHTML='<div class="line"><a href="#people">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+(treeKeys().includes(k)?'<a class="ext" href="#tree/'+k+'">'+t('מיקום בעץ|View in tree')+'</a>':'')+'</div>'+
+ main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+(treeKeys().includes(k)?'<a class="ext" href="#tree/'+k+'">'+t('מיקום בעץ|View in tree')+'</a>':'')+'</div>'+
  '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div>';
 }
 function tree(){
@@ -158,5 +158,35 @@ function research(){
  '<h2>'+t('מסמכים שטרם אותרו|Still to locate')+'</h2><ul>'+MISSING.map(m=>'<li>'+esc(t(m))+'</li>').join('')+'</ul></article>';
 }
 try{lang=localStorage.getItem('wagLang')==='1'?1:0}catch{}
-window.addEventListener('hashchange',()=>{if(modal.open)modal.close();render();scrollTo(0,0)});
+// Keep the originating list, filters and exact row position on return.
+const returnOrigins=new Map();
+const viewHash=()=> '#'+route+(slug?'/'+slug:'');
+const rowLinks=href=>Array.from(main.querySelectorAll('#results a[href],.timeline a[href]')).filter(a=>a.getAttribute('href')===href);
+try{history.scrollRestoration='manual'}catch{}
+document.addEventListener('click',e=>{
+ if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const a=e.target.closest?.('a[href^="#"]');
+ if(!a)return;
+ const to=a.getAttribute('href'),from=viewHash(),previous=returnOrigins.get(from);
+ if(previous?.from===to)return;
+ if(a.closest('#results,.timeline')&&(/^#(?:doc|person)\//).test(to)){
+  returnOrigins.set(to,{from,href:to,index:rowLinks(to).indexOf(a),offset:a.getBoundingClientRect().top,y:scrollY});
+ }else if(route==='doc'&&to.startsWith('#doc/')&&previous){
+  returnOrigins.set(to,previous);
+ }else if(to!==from&&(/^#(?:doc|person)\//).test(to)){
+  returnOrigins.delete(to);
+ }
+});
+window.addEventListener('hashchange',()=>{
+ const dest=location.hash||'#records',previous=returnOrigins.get(viewHash());
+ const restore=previous?.from===dest?previous:null;
+ if(modal.open)modal.close();
+ render();
+ if(!restore){scrollTo(0,0);return}
+ requestAnimationFrame(()=>{
+  if((location.hash||'#records')!==dest)return;
+  const row=rowLinks(restore.href)[Math.max(0,restore.index)];
+  scrollTo(0,row?Math.max(0,scrollY+row.getBoundingClientRect().top-restore.offset):restore.y);
+ });
+});
 render();
