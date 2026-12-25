@@ -2554,14 +2554,15 @@ const RECORDS = [
   ],
   "signatures": null,
   "notes": [
-   "התאמה סבירה לדוד יוסק לפי ז׳ארקי, שם האב והגיל ב־247 וב־22. שרה לאיה ילידת 1900 שונה מבת חנה דינה. הקרבה אינה מפורשת. המחוז הועתק כפי שנכתב. התאריך המשוער נוגע למפקד. אין תאריך עריכה מפורש.",
-   "Żarki, father and age in 247 and 22 support a match to Dawid Josek. Sara Laja born 1900 is distinct from Chana Dina’s daughter. Kinship unspecified. District retained as written. The estimated date refers to the census. No explicit preparation date."
+   "התאמה סבירה לדוד יוסק לפי ז׳ארקי, שם האב והגיל ב־247 וב־22. שרה לאיה ילידת 1900 שונה מבת חנה דינה. הקרבה אינה מפורשת. המחוז הועתק כפי שנכתב. התאריך המשוער נוגע למפקד. אין תאריך עריכה מפורש. לא הוכח כי זו שרה לאה שנישאה ליונאס טורנר; ראו עדות המשפחה.",
+   "Żarki, father and age in 247 and 22 support a match to Dawid Josek. Sara Laja born 1900 is distinct from Chana Dina’s daughter. Kinship unspecified. District retained as written. The estimated date refers to the census. No explicit preparation date. It is not established that this is Sara Laja who married Jonas Turner; see the family testimony."
   ],
   "related": [
    "WA-lodz-C224",
    "WA-1878-M22",
    "WA-1926-P231",
-   "WA-1921-M247"
+   "WA-1921-M247",
+   "WA-Perel-Turner-Family"
   ],
   "links": {},
   "transcript": null,
@@ -2644,7 +2645,8 @@ const RECORDS = [
    "WA-1912-M440",
    "WA-1915-D207",
    "WA-1921-M247",
-   "WA-1921-M646"
+   "WA-1921-M646",
+   "WA-Perel-Turner-Family"
   ],
   "links": {},
   "transcript": null,
@@ -3155,7 +3157,8 @@ const RECORDS = [
    "WA-1915-D207",
    "WA-1911-M443",
    "WA-1921-M247",
-   "WA-1921-M646"
+   "WA-1921-M646",
+   "WA-Perel-Turner-Family"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba"
@@ -5121,6 +5124,92 @@ const RECORDS = [
     ],
     "children": [],
     "probable": false
+   }
+  ]
+ },
+ {
+  "id": "WA-Perel-Turner-Family",
+  "type": "M",
+  "number": "",
+  "title": [
+   "שרה לאה פרל ויונאס טורנר · עדות משפחתית",
+   "Sara Laja Perel and Jonas Turner · family testimony"
+  ],
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "sara-turner",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "jonas-turner",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "mp",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "dp",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "ba",
+    "role": "mBride",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Turner",
+   "Auerbach"
+  ],
+  "places": [],
+  "scan": null,
+  "source": "עדות משפחתית / Family testimony · 25.12.2026; GENI; Genealogie Online",
+  "kind": "testimony",
+  "text": [
+   "לפי אישור המשפחה מ־25 בדצמבר 2026, שרה לאה, אחותו של משה יעקב פרל, הייתה נשואה ליונאס טורנר. בעץ GENI של דוד יוסק פרל מופיעה שרה לאה טורנר כבתו. בעץ Genealogie Online מופיעה הזוגיות של שרה לאה ויונאס. תאריך ומקום החתונה טרם אותרו.",
+   "Family testimony confirmed on 25 December 2026 that Sara Laja, sister of Moshe Jakub Perel, was married to Jonas Turner. Dawid Josek Perel’s GENI tree lists Sara Laja Torner as his daughter. Genealogie Online also lists the couple. The marriage date and place have not yet been located."
+  ],
+  "notes": [
+   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.",
+   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified."
+  ],
+  "signatures": null,
+  "transcript": null,
+  "links": {
+   "GENI – Dawid Josek Perel": "https://www.geni.com/people/Dawid-Yosek-Perel/6000000008434503775",
+   "Genealogie Online – Jonas Turner": "https://www.genealogieonline.nl/family-tree-freixa/I27894.php"
+  },
+  "related": [
+   "WA-lodz-C333",
+   "WA-1878-M22",
+   "WA-1912-M440"
+  ],
+  "relations": [
+   {
+    "pair": [
+     "jonas-turner",
+     "sara-turner"
+    ],
+    "children": [],
+    "probable": false
+   },
+   {
+    "pair": [
+     "dp",
+     "ba"
+    ],
+    "children": [
+     "sara-turner"
+    ],
+    "probable": true
    }
   ]
  }
