@@ -9321,18 +9321,21 @@ const RECORDS = [
    "Translated summary, items 17 and 19: Jankiel also called Jakub-Aron Orbach, son of Abram and Czarna née Denker, is recorded as deceased in Tomaszów Mazowiecki on 2 Oct 1942 according to item 17, but 2 Nov 1942 according to item 19. Item 17 concerns his interest in property police no. 382, mortgage register no. 212. Item 19 identifies Jakub-Aron and his wife Szajndla-Malka née Wald, daughter of Dawid and Chana née Rommer; her death is also stated as 2 Nov 1942 in Tomaszów. Both are listed as owners of the left half of property police no. 380, mortgage register no. 167. The notice concerns inheritance proceedings. The surname appears in three spellings, read here as Anerbach/Oerbach/Orbach. Item 21 records Szajndla-Malka’s brother Jakub-Majer Wald and his wife Rywka née Kalman as joint owners of the right half of the same property. Item 20 names her sister Ela Lachmanowicz née Wald, owner of the left half of a different property (police no. 321, mortgage no. 385)."
   ],
   "notes": [
-   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות.",
-   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history."
+   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות. ספר יזכור טומשוב מ־1969 מונה את יעקב אהרן אורבך (מס׳ 43) ומלכה אורבך לבית ולד (מס׳ 92) ברשימת הנספים, ובכך מחזק את זיהוים כנספי השואה. לפי מוזיאון טומשוב, פינוי הגטו וגירוש לטרבלינקה התרחשו בסוף אוקטובר ותחילת נובמבר 1942. אין הוכחה אישית ליעד הגירוש, למקום או ליום הפטירה.",
+   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history. The 1969 Tomaszów memorial book lists Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92) among Holocaust victims, corroborating their likely fate. According to the Tomaszów Museum, liquidation of the ghetto and deportation to Treblinka occurred in late October/early November 1942. No individual evidence yet establishes their destination or place or day of death."
   ],
   "related": [
    "WA-Tomaszow-R312-Arbach",
    "WA-Tomaszow-R312-Denkier",
    "WA-1878-M22",
    "WA-1921-M247",
-   "WA-1927-P4330-Orbach"
+   "WA-1927-P4330-Orbach",
+   "WA-1969-L-Orbach-Yizkor"
   ],
   "links": {
-   "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4"
+   "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4",
+   "ספר יזכור · רשימת נספים / Yizkor martyrs list": "https://www.jewishgen.org/yizkor/Tomaszow/tom629.html",
+   "מוזיאון טומשוב · רקע היסטורי / historical context": "https://www.muzeumtomaszow.pl/wp-content/uploads/2020/02/Judaika-w-zbiorach-MTM.pdf#page=3"
   },
   "researchAssessment": {
    "delay": [
@@ -9465,6 +9468,73 @@ const RECORDS = [
    "evidence": [
     "פרסום ממשלתי בן התקופה, נבדק בצילום, מוסיף כתובת ועיסוק אך לא פרטי הורות. זיהוי עם יעקב אהרן נשאר בגדר מועמד, עד שיימצא מסמך המקשר את הכתובת או בני המשפחה.",
     "Contemporary official publication, visually verified, adds address and occupation but no parentage. Identification with Jakub Aron remains a candidate until a document connects the address or family members."
+   ]
+  }
+ },
+ {
+  "id": "WA-1969-L-Orbach-Yizkor",
+  "title": [
+   "יעקב אהרן ומלכה אורבך · ספר יזכור טומשוב",
+   "Jakob Aharon and Malka Orbach · Tomaszów Yizkor book"
+  ],
+  "kind": "book",
+  "type": "L",
+  "number": "43, 92",
+  "event": null,
+  "written": null,
+  "year": "1969",
+  "years": [
+   "1969"
+  ],
+  "people": [
+   {
+    "person": "orbach-jakub-aron",
+    "role": "deceased",
+    "probable": true
+   },
+   {
+    "person": "orbach-szajndla",
+    "role": "deceased",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Auerbach",
+   "Wald",
+   "Denker"
+  ],
+  "places": [
+   "Tomaszów Mazowiecki"
+  ],
+  "scan": null,
+  "source": "Sefer zikaron li-kehilat Tomashov-Mazovitsk, 1969, memorial victims list; digital transcription JewishGen, M–R section",
+  "text": [
+   "ברשימת הנספים מופיעים יעקב אהרן אורבך (מס׳ 43) ומלכה אורבך לבית ולד (מס׳ 92). קיימים גם רישומים נוספים עם שם משפחת אורבך, ובהם יעקב (91), מלכה (44) ושמות חוזרים של גולדה לאה, מאיר, משה, ישעיה ושרה. רצף המספרים 43–49 ו־91–97 עשוי לשקף שתי רשימות של אותה משפחה, אך אינו מוכיח הורות או קשר משפחתי כלשהו; אין לצרף את האחרים כילדים בהיעדר מסמך מתאים.",
+   "The victims list includes Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92). Other Orbach entries include Jakob (91), Malka (44) and repeated names Golda Lea, Meir, Mosze, Jeszayahu and Sara. The number sequences 43–49 and 91–97 may reflect duplicate submissions for a family, but do not establish parentage or any family relationship; do not link the others as children without suitable evidence."
+  ],
+  "notes": [
+   "25.12.2026: תעתיק דיגיטלי של רשימת ההנצחה, בה חברי הקהילה מסרו שמות קרובים וחברים; ספר 1969 מאוחר ואינו תעודת פטירה. ההתאמה של שמו הכפול של יעקב אהרן ושל שמה של מלכה לבית ולד, עם העיר, להודעה הרשמית מ־1947 מחזקת באופן משמעותי את הזיהוי. הרשימה אינה מספקת תאריך או מקום פטירה אישיים.",
+   "25 Dec 2026: digital transcription of a memorial list compiled from relatives and friends of victims. The 1969 book is retrospective, not a death certificate. The matching double given name of Jakob Aharon and Malka’s maiden name Wald, in the same town, significantly corroborate the 1947 official notice. The list does not give individual death dates or locations."
+  ],
+  "related": [
+   "WA-1947-A19-Orbach"
+  ],
+  "links": {
+   "רשימת הנספים בספר יזכור / victims list": "https://www.jewishgen.org/yizkor/Tomaszow/tom629.html",
+   "הספר המקורי · Yiddish Book Center": "https://www.yiddishbookcenter.org/collections/yizkor-books/yzk-nybc314236/wajsberg-moshe-sefer-zikaron-li-kehilat-tomashov-mazovitsk",
+   "מוזיאון טומשוב · הקשר היסטורי / historical context": "https://www.muzeumtomaszow.pl/wp-content/uploads/2020/02/Judaika-w-zbiorach-MTM.pdf#page=3"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "ספר 1969, כ־27 שנים לאחר 1942. מועד איסוף כל עדות פרטנית לא ידוע.",
+    "Book published 1969, approximately 27 years after 1942. Individual testimony collection dates are unknown."
+   ],
+   "evidence": [
+    "מקור הנצחה מאוחר מחזק את זהות הנספים ומצביע על אפשרות של רשימות משפחתיות כפולות. הודעת 1947 עצמה סותרת את תאריך פטירת יעקב אהרן (2.10 מול 2.11), וספר היזכור אינו מכריע בסתירה. אין להסיק מקום או נסיבות פטירה פרטניים.",
+    "Later memorial source corroborates identity of the victims and suggests possible duplicate submissions. The 1947 notice itself conflicts on Jakub Aron's death date (2 Oct versus 2 Nov); the memorial book cannot resolve that. No individual place or circumstances of death are established."
    ]
   }
  }
