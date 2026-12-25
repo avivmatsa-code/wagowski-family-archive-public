@@ -9135,6 +9135,21 @@ const RECORDS = [
     "person": "denker-rajzla",
     "role": "child",
     "probable": true
+   },
+   {
+    "person": "denker-lajbus",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "denker-bajla",
+    "role": "child",
+    "probable": true
+   },
+   {
+    "person": "denker-mosiek-binem",
+    "role": "child",
+    "probable": true
    }
   ],
   "families": [
@@ -9155,18 +9170,29 @@ const RECORDS = [
     "children": [
      "de",
      "denker-gitla",
-     "denker-rajzla"
+     "denker-rajzla",
+     "denker-lajbus"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "denker-ruchla"
+    ],
+    "children": [
+     "denker-bajla",
+     "denker-mosiek-binem"
     ],
     "probable": true
    }
   ],
   "text": [
-   "אינדקסים של מרשם התושבים מציינים בבית מס׳ 312 בטומשוב: צארנה דנקייר, בת דוד ורוחלה, ילידת 1830 בטומשוב; דוד דנקייר, יליד 1803 בקלושין; רוחלה דנקייר, ילידת 1801 בקלושין; גיטלה דנקייר, בת דוד ורוחלה, ילידת 1835; רייזלה דנקייר, בת דוד וריכלה, ילידת 1837. שם נעורי רוחלה לא נמסר. האיות Denkier מקביל ל־Denker במקורות אחרים.",
-   "Population-register indexes list house 312 in Tomaszów: Czarna Denkier, daughter of Dawid and Ruchla, born 1830 in Tomaszów; Dawid Denkier, born 1803 in Kałuszyn; Ruchla Denkier, born 1801 in Kałuszyn; Gitla Denkier, daughter of Dawid and Ruchla, born 1835; Rajzla Denkier, daughter of Dawid and Rychla, born 1837. Ruchla’s maiden surname is not given. Denkier is a spelling variant of Denker in other sources."
+   "אינדקסים של מרשם התושבים מציינים בבית מס׳ 312 בטומשוב: צארנה דנקייר, בת דוד ורוחלה, ילידת 1830 בטומשוב; דוד דנקייר, יליד 1803 בקלושין; רוחלה דנקייר, ילידת 1801 בקלושין; גיטלה דנקייר, בת דוד ורוחלה, ילידת 1835; רייזלה דנקייר, בת דוד וריכלה, ילידת 1837. שם נעורי רוחלה לא נמסר. האיות Denkier מקביל ל־Denker במקורות אחרים. בהמשך הבדיקה אותרו שלושה ילדים נוספים באותו בית: לייבוש דנקר, בן דוד ורוחלה (1828; ברישום אחר 1827, האם רוחלה בלבד); ביילה דנקר, בת רוחלה (1833); משה בינם דנקר, בן רוחלה (1840). שלושתם נרשמו כילידי טומשוב.",
+   "Population-register indexes list house 312 in Tomaszów: Czarna Denkier, daughter of Dawid and Ruchla, born 1830 in Tomaszów; Dawid Denkier, born 1803 in Kałuszyn; Ruchla Denkier, born 1801 in Kałuszyn; Gitla Denkier, daughter of Dawid and Ruchla, born 1835; Rajzla Denkier, daughter of Dawid and Rychla, born 1837. Ruchla’s maiden surname is not given. Denkier is a spelling variant of Denker in other sources. Additional searching found three more children at that address: Lajbuś Denkier, son of Dawid and Ruchla (1828; another entry gives 1827 and Ruchla alone); Bajla Denkier, daughter of Ruchla (1833); Mosiek Binem Denkier, son of Ruchla (1840). All three are listed as born in Tomaszów."
   ],
   "notes": [
-   "25.12.2026: צארנה דנקייר וצארנה ארבך באותה כתובת, באותה שנה ובאותה עיר; זיהוי קרוב לוודאי, עדיין ללא תצלום מקורי. דוד ורוחלה הם אפוא ככל הנראה סביה של ביילה פריידלה אורבך מצד האם. גיטלה ורייזלה ככל הנראה אחיות צארנה. אין לקבוע תאריכי פטירה או להסיק שמות נעורים מהאינדקס.",
-   "25 Dec 2026: Czarna Denkier and Czarna Arbach share house, birth year and town; very likely the same woman, but original scans are still missing. Dawid and Ruchla are thus likely Bajla Frajdla Auerbach’s maternal grandparents; Gitla and Rajzla are likely Czarna’s sisters. No death dates or maiden surnames can be inferred from the index."
+   "25.12.2026: צארנה דנקייר וצארנה ארבך באותה כתובת, באותה שנה ובאותה עיר; זיהוי קרוב לוודאי, עדיין ללא תצלום מקורי. דוד ורוחלה הם אפוא ככל הנראה סביה של ביילה פריידלה אורבך מצד האם. גיטלה ורייזלה ככל הנראה אחיות צארנה. אין לקבוע תאריכי פטירה או להסיק שמות נעורים מהאינדקס. לייבוש רשום עם שני הוריו ביחידה 10060326. אצל ביילה ומשה בינם האם בלבד נקובה ולכן אבהותו של דוד טרם הוכחה. ביילה דנקר 1833 אינה ביילה פריידלה אורבך 1851. נמצאה משפחת יודקה וזלדה דנקר, ילידי קלושין 1783 ו־1786/87 בהתאמה, בבית 137; טרם הוכח קשר ולכן לא שויכו לעץ.",
+   "25 Dec 2026: Czarna Denkier and Czarna Arbach share house, birth year and town; very likely the same woman, but original scans are still missing. Dawid and Ruchla are thus likely Bajla Frajdla Auerbach’s maternal grandparents; Gitla and Rajzla are likely Czarna’s sisters. No death dates or maiden surnames can be inferred from the index. Lajbuś is indexed with both parents in unit 10060326. Only the mother is named for Bajla and Mosiek Binem, so Dawid’s paternity is not established. Bajla Denkier (1833) is distinct from Bajla Frajdla Auerbach (1851). A separate Judka and Zelda Denkier household at no. 137, born in Kałuszyn in 1783 and 1786/87 respectively, remains an unproved research lead and is not linked to the tree."
   ],
   "related": [
    "WA-Tomaszow-R312-Arbach",
@@ -9176,7 +9202,11 @@ const RECORDS = [
   "links": {
    "ארכיון המדינה · דנקר / Denkier index 10060326": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10060326?_Jednostka_cur=9&_Jednostka_delta=20&_Jednostka_resetCur=false&refererPlid=678730",
    "ארכיון המדינה · אינדקס נוסף / index 10060327": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10060327?_Jednostka_delta=60&_Jednostka_resetCur=false",
-   "ארכיון המדינה · רוחלה / Ruchla, 10060344": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10060344?refererPlid=678730"
+   "ארכיון המדינה · רוחלה / Ruchla, 10060344": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10060344?refererPlid=678730",
+   "לייבוש · אינדקס שני ההורים / both parents": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10060326?refererPlid=678730",
+   "לייבוש, ביילה, משה · מרשם נוסף / further register": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10060339?_Jednostka_delta=100&_Jednostka_id_jednostki=10060339&_Jednostka_resetCur=false&refererPlid=678730",
+   "משה בינם וביילה / Mosiek Binem and Bajla": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10060337",
+   "משפחה לא משויכת · כיוון מחקר / unlinked lead": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10060324"
   },
   "researchAssessment": {
    "delay": [
@@ -9184,16 +9214,20 @@ const RECORDS = [
     "Dates of register compilation and elapsed time from birth to entry are unknown; years are indexed birth years."
    ],
    "evidence": [
-    "ההתאמה המדויקת של צארנה בשם, שנת לידה, מקום ומס׳ בית בין האינדקסים מחזקת את הזיהוי. תעודת 22/1878 והודעת 1947 מחזקות את שם משפחת האם דנקר. מרשמים שונים עשויים להתבסס על אותו רישום; אין לראות בהם ראיות עצמאיות עד עיון במקור.",
-    "Exact match of Czarna’s name, birth year, place and house number across indexes supports identification. Act 22/1878 and the 1947 notice support her maiden surname Denker. Multiple registers may derive from the same entry; do not treat them as independent proof without originals."
+    "ההתאמה המדויקת של צארנה בשם, שנת לידה, מקום ומס׳ בית בין האינדקסים מחזקת את הזיהוי. תעודת 22/1878 והודעת 1947 מחזקות את שם משפחת האם דנקר. מרשמים שונים עשויים להתבסס על אותו רישום; אין לראות בהם ראיות עצמאיות עד עיון במקור. רישום לייבוש 1827 לעומת 1828 סותר בשנת הלידה; אין להכריע ללא תעודת לידה.",
+    "Exact match of Czarna’s name, birth year, place and house number across indexes supports identification. Act 22/1878 and the 1947 notice support her maiden surname Denker. Multiple registers may derive from the same entry; do not treat them as independent proof without originals. Lajbuś’s indexed birth years 1827 and 1828 conflict; seek a birth act before preferring either."
    ]
   },
   "years": [
    "1801",
    "1803",
+   "1827",
+   "1828",
    "1830",
+   "1833",
    "1835",
-   "1837"
+   "1837",
+   "1840"
   ]
  },
  {

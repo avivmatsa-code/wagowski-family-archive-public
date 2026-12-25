@@ -1294,5 +1294,29 @@ const PEOPLE = {
   ],
   "aliases": "Wald",
   "geni": null
+ },
+ "denker-lajbus": {
+  "name": [
+   "לייבוש דנקר (יליד 1827–1828)",
+   "Lajbuś Denkier (b. 1827–1828)"
+  ],
+  "aliases": "Lejbuś Leib Denker",
+  "geni": null
+ },
+ "denker-bajla": {
+  "name": [
+   "ביילה דנקר (ילידת 1833)",
+   "Bajla Denkier (b. 1833)"
+  ],
+  "aliases": "Bejla Denker",
+  "geni": null
+ },
+ "denker-mosiek-binem": {
+  "name": [
+   "משה בינם דנקר (יליד 1840)",
+   "Mosiek Binem Denkier (b. 1840)"
+  ],
+  "aliases": "Mosiek Moshe Denker",
+  "geni": null
  }
 };
