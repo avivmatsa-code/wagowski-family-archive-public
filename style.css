@@ -172,3 +172,18 @@ footer a,.terms a{text-decoration:underline;text-underline-offset:4px}
 .noimg article{padding-inline:clamp(18px,6vw,82px)}
 @media(max-width:700px){.hero>div{text-align:center;padding-bottom:0}.hero a{background-size:auto 78%}.hero h1{font-size:32px}.hero p{margin-bottom:0}}
 @media print{.credit{font-size:9pt}}
+
+/* Collapsible search and filters */
+.filter-panel{margin-top:24px;border:1px solid var(--line);border-radius:9px;background:var(--white);overflow:hidden}
+.filter-panel summary{display:flex;align-items:center;gap:12px;min-height:48px;padding:12px 16px;cursor:pointer;font-weight:600;list-style:none}
+.filter-panel summary::-webkit-details-marker{display:none}
+.filter-panel summary::marker{content:""}
+.filter-panel summary:hover{background:var(--sage)}
+.filter-panel summary:focus-visible{outline:2px solid var(--rust);outline-offset:-3px}
+.filter-panel #filter-active{font-weight:400;color:var(--soft);font-size:14px}
+.filter-toggle{margin-inline-start:auto;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;width:30px;height:30px;flex-shrink:0;font-size:23px;line-height:1;color:var(--rust)}
+.filter-toggle::before{content:"+"}
+.filter-panel[open] .filter-toggle::before{content:"−"}
+.filter-panel .filters{margin:0;padding:12px 16px 16px;border-top:1px solid var(--line)}
+@media(max-width:700px){.filter-panel{margin-top:18px}.filter-panel summary{padding:10px 12px}.filter-panel .filters{padding:12px}}
+@media print{.filter-panel{display:none!important}}
