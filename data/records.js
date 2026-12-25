@@ -49,7 +49,12 @@ const RECORDS = [
    "WA-1828-B11",
    "WA-1838-B5"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -113,7 +118,12 @@ const RECORDS = [
   "related": [
    "WA-1826-B21"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -177,7 +187,12 @@ const RECORDS = [
   "related": [
    "WA-1826-B21"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -243,7 +258,11 @@ const RECORDS = [
    "WA-9880-R200"
   ],
   "links": {
-   "JRI-Poland": "https://jri-poland.org/record?id=f4b61b6f-8975-4124-b007-111310bba5fc"
+   "JRI-Poland": "https://jri-poland.org/record?id=f4b61b6f-8975-4124-b007-111310bba5fc",
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
   "withheld": true
@@ -298,7 +317,12 @@ const RECORDS = [
    "WA-1837-D28",
    "WA-9880-R200"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -352,7 +376,12 @@ const RECORDS = [
    "WA-1830-B22",
    "WA-1837-D27"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -413,7 +442,12 @@ const RECORDS = [
    "WA-1858-D4",
    "WA-9880-R200"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -479,7 +513,12 @@ const RECORDS = [
    "WA-9893-R353",
    "WA-9880-R200"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809427": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -540,7 +579,12 @@ const RECORDS = [
    "WA-1865-B128",
    "WA-1891-D240"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -616,7 +660,12 @@ const RECORDS = [
    "WA-1851-B17",
    "WA-1855-B38"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -691,7 +740,12 @@ const RECORDS = [
    "WA-1855-B38",
    "WA-9880-R200"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -757,7 +811,12 @@ const RECORDS = [
    "WA-1858-D4",
    "WA-9880-R200"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -823,7 +882,12 @@ const RECORDS = [
    "WA-1853-D12",
    "WA-1865-B128"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -900,7 +964,11 @@ const RECORDS = [
    "WA-1898-D980"
   ],
   "links": {
-   "JRI-Poland": "https://jri-poland.org/record?id=0617de0b-c8c4-44bd-ba22-cbaa2dbb9e32"
+   "JRI-Poland": "https://jri-poland.org/record?id=0617de0b-c8c4-44bd-ba22-cbaa2dbb9e32",
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
   },
   "transcript": null,
   "relations": [
@@ -992,7 +1060,12 @@ const RECORDS = [
    "WA-9880-R200",
    "WA-1838-B5"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -1057,7 +1130,12 @@ const RECORDS = [
    "WA-1862-B391",
    "WA-26-R3"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809429 (register; access may be limited)": "https://www.familysearch.org/search/film/007955593?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809429": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -1121,7 +1199,12 @@ const RECORDS = [
    "WA-1860-B78",
    "WA-1864-B386"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809429 (register; access may be limited)": "https://www.familysearch.org/search/film/007955593?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809429": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -1187,7 +1270,12 @@ const RECORDS = [
    "WA-1870-D135",
    "WA-1862-B391"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809430 (register; access may be limited)": "https://www.familysearch.org/search/film/007955594?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809430": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -1253,7 +1341,12 @@ const RECORDS = [
    "WA-1851-B17",
    "WA-1855-B38"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · film 809430 (register; access may be limited)": "https://www.familysearch.org/search/film/007955594?cat=248378",
+   "FamilySearch · catalogue 248378 · microfilm 809430": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+  },
   "transcript": null,
   "relations": [
    {
@@ -1328,7 +1421,12 @@ const RECORDS = [
   "related": [
    "WA-9893-R353"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · catalogue 248378 · microfilm 767144": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
+   "JRI-Poland · film inventory": "https://jri-poland.org/wp-content/uploads/2023/06/ldsstat.pdf#page=54"
+  },
   "transcript": null,
   "relations": [
    {
@@ -1403,7 +1501,12 @@ const RECORDS = [
   "related": [
    "WA-1864-B386"
   ],
-  "links": {},
+  "links": {
+   "FamilySearch · catalogue 248378 · microfilm 767144": "https://www.familysearch.org/search/catalog/248378",
+   "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
+   "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
+   "JRI-Poland · film inventory": "https://jri-poland.org/wp-content/uploads/2023/06/ldsstat.pdf#page=54"
+  },
   "transcript": null,
   "withheld": true
  },
@@ -1498,7 +1601,9 @@ const RECORDS = [
    "WA-book-L207",
    "WA-1893-D1085"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 39/221/0/3.2.3/9880 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207945"
+  },
   "transcript": null,
   "relations": [
    {
@@ -1649,7 +1754,9 @@ const RECORDS = [
    "WA-26-R12",
    "WA-1913-D84"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959"
+  },
   "transcript": null,
   "relations": [
    {
@@ -1875,7 +1982,9 @@ const RECORDS = [
    "WA-1894-M421",
    "WA-1898-D980"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610"
+  },
   "transcript": null,
   "relations": [
    {
@@ -2085,7 +2194,9 @@ const RECORDS = [
    "WA-press-011",
    "WA-press-012"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610"
+  },
   "transcript": null,
   "relations": [
    {
@@ -2232,7 +2343,9 @@ const RECORDS = [
    "WA-press-009",
    "WA-press-010"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102"
+  },
   "transcript": null,
   "relations": [
    {
@@ -2374,7 +2487,9 @@ const RECORDS = [
   "related": [
    "WA-9893-R353"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102"
+  },
   "transcript": null,
   "relations": [
    {
@@ -2497,7 +2612,10 @@ const RECORDS = [
    "WA-1944-T111",
    "WA-1926-P231"
   ],
-  "links": {},
+  "links": {
+   "JRI-Poland · Łódź Registration Cards project (not individual card)": "https://jri-poland.org/project/Lodz/Registration-Cards-Project/",
+   "State Archive · guide to population registers": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6"
+  },
   "transcript": null,
   "milestones": [
    {
@@ -2564,7 +2682,10 @@ const RECORDS = [
    "WA-1921-M247",
    "WA-Perel-Turner-Family"
   ],
-  "links": {},
+  "links": {
+   "JRI-Poland · Łódź Registration Cards project (not individual card)": "https://jri-poland.org/project/Lodz/Registration-Cards-Project/",
+   "State Archive · guide to population registers": "https://www.lodz.ap.gov.pl/pliki/ewidencja-ludnosci%2C18.pdf?view=1#page=6"
+  },
   "transcript": null,
   "milestones": [
    {
@@ -2648,7 +2769,11 @@ const RECORDS = [
    "WA-1921-M646",
    "WA-Perel-Turner-Family"
   ],
-  "links": {},
+  "links": {
+   "Szukaj w Archiwach · 1878 register, 48/340/0/-/12 · act 22": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10043850",
+   "Szukaj w Archiwach · 1871–1879 marriages, unit 3": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10043869",
+   "Koziegłowy population list · house 170 (related transcription)": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w"
+  },
   "transcript": null,
   "relations": [
    {
@@ -2726,7 +2851,10 @@ const RECORDS = [
   "related": [
    "WA-9880-R200"
   ],
-  "links": {},
+  "links": {
+   "Stary Cmentarz Żydowski w Łodzi (1938) · digitised book": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+   "JewishGen · Zelig Wagowski 1824 (transcribed index)": "https://groups.jewishgen.org/g/main/message/273430"
+  },
   "transcript": null,
   "years": [
    "1822",
@@ -2775,7 +2903,8 @@ const RECORDS = [
   ],
   "links": {
    "JewishGen · Pinkas Poland": "https://www.jewishgen.org/yizkor/pinkas_poland/pol1_00002.html",
-   "Virtual Shtetl": "https://sztetl.org.pl/en/towns/l/497-lodz/114-cemeteries/20511-cemetery-zachodnia-street"
+   "Virtual Shtetl": "https://sztetl.org.pl/en/towns/l/497-lodz/114-cemeteries/20511-cemetery-zachodnia-street",
+   "Stary Cmentarz Żydowski w Łodzi (1938) · book edition to compare": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775"
   },
   "transcript": null,
   "years": [
@@ -2822,7 +2951,10 @@ const RECORDS = [
   "related": [
    "WA-book-L207"
   ],
-  "links": {},
+  "links": {
+   "Stary Cmentarz Żydowski w Łodzi (1938) · book edition to compare": "https://www.bcul.lib.uni.lodz.pl/dlibra/publication/101781/edition/91775",
+   "JewishGen · historical account of Łódź tailors": "https://www.jewishgen.org/yizkor/pinkas_poland/pol1_00002.html"
+  },
   "transcript": null,
   "years": [
    "1843"
@@ -3068,7 +3200,9 @@ const RECORDS = [
    "WA-1915-B152",
    "WA-1911-M443"
   ],
-  "links": {},
+  "links": {
+   "Arolsen Archives · Litzmannstadt list material (collection)": "https://collections.arolsen-archives.org/en/archive/1-1-22-1"
+  },
   "transcript": null,
   "milestones": [],
   "withheld": true
