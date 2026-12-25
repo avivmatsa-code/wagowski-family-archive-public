@@ -1150,5 +1150,85 @@ const PEOPLE = {
   ],
   "aliases": "Maria Marya",
   "geni": null
+ },
+ "juchweta-goldberg": {
+  "name": [
+   "יוכבד גולדברג",
+   "Juchweta Goldberg"
+  ],
+  "aliases": "Jochewed Yocheved Juchweta יוכווטה",
+  "geni": null
+ },
+ "abram-zajd": {
+  "name": [
+   "אברהם זייד",
+   "Abram Zajd"
+  ],
+  "aliases": "Abraham Zeid Zaid",
+  "geni": null
+ },
+ "szaja-zajd": {
+  "name": [
+   "שייע זייד",
+   "Szyja Zajd"
+  ],
+  "aliases": "Szaja",
+  "geni": null
+ },
+ "rywka-zajd": {
+  "name": [
+   "רבקה זייד",
+   "Rywka Zajd"
+  ],
+  "aliases": "Rivka",
+  "geni": null
+ },
+ "mojzesz-zajd": {
+  "name": [
+   "משה זייד",
+   "Mojżesz Zajd"
+  ],
+  "aliases": "Moshe Mojzesz",
+  "geni": null
+ },
+ "abram-ber-szumiraj": {
+  "name": [
+   "אברהם בער שומיראי",
+   "Abram Ber Szumraj"
+  ],
+  "aliases": "Szumeraj Szumiraj Schumiraj",
+  "geni": null
+ },
+ "szajna-sura-gerkenwald": {
+  "name": [
+   "שיינה סורה גרקנוולד (קריאה משוערת)",
+   "Szajna Sura Gerkenwald (?)"
+  ],
+  "aliases": "Szajna Cyra Gerkenwald",
+  "geni": null
+ },
+ "rajner-gerkenwald": {
+  "name": [
+   "ריינר גרקנוולד (?)",
+   "Rajner Gerkenwald (?)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "rajla-rogozinska": {
+  "name": [
+   "ריילה גרקנוולד לבית רוגוז׳ינסקה (?)",
+   "Rajla Gerkenwald née Rogozińska (?)"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "pinkus-szumiraj": {
+  "name": [
+   "פנחס שומיראי",
+   "Pinkus Szumraj"
+  ],
+  "aliases": "Pinchas",
+  "geni": null
  }
 };

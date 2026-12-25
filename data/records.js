@@ -3686,8 +3686,8 @@ const RECORDS = [
   ],
   "signatures": "M. J. Perel · Chana Dina (Cyrillic) · Juszko Menachem Segal · A. Heber · J. Tajch (?) · D. Perel (?) · ✒",
   "notes": [
-   "מקום לידת משה יעקב נקרא קוז׳יגלובי. תעודה 207 מציינת לודז׳. קוז׳יגלובי שימשה מושב גמינת רודניק ויילקי בשנים 1870–1914, ולכן רישומי התושבות מתיישבים. גיל חנה דינה מצביע על לידה בסביבות 1886–1887 בלוטומיירסק.",
-   "Moshe Jakub’s birthplace reads Koziegłowy. Act 207 gives Łódź. Koziegłowy was the seat of Rudnik Wielki commune in 1870–1914, explaining the compatible residence entries. Chana Dina’s age suggests birth around 1886–87 in Lutomiersk."
+   "מקום לידת משה יעקב נקרא קוז׳יגלובי. תעודה 207 מציינת לודז׳. קוז׳יגלובי שימשה מושב גמינת רודניק ויילקי בשנים 1870–1914, ולכן רישומי התושבות מתיישבים. גיל חנה דינה מצביע על לידה בסביבות 1886–1887 בלוטומיירסק.\n\n25.12.2026: תעודות 441,442,443 ו־445 מציינות גם הן חופה ב־11.6.1912 בשעה 18:00, עם אותו רב ועדים; 444 נרשמה באותו יום אך החופה נערכה ב־7.6. אין קשר משפחתי מוכח לזוגות הנוספים.",
+   "Moshe Jakub’s birthplace reads Koziegłowy. Act 207 gives Łódź. Koziegłowy was the seat of Rudnik Wielki commune in 1870–1914, explaining the compatible residence entries. Chana Dina’s age suggests birth around 1886–87 in Lutomiersk.\n\n25 Dec 2026: acts 441,442,443 and 445 also give a wedding on 11 June 1912 at 6 p.m., with the same rabbi and witnesses; 444 was registered on the same day but its wedding was on 7 June. No proven family connection to the other couples."
   ],
   "related": [
    "WA-78-R664",
@@ -3732,8 +3732,8 @@ const RECORDS = [
     "One day after the event."
    ],
    "evidence": [
-    "מקוריות גבוהה: תעודות 438–439 נרשמו ב־11.6.1912, ו־440–443 ב־12.6.1912, בפנקס הרציף. הרב שערך את הטקס דיווח למחרת; שני בני הזוג חתמו ואב החתן הסכים בנוכחותו. 207/1915 מחזקת זוגיות, הורים, גיל וסטטוס; 151–152 ו־667/1928 מוסיפות ילדים ונישואין שניים. לגבי מקום לידתו של משה, קוז׳יגלובי כאן עדיפה על לודז׳ בפטירה שבה הוא לא יכול היה להעיד. לגבי חנה דינה, לוטומיירסק כאן וב־667 ודף 664 עדיפים על כרטיס מפקד 224 (סביב 1916, תיארוך משוער), עד איתור תעודת לידה. ברוך ב־646/1921 חולק אותם הורים.",
-    "High authenticity: acts 438–439 were registered on 11 June and 440–443 on 12 June 1912 in sequence. The officiating rabbi reported the next day; both spouses signed and the groom’s father consented. Death 207/1915 confirms marriage, parents, age and status; births 151–152 and marriage 667/1928 add children and remarriage. Prefer Koziegłowy here over Łódź in the death act, where Moshe could not speak. For Chana Dina prefer Lutomiersk here, in 667 and page 664 over census card 224 (circa 1916, estimated) pending her birth act. Baruch in 646/1921 shares his parents."
+    "מקוריות גבוהה: תעודות 438–439 נרשמו ב־11.6.1912, ו־440–443 ב־12.6.1912, בפנקס הרציף. הרב שערך את הטקס דיווח למחרת; שני בני הזוג חתמו ואב החתן הסכים בנוכחותו. 207/1915 מחזקת זוגיות, הורים, גיל וסטטוס; 151–152 ו־667/1928 מוסיפות ילדים ונישואין שניים. לגבי מקום לידתו של משה, קוז׳יגלובי כאן עדיפה על לודז׳ בפטירה שבה הוא לא יכול היה להעיד. לגבי חנה דינה, לוטומיירסק כאן וב־667 ודף 664 עדיפים על כרטיס מפקד 224 (סביב 1916, תיארוך משוער), עד איתור תעודת לידה. ברוך ב־646/1921 חולק אותם הורים. 25.12.2026: תעודות 441,442,443 ו־445 מציינות גם הן חופה ב־11.6.1912 בשעה 18:00, עם אותו רב ועדים; 444 נרשמה באותו יום אך החופה נערכה ב־7.6. אין קשר משפחתי מוכח לזוגות הנוספים.",
+    "High authenticity: acts 438–439 were registered on 11 June and 440–443 on 12 June 1912 in sequence. The officiating rabbi reported the next day; both spouses signed and the groom’s father consented. Death 207/1915 confirms marriage, parents, age and status; births 151–152 and marriage 667/1928 add children and remarriage. Prefer Koziegłowy here over Łódź in the death act, where Moshe could not speak. For Chana Dina prefer Lutomiersk here, in 667 and page 664 over census card 224 (circa 1916, estimated) pending her birth act. Baruch in 646/1921 shares his parents. 25 Dec 2026: acts 441,442,443 and 445 also give a wedding on 11 June 1912 at 6 p.m., with the same rabbi and witnesses; 444 was registered on the same day but its wedding was on 7 June. No proven family connection to the other couples."
    ]
   }
  },
@@ -4150,6 +4150,16 @@ const RECORDS = [
     "person": "ch",
     "role": "m",
     "probable": false
+   },
+   {
+    "person": "p",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "it",
+    "role": "w",
+    "probable": true
    }
   ],
   "families": [
@@ -4162,19 +4172,20 @@ const RECORDS = [
   ],
   "scan": "scans/WA-1925-M539.jpg",
   "source": "Łódź · 1925-M539",
-  "kind": "summary",
+  "kind": "primary",
   "text": [
-   "הלנה וגובסקי ויוסף מנלה וקסלר נישאו ב־7 ביולי 1925. התעודה נכתבה ב־15 ביולי. אם הכלה חינדה לבית איזראליביץ׳.",
-   "Helena Wagowska and Józef Manela Weksler married on 7 July 1925. The act was drawn up on 15 July. The bride’s mother is Chinda née Izraelewicz."
+   "בלודז׳ ב־15 ביולי 1925 בשעה אחת אחר הצהריים התייצבו בנימין לבקוביץ׳ [קריאה משוערת] ויצחק אייזיק טוביאש, עובדים משרדיים בגירים תושבי לודז׳. הצהירו כי ב־7 ביולי בשעה אחת־עשרה בערב נישאו דתית יוסף מנלה וקסלר, רווק בן 27, משלח, יליד ותושב לודז׳, תושב קבע הכפר פודגאיה, גמינת דרוז'יוביצה, מחוז פינצ'וב [קריאה משוערת], בנם של חיל ורוחלה לבית שטרן; והלנה וגובסקה, רווקה בת 31, ילידת ותושבת לודז׳, תושבת קבע לוטומיירסק, בת פנחס מאיר והינדה לבית יזראליביץ׳. הכרזות ב־25 באפריל, 2 ו־9 במאי 1925 בבית הכנסת המקומי. החופה נערכה בידי יושקו מנחם סגל, חבר הרבנות המקומית. לא נחתם הסכם טרום נישואין. הוקרא, התקבל ונחתם.",
+   "In Łódź on 15 July 1925 at 1 p.m., witnesses Benjamin Lewkowicz [tentative] and Icek Ajzyk Tobiasz, adult clerks of Łódź, declared that on 7 July at 11 p.m. a religious wedding was contracted between Josef Manela Weksler, unmarried, 27, forwarding agent, born and living in Łódź, permanent resident of Podgaje village, Drożejowice commune, Pińczów district [tentative], son of Chil and Ruchla née Sztern; and Helena Wagowska, maiden, 31, born and living in Łódź, permanent resident of Lutomiersk, daughter of Pinkus Majer and Hinda née Izraelewicz. Banns in the local synagogue on 25 April, 2 and 9 May. Officiant Joszko Menachem Segal, local rabbinate member. No prenuptial agreement. Read, accepted and signed."
   ],
-  "signatures": null,
+  "signatures": "Josef Weksler · Helena Wagowska · B. Lewkowicz (?) · I. Tobiasz · civil registrar",
   "notes": [
-   "איזראליביץ׳ תואם לשם הנעורים. גנסלאב עשוי להיות שם מנישואין קודמים. וקסלר הוא שם החתן בתעודה זו.",
-   "Izraelewicz matches the maiden name. Gneslaw may be a former married name. This act gives Weksler for the groom."
+   "איזראליביץ׳ תואם לשם הנעורים. גנסלאב עשוי להיות שם מנישואין קודמים. וקסלר הוא שם החתן בתעודה זו.\n\n25.12.2026: בתעודה נכתב שהחופה נערכה בשעה 23:00 ב־7.7.1925. העד יצחק אייזיק טוביאש, כנראה גיסה של הלנה (443/1911), חתום I Tobiasz. תעודות 541 ו־543 מיום 7.7 בשעה 21:00 ו־20:00 בהתאמה; אין קשר מוכח.",
+   "Izraelewicz matches the maiden name. Gneslaw may be a former married name. This act gives Weksler for the groom.\n\n25 Dec 2026: act specifies wedding at 11 p.m. on 7 July 1925. Witness Icek Ajzyk Tobiasz, likely Helena’s brother-in-law (443/1911), signs I Tobiasz. Acts 541 and 543 record weddings 7 July at 9 and 8 p.m., respectively; no confirmed family link."
   ],
   "related": [
    "WA-78-R664",
-   "WA-78-R665"
+   "WA-78-R665",
+   "WA-1911-M443"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=538-539.jpg&sy=1925ba"
@@ -4196,8 +4207,8 @@ const RECORDS = [
     "8 days from event to registration."
    ],
    "evidence": [
-    "סיכום תעודת נישואין קרוב לטקס. דפים 664–665 מחזקים את האם הינדה לבית ישראלביץ׳; שם החתן בתעודה (וקסלר) עדיף על הקריאה המסופקת בהערת העברת התושבות. יש לאמת את פרטי הנוכחים מהתמונה לפני קביעה נוספת.",
-    "Summary of a marriage act recorded near the ceremony. Pages 664–665 support mother Hinda née Izraelivicz; the marriage act’s groom name Weksler takes priority over the uncertain transfer annotation. Verify attendees from the scan before further claims."
+    "תעודת מקור שדווחה כעבור שמונה ימים. החתן והכלה חתומים, והעד יצחק אייזיק טוביאש חתם. התאמת שמו המלא לאיש שנשא את לאה (443/1911) היא חזקה אך מסויגת. שמות ההורים מתאימים לפנקס 664–665. חופות 541 ו־543 נערכו באותו ערב, ולא הוכחה קרבה.",
+    "Original act registered eight days after wedding; both spouses and witness Icek Ajzyk Tobiasz signed. His full name strongly matches Laja's husband in 443/1911, cautiously identified. Parents match pages 664–665. Acts 541 and 543 concern other weddings that evening without established kinship."
    ]
   }
  },
@@ -4338,15 +4349,16 @@ const RECORDS = [
   ],
   "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
   "notes": [
-   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.",
-   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152."
+   "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, קטלוג בלבד. הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\n25.12.2026: תעודות 438–443 נערכו לחופות 29.5, ארבע ב־18:00 ושתיים ב־19:00 (כולל 442 ו־443). ב־440 נזכרת אם החתן סורה לאה לבית פרל, ללא קרבה מוכחת למשפחה. תעודה 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם.",
+   "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, catalogue only. The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\n25 Dec 2026: acts 438–443 record weddings of 29 May, four at 6 p.m. and two at 7 p.m. (442 and 443). Act 440 names the groom’s mother Sura Laja née Perel, not yet linked to this family. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man."
   ],
   "related": [
    "WA-78-R664",
    "WA-1912-M440",
    "WA-1915-B151",
    "WA-1915-B152",
-   "WA-1944-T111"
+   "WA-1944-T111",
+   "WA-1925-M539"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
@@ -4379,8 +4391,8 @@ const RECORDS = [
     "One day after the event."
    ],
    "evidence": [
-    "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.",
-    "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters."
+    "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם. 25.12.2026: תעודות 438–443 נערכו לחופות 29.5, ארבע ב־18:00 ושתיים ב־19:00 (כולל 442 ו־443). ב־440 נזכרת אם החתן סורה לאה לבית פרל, ללא קרבה מוכחת למשפחה. תעודה 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם.",
+    "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters. 25 Dec 2026: acts 438–443 record weddings of 29 May, four at 6 p.m. and two at 7 p.m. (442 and 443). Act 440 names the groom’s mother Sura Laja née Perel, not yet linked to this family. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man."
    ]
   }
  },
@@ -5761,8 +5773,8 @@ const RECORDS = [
    "This took place in the city of Łódź on 22 March 1921 at one o’clock in the afternoon. Witnesses Abram Senior, aged 41, and Izrael Landau, aged 51, both merchants residing in Łódź, appeared and declared that in Łódź, on 18 March of the current year, at seven o’clock in the evening, the following entered into a religious marriage: Dawid Josek Perel, a merchant, aged 62, born in Żarki, residing in Łódź, of the Mosaic faith, permanent resident of the settlement of Koziegłowy, Będzin county, widower of Bajla née Auerbach, who died in Tomaszów in 1915, son of Szlama and Fajgla, spouses Perel, and Bajla Breuer, aged 64, born in Mogielnica, residing in Łódź, of the Mosaic faith, permanent resident of the town of Tomaszów Rawski, widow of Moszek Breuer, who died in Tomaszów in 1883, daughter of Abram Jakub and Sura Laja, spouses Hofman. The marriage was preceded by three announcements at the local synagogue on 22 and 29 January and 5 February of the current year. The religious marriage was performed by a member of the local rabbinate, Josel Lajbus Rozenberg. The newlyweds entered into a prenuptial agreement on 17 March of the current year, under number 422 of the notarial register with the local notary Władysław Jeżewski. The wife is illiterate. Read aloud, accepted and signed."
   ],
   "notes": [
-   "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.",
-   "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928."
+   "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.",
+   "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart."
   ],
   "source": "Łódź · 1921 · 247",
   "people": [
@@ -5831,7 +5843,8 @@ const RECORDS = [
    "WA-lodz-C333",
    "WA-1878-M22",
    "WA-1912-M440",
-   "WA-1921-M646"
+   "WA-1921-M646",
+   "WA-1921-M246"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
@@ -5886,8 +5899,8 @@ const RECORDS = [
     "4 days from event to registration."
    ],
    "evidence": [
-    "הדיווח ארבעה ימים לאחר הטקס; שני עדים, רב והסכם 422 נזכרים. 22/1878 מחזקת את האישה הראשונה; 440/1912 ו־646/1921 מאמתות את אורבך כאמם של הילדים. שתי נשים בשם ביילה מסבירות את הופמן ברישום הפטירה. מותה של אורבך ב־1915 נמסר בדיעבד שש שנים לאחר מכן; דרושה תעודת פטירה ישירה. שם אם דוד כאן פייגלה מול הקריאה פריידלה ב־1878, שם נכחו הוריו; עדיפות אינה מוחלטת עד תעודת לידה.",
-    "Reported four days after the wedding with two witnesses, rabbi and agreement 422 cited. Marriage 22/1878 establishes the first wife; 440/1912 and 646/1921 identify Orbach as mother of the children. Two Bajlas explain Hofman in the death entry. First wife’s 1915 death is retrospective by six years; seek direct death act. Dawid’s mother here Fajgla versus Frajdla in 1878 when his parents attended; preference remains provisional pending birth act."
+    "הדיווח ארבעה ימים לאחר הטקס; שני עדים, רב והסכם 422 נזכרים. 22/1878 מחזקת את האישה הראשונה; 440/1912 ו־646/1921 מאמתות את אורבך כאמם של הילדים. שתי נשים בשם ביילה מסבירות את הופמן ברישום הפטירה. מותה של אורבך ב־1915 נמסר בדיעבד שש שנים לאחר מכן; דרושה תעודת פטירה ישירה. שם אם דוד כאן פייגלה מול הקריאה פריידלה ב־1878, שם נכחו הוריו; עדיפות אינה מוחלטת עד תעודת לידה. 25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.",
+    "Reported four days after the wedding with two witnesses, rabbi and agreement 422 cited. Marriage 22/1878 establishes the first wife; 440/1912 and 646/1921 identify Orbach as mother of the children. Two Bajlas explain Hofman in the death entry. First wife’s 1915 death is retrospective by six years; seek direct death act. Dawid’s mother here Fajgla versus Frajdla in 1878 when his parents attended; preference remains provisional pending birth act. 25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart."
    ]
   }
  },
@@ -5904,8 +5917,8 @@ const RECORDS = [
    "Executed in Łódź on 18 July 1921 at one in the afternoon. Witnesses Lajzer Literman, teacher aged 66, and Jakub Mendlik [tentative], intermediary/broker aged 36, both residing in Łódź, appeared and declared that in Łódź on 11 July of the current year at seven in the evening entered into a religious marriage: Boruch Perl, bachelor, shoemaker aged 34, born in Koziegłowy, residing in Łódź, Mosaic faith, permanent resident of the commune of Koziegłowy, Będzin county, son of Dawid Josek and Bajla née Orbach, spouses Perel, and unmarried Rywka Kantorowicz, aged 26, born in Tomaszów, residing in Łódź, Mosaic faith, permanent resident of Tomaszów Rawski, daughter of [father unclear, possibly Luken/Suken] and Chaja Zelda née Orbach, spouses Kantorowicz. Three banns in local synagogue 21 and 28 May and 4 June. Rabbi board member Josel Lajbus Rozenberg officiated. No prenuptial agreement. Read aloud, accepted and signed."
   ],
   "notes": [
-   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.",
-   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship."
+   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.",
+   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart."
   ],
   "source": "Łódź · 1921 · 646",
   "people": [
@@ -5955,7 +5968,8 @@ const RECORDS = [
   "related": [
    "WA-1878-M22",
    "WA-1912-M440",
-   "WA-1921-M247"
+   "WA-1921-M247",
+   "WA-1921-M645"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg"
@@ -5990,8 +6004,8 @@ const RECORDS = [
     "7 days from event to registration."
    ],
    "evidence": [
-    "שני עדים, חופה שבוע קודם, ומסמך חתום. 440/1912 ו־22/1878 מחזקים את אותם הורים; לכן אחאות מלאה של משה וברוך עדיפה על GENI שמסמן אח למחצה. 247/1921 מבהירה שהופמן היא אשתו השנייה. שתי אימהות בשם אורבך אינן מוכיחות קרבה; יש לאתר תעודת לידה של רבקה.",
-    "Two witnesses, ceremony a week earlier and signed act. Marriage 440/1912 and 22/1878 corroborate the same parents; full brotherhood of Moshe and Baruch is better supported than GENI’s half-brother entry. Act 247/1921 clarifies Hofman as the second wife. Shared Orbach maiden name does not prove kinship; seek Rywka’s birth act."
+    "שני עדים, חופה שבוע קודם, ומסמך חתום. 440/1912 ו־22/1878 מחזקים את אותם הורים; לכן אחאות מלאה של משה וברוך עדיפה על GENI שמסמן אח למחצה. 247/1921 מבהירה שהופמן היא אשתו השנייה. שתי אימהות בשם אורבך אינן מוכיחות קרבה; יש לאתר תעודת לידה של רבקה. 25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.",
+    "Two witnesses, ceremony a week earlier and signed act. Marriage 440/1912 and 22/1878 corroborate the same parents; full brotherhood of Moshe and Baruch is better supported than GENI’s half-brother entry. Act 247/1921 clarifies Hofman as the second wife. Shared Orbach maiden name does not prove kinship; seek Rywka’s birth act. 25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart."
    ]
   }
  },
@@ -7328,8 +7342,8 @@ const RECORDS = [
    "Recorded in Łódź on 16/29 September 1913 at 11 a.m. Deputy rabbi Icek Menachem Segal, with witnesses Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, declared that the previous evening, 15/28 September at 8 p.m., a religious wedding was solemnized between Motek Cymerman, bachelor aged 23, merchant born and permanently registered in Garwolin, living in Łódź, son of Kiwa (second given name tentatively Mela) and Chaja née Liebhaber/Libhaber (tentative reading), and Frajda Goldberg, maiden aged 24, born and permanently registered in Przedbórz and living in Łódź with her mother, daughter of the late Moszek and Chana née Bankier. Banns recorded on 10, 17 and 24 August. No prenuptial agreement."
   ],
   "notes": [
-   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.",
-   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification."
+   "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\n25.12.2026: חמש חופות נוספות באותו ערב, באותו צוות רב ועדים, בתעודות 724,726,727,729,730. תעודה 727 אף מציינת אותה שעה. הדבר מחליש את ההשערה בדבר חגיגה משותפת. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד, בזיהוי ההורים ומקום הלידה.",
+   "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\n25 Dec 2026: five additional weddings that evening with the same rabbi and witnesses are recorded in acts 724,726,727,729,730; 727 even states the same hour. This weakens a joint celebration hypothesis. Act 246/1921 identifies Frida’s sister Juchweta by the same parents and birthplace."
   ],
   "links": {
    "Metryki – original act 728": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=728-729.jpg",
@@ -7347,7 +7361,8 @@ const RECORDS = [
    "WA-1915-D207",
    "WA-1913-M725",
    "WA-1850-B99-Bankier",
-   "WA-Bankier-Salek-Family"
+   "WA-Bankier-Salek-Family",
+   "WA-1921-M246"
   ],
   "researchAssessment": {
    "delay": [
@@ -7355,8 +7370,8 @@ const RECORDS = [
     "One day from ceremony to registration."
    ],
    "evidence": [
-    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה.",
-    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship."
+    "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה. 25.12.2026: חמש חופות נוספות באותו ערב, באותו צוות רב ועדים, בתעודות 724,726,727,729,730. תעודה 727 אף מציינת אותה שעה. הדבר מחליש את ההשערה בדבר חגיגה משותפת. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד, בזיהוי ההורים ומקום הלידה.",
+    "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship. 25 Dec 2026: five additional weddings that evening with the same rabbi and witnesses are recorded in acts 724,726,727,729,730; 727 even states the same hour. This weakens a joint celebration hypothesis. Act 246/1921 identifies Frida’s sister Juchweta by the same parents and birthplace."
    ]
   }
  },
@@ -7441,8 +7456,8 @@ const RECORDS = [
    "JRI index entry 12, Przedbórz, 1881: Mosiek Berek Goldberg married Hana Bankier. His parents are Michal and Ester; hers Szaja and Rywka. The expanded published transcription gives groom age 21 and bride 22, groom's father living and bride's father deceased; Ester’s maiden name is transcribed TANUR? and Rywka's SPEREN? (question marks in the source)."
   ],
   "notes": [
-   "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה. נמצאו שלוש רשומות נישואין של ילדי שייע ורבקה: ליבה 1864, דוד יעקב 1866 ומירלה 1870. אינדקס 99/1850 של הרש אבא בן שייע ורבקה אברמוביץ׳, ואב עמנואל בתעודת 725/1913, מחזקים את ההשערה של קשר בין המשפחות. שם הנעורים של רבקה כאן נותר סותר. עץ Geni תואם לגיל חנה, בעלה וילדיה חיה ושייע; מציג גם את מירלה ומנדל ויגדור כאחות ואח למחצה, בהתאמה. מקור העץ עשוי להיות אותם אינדקסים.",
-   "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified. Three marriage indexes identify children of Szaja and Rywka: Liba (1864), Dawid Jakob (1866), and Mirla (1870). Birth index 99/1850 for Hersz Aba son of Szyia and Rywka Abramowicz, and Emanuel’s father in act 725/1913, strengthen the proposed relationship. Rywka’s maiden name remains conflicting. Geni matches Hana’s age, spouse, Haja and Szyia children, and names Mirla as sister and Mendel Wigdor as half brother; the tree may use the same indexes."
+   "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה. נמצאו שלוש רשומות נישואין של ילדי שייע ורבקה: ליבה 1864, דוד יעקב 1866 ומירלה 1870. אינדקס 99/1850 של הרש אבא בן שייע ורבקה אברמוביץ׳, ואב עמנואל בתעודת 725/1913, מחזקים את ההשערה של קשר בין המשפחות. שם הנעורים של רבקה כאן נותר סותר. עץ Geni תואם לגיל חנה, בעלה וילדיה חיה ושייע; מציג גם את מירלה ומנדל ויגדור כאחות ואח למחצה, בהתאמה. מקור העץ עשוי להיות אותם אינדקסים.\n\nתעודה 246/1921 מזהה בת נוספת, יוכבד גולדברג, מאותם הורים ומאותה עיר.",
+   "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified. Three marriage indexes identify children of Szaja and Rywka: Liba (1864), Dawid Jakob (1866), and Mirla (1870). Birth index 99/1850 for Hersz Aba son of Szyia and Rywka Abramowicz, and Emanuel’s father in act 725/1913, strengthen the proposed relationship. Rywka’s maiden name remains conflicting. Geni matches Hana’s age, spouse, Haja and Szyia children, and names Mirla as sister and Mendel Wigdor as half brother; the tree may use the same indexes.\n\nAct 246/1921 identifies an additional daughter, Juchweta Goldberg, of the same parents and birthplace."
   ],
   "links": {
    "JRI-Poland – 1881 marriage index": "https://jri-poland.org/record?id=790693e4-d0f9-4fcb-afd5-3d9c547c042c",
@@ -7465,7 +7480,8 @@ const RECORDS = [
    "WA-1866-M9-Bankier",
    "WA-1870-M25-Bankier",
    "WA-1822-M20-Bankier",
-   "WA-1823-B3-Bankier"
+   "WA-1823-B3-Bankier",
+   "WA-1921-M246"
   ],
   "researchAssessment": {
    "delay": [
@@ -7473,8 +7489,8 @@ const RECORDS = [
     "Only the registration year 1881 is known; exact ceremony/registration dates are unavailable."
    ],
    "evidence": [
-    "תעודה 728/1913 מחזקת את זיהוי בני הזוג והעיר; אינדקס JRI וטבלת התמלול מוסיפים ארבעה שמות של סבים וגילים, אך המקור המקורי לא נבדק ותעתיקי שמות נעורים אינם ודאיים. המקור 725/1913 ואינדקס 99/1850 מספקים קשר נוסף אך לא מכריעים את קריאת שם נעורי רבקה.",
-    "Act 728/1913 corroborates the couple and town; JRI and the published transcription add four grandparents and ages, but the original was not inspected and maiden names remain tentative. Act 725/1913 and birth index 99/1850 add a further link but do not resolve Rywka’s maiden-name reading."
+    "תעודה 728/1913 מחזקת את זיהוי בני הזוג והעיר; אינדקס JRI וטבלת התמלול מוסיפים ארבעה שמות של סבים וגילים, אך המקור המקורי לא נבדק ותעתיקי שמות נעורים אינם ודאיים. המקור 725/1913 ואינדקס 99/1850 מספקים קשר נוסף אך לא מכריעים את קריאת שם נעורי רבקה. תעודה 246/1921 מזהה בת נוספת, יוכבד גולדברג, מאותם הורים ומאותה עיר.",
+    "Act 728/1913 corroborates the couple and town; JRI and the published transcription add four grandparents and ages, but the original was not inspected and maiden names remain tentative. Act 725/1913 and birth index 99/1850 add a further link but do not resolve Rywka’s maiden-name reading. Act 246/1921 identifies an additional daughter, Juchweta Goldberg, of the same parents and birthplace."
    ]
   }
  },
@@ -7980,8 +7996,8 @@ const RECORDS = [
    "Recorded in Łódź on 16/29 September 1913 at ten in the morning. Deputy local rabbi Icek Menachem Segal appeared with Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, and declared that the preceding evening at seven a religious marriage was solemnized between Emanuel Banker, bachelor aged 27, born in Przedbórz, son of the late Hersz Aba and Frimet née Gutman (tentative reading), spouses Banker, permanently registered in Przedbórz and actually living in Łódź; and Rachla Szumeraj, maiden aged 30, born in Ozorków, daughter of Lejb and Chaja Sura née Jakubowicz, spouses Szumeraj, permanently registered in Ozorków and living in Łódź with her parents. Banns in the Łódź synagogue on 15, 22 and 29 July as written. No prenuptial agreement. Read and signed; a note at the end concerns a deletion in the ninth line."
   ],
   "notes": [
-   "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.",
-   "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found."
+   "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\n25.12.2026: תעודות 724–730 כולן מדווחות על חופות 28.9.1913 בשעות 18:00–21:00 עם אותו רב ועדים; 727 ו־728 אף מציינות 20:00. סמיכות לחופת צימרמן אינה הוכחה לחגיגה משותפת. תעודה 645/1921 מזהה אח של רחל לפי שני ההורים ומקום הלידה.",
+   "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\n25 Dec 2026: acts 724–730 report weddings on 28 Sep 1913 from 6 to 9 p.m., all with the same rabbi and witnesses; 727 and 728 even both give 8 p.m. Proximity is not proof of a combined celebration. Act 645/1921 identifies Rachla’s brother by both parents and birthplace."
   ],
   "links": {
    "Metryki – original act 725": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=724-725.jpg",
@@ -7995,7 +8011,8 @@ const RECORDS = [
    "WA-1850-B99-Bankier",
    "WA-Bankier-Salek-Family",
    "WA-1921-B2581-Bankier",
-   "WA-1920-B3401A-Bankier"
+   "WA-1920-B3401A-Bankier",
+   "WA-1921-M645"
   ],
   "researchAssessment": {
    "delay": [
@@ -8003,8 +8020,8 @@ const RECORDS = [
     "One day from ceremony to registration."
    ],
    "evidence": [
-    "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר.",
-    "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree."
+    "תעודה ראשונית עם בני הזוג והעדים; מחזקת את זיהוי הורי סלק בעץ וב־Ancestry. שמות הורי עמנואל ורחל מופיעים במקור. הזיהוי של הרש אבא עם יליד 1850 הוא התאמה חזקה, לא הוכחה בלעדית; מקום לידת רחל סותר את העץ המאוחר. 25.12.2026: תעודות 724–730 כולן מדווחות על חופות 28.9.1913 בשעות 18:00–21:00 עם אותו רב ועדים; 727 ו־728 אף מציינות 20:00. סמיכות לחופת צימרמן אינה הוכחה לחגיגה משותפת. תעודה 645/1921 מזהה אח של רחל לפי שני ההורים ומקום הלידה.",
+    "Contemporary signed act with spouses and witnesses. Corroborates Salek's parents in the family trees and establishes their parents as recorded. Identification of Hersz Aba with the 1850 newborn is strong, not definitive; Rachla’s birthplace differs from the later tree. 25 Dec 2026: acts 724–730 report weddings on 28 Sep 1913 from 6 to 9 p.m., all with the same rabbi and witnesses; 727 and 728 even both give 8 p.m. Proximity is not proof of a combined celebration. Act 645/1921 identifies Rachla’s brother by both parents and birthplace."
    ]
   },
   "places": [
@@ -8737,5 +8754,242 @@ const RECORDS = [
   "scan": null,
   "transcript": null,
   "signatures": null
+ },
+ {
+  "id": "WA-1921-M246",
+  "title": [
+   "נישואי אברהם זייד ויוכבד גולדברג",
+   "Marriage of Abram Zajd and Juchweta Goldberg"
+  ],
+  "type": "M",
+  "number": "246",
+  "event": "1921-03-21",
+  "written": "1921-03-22",
+  "people": [
+   {
+    "person": "abram-zajd",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "juchweta-goldberg",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "szaja-zajd",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "rywka-zajd",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "moshe-goldberg-father",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "chana-goldberg-mother",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "mojzesz-zajd",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Goldberg",
+   "Bankier",
+   "Zajd"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": "scans/WA-1921-M246.jpg",
+  "source": "Łódź State Archive · fonds 1568 · 1921ba · act 246 · Metryki/PTG · accessed 2026-12-25",
+  "kind": "primary",
+  "text": [
+   "בלודז׳, 22 במרץ 1921, בשעה אחת אחר הצהריים, התייצבו יעקב ראווסקי [קריאה משוערת], אומן אורג בן 29, ומשה לוין, סוחר בן 68, תושבי לודז׳. העידו כי בלודז׳, ב־21 במרץ בשעה שבע בערב, נישאו דתית: אברם זייד, רווק בן 25, עובד בגרביים, יליד ותושב קבע הרוביישוב, תושב לודז׳, בן שייע ורבקה זייד; ויוכווטה (יוכבד) גולדברג, לא נשואה, בת 30, ילידת ותושבת קבע פשדבוז׳, מתגוררת בלודז׳, בת משה וחנה לבית בנקר, בני הזוג גולדברג. הכרזות בבית הכנסת ב־12, 19 ו־26 בפברואר 1921. החופה נערכה בידי ישראל פרידל, חבר הרבנות המקומית. לא נערך הסכם טרום נישואין. בני הזוג הצהירו שהם מכירים בילד משה, שנולד בלודז׳ ב־9 בנובמבר אשתקד (1920) לפני עריכת תעודת הנישואין, כילדם שלהם; בהתאם לסעיף 291 בקודקס האזרחי הם מעניקים לו זכויות רכוש וזכויות של ילדי נישואין. האישה אינה יודעת לכתוב. המסמך הוקרא, התקבל ונחתם.",
+   "In Łódź, 22 March 1921 at 1 p.m., witnesses Jakub Rawski [tentative], a weaving master aged 29, and Mojżesz Lewin, a trader aged 68, both of Łódź, declared that on 21 March in Łódź at 7 p.m. a religious marriage was concluded between Abram Zajd, bachelor, hosiery worker, 25, born and permanently resident in Hrubieszów but living in Łódź, son of Szyja and Rywka Zajd; and unmarried Juchweta Goldberg, 30, born and permanently resident in Przedbórz, living in Łódź, daughter of Moszek and Chana née Bankier, spouses Goldberg. Banns were made in the local synagogue on 12, 19 and 26 February 1921. Israel Frydel, member of the local rabbinate, officiated. No prenuptial agreement was made. The couple declared that Mojżesz, born in Łódź before this act was prepared, namely 9 November of the preceding year (1920), was acknowledged as their child; under Civil Code §291 they secured his property and legitimate children's rights. The wife was illiterate. Read, accepted and signed."
+  ],
+  "signatures": "A. Zajd · I. Frydel · Jakub Rawski (?) · M. Lewin · civil registrar",
+  "notes": [
+   "שמות ההורים ומקום הלידה תואמים באופן חזק לתעודה 728/1913 של פרידה גולדברג, ולכן יוכבד אחותה. החופה של דוד יוסק פרל 247 התקיימה שלושה ימים לפני חופה זו, אך שתי התעודות נרשמו ב־22.3 בשעה 13:00. אין ראיה לטקס משותף. נדרשת תעודת לידה של יוכבד ושל משה זייד.",
+   "Parents and birthplace strongly match Frida Goldberg's 1913 act 728, establishing Juchweta as her sister. Dawid Josek Perel's act 247 concerns a wedding three days earlier, although both acts were registered at 1 p.m. on 22 March. Not evidence of a joint ceremony. Seek birth records for Juchweta and Mojżesz Zajd."
+  ],
+  "related": [
+   "WA-1913-M728",
+   "WA-1881-M12-Goldberg",
+   "WA-1921-M247"
+  ],
+  "links": {
+   "Metryki – original act 246 (left page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "moshe-goldberg-father",
+     "chana-goldberg-mother"
+    ],
+    "children": [
+     "juchweta-goldberg"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "szaja-zajd",
+     "rywka-zajd"
+    ],
+    "children": [
+     "abram-zajd"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "abram-zajd",
+     "juchweta-goldberg"
+    ],
+    "children": [
+     "mojzesz-zajd"
+    ],
+    "probable": false
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "יום אחד לאחר החופה.",
+    "One day after the wedding."
+   ],
+   "evidence": [
+    "תעודת מקור שנרשמה למחרת; החתן חתם והכלה לא ידעה לכתוב. זהות ההורים נתמכת בשם האם הנדיר, בשם האב ובעיר הלידה בתעודה 728. הכרה בילד מפורשת ומספקת תאריך לידה לפני החופה. רישום 247 הסמוך אינו הוכחה לחופה באותו זמן.",
+    "Original recorded the next day, signed by the groom; bride illiterate. The distinctive maternal surname, father's name and birthplace corroborate the family in act 728. The explicit acknowledgement provides a birth date before the marriage. Adjacent 247 is not evidence of a simultaneous ceremony."
+   ]
+  }
+ },
+ {
+  "id": "WA-1921-M645",
+  "title": [
+   "נישואי אברהם בער שומיראי ושיינה סורה גרקנוולד",
+   "Marriage of Abram Ber Szumraj and Szajna Sura Gerkenwald (?)"
+  ],
+  "type": "M",
+  "number": "645",
+  "event": "1921-07-08",
+  "written": "1921-07-18",
+  "people": [
+   {
+    "person": "abram-ber-szumiraj",
+    "role": "g",
+    "probable": false
+   },
+   {
+    "person": "szajna-sura-gerkenwald",
+    "role": "b",
+    "probable": false
+   },
+   {
+    "person": "lejb-szumiraj",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "chaja-sura-jakubowicz",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "rajner-gerkenwald",
+    "role": "fBride",
+    "probable": false
+   },
+   {
+    "person": "rajla-rogozinska",
+    "role": "mBride",
+    "probable": false
+   },
+   {
+    "person": "pinkus-szumiraj",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Bankier",
+   "Szumiraj",
+   "Gerkenwald"
+  ],
+  "places": [
+   "Łódź"
+  ],
+  "scan": "scans/WA-1921-M645.jpg",
+  "source": "Łódź State Archive · fonds 1568 · 1921ba · act 645 · Metryki/PTG · accessed 2026-12-25",
+  "kind": "primary",
+  "text": [
+   "לודז׳, 18 ביולי 1921 בשעה אחת אחר הצהריים. העדים מאוריצי [שם משפחה לא ודאי], עובד משרד בן 21, וחיים זלקוביץ׳ [קריאה משוערת], קונדיטור בן 36, תושבי לודז׳, הצהירו כי ב־8 ביולי בשעה שבע בערב נישאו דתית אברם בער שומיראי, רווק בן 40, עובד בגרביים, יליד ותושב קבע אוזורקוב, תושב לודז׳, בן לייב וחיה סורה לבית יעקובוביץ׳; ושיינה סורה [קריאה אפשרית צירה] גרקנוולד, לא נשואה בת 26, ילידת ותושבת קבע ורטה (Warta), תושבת לודז׳, בת ריינר [קריאה משוערת] וריילה לבית רוגוז'ינסקי [קריאה משוערת]. הכרזות ב־18 וב־25 ביוני וב־2 ביולי. החופה נערכה בידי מרדכה ניסן קרול [קריאה משוערת], חבר הרבנות. לא נערך הסכם טרום נישואין; הכירו בפנחס, שנולד בלודז׳ ב־1 במרץ של שנה זו לפני עריכת תעודה זו, כילדם, והעניקו לו זכויות לפי סעיף 291 לקודקס האזרחי. האישה אינה יודעת לכתוב. המסמך הוקרא, התקבל ונחתם.",
+   "Łódź, 18 July 1921 at 1 p.m. Witnesses Maurycy [surname unclear], office worker aged 21, and Chaim Zelkowicz [tentative], confectioner aged 36, local residents, declared that on 8 July at 7 p.m. a religious marriage was concluded between Abram Ber Szumraj, bachelor, hosiery worker aged 40, born and permanently resident in Ozorków, living in Łódź, son of Lajba and Chaja Sura née Jakubowicz; and unmarried Szajna Sura [possibly Cyra] Gerkenwald, 26, born and permanently resident in Warta, living in Łódź, daughter of Rajner [tentative] and Rajla née Rogozińska [tentative]. Banns on 18 and 25 June and 2 July. Officiant Mordka Nison Król [tentative], member of the rabbinate. No prenuptial agreement. They acknowledged Pinkus, born in Łódź on 1 March that year before this act was prepared, as their child, securing his rights under Civil Code §291. Wife illiterate. Read, accepted and signed."
+  ],
+  "signatures": "A. Szumraj · M. N. Król (?) · Maurycy [unclear] · Ch. Zelkowicz (?) · civil registrar",
+  "notes": [
+   "שמות ההורים, שם נעורי האם ואוזורקוב זהים לרישום נישואי רחל שומיראי 725/1913: אחיה של רחל במידה גבוהה של ודאות. 646 נרשמה באותה שעה אך חופת ברוך פרל התקיימה ב־11.7, שלושה ימים לאחר חופה זו. קריאות השמות של משפחת הכלה מחייבות אימות נוסף.",
+   "Both parents, maternal maiden name and Ozorków match Rachla Szumiraj's marriage act 725/1913: very strong evidence Abram was her brother. Act 646 was registered at the same hour but Boruch Perel married three days later, 11 July. The bride's family names require further verification."
+  ],
+  "related": [
+   "WA-1913-M725",
+   "WA-1921-M646"
+  ],
+  "links": {
+   "Metryki – original act 645 (right page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=644-645.jpg"
+  },
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "lejb-szumiraj",
+     "chaja-sura-jakubowicz"
+    ],
+    "children": [
+     "abram-ber-szumiraj"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "rajner-gerkenwald",
+     "rajla-rogozinska"
+    ],
+    "children": [
+     "szajna-sura-gerkenwald"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "abram-ber-szumiraj",
+     "szajna-sura-gerkenwald"
+    ],
+    "children": [
+     "pinkus-szumiraj"
+    ],
+    "probable": false
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "עשרה ימים לאחר החופה.",
+    "Ten days after the wedding."
+   ],
+   "evidence": [
+    "נרשמה עשרה ימים אחרי החופה; החתן חתם, הכלה אינה יודעת לכתוב. זיהוי ההורים מבוסס על תעודת מקור מקבילה לרחל: שני שמות הורים, שם נעורים ומקום לידה. ההכרה בפנחס קובעת מועד לידה מדווח. סמיכות 646 היא של רישום בלבד.",
+    "Recorded ten days after the wedding; the groom signed, the bride could not write. Parentage corroborated by Rachla's original act: both names, mother's maiden surname and birthplace. Acknowledgement of Pinkus provides his reported birth date. Act 646 is adjacent in registration only."
+   ]
+  }
  }
 ];
