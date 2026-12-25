@@ -48,11 +48,11 @@ function render(){
 }
 function catalog(){
  const f=filters[route], people=route==='people',press=route==='press',all=press?RECORDS.filter(a=>a.type==='P'):RECORDS;
- const hero=route==='records';
+ const hero=route==='records', defaultSort=hero?'old':'featured', order=f.sort||defaultSort;
  main.innerHTML=(hero?'<section class="hero"><div><small>'+t('אוספים משפחתיים  /  פולין ובלגיה|FAMILY COLLECTIONS  /  POLAND & BELGIUM')+'</small><h1>'+t('ארכיון שורשים<br>משפחת וגובסקי ופרל|The Wagowski & Perel<br>Family Archive')+'</h1><p>'+RECORDS.length+t(' פריטים · | records · ')+Object.keys(PEOPLE).length+t(' אנשים| people')+'</p></div><a href="#tree/p"><span>'+t('לעץ המשפחה|Explore the family tree')+' ↗</span></a></section>':'<h1>'+t(nav[route])+'</h1><p>'+t(press?'מודעות, מדריכי עסקים ועיתונות היסטורית. הכותרות תיאוריות. תאריך הפרסום מופיע לצד שם המקור.|Notices, directories and historical press. Titles are editorial. Publication dates appear beside each source.':'בחרו שם כדי לעיין בציר הזמן ובתעודות.|Select a name to explore the timeline and records.')+'</p>')+
- '<section class="filters"><label>'+t('חיפוש חופשי|Search')+'<input type="search" id="q" value="'+esc(f.q||'')+'" placeholder="'+t('שם, מקום, מספר תעודה…|Name, place, record number…')+'"></label>'+
- (people?'':select('person',t('אדם|Person'),listNames(uniq(all.flatMap(a=>a.people.map(x=>x.person)))),name,f.person)+select('family',t('משפחה|Family'),uniq(all.flatMap(a=>a.families)),family,f.family)+select('place',t('מקום|Place'),uniq(all.flatMap(a=>a.places)),city,f.place)+select('year',t('שנה|Year'),uniq(all.flatMap(years)).reverse(),x=>x,f.year)+(press?select('journal',t('פרסום|Publication'),uniq(all.map(a=>a.publication.journal)),x=>x,f.journal):select('type',t('סוג|Type'),Object.keys(types),x=>t(types[x]),f.type)))+'</section>'+
- '<div class="line"><h2 id="count" aria-live="polite"></h2><button id="reset">'+t('ניקוי סינון|Reset filters')+'</button>'+(people?'':select('sort',t('מיון|Order'),['featured','old','new'],x=>t({featured:'נבחרים תחילה|Featured first',old:'מהישן לחדש|Oldest first',new:'מהחדש לישן|Newest first'}[x]),f.sort,false))+'</div><section id="results"></section>';
+ '<details class="filter-panel" id="filter-panel" '+(f.open?'open':'')+'><summary><span>'+t('חיפוש וסינון|Search and filters')+'</span><small id="filter-active"></small><span class="filter-toggle" aria-hidden="true"></span></summary><section class="filters"><label>'+t('חיפוש חופשי|Search')+'<input type="search" id="q" value="'+esc(f.q||'')+'" placeholder="'+t('שם, מקום, מספר תעודה…|Name, place, record number…')+'"></label>'+
+ (people?'':select('person',t('אדם|Person'),listNames(uniq(all.flatMap(a=>a.people.map(x=>x.person)))),name,f.person)+select('family',t('משפחה|Family'),uniq(all.flatMap(a=>a.families)),family,f.family)+select('place',t('מקום|Place'),uniq(all.flatMap(a=>a.places)),city,f.place)+select('year',t('שנה|Year'),uniq(all.flatMap(years)).reverse(),x=>x,f.year)+(press?select('journal',t('פרסום|Publication'),uniq(all.map(a=>a.publication.journal)),x=>x,f.journal):select('type',t('סוג|Type'),Object.keys(types),x=>t(types[x]),f.type)))+'</section></details>'+
+ '<div class="line"><h2 id="count" aria-live="polite"></h2><button id="reset">'+t('ניקוי סינון|Reset filters')+'</button>'+(people?'':select('sort',t('מיון|Order'),(hero?['old','new','featured']:['featured','old','new']),x=>t({featured:'נבחרים תחילה|Featured first',old:'מהישן לחדש|Oldest first',new:'מהחדש לישן|Newest first'}[x]),order,false))+'</div><section id="results"></section>';
  function results(){
  let html='',n=0;
  if(people){
@@ -63,14 +63,17 @@ function catalog(){
  n=items.length;
  const featured=['WA-1915-B151','WA-1915-B152','WA-1912-M440','WA-78-R664','WA-1921-M247','WA-1911-M443','WA-lodz-C224'];
  const weight=a=>featured.includes(a.id)?featured.indexOf(a.id):100;
- items.sort((a,b)=>f.sort==='new'?keyDate(b).localeCompare(keyDate(a)):f.sort==='old'?(keyDate(a)||'z').localeCompare(keyDate(b)||'z'):weight(a)-weight(b));
+ items.sort((a,b)=>(f.sort||defaultSort)==='new'?keyDate(b).localeCompare(keyDate(a)):(f.sort||defaultSort)==='old'?(keyDate(a)||'z').localeCompare(keyDate(b)||'z'):weight(a)-weight(b));
  html=items.map(r=>row(r)).join('')
  }
+ const active=Object.entries(f).filter(([k,v])=>k!=='sort'&&k!=='open'&&v).length;
+ $('#filter-active').textContent=active?active+t(' מסננים פעילים| active filters'):'';
  $('#count').textContent=n+t(people?' אנשים| people':' תוצאות| results');
  $('#results').innerHTML=n?html:'<p>'+t('אין התאמה. נסו כתיב אחר או הסירו מסנן.|No matches. Try another spelling or clear a filter.')+'</p>';
  }
  main.querySelectorAll('input,select').forEach(el=>el.oninput=()=>{f[el.id]=el.value;results()});
- $('#reset').onclick=()=>{filters[route]={};catalog()};results();
+ $('#filter-panel').ontoggle=e=>{f.open=e.target.open};
+ $('#reset').onclick=()=>{filters[route]={open:f.open};catalog()};results();
 }
 function row(r,p){
  return '<a class="row" href="#doc/'+r.id+'"><span class="type">'+t(types[r.type])+(r.number?' <bdi>№ '+esc(r.number)+'</bdi>':'')+'</span><div><strong>'+esc(title(r))+'</strong><small>'+(p?esc(role(p))+' · ':'')+esc(r.publication?r.source:r.places.map(city).slice(0,2).join(' · '))+'</small></div><div>'+date(r.publication?.date||keyDate(r))+'<small>'+t(kind[r.kind])+'</small></div><span class="arrow">'+t('←|→')+'</span></a>';
