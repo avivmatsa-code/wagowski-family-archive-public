@@ -814,5 +814,21 @@ const PEOPLE = {
   ],
   "aliases": "",
   "geni": null
+ },
+ "sara-turner": {
+  "name": [
+   "שרה לאה פרל־טורנר",
+   "Sara Laja Perel–Turner"
+  ],
+  "aliases": "Sura Laja Sara Lea Torner Perl שרה לאיה סורה לאיה",
+  "geni": null
+ },
+ "jonas-turner": {
+  "name": [
+   "יונאס טורנר",
+   "Jonas Turner"
+  ],
+  "aliases": "Torner Jonas",
+  "geni": null
  }
 };
