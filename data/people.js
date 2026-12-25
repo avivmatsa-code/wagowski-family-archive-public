@@ -765,7 +765,7 @@ const PEOPLE = {
    "Boruch Perel"
   ],
   "aliases": "Perl Baruch",
-  "geni": null
+  "geni": "https://www.geni.com/people/Baruch-Perel/6000000009344476975"
  },
  "rk": {
   "name": [
@@ -1341,7 +1341,7 @@ const PEOPLE = {
    "Dwora Szulmajster née Perel"
   ],
   "aliases": "Dvora Dwojra Perl Szulmeister",
-  "geni": null
+  "geni": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233"
  },
  "lotka-szulmajster": {
   "name": [
@@ -1357,7 +1357,7 @@ const PEOPLE = {
    "Moshe Szulmajster (b. 1927)"
   ],
   "aliases": "Moszek Szulmeister",
-  "geni": null
+  "geni": "https://www.geni.com/people/Mosze-Szulmajster/6000000009344717321"
  },
  "shlomo-torner-1922": {
   "name": [
@@ -1365,6 +1365,110 @@ const PEOPLE = {
    "Shlomo Turner (b. 1922)"
   ],
   "aliases": "Szlama Salomon Torner",
+  "geni": null
+ },
+ "mala-szulmajster-halpern": {
+  "name": [
+   "שרה מלכה (מלה) הלפרן לבית שולמייסטר",
+   "Sura Małka (Mala) Halpern née Szulmajster"
+  ],
+  "aliases": "Sura Malka Szulmeister",
+  "geni": "https://www.geni.com/people/Mala-Halpern/6000000009344411760"
+ },
+ "henoch-halpern": {
+  "name": [
+   "הרשון חנוך הלפרן",
+   "Herszon Enoch Halpern"
+  ],
+  "aliases": "Heniek Henoch",
+  "geni": null
+ },
+ "eli-halpern": {
+  "name": [
+   "אלי הלפרן",
+   "Eli Halpern"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "moshe-halpern": {
+  "name": [
+   "משה הלפרן",
+   "Moshe Halpern"
+  ],
+  "aliases": "",
+  "geni": null
+ },
+ "fela-szulmajster-warszawiak": {
+  "name": [
+   "פלה ורשביאק לבית שולמייסטר",
+   "Fela Warszawiak née Szulmajster"
+  ],
+  "aliases": "Fajga Feila Szulmeister",
+  "geni": null
+ },
+ "nahum-warszawiak": {
+  "name": [
+   "נחום ורשביאק",
+   "Nachum Warszawiak"
+  ],
+  "aliases": "Nahum Warszawiak",
+  "geni": null
+ },
+ "tova-szulmajster": {
+  "name": [
+   "טובה שולמייסטר",
+   "Tova Szulmajster"
+  ],
+  "aliases": "Szulmeister",
+  "geni": "https://www.geni.com/people/Tova-Szulmajster/6000000009344452708"
+ },
+ "zysla-perel-eibenschutz": {
+  "name": [
+   "זיסלה אייבנשוץ לבית פרל",
+   "Zysla Eibenschutz née Perel"
+  ],
+  "aliases": "Zysla Perl Eibenschütz",
+  "geni": "https://www.geni.com/people/Zysla-Eibenschutz/6000000009344668983"
+ },
+ "mordka-motel-perel": {
+  "name": [
+   "מרדקה (מוטל) פרל",
+   "Mordka Motel Perel"
+  ],
+  "aliases": "Mordechai Motel Perl",
+  "geni": "https://www.geni.com/people/Mordka-Motel-Perel/6000000009344641634"
+ },
+ "halpern-moszek-elja": {
+  "name": [
+   "משה אליהו הלפרן",
+   "Moszek Elja Halpern"
+  ],
+  "aliases": "Moshe Eliyahu",
+  "geni": null
+ },
+ "halpern-estera-ader": {
+  "name": [
+   "אסתר הלפרן לבית אדר",
+   "Estera Halpern née Ader"
+  ],
+  "aliases": "Ester Ader",
+  "geni": null
+ },
+ "zysla-dvora-eibenschutz": {
+  "name": [
+   "דבורה אייבשיץ",
+   "Dvora Eibenschutz"
+  ],
+  "aliases": "Eibenschütz Ejbenszyc",
+  "geni": "https://www.geni.com/people/%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%90%D7%99%D7%99%D7%91%D7%99%D7%A5/6000000009344755481"
+ },
+ "halpern-mojzesz-eljasz-1931": {
+  "name": [
+   "משה אליהו הלפרן (יליד 1931)",
+   "Mojżesz Eljasz Halpern (b. 1931)"
+  ],
+  "aliases": "Moshe Eliyahu",
   "geni": null
  }
 };

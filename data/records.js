@@ -3705,7 +3705,8 @@ const RECORDS = [
    "WA-1921-M247",
    "WA-1921-M646",
    "WA-Perel-Turner-Family",
-   "WA-YV-Szulmajster-Dvora800743"
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-GENI-Perel-Children"
   ],
   "links": {
    "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba",
@@ -5957,8 +5958,8 @@ const RECORDS = [
    "Executed in Łódź on 18 July 1921 at one in the afternoon. Witnesses Lajzer Literman, teacher aged 66, and Jakub Mendlik [tentative], intermediary/broker aged 36, both residing in Łódź, appeared and declared that in Łódź on 11 July of the current year at seven in the evening entered into a religious marriage: Boruch Perl, bachelor, shoemaker aged 34, born in Koziegłowy, residing in Łódź, Mosaic faith, permanent resident of the commune of Koziegłowy, Będzin county, son of Dawid Josek and Bajla née Orbach, spouses Perel, and unmarried Rywka Kantorowicz, aged 26, born in Tomaszów, residing in Łódź, Mosaic faith, permanent resident of Tomaszów Rawski, daughter of [father unclear, possibly Luken/Suken] and Chaja Zelda née Orbach, spouses Kantorowicz. Three banns in local synagogue 21 and 28 May and 4 June. Rabbi board member Josel Lajbus Rozenberg officiated. No prenuptial agreement. Read aloud, accepted and signed."
   ],
   "notes": [
-   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.\n\nעדכון 25.12.2026: לפי זיכרון משפחתי ייתכן שגם ברוך פרל נספה בשואה. במאגר יד ושם נבדקו וריאנטים של שמו ללא זיהוי חד-משמעי. אין לקבוע מועד או מקום פטירה. רשומת רבקה פרל משנת 1890 בלודז׳ (13560840) מתייחסת לאשת עזריאל ולא לבעל ברוך.",
-   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Family memory suggests Boruch Perel may also have perished in the Holocaust. Variants were searched in Yad Vashem with no conclusive identity. No death date or place is established. Rywka Perel born 1890 in Łódź (13560840) is identified as Azriel’s wife, not Boruch’s."
+   "ההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.\n\nעדכון 25.12.2026: לפי זיכרון משפחתי ייתכן שגם ברוך פרל נספה בשואה. במאגר יד ושם נבדקו וריאנטים של שמו ללא זיהוי חד-משמעי. אין לקבוע מועד או מקום פטירה. רשומת רבקה פרל משנת 1890 בלודז׳ (13560840) מתייחסת לאשת עזריאל ולא לבעל ברוך.\n\nבדיקת Geni חוזרת: ברוך מופיע כאח למחצה של דבורה ואחיה, ואמו מוצגת ללא שם (??? Perel), בניגוד לתעודה 646 המציינת את דוד יוסק וביילה לבית אורבך כהוריו, כמו אצל משה. לרישום המקורי יש עדיפות; לא נמצאו תאריך או מקום פטירה ב־Geni.",
+   "Acts 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Family memory suggests Boruch Perel may also have perished in the Holocaust. Variants were searched in Yad Vashem with no conclusive identity. No death date or place is established. Rywka Perel born 1890 in Łódź (13560840) is identified as Azriel’s wife, not Boruch’s.\n\nRepeat Geni review: Boruch is shown as a half-brother of Dwora and her siblings; his mother is unnamed (??? Perel), contrary to act 646 naming Dawid Josek and Bajla née Orbach as his parents, as with Moshe. The original takes priority. Geni gives no specific death date or place."
   ],
   "source": "Łódź · 1921 · 646",
   "people": [
@@ -6010,10 +6011,12 @@ const RECORDS = [
    "WA-1912-M440",
    "WA-1921-M247",
    "WA-1921-M645",
-   "WA-Tomaszow-R312-Arbach"
+   "WA-Tomaszow-R312-Arbach",
+   "WA-GENI-Perel-Children"
   ],
   "links": {
-   "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg"
+   "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg",
+   "Geni – Baruch Perel": "https://www.geni.com/people/Baruch-Perel/6000000009344476975"
   },
   "signatures": "B. Perel · R. Kantorowicz · J.L. Rozenberg · L. Literman · J. Mendlik (?) · ✒",
   "kind": "primary",
@@ -6101,8 +6104,8 @@ const RECORDS = [
    "Family testimony confirmed on 25 December 2026 that Sara Laja, sister of Moshe Jakub Perel, was married to Jonas Turner. Dawid Josek Perel’s GENI tree lists Sara Laja Torner as his daughter. Genealogie Online also lists the couple. The marriage date and place have not yet been located."
   ],
   "notes": [
-   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.\n\nעדכון 25.12.2026: דפי עד מ־15.6.1956 מאשרים את הזוגיות, את שנת הלידה 1903 לפי העד ואת שלמה יליד 1922 כבנם. העדות מוסיפה כי לזוג שני ילדים, השני טרם זוהה בשמו. שרה לאה, יונאס ושלמה נספו בשואה; מקום ויום פטירתם אינם ידועים.\n\nהעץ ב־Geni נבדק ביום 25.12 קודם לאיתור דפי העד: ששת ילדיו של דוד יוסק (משה, ברוך, דבורה שולמייסטר, זיסלה אייבנשוץ, מרדקה/מוטל ושרה לאה טורנר). דפי העד החדשים מחזקים פרטים קיימים בעץ ואינם בהכרח דמויות חדשות למחקר המשפחה. ניסיון בדיקה חוזר נחסם זמנית ב־CAPTCHA; קישורים לפרופילים יתווספו לאחר עיון.",
-   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified.\n\nUpdate 25 Dec 2026: Pages of Testimony dated 15 Jun 1956 confirm the marriage, birth year 1903 per the informant, and their son Shlomo born 1922. The couple reportedly had two children; the second is not yet identified. Sara Laja, Jonas and Shlomo perished in the Holocaust; their exact places and dates of death are unknown.\n\nGeni was reviewed on 25 Dec before the newly located testimony forms: Dawid Josek’s six children (Moshe, Boruch, Dwora Szulmajster, Zysla Eibenschutz, Mordka/Motel and Sara Laja Torner). The testimony forms independently support details already in the tree and are not necessarily new people. The repeat check is temporarily blocked by CAPTCHA; profile links will be added after verification."
+   "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.\n\nעדכון 25.12.2026: דפי עד מ־15.6.1956 מאשרים את הזוגיות, את שנת הלידה 1903 לפי העד ואת שלמה יליד 1922 כבנם. העדות מוסיפה כי לזוג שני ילדים, השני טרם זוהה בשמו. שרה לאה, יונאס ושלמה נספו בשואה; מקום ויום פטירתם אינם ידועים.\n\nהעץ ב־Geni נבדק ביום 25.12 קודם לאיתור דפי העד: ששת ילדיו של דוד יוסק (משה, ברוך, דבורה שולמייסטר, זיסלה אייבנשוץ, מרדקה/מוטל ושרה לאה טורנר). דפי העד החדשים מחזקים פרטים קיימים בעץ ואינם בהכרח דמויות חדשות למחקר המשפחה. ניסיון בדיקה חוזר נחסם זמנית ב־CAPTCHA; קישורים לפרופילים יתווספו לאחר עיון.\n\nבדיקת Geni 19:43 הצליחה לאחר הזדהות; פרופילים ציבוריים של שרה לאה ויונאס מגבילים פירוט הילדים. לא נמצאה אסמכתה לילד השני.",
+   "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified.\n\nUpdate 25 Dec 2026: Pages of Testimony dated 15 Jun 1956 confirm the marriage, birth year 1903 per the informant, and their son Shlomo born 1922. The couple reportedly had two children; the second is not yet identified. Sara Laja, Jonas and Shlomo perished in the Holocaust; their exact places and dates of death are unknown.\n\nGeni was reviewed on 25 Dec before the newly located testimony forms: Dawid Josek’s six children (Moshe, Boruch, Dwora Szulmajster, Zysla Eibenschutz, Mordka/Motel and Sara Laja Torner). The testimony forms independently support details already in the tree and are not necessarily new people. The repeat check is temporarily blocked by CAPTCHA; profile links will be added after verification.\n\nGeni review at 19:43 succeeded after verification; the public profiles for Sara Laja and Jonas restrict child detail. The second child remains unidentified."
   ],
   "signatures": null,
   "transcript": null,
@@ -6116,7 +6119,8 @@ const RECORDS = [
    "WA-1912-M440",
    "WA-YV-Turner-Sara840116",
    "WA-YV-Turner-Shlomo832387",
-   "WA-YV-Turner-Jonas1506332"
+   "WA-YV-Turner-Jonas1506332",
+   "WA-GENI-Perel-Children"
   ],
   "relations": [
    {
@@ -9893,8 +9897,8 @@ const RECORDS = [
    "According to the digital Page of Testimony, Dwora Szulmajster was born in Łódź in 1882, daughter of David Yosef and Bajla, married to Abraham. She died in the Łódź ghetto aged 60, implying approximately 1942. Moshe Zamir identified her as his aunt. The form records five children and prewar address 17 Piłsudskiego. Her son Moshe, born 1927, is named in the children section; Yad Vashem created separate digital record 8894988 from this same Page of Testimony. He is listed as killed in the Holocaust without specific death date or place."
   ],
   "notes": [
-   "זיהוי חזק מאוד כאחותו של משה יעקב פרל וכבת דוד יוסק וביילה פריידלה, שהיו נשואים מ־1878. אברהם בעלה הוא בסבירות גבוהה אברהם איצק שולמייסטר, שותף דוד יוסק בעסק בפולנוצנה 5 לפי העיתונות מ־1926; נדרשת תעודת נישואין או מקור אחר המחבר את השם הכפול לשם בעלה. גיל המוות אינו תאריך מדויק. כתובת פילסודסקייגו 17 מופיעה גם בדפי העד על ביילה פרל, אברהם שולמייסטר, לוטקה ושלמה טורנר; התאמה המחזקת את זיהוי המשפחה. אין להוסיף את שלושת הילדים האחרים שלא זוהו בשמותיהם. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.",
-   "Very strong identification as Moshe Jakub Perel's sister and daughter of Dawid Josek and Bajla Frajdla, married in 1878. Her husband Abraham is a strong candidate for Abram Icek Szulmeister, Dawid Josek's business partner at 5 Północna per the 1926 notices; a marriage act or another source connecting his full name is still needed. Age at death is not an exact date. The Piłsudskiego 17 address also appears on the testimonies for Bajla Perl, Abraham Szulmajster, Lotka and Shlomo Turner, strengthening the family identification. Do not identify the three unnamed children without further evidence. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record."
+   "זיהוי חזק מאוד כאחותו של משה יעקב פרל וכבת דוד יוסק וביילה פריידלה, שהיו נשואים מ־1878. אברהם בעלה הוא בסבירות גבוהה אברהם איצק שולמייסטר, שותף דוד יוסק בעסק בפולנוצנה 5 לפי העיתונות מ־1926; נדרשת תעודת נישואין או מקור אחר המחבר את השם הכפול לשם בעלה. גיל המוות אינו תאריך מדויק. כתובת פילסודסקייגו 17 מופיעה גם בדפי העד על ביילה פרל, אברהם שולמייסטר, לוטקה ושלמה טורנר; התאמה המחזקת את זיהוי המשפחה. אין להוסיף את שלושת הילדים האחרים שלא זוהו בשמותיהם. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.\n\nעדכון 19:45: עץ Geni מונה את חמשת ילדיהם: מלה, לוטקה, משה, פלה וטובה. דפי עד על מלה ופלה וילדי מלה מחזקים את רוב הקשרים; טובה מופיעה רק בעץ, ללא נתון על גורלה בשואה. תעודת נישואין 680/1932 של מלה וחנוך היא התאמה חזקה אך נוקבת בשם נעורי האם ברנר, הסותר את פרל; אין להכריע בלי מקור נוסף.",
+   "Very strong identification as Moshe Jakub Perel's sister and daughter of Dawid Josek and Bajla Frajdla, married in 1878. Her husband Abraham is a strong candidate for Abram Icek Szulmeister, Dawid Josek's business partner at 5 Północna per the 1926 notices; a marriage act or another source connecting his full name is still needed. Age at death is not an exact date. The Piłsudskiego 17 address also appears on the testimonies for Bajla Perl, Abraham Szulmajster, Lotka and Shlomo Turner, strengthening the family identification. Do not identify the three unnamed children without further evidence. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record.\n\nUpdate 19:45: Geni lists their five children: Mala, Lotka, Moshe, Fela and Tova. Pages of Testimony for Mala and Fela and Mala’s children corroborate most relations; Tova appears in the tree alone with no evidence of Holocaust fate. Marriage act 680/1932 is a strong match for Mala and Henoch but states Brener as her mother's maiden surname, conflicting with Perel; seek additional sources."
   ],
   "related": [
    "WA-1878-M22",
@@ -9902,7 +9906,12 @@ const RECORDS = [
    "WA-1912-M440",
    "WA-YV-Szulmajster-Abraham471424",
    "WA-YV-Szulmajster-Lotka471832",
-   "WA-YV-BajlaPerel-1020699"
+   "WA-YV-BajlaPerel-1020699",
+   "WA-YV-Halpern-Mala647128",
+   "WA-YV-Warszawiak-Fela878433",
+   "WA-1932-M680-Halpern",
+   "WA-GENI-Perel-Children",
+   "WA-GENI-Szulmajster-Children"
   ],
   "title": [
    "דף עד · דבורה שולמייסטר לבית פרל ובנה משה",
@@ -9920,7 +9929,8 @@ const RECORDS = [
   "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 800743 · 15.6.1956; original form visually examined",
   "links": {
    "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/800743",
-   "יד ושם · רשומת הבן מאותו דף / son, same testimony": "https://collections.yadvashem.org/en/names/8894988"
+   "יד ושם · רשומת הבן מאותו דף / son, same testimony": "https://collections.yadvashem.org/en/names/8894988",
+   "Geni – Dvora Szulmajster": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233"
   },
   "researchAssessment": {
    "delay": [
@@ -10072,7 +10082,8 @@ const RECORDS = [
   ],
   "related": [
    "WA-YV-Szulmajster-Dvora800743",
-   "WA-YV-Szulmajster-Abraham471424"
+   "WA-YV-Szulmajster-Abraham471424",
+   "WA-GENI-Szulmajster-Children"
   ],
   "title": [
    "דף עד · לוטקה שולמייסטר",
@@ -10176,7 +10187,8 @@ const RECORDS = [
    "WA-Perel-Turner-Family",
    "WA-lodz-C333",
    "WA-YV-Turner-Jonas1506332",
-   "WA-YV-Turner-Shlomo832387"
+   "WA-YV-Turner-Shlomo832387",
+   "WA-GENI-Perel-Children"
   ],
   "title": [
    "דף עד · שרה לאה טורנר לבית פרל",
@@ -10376,5 +10388,903 @@ const RECORDS = [
    ]
   },
   "withheld": true
+ },
+ {
+  "id": "WA-YV-Halpern-Mala647128",
+  "title": [
+   "דף עד · מלה הלפרן לבית שולמייסטר",
+   "Page of Testimony · Mala Halpern née Szulmajster"
+  ],
+  "type": "D",
+  "number": "647128",
+  "event": null,
+  "written": null,
+  "years": [
+   "1909"
+  ],
+  "kind": "testimony",
+  "people": [
+   {
+    "person": "mala-szulmajster-halpern",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "sc",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "henoch-halpern",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "sc",
+     "dvora-perel-szulmajster"
+    ],
+    "children": [
+     "mala-szulmajster-halpern"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "mala-szulmajster-halpern",
+     "henoch-halpern"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel",
+   "Halpern"
+  ],
+  "places": [
+   "Łódź",
+   "Warsaw"
+  ],
+  "scan": null,
+  "source": "Yad Vashem · Page of Testimony 647128, digital record",
+  "text": [
+   "מלה הלפרן נולדה בלודז׳ ב־1909, בת אברהם ודבורה שולמייסטר, נשואה לחנוך. לפי דף העד נספתה בוורשה, ללא תאריך פטירה.",
+   "Mala Halpern was born in Łódź in 1909, daughter of Abraham and Dwora Szulmajster, wife of Henoch. According to the Page of Testimony, she perished in Warsaw; no death date is given."
+  ],
+  "notes": [
+   "25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.",
+   "25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation."
+  ],
+  "related": [
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Halpern-Henoch647049",
+   "WA-YV-Halpern-Eli8794339",
+   "WA-YV-Halpern-Moshe8794340",
+   "WA-1932-M680-Halpern",
+   "WA-GENI-Szulmajster-Children"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647128",
+   "Geni – Mala Halpern": "https://www.geni.com/people/Mala-Halpern/6000000009344411760",
+   "Geneteka · נישואין 680/1932, מועמד / possible index match": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld",
+   "Skanoteka · תעודה מועמדת / possible act 680": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc"
+  },
+  "signatures": null,
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "עדות לאחר המלחמה; תאריך מסירה או פטירה מדויק לא נבדק, ולכן פער הדיווח אינו ידוע.",
+    "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
+    "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Halpern-Henoch647049",
+  "title": [
+   "דף עד · חנוך הלפרן",
+   "Page of Testimony · Heniek Halpern"
+  ],
+  "type": "D",
+  "number": "647049",
+  "event": null,
+  "written": null,
+  "years": [
+   "1908"
+  ],
+  "kind": "testimony",
+  "people": [
+   {
+    "person": "henoch-halpern",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "mala-szulmajster-halpern",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "mala-szulmajster-halpern",
+     "henoch-halpern"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel",
+   "Halpern"
+  ],
+  "places": [
+   "Łódź",
+   "Warsaw"
+  ],
+  "scan": null,
+  "source": "Yad Vashem · Page of Testimony 647049, digital record",
+  "text": [
+   "חנוך (Heniek) הלפרן, יליד פולין 1908, בן משה, סוחר תושב לודז׳. נספה בוורשה לפי דף העד; אין תאריך פטירה מדויק.",
+   "Heniek Halpern, born in Poland in 1908, son of Moshe, merchant living in Łódź. According to the testimony he perished in Warsaw; no exact death date given."
+  ],
+  "notes": [
+   "25.12.2026: דף העד של מלה ושל שני בניהם מחזק את זיהוי הזוג. שם האב משה מופיע בדף העד; נישואין 680/1932 הם מועמדת להוספת פרטי אמו ושם כפול של אביו, אך נדרש אימות המקור.",
+   "25 Dec 2026: Mala’s testimony and their sons’ testimonies support the identification. Moshe is named as his father; candidate 680/1932 could add his mother’s name and father’s double name, but requires original verification."
+  ],
+  "related": [
+   "WA-YV-Halpern-Mala647128",
+   "WA-YV-Halpern-Eli8794339",
+   "WA-YV-Halpern-Moshe8794340",
+   "WA-1932-M680-Halpern"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647049"
+  },
+  "signatures": null,
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "עדות לאחר המלחמה; תאריך מסירה או פטירה מדויק לא נבדק, ולכן פער הדיווח אינו ידוע.",
+    "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
+    "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Halpern-Eli8794339",
+  "title": [
+   "דף עד · אלי הלפרן",
+   "Page of Testimony · Eli Halpern"
+  ],
+  "type": "D",
+  "number": "8794339",
+  "event": null,
+  "written": null,
+  "years": [],
+  "kind": "testimony",
+  "people": [
+   {
+    "person": "eli-halpern",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "henoch-halpern",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "mala-szulmajster-halpern",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "henoch-halpern",
+     "mala-szulmajster-halpern"
+    ],
+    "children": [
+     "eli-halpern"
+    ],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel",
+   "Halpern"
+  ],
+  "places": [
+   "Warsaw"
+  ],
+  "scan": null,
+  "source": "Yad Vashem · Page of Testimony 8794339, digital record",
+  "text": [
+   "אלי הלפרן, בן חנוך ומלה לבית שולמייסטר, בן 8 לפי דף העד, שהה בוורשה בזמן המלחמה ונספה בשואה. לא נמסרו תאריך או מקום פטירה מדויקים.",
+   "Eli Halpern, son of Henoch and Mala née Szulmajster, aged eight per the testimony, was in Warsaw during the war and perished in the Holocaust. No exact date or place of death is recorded."
+  ],
+  "notes": [
+   "25.12.2026: שם הילד מופיע גם בעץ Geni לפי בדיקת ענף מלה. אין להסיק שנת לידה מדויקת מגיל ללא תאריך פטירה.",
+   "25 Dec 2026: He also appears in Mala’s Geni branch. Do not derive an exact birth year from an age without a death date."
+  ],
+  "related": [
+   "WA-YV-Halpern-Mala647128",
+   "WA-YV-Halpern-Henoch647049",
+   "WA-YV-Halpern-Moshe8794340"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794339"
+  },
+  "signatures": null,
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "עדות לאחר המלחמה; תאריך מסירה או פטירה מדויק לא נבדק, ולכן פער הדיווח אינו ידוע.",
+    "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
+    "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Halpern-Moshe8794340",
+  "title": [
+   "דף עד · משה הלפרן",
+   "Page of Testimony · Moshe Halpern"
+  ],
+  "type": "D",
+  "number": "8794340",
+  "event": null,
+  "written": null,
+  "years": [],
+  "kind": "testimony",
+  "people": [
+   {
+    "person": "moshe-halpern",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "henoch-halpern",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "mala-szulmajster-halpern",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "henoch-halpern",
+     "mala-szulmajster-halpern"
+    ],
+    "children": [
+     "moshe-halpern"
+    ],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel",
+   "Halpern"
+  ],
+  "places": [
+   "Warsaw"
+  ],
+  "scan": null,
+  "source": "Yad Vashem · Page of Testimony 8794340, digital record",
+  "text": [
+   "משה הלפרן, בן חנוך ומלה לבית שולמייסטר, בן 4 לפי דף העד, שהה בוורשה בזמן המלחמה ונספה בשואה. לא נמסרו תאריך או מקום פטירה מדויקים.",
+   "Moshe Halpern, son of Henoch and Mala née Szulmajster, aged four per the testimony, was in Warsaw during the war and perished in the Holocaust. No exact date or place of death is recorded."
+  ],
+  "notes": [
+   "25.12.2026: שם הילד מופיע גם בעץ Geni לפי בדיקת ענף מלה. אין להסיק שנת לידה מדויקת מגיל ללא תאריך פטירה. בתעודת 680/1932 נזכר בן בשם משה אליהו, שנולד 10.5.1931. אין לזהות אותו אוטומטית עם משה בן ה־4 שנספה, משום שהגיל אינו מתיישב עם לידה ב־1931 ופטירה בתקופת השואה.",
+   "25 Dec 2026: He also appears in Mala’s Geni branch. Do not derive an exact birth year from an age without a death date. Act 680/1932 names a son Mojżesz Eljasz born 10 May 1931. Do not automatically identify him with four-year-old Moshe who perished, because the age is incompatible with a 1931 birth and a Holocaust death."
+  ],
+  "related": [
+   "WA-YV-Halpern-Mala647128",
+   "WA-YV-Halpern-Henoch647049",
+   "WA-YV-Halpern-Eli8794339",
+   "WA-1932-M680-Halpern"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794340"
+  },
+  "signatures": null,
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "עדות לאחר המלחמה; תאריך מסירה או פטירה מדויק לא נבדק, ולכן פער הדיווח אינו ידוע.",
+    "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
+    "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Warszawiak-Fela878433",
+  "title": [
+   "דף עד · פלה ורשביאק לבית שולמייסטר",
+   "Page of Testimony · Fela Warszawiak née Szulmajster"
+  ],
+  "type": "D",
+  "number": "878433",
+  "event": null,
+  "written": null,
+  "years": [
+   "1912"
+  ],
+  "kind": "testimony",
+  "people": [
+   {
+    "person": "fela-szulmajster-warszawiak",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "sc",
+    "role": "f",
+    "probable": false
+   },
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "m",
+    "probable": false
+   },
+   {
+    "person": "nahum-warszawiak",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "sc",
+     "dvora-perel-szulmajster"
+    ],
+    "children": [
+     "fela-szulmajster-warszawiak"
+    ],
+    "probable": false
+   },
+   {
+    "pair": [
+     "fela-szulmajster-warszawiak",
+     "nahum-warszawiak"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel",
+   "Warszawiak"
+  ],
+  "places": [
+   "Łódź",
+   "Warsaw"
+  ],
+  "scan": null,
+  "source": "Yad Vashem · Page of Testimony 878433, digital record",
+  "text": [
+   "פלה ורשביאק לבית שולמייסטר, ילידת לודז׳ 1912, בת אברהם ודבורה, אשת נחום. שהתה בוורשה בזמן המלחמה ונספתה בשואה; מקום ותאריך פטירה מדויקים אינם מצוינים.",
+   "Fela Warszawiak née Szulmajster, born Łódź 1912, daughter of Abraham and Dwora, wife of Nahum. She was in Warsaw during the war and perished in the Holocaust; exact place and death date not specified."
+  ],
+  "notes": [
+   "25.12.2026: דף העד תואם לפרופיל של פלה כאחת מחמשת ילדיהם ב־Geni. אין להסיק את מקום פטירתה ממקום שהייתה במלחמה.",
+   "25 Dec 2026: The testimony agrees with Fela being one of their five children in Geni. Do not infer her place of death from her wartime location."
+  ],
+  "related": [
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Warszawiak-Nahum878206",
+   "WA-GENI-Szulmajster-Children"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878433"
+  },
+  "signatures": null,
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "עדות לאחר המלחמה; תאריך מסירה או פטירה מדויק לא נבדק, ולכן פער הדיווח אינו ידוע.",
+    "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
+    "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-YV-Warszawiak-Nahum878206",
+  "title": [
+   "דף עד · נחום ורשביאק",
+   "Page of Testimony · Nachum Warszawiak"
+  ],
+  "type": "D",
+  "number": "878206",
+  "event": null,
+  "written": null,
+  "years": [
+   "1910"
+  ],
+  "kind": "testimony",
+  "people": [
+   {
+    "person": "nahum-warszawiak",
+    "role": "deceased",
+    "probable": false
+   },
+   {
+    "person": "fela-szulmajster-warszawiak",
+    "role": "v",
+    "probable": false
+   },
+   {
+    "person": "moshe-cymerman",
+    "role": "r",
+    "probable": false
+   }
+  ],
+  "relations": [
+   {
+    "pair": [
+     "fela-szulmajster-warszawiak",
+     "nahum-warszawiak"
+    ],
+    "children": [],
+    "probable": false
+   }
+  ],
+  "families": [
+   "Szulmajster",
+   "Perel",
+   "Warszawiak"
+  ],
+  "places": [
+   "Łódź",
+   "Warsaw"
+  ],
+  "scan": null,
+  "source": "Yad Vashem · Page of Testimony 878206, digital record",
+  "text": [
+   "נחום ורשביאק, יליד ורשה 1910, סוחר תושב לודז׳, נספה בוורשה לפי דף העד, ללא תאריך מדויק.",
+   "Nachum Warszawiak, born Warsaw 1910, merchant resident in Łódź, perished in Warsaw according to the Page of Testimony, without exact date."
+  ],
+  "notes": [
+   "25.12.2026: דף העד על אשתו מציין את הוריה אברהם ודבורה ומחזק את הקשר לענף פרל. לא ידועים עדיין פרטי הוריו או ילדיו.",
+   "25 Dec 2026: His wife’s testimony identifies her parents as Abraham and Dwora, linking him to the Perel branch. Parents and children are still unidentified."
+  ],
+  "related": [
+   "WA-YV-Warszawiak-Fela878433"
+  ],
+  "links": {
+   "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878206"
+  },
+  "signatures": null,
+  "transcript": null,
+  "researchAssessment": {
+   "delay": [
+    "עדות לאחר המלחמה; תאריך מסירה או פטירה מדויק לא נבדק, ולכן פער הדיווח אינו ידוע.",
+    "Postwar testimony; exact submission or death date not yet verified, so reporting delay is unknown."
+   ],
+   "evidence": [
+    "דפי העד של בני המשפחה מחזקים את זיהוי הענף אך נמסרו בידי אותו מוסר, משה צמיר, ואינם ראיות עצמאיות. יש להצליב עם מקור אזרחי, גטו, שילוח או ספר יזכור במקרה האפשרי.",
+    "Family Pages of Testimony support the identification of the branch but were submitted by the same informant, Moshe Zamir, and are not independent evidence. Cross-check with civil, ghetto, deportation or memorial records where possible."
+   ]
+  },
+  "withheld": true
+ },
+ {
+  "id": "WA-1932-M680-Halpern",
+  "title": [
+   "הרשון חנוך הלפרן · שרה מלכה שולמייסטר (זיהוי מסויג)",
+   "Herszon Enoch Halpern · Sura Małka Szulmajster (tentative identification)"
+  ],
+  "type": "M",
+  "number": "680",
+  "kind": "excerpt",
+  "event": "1932-05-06",
+  "written": "1932-07-13",
+  "years": [
+   "1931",
+   "1932"
+  ],
+  "people": [
+   {
+    "person": "henoch-halpern",
+    "role": "g",
+    "probable": true
+   },
+   {
+    "person": "mala-szulmajster-halpern",
+    "role": "b",
+    "probable": true
+   },
+   {
+    "person": "halpern-moszek-elja",
+    "role": "fGroom",
+    "probable": false
+   },
+   {
+    "person": "halpern-estera-ader",
+    "role": "mGroom",
+    "probable": false
+   },
+   {
+    "person": "sc",
+    "role": "fBride",
+    "probable": true
+   },
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "mBride",
+    "probable": true
+   },
+   {
+    "person": "halpern-mojzesz-eljasz-1931",
+    "role": "child",
+    "probable": false
+   }
+  ],
+  "families": [
+   "Halpern",
+   "Szulmajster",
+   "Perel"
+  ],
+  "places": [
+   "Łódź",
+   "Kalisz",
+   "Lublin",
+   "Tomaszów Mazowiecki"
+  ],
+  "scan": null,
+  "source": "Łódź Jewish marriage act 680/1932 · State Archive / Skanoteka 1568, 1932bc, 680-681.jpg · original visually examined",
+  "text": [
+   "תמצית מתעודה מס׳ 680: הרישום בלודז׳ ב־13.7.1932 בשעה 13:00. הטקס הדתי התקיים ב־6.5.1932 בשעה 23:00. החתן הרשון חנוך הלפרן, רווק, סוחר, בן 29, יליד קאליש, תושב לודז׳ ובעל רישום קבע בלובלין, בן משה אליהו ואסתר לבית אדר. הכלה שרה מלכה שולמייסטר, רווקה בת 21, ילידת לודז׳, תושבת לודז׳ ובעלת רישום קבע בטומשוב מזובייצקה, בת אברהם איצק ודבורה לבית ברנר (כפי שנכתב). בני הזוג הצהירו כי הילד משה אליהו, שנולד להם בלודז׳ ב־10.5.1931, מוכר כבנם לפי סעיף 291 לקודקס; לא נערך הסכם טרום־נישואין. בין העדים איצק מאיר אייבנשיץ ושמואל מנחם אוסקוטה (קריאה מסויגת).",
+   "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading)."
+  ],
+  "notes": [
+   "25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.",
+   "25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked."
+  ],
+  "related": [
+   "WA-YV-Halpern-Mala647128",
+   "WA-YV-Halpern-Henoch647049",
+   "WA-YV-Halpern-Moshe8794340",
+   "WA-YV-Szulmajster-Dvora800743"
+  ],
+  "links": {
+   "תעודת המקור · Skanoteka": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
+   "Geneteka · אינדקס / marriage index": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "halpern-moszek-elja",
+     "halpern-estera-ader"
+    ],
+    "children": [
+     "henoch-halpern"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "sc",
+     "dvora-perel-szulmajster"
+    ],
+    "children": [
+     "mala-szulmajster-halpern"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "henoch-halpern",
+     "mala-szulmajster-halpern"
+    ],
+    "children": [
+     "halpern-mojzesz-eljasz-1931"
+    ],
+    "probable": true
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "68 ימים מהטקס הדתי עד הרישום האזרחי; הילד נרשם בהצהרה כ־430 ימים לאחר לידתו לפי תאריך הנקוב.",
+    "68 days elapsed from the religious ceremony to civil registration; the child was acknowledged approximately 430 days after the stated birth date."
+   ],
+   "evidence": [
+    "מקור אזרחי נבדק חזותית, בנוכחות בני הזוג. עדיף לעניין גיליהם ושמות ההורים על פני דפי עד מאוחרים, אך שם נעורי האם סותר את המקורות האחרים; ייתכן רישום שונה או זהות אחרת ויש לבדוק. הסריקה טרם צורפה, קישור ישיר למקור.",
+    "Civil source visually examined, with both spouses present. It has priority for ages and named parents over later testimony, but the mother's maiden name conflicts with other sources; a variant record or different identity requires investigation. Scan not yet attached; direct source linked."
+   ]
+  }
+ },
+ {
+  "id": "WA-GENI-Perel-Children",
+  "title": [
+   "ילדי דוד יוסק פרל · הצלבה עם עץ Geni",
+   "Children of Dawid Josek Perel · Geni cross-check"
+  ],
+  "type": "R",
+  "number": "",
+  "kind": "secondary",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "dp",
+    "role": "f",
+    "probable": true
+   },
+   {
+    "person": "mp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "bp",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "zysla-perel-eibenschutz",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "mordka-motel-perel",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "sara-turner",
+    "role": "n",
+    "probable": true
+   },
+   {
+    "person": "zysla-dvora-eibenschutz",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Szulmajster",
+   "Turner",
+   "Eibenschutz"
+  ],
+  "places": [],
+  "scan": null,
+  "source": "Geni family tree · Dawid Yosek Perel and descendant profiles · accessed 25 Dec 2026",
+  "text": [
+   "בפרופיל Geni של דוד יוסק פרל רשומים שישה ילדים: משה, ברוך, דבורה שולמייסטר, זיסלה אייבנשוץ, מרדקה (מוטל), ושרה לאה טורנר. זיסלה מתוארת כנפטרה, נשואה ואם לארבעה; בתה דבורה אייבשיץ מסומנת כנפטרה ללא תאריכים. מרדקה מסומן כנפטר ונשוי, ללא תאריכי לידה ופטירה בפרופיל הציבורי. אין כאן מידע מאומת על גורלם בשואה.",
+   "Dawid Yosek Perel’s Geni profile lists six children: Moshe, Boruch, Dwora Szulmajster, Zysla Eibenschutz, Mordka (Motel), and Sura Laja Torner. Zysla is listed as deceased, married and mother of four; her daughter Dvora Eibenschutz is marked deceased without dates. Mordka is marked deceased and married; no life dates are shown in the public profile. Their Holocaust fate has not been verified here."
+  ],
+  "notes": [
+   "25.12.2026: העץ הוא מקור משפחתי משני. תעודת נישואין 646/1921 מוכיחה שלברוך ולמשה אותם הורים, בניגוד לסיווג כאחים למחצה בעץ. דפי העד על דבורה ושרה לאה מאשרים שם האב ושם האם ביילה ומוסיפים מסמכים בלתי תלויים בעץ (לא בהכרח זה בזה, משום שמסר אותם אותו עד). שמות האמהות של זיסלה ומרדקה טרם אומתו. אין להוסיף קרובים שעשויים להיות חיים או להסיק נספות בשואה מסימון deceased בלבד.",
+   "25 Dec 2026: a family tree is a secondary source. Marriage act 646/1921 establishes that Boruch and Moshe had the same parents, contrary to the half-sibling classification in Geni. Pages of Testimony for Dwora and Sara Laja confirm their father and mother Bajla and add documentation independent of the tree (not necessarily of one another because they share an informant). Zysla's and Mordka's mother has not been established. Do not add potentially living relatives or infer Holocaust death from 'deceased' alone."
+  ],
+  "related": [
+   "WA-1921-M646",
+   "WA-1912-M440",
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Turner-Sara840116",
+   "WA-Perel-Turner-Family"
+  ],
+  "links": {
+   "Geni · Dawid Yosek Perel": "https://www.geni.com/people/Dawid-Yosek-Perel/6000000008434503775",
+   "Geni · Baruch": "https://www.geni.com/people/Baruch-Perel/6000000009344476975",
+   "Geni · Dwora": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233",
+   "Geni · Zysla": "https://www.geni.com/people/Zysla-Eibenschutz/6000000009344668983",
+   "Geni · Mordka": "https://www.geni.com/people/Mordka-Motel-Perel/6000000009344641634",
+   "Geni · Sura Laja birth event": "https://www.geni.com/profile/6000000009344498717/events/6000000009344498719",
+   "Geni · Dvora Eibenschutz": "https://www.geni.com/people/%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%90%D7%99%D7%99%D7%91%D7%99%D7%A5/6000000009344755481"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "dp"
+    ],
+    "children": [
+     "zysla-perel-eibenschutz",
+     "mordka-motel-perel"
+    ],
+    "probable": true
+   },
+   {
+    "pair": [
+     "zysla-perel-eibenschutz"
+    ],
+    "children": [
+     "zysla-dvora-eibenschutz"
+    ],
+    "probable": true
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "העץ נבדק ב־25.12.2026, עשרות שנים לאחר חיי הדמויות; מועדי הזנת הנתונים ומקורות כל השדות אינם ידועים.",
+    "Tree reviewed 25 Dec 2026, decades after the individuals' lives; dates of data entry and underlying sources for every field are unknown."
+   ],
+   "evidence": [
+    "מקור משני לכיווני חיפוש. תעודת 646/1921 והמקורות האזרחיים עדיפים על סיווג הקשר בעץ. דפי עד תומכים בחלק מהנתונים; חסרות תעודות מקור לזיסלה ולמרדקה.",
+    "Secondary source used for research leads. Act 646/1921 and civil records take precedence over the tree's relationship classification. Testimonies support some details; original documents for Zysla and Mordka are still missing."
+   ]
+  }
+ },
+ {
+  "id": "WA-GENI-Szulmajster-Children",
+  "title": [
+   "חמשת ילדיהם של דבורה ואברהם שולמייסטר · Geni",
+   "Five children of Dwora and Abraham Szulmajster · Geni"
+  ],
+  "type": "R",
+  "number": "",
+  "kind": "secondary",
+  "event": null,
+  "written": null,
+  "people": [
+   {
+    "person": "dvora-perel-szulmajster",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "sc",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "mala-szulmajster-halpern",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "lotka-szulmajster",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "moshe-szulmajster-1927",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "fela-szulmajster-warszawiak",
+    "role": "n",
+    "probable": false
+   },
+   {
+    "person": "tova-szulmajster",
+    "role": "n",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Perel",
+   "Szulmajster",
+   "Halpern",
+   "Warszawiak"
+  ],
+  "places": [],
+  "scan": null,
+  "source": "Geni · Dwora Szulmajster profile and children · accessed 25 Dec 2026",
+  "text": [
+   "עץ Geni מונה את מלה (1909), לוטקה (1925), משה (1927), פלה וטובה כילדי דבורה שולמייסטר. דפי העד של ארבעה מהם מזהים את הוריהם אברהם ודבורה; בדף העד של דבורה נרשמו חמישה ילדים. טובה מופיעה כמי שנפטרה ללא פרטי שנים או גורל בשואה.",
+   "Geni lists Mala (1909), Lotka (1925), Moshe (1927), Fela and Tova as Dwora Szulmajster’s children. Pages of Testimony identify Abraham and Dwora as the parents of four of them; Dwora’s form records five children. Tova is marked deceased without dates or Holocaust fate."
+  ],
+  "notes": [
+   "25.12.2026: ארבעת הילדים מזוהים בסבירות גבוהה באמצעות דפי עד והעץ; טובה היא כיוון מחקר המבוסס על העץ בלבד, ואין ראיה שנספתה בשואה. קיימת התאמה במספר הילדים; עדיין יש לאתר תעודות לידה ונישואין. אין לראות בעץ תיעוד ראשוני.",
+   "25 Dec 2026: four of the children are strongly identified through Pages of Testimony and the tree; Tova remains a tree-only research lead, with no evidence she perished in the Holocaust. The child count agrees; seek birth and marriage records. The tree is not a primary source."
+  ],
+  "related": [
+   "WA-YV-Szulmajster-Dvora800743",
+   "WA-YV-Szulmajster-Lotka471832",
+   "WA-YV-Halpern-Mala647128",
+   "WA-YV-Warszawiak-Fela878433"
+  ],
+  "links": {
+   "Geni · Dwora": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233",
+   "Geni · Mala": "https://www.geni.com/people/Mala-Halpern/6000000009344411760",
+   "Geni · Lotka birth": "https://www.geni.com/profile/6000000008452979863/events/6000000008452979864",
+   "Geni · Mosze": "https://www.geni.com/people/Mosze-Szulmajster/6000000009344717321",
+   "Geni · Fela birth": "https://www.geni.com/profile/6000000009344740272/events/6000000009344740274",
+   "Geni · Tova": "https://www.geni.com/people/Tova-Szulmajster/6000000009344452708"
+  },
+  "signatures": null,
+  "transcript": null,
+  "relations": [
+   {
+    "pair": [
+     "sc",
+     "dvora-perel-szulmajster"
+    ],
+    "children": [
+     "tova-szulmajster"
+    ],
+    "probable": true
+   }
+  ],
+  "researchAssessment": {
+   "delay": [
+    "העץ נבדק ב־25.12.2026; מועד הזנת כל פרט אינו ידוע.",
+    "Tree checked 25 Dec 2026; dates of individual data entry are unknown."
+   ],
+   "evidence": [
+    "השם ומספר הילדים תואמים את דפי העד, אך דפי העד נמסרו מאותו אדם והעץ עשוי להתבסס עליהם. טובה עודנה מועמדת המחייבת מקור נוסף.",
+    "Names and child count agree with Pages of Testimony, but the forms share an informant and the tree may rely on them. Tova remains a lead requiring additional evidence."
+   ]
+  }
  }
 ];
