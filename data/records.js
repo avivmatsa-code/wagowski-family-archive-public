@@ -9317,30 +9317,31 @@ const RECORDS = [
    }
   ],
   "text": [
-   "תמצית בתרגום מהפולנית, סעיפים 17 ו־19: יעקב אהרן אורבך, ששמו מופיע גם כינקייל (Jankiel vel Jakub-Aron), בן אברהם וצארנה לבית דנקר, נרשם כמי שנפטר בטומשוב מזובייצקה ב־2.11.1942. סעיף 17 עוסק בזכויותיו בנכס שמספרו המשטרתי 382 ומספרו בספר המשכנתאות 212. סעיף 19 מציין את יעקב אהרן ואת רעייתו שיינדלה מלכה לבית ולד, בת דוד וחנה לבית רומר; גם פטירתה מצוינת ב־2.11.1942 בטומשוב. שניהם נזכרים כבעלי המחצית השמאלית של הנכס שמספרו המשטרתי 380 ומספרו בספר המשכנתאות 167. ההודעה נוגעת להליכי ירושה. שם המשפחה מופיע בשלושה איותים, בקריאה הנוכחית Anerbach/Oerbach/Orbach.",
-   "Translated summary, items 17 and 19: Jankiel also called Jakub-Aron Orbach, son of Abram and Czarna née Denker, is recorded as deceased in Tomaszów Mazowiecki on 2 Nov 1942. Item 17 concerns his interest in property police no. 382, mortgage register no. 212. Item 19 identifies Jakub-Aron and his wife Szajndla-Malka née Wald, daughter of Dawid and Chana née Rommer; her death is also stated as 2 Nov 1942 in Tomaszów. Both are listed as owners of the left half of property police no. 380, mortgage register no. 167. The notice concerns inheritance proceedings. The surname appears in three spellings, read here as Anerbach/Oerbach/Orbach."
+   "תמצית בתרגום מהפולנית, סעיפים 17 ו־19: יעקב אהרן אורבך, ששמו מופיע גם כינקייל (Jankiel vel Jakub-Aron), בן אברהם וצארנה לבית דנקר, נרשם כמי שנפטר בטומשוב מזובייצקה ב־2.10.1942 לפי סעיף 17, וב־2.11.1942 לפי סעיף 19. סעיף 17 עוסק בזכויותיו בנכס שמספרו המשטרתי 382 ומספרו בספר המשכנתאות 212. סעיף 19 מציין את יעקב אהרן ואת רעייתו שיינדלה מלכה לבית ולד, בת דוד וחנה לבית רומר; גם פטירתה מצוינת ב־2.11.1942 בטומשוב. שניהם נזכרים כבעלי המחצית השמאלית של הנכס שמספרו המשטרתי 380 ומספרו בספר המשכנתאות 167. ההודעה נוגעת להליכי ירושה. שם המשפחה מופיע בשלושה איותים, בקריאה הנוכחית Anerbach/Oerbach/Orbach. בסעיף 21 נרשם כי אחיה של שיינדלה מלכה, יעקב מאיר ולד, ואשתו רבקה לבית קלמן, היו בעלי המחצית הימנית באותו נכס. סעיף 20 מזכיר את אחותה אליה לבית ולד, אשת משפחת לכמנוביץ׳, בעלת המחצית השמאלית של נכס אחר (מס׳ משטרתי 321, מס׳ היפוטקאי 385).",
+   "Translated summary, items 17 and 19: Jankiel also called Jakub-Aron Orbach, son of Abram and Czarna née Denker, is recorded as deceased in Tomaszów Mazowiecki on 2 Oct 1942 according to item 17, but 2 Nov 1942 according to item 19. Item 17 concerns his interest in property police no. 382, mortgage register no. 212. Item 19 identifies Jakub-Aron and his wife Szajndla-Malka née Wald, daughter of Dawid and Chana née Rommer; her death is also stated as 2 Nov 1942 in Tomaszów. Both are listed as owners of the left half of property police no. 380, mortgage register no. 167. The notice concerns inheritance proceedings. The surname appears in three spellings, read here as Anerbach/Oerbach/Orbach. Item 21 records Szajndla-Malka’s brother Jakub-Majer Wald and his wife Rywka née Kalman as joint owners of the right half of the same property. Item 20 names her sister Ela Lachmanowicz née Wald, owner of the left half of a different property (police no. 321, mortgage no. 385)."
   ],
   "notes": [
-   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד.",
-   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation."
+   "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות.",
+   "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history."
   ],
   "related": [
    "WA-Tomaszow-R312-Arbach",
    "WA-Tomaszow-R312-Denkier",
    "WA-1878-M22",
-   "WA-1921-M247"
+   "WA-1921-M247",
+   "WA-1927-P4330-Orbach"
   ],
   "links": {
    "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4"
   },
   "researchAssessment": {
    "delay": [
-    "ההודעה פורסמה 14.2.1947, כ־4 שנים ו־3 חודשים לאחר תאריך הפטירה הנקוב 2.11.1942. אין מידע על מועד הדיווח הראשוני או מקור קביעת הפטירה.",
-    "Published 14 Feb 1947, about four years and three months after the stated death date, 2 Nov 1942. Initial reporting date and basis for the death determination are unknown."
+    "הפרסום מ־14.2.1947, כ־4 שנים ו־3–4 חודשים לאחר שני מועדי הפטירה הסותרים (2.10 ו־2.11.1942). אין מידע על הדיווח הראשוני.",
+    "Published 14 Feb 1947, approximately four years and three to four months after the two conflicting stated death dates (2 Oct and 2 Nov 1942). Initial reporting date is unknown."
    ],
    "evidence": [
-    "מסמך משפטי רשמי מאוחר, לא תעודת פטירה ולא עדות ישירה; פרטי רכוש והורות מפורשים. רישום שני בני הזוג באותו יום אינו מוכיח מוות בפועל באותו יום, מקום או נסיבות. הורות תואמת באופן חזק את נישואי ביילה ואת אינדקס המרשם.",
-    "Official later legal notice, not a death certificate or eyewitness account; property and parentage are explicit. Identical stated death dates do not establish actual date, place or circumstances of death. Parentage strongly matches Bajla’s marriage act and the population register."
+    "מסמך משפטי רשמי מאוחר, לא תעודת פטירה ולא עדות ישירה; פרטי רכוש והורות מפורשים. רישום שני בני הזוג באותו יום אינו מוכיח מוות בפועל באותו יום, מקום או נסיבות. הורות תואמת באופן חזק את נישואי ביילה ואת אינדקס המרשם. סעיפים 17 ו־19 סותרים זה את זה בתאריך הפטירה של יעקב אהרן; אין להעדיף את המאוחר או המוקדם ללא מקור עצמאי.",
+    "Official later legal notice, not a death certificate or eyewitness account; property and parentage are explicit. Identical stated death dates do not establish actual date, place or circumstances of death. Parentage strongly matches Bajla’s marriage act and the population register. Items 17 and 19 disagree on Jakub Aron's death date; neither date takes precedence without independent evidence."
    ]
   },
   "years": [
@@ -9406,5 +9407,65 @@ const RECORDS = [
    ]
   },
   "withheld": true
+ },
+ {
+  "id": "WA-1927-P4330-Orbach",
+  "title": [
+   "יעקב אורבך · עסק למכירת בשר בטומשוב (זיהוי מסויג)",
+   "Jakób Orbach · meat business in Tomaszów (tentative identification)"
+  ],
+  "type": "P",
+  "number": "4330",
+  "event": "1927-02-23",
+  "written": "1927-04-30",
+  "years": [
+   "1897",
+   "1927"
+  ],
+  "people": [
+   {
+    "person": "orbach-jakub-aron",
+    "role": "a",
+    "probable": true
+   }
+  ],
+  "families": [
+   "Auerbach"
+  ],
+  "places": [
+   "Tomaszów Mazowiecki"
+  ],
+  "scan": null,
+  "source": "Obwieszczenia Publiczne, supplement to Dziennik Urzędowy Ministerstwa Sprawiedliwości, XI, nr 35a, 30.04.1927, p. 5, entry 4330",
+  "kind": "press",
+  "text": [
+   "תמצית בתרגום: מס׳ 4330, רישום מ־23.2.1927. יעקב אורבך (Jakób Orbach) הוא בעל עסק למכירת בשר בטומשוב מזובייצקה, רח׳ ורשבסקה 36, הקיים משנת 1897. גם כתובת מגורי הבעלים רשומה כוורשבסקה 36.",
+   "Translated summary: entry 4330, registered 23 Feb 1927. Jakób Orbach owns a meat-selling business in Tomaszów Mazowiecki, Warszawska Street 36, established in 1897. The proprietor's residence is also listed as Warszawska 36."
+  ],
+  "signatures": null,
+  "notes": [
+   "25.12.2026: שער הגיליון ועמוד 5 נבדקו חזותית. הארכיון הממלכתי בפיוטרקוב מזהה תיק מסחרי 48/243/0/9/9852, 1927–1936, 23 סריקות. הסריקות בתיק טרם נבדקו. ייתכן שהבעלים הוא יעקב אהרן אורבך, בן אברהם וצארנה, שנזכר בהודעת הירושה; אין שם האב, שם שני, או התאמת כתובת במקור זה, ולכן אין לקבוע זיהוי ודאי. נחוצה בדיקת תיק העסק מול תיקי המקרקעין 167 ו־212. השנה 1897 מתייחסת לפתיחת העסק, לא בהכרח לתחילת בעלותו של יעקב.",
+   "25 Dec 2026: issue cover and page 5 visually checked. The state archive in Piotrków identifies commercial file 48/243/0/9/9852, 1927–1936, 23 scans; these scans have not been examined. The proprietor may be Jakub Aron Orbach, son of Abram and Czarna, mentioned in the inheritance notice; this source lacks a father's name, second given name or corroborating address, so the identification remains unproved. Compare business file with mortgage files 167 and 212. 1897 dates the business establishment, not necessarily the start of Jakub's ownership."
+  ],
+  "related": [
+   "WA-1947-A19-Orbach"
+  ],
+  "links": {
+   "פרסום רשמי · עמ׳ 5 / official notice p. 5": "https://jbc.bj.uj.edu.pl/Content/431116/PDF/NDIGCZAS019313_67785327.pdf#page=5",
+   "תיק העסק · 23 סריקות / business register file": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/36442955?refererPlid=678730",
+   "רשימת תיקי הארכיון / archival series listing": "https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=165&_Seria_delta=60&_Seria_id_serii=811844&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal&refererPlid=678730"
+  },
+  "transcript": null,
+  "relations": [],
+  "researchAssessment": {
+   "delay": [
+    "העסק קיים לפי ההודעה מ־1897; רישום 23.2.1927 ופרסום 30.4.1927, 66 ימים לאחר הרישום. מועד פתיחת העסק המדויק אינו ידוע.",
+    "The business reportedly existed from 1897; registered on 23 Feb 1927 and published 30 Apr 1927, 66 days after registration. Exact opening day is unknown."
+   ],
+   "evidence": [
+    "פרסום ממשלתי בן התקופה, נבדק בצילום, מוסיף כתובת ועיסוק אך לא פרטי הורות. זיהוי עם יעקב אהרן נשאר בגדר מועמד, עד שיימצא מסמך המקשר את הכתובת או בני המשפחה.",
+    "Contemporary official publication, visually verified, adds address and occupation but no parentage. Identification with Jakub Aron remains a candidate until a document connects the address or family members."
+   ]
+  }
  }
 ];
