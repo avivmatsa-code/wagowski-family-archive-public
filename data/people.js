@@ -1726,5 +1726,45 @@ const PEOPLE = {
     ],
     "aliases": "Hendlik Hendlich Eisenschmidt",
     "geni": null
+  },
+  "orbach-meir": {
+    "name": [
+      "מאיר אורבך",
+      "Meir Auerbach"
+    ],
+    "aliases": "Orbach Orbakh Auerbakh",
+    "geni": null
+  },
+  "orbach-golda-lea": {
+    "name": [
+      "גולדה לאה אורבך",
+      "Golda Lea Auerbach"
+    ],
+    "aliases": "Orbach Orbakh Auerbakh",
+    "geni": null
+  },
+  "orbach-yeshayahu": {
+    "name": [
+      "ישעיהו אורבך",
+      "Yeshayahu Auerbach"
+    ],
+    "aliases": "Orbach Orbakh Auerbakh",
+    "geni": null
+  },
+  "orbach-moshe": {
+    "name": [
+      "משה אורבך",
+      "Moshe Auerbach"
+    ],
+    "aliases": "Orbach Orbakh Auerbakh",
+    "geni": null
+  },
+  "orbach-sara": {
+    "name": [
+      "שרה אורבך",
+      "Sara Auerbach"
+    ],
+    "aliases": "Orbach Orbakh Auerbakh",
+    "geni": null
   }
 };
