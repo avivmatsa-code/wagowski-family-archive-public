@@ -3860,8 +3860,8 @@ const RECORDS = [
     ],
     "signatures": "Szlama Poznerson · Chana Dina Perel · Wolek Toporek (?) · Dawid Lederbaum · ✒",
     "notes": [
-      "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nעדכון 25.12.2026: אנציקלופדיית גטו לודז׳ מאשרת כי אמו של שלמה דבורה מרים (1860–1942) התגוררה עמו, ומוסיפה פרטי כתובת ועיסוקו בגטו. עם זאת, היא מציינת לידה 4.3.1890, לעומת גיל 42 ב־1928. עדיין לא נמצאה תעודת פטירה מקורית לדבורה מרים.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.",
-      "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated).\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nUpdate 25 Dec 2026: The Łódź Ghetto Encyclopedia identifies Szlama’s mother Dwojra Mariem (1860–1942) as part of his household and adds addresses and his work in the ghetto. It gives birth on 4 March 1890 versus age 42 in the 1928 marriage act. Her original death certificate has not been found.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records."
+      "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nעדכון 25.12.2026: אנציקלופדיית גטו לודז׳ מאשרת כי אמו של שלמה דבורה מרים (1860–1942) התגוררה עמו, ומוסיפה פרטי כתובת ועיסוקו בגטו. עם זאת, היא מציינת לידה 4.3.1890, לעומת גיל 42 ב־1928. עדיין לא נמצאה תעודת פטירה מקורית לדבורה מרים.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.\n\n26.12.2026 — דפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.",
+      "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated).\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nUpdate 25 Dec 2026: The Łódź Ghetto Encyclopedia identifies Szlama’s mother Dwojra Mariem (1860–1942) as part of his household and adds addresses and his work in the ghetto. It gives birth on 4 March 1890 versus age 42 in the 1928 marriage act. Her original death certificate has not been found.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records.\n\n26.12.2026 — Moshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women."
     ],
     "related": [
       "WA-78-R664",
@@ -3874,7 +3874,18 @@ const RECORDS = [
       "WA-1942-D3306-Poznerson",
       "WA-YV-LodzGhetto-Dwojra4610799",
       "WA-YV-LodzGhetto-Szloma4610811",
-      "WA-YV-LodzGhetto-Chana4610798"
+      "WA-YV-LodzGhetto-Chana4610798",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Dwojra385866",
+      "WA-YV-Poznerson-Chaja1988578",
+      "WA-YV-Poznerson-Hersch386257",
+      "WA-YV-Poznerson-Scheindel379475",
+      "WA-YV-Poznerson-Abraham385865",
+      "WA-YV-Poznerson-Jehuda379465",
+      "WA-YV-Poznerson-Genendel1104175",
+      "WA-YV-Poznerson-YehudaTraub1105670",
+      "WA-YV-Poznerson-Esther474160",
+      "WA-YV-Poznerson-Tauba1280371"
     ],
     "links": {
       "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=666-667.jpg&sy=1928bb",
@@ -3907,8 +3918,8 @@ const RECORDS = [
         "877 days (2 years, 4 months and 24 days) from religious ceremony to civil registration."
       ],
       "evidence": [
-        "רישום מאוחר של טקס 1926; תאריך ההסכם 1416 מצוין במסמך אך המקור הנוטריוני טרם אומת. 440/1912, 207/1915 ודף 664 מחזקים את זהות חנה דינה ואלמנותה. 341/1926 עדיין נוקבת בשם פרל, אך זה לפני הרישום האזרחי ואינו סותר טקס דתי. לוטומיירסק תואמת לנישואיה הראשונים וסותרת כרטיס מפקד 224 (סביב 1916, תיארוך משוער). עדיפות ל־440 שבה חתמה בעצמה; 667 מוסיפה מידע ואינה עדות עצמאית לתאריך הלידה.\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.",
-        "Late registration of the 1926 ceremony; agreement 1416 is cited but its original is not verified. Marriage 440/1912, death 207/1915 and page 664 establish Chana Dina’s identity and widowhood. Notice 341/1926 still uses Perel, before civil registration, not a contradiction of the religious ceremony. Lutomiersk agrees with her first marriage and conflicts with census card 224 (circa 1916, estimated). Prefer act 440, which she signed; 667 adds information but is not independent birth evidence.\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified."
+        "רישום מאוחר של טקס 1926; תאריך ההסכם 1416 מצוין במסמך אך המקור הנוטריוני טרם אומת. 440/1912, 207/1915 ודף 664 מחזקים את זהות חנה דינה ואלמנותה. 341/1926 עדיין נוקבת בשם פרל, אך זה לפני הרישום האזרחי ואינו סותר טקס דתי. לוטומיירסק תואמת לנישואיה הראשונים וסותרת כרטיס מפקד 224 (סביב 1916, תיארוך משוער). עדיפות ל־440 שבה חתמה בעצמה; 667 מוסיפה מידע ואינה עדות עצמאית לתאריך הלידה.\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nדפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.",
+        "Late registration of the 1926 ceremony; agreement 1416 is cited but its original is not verified. Marriage 440/1912, death 207/1915 and page 664 establish Chana Dina’s identity and widowhood. Notice 341/1926 still uses Perel, before civil registration, not a contradiction of the religious ceremony. Lutomiersk agrees with her first marriage and conflicts with census card 224 (circa 1916, estimated). Prefer act 440, which she signed; 667 adds information but is not independent birth evidence.\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nMoshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women."
       ]
     }
   },
@@ -4435,8 +4446,8 @@ const RECORDS = [
     ],
     "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
     "notes": [
-      "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, מפתח נוטריוני אותר (ראו עדכון להלן). הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.\n\nעדכון 25.12.2026 בשעה 22:24: אותר במפתח הנוטריוני המקורי כרך 47, סריקה 055, רישום 3638 על לאה וגובסקה ויצק אייזיק טוביאש. זהו אימות עצמאי נוסף לרישום ההסכם, לא ההסכם עצמו.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — נמצאו דף עד 431644 על יצחק בן בנימין משה ורבקה רחל, ורישומי גטו 4655017 ו־4655056/4655023 ליצחק אייזיק ולאה באותה כתובת Wróbla 15/4A. דף העד מציין רצח בגטו; לאה ברישום נפטרה 29.8.1942 (זיהוי סביר מאוד, אך תאריך טעון מקור). אלה מחזקים את זיכרון המשפחה ואינם תעודות פטירה מקוריות.",
-      "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, notarial index located (see update below). The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration.\n\nUpdate 25 Dec 2026, 22:24: original notarial index unit 47, scan 055, contains number 3638 naming Laja Wagowska and Icek Ajzyk Tobiasz. This is additional independent corroboration of the indexed agreement, not the agreement itself.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Testimony 431644 for Izchak son of Beniamin Moshe/Rivka Rakhel and ghetto entries 4655017 and 4655056/4655023 record Icek Ajzyk and Laja at Wróbla 15/4A. The testimony reports his murder in the ghetto; Laja's entry states death 29 Aug 1942 (strong match, date needs original). These support family memory, but are not original death acts."
+      "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, מפתח נוטריוני אותר (ראו עדכון להלן). הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.\n\nעדכון 25.12.2026 בשעה 22:24: אותר במפתח הנוטריוני המקורי כרך 47, סריקה 055, רישום 3638 על לאה וגובסקה ויצק אייזיק טוביאש. זהו אימות עצמאי נוסף לרישום ההסכם, לא ההסכם עצמו.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — נמצאו דף עד 431644 על יצחק בן בנימין משה ורבקה רחל, ורישומי גטו 4655017 ו־4655056/4655023 ליצחק אייזיק ולאה באותה כתובת Wróbla 15/4A. דף העד מציין רצח בגטו; לאה ברישום נפטרה 29.8.1942 (זיהוי סביר מאוד, אך תאריך טעון מקור). אלה מחזקים את זיכרון המשפחה ואינם תעודות פטירה מקוריות.\n\n26.12.2026 — נמצאו תעודות לידה מקוריות 81 ו־82/1884 בראווה של אחיות החתן שיינדל בלימה (לידה 16.3.1882) ואידס איידלה (15.11.1884). האב בנימין משה ורבקה לבית ולד מופיעים בשתיהן; זהו אימות בלתי תלוי להורים. שתי הלידות הוצהרו יחד ב־20.12.1884.",
+      "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, notarial index located (see update below). The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration.\n\nUpdate 25 Dec 2026, 22:24: original notarial index unit 47, scan 055, contains number 3638 naming Laja Wagowska and Icek Ajzyk Tobiasz. This is additional independent corroboration of the indexed agreement, not the agreement itself.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Testimony 431644 for Izchak son of Beniamin Moshe/Rivka Rakhel and ghetto entries 4655017 and 4655056/4655023 record Icek Ajzyk and Laja at Wróbla 15/4A. The testimony reports his murder in the ghetto; Laja's entry states death 29 Aug 1942 (strong match, date needs original). These support family memory, but are not original death acts.\n\n26.12.2026 — Original Rawa birth acts 81 and 82/1884 for groom’s sisters Scheindel Blima (16 Mar 1882) and Idess Aidla (15 Nov 1884) name Benjamin Moszek and Rywka née Wald in both. Independent confirmation of parents; births registered together 20 Dec 1884."
     ],
     "related": [
       "WA-78-R664",
@@ -4451,7 +4462,10 @@ const RECORDS = [
       "WA-1942-D7305-Perel",
       "WA-YV-LodzGhetto-Icek4655017",
       "WA-YV-LodzGhetto-Laja4655056",
-      "WA-YV-Tobiyash-Izchak431644"
+      "WA-YV-Tobiyash-Izchak431644",
+      "WA-1884-B81-Tobiasz",
+      "WA-1884-B82-Tobiasz",
+      "WA-YV-Tobiasz-Scheindel1533241"
     ],
     "links": {
       "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
@@ -4488,8 +4502,8 @@ const RECORDS = [
         "One day after the event."
       ],
       "evidence": [
-        "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nהמפתח הנוטריוני (3638) מאשש את קיום הרישום הנפרד, אך אינו מוסיף פרטי לידה או הורים.",
-        "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nThe notarial index (3638) corroborates a separate deed entry but adds no birth or parental data."
+        "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nהמפתח הנוטריוני (3638) מאשש את קיום הרישום הנפרד, אך אינו מוסיף פרטי לידה או הורים.\n\nנמצאו תעודות לידה מקוריות 81 ו־82/1884 בראווה של אחיות החתן שיינדל בלימה (לידה 16.3.1882) ואידס איידלה (15.11.1884). האב בנימין משה ורבקה לבית ולד מופיעים בשתיהן; זהו אימות בלתי תלוי להורים. שתי הלידות הוצהרו יחד ב־20.12.1884.",
+        "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nThe notarial index (3638) corroborates a separate deed entry but adds no birth or parental data.\n\nOriginal Rawa birth acts 81 and 82/1884 for groom’s sisters Scheindel Blima (16 Mar 1882) and Idess Aidla (15 Nov 1884) name Benjamin Moszek and Rywka née Wald in both. Independent confirmation of parents; births registered together 20 Dec 1884."
       ]
     }
   },
@@ -14664,8 +14678,8 @@ const RECORDS = [
       "Litzmannstadt, 24 February 1942: Dwojra Mariem Poznerson, née Ejzenszmidt, no occupation, Jewish, resident in the ghetto at 5. Straße 58, died in the ghetto on 16 February 1942 at 17:00. Born in 1862 in Łódź. Father Abram Ejzenszmidt, died in Łódź; mother Ester Ejzenszmidt née Hendlik (tentative reading), died in Łódź. The deceased was widowed. Registered upon written notification of the Elder of the Jews in the ghetto. Recorded cause of death: pneumonia (Lungenentzündung)."
     ],
     "notes": [
-      "26.12.2026: תעודת המקור נקראה בצד שמאל. השם הכפול המלא, העיר ושנת הפטירה תואמים לנישואי שלמה 667/1928 ולרשומת הגטו 4610799. התעודה מוסיפה את שם הנעורים ושמות הוריה, ותאריך המדווח שונה ביום אחד: 16.2.1942 לעומת 17.2 ברשימת הגטו. שנת הלידה 1862 לעומת 1860; אין תעודת לידה. כתובת רחוב 5 מס׳ 58 אינה זהה בכתיב לדבורסקה 25/16; ייתכן מעבר, נדרש כרטיס מקורי. מקור אזרחי בן הזמן נרשם שמונה ימים לאחר המוות, והעדפה מסויגת לו לגבי מועד הפטירה. סיבת המוות דלקת ריאות אינה שוללת תרומת רעב ותנאי הגטו. מפתח מרשם התושבים 6207962 כולל את שמה הכפול תחת Ejzenszmidt, חיזוק נוסף לשם הנעורים; עמוד המרשם עצמו לא נקרא. שם נעורי אמה טעון אימות נוסף.",
-      "26 Dec 2026: The original left-hand act was visually read. Her full two-part name, town and death year match Szlama’s marriage act 667/1928 and ghetto record 4610799. It adds her maiden surname and parents; the reported death date differs by one day, 16 Feb 1942 versus 17 Feb in the ghetto list. Birth year 1862 versus 1860; birth act not yet found. Coded 5. Straße 58 differs from Dworska 25/16 as written; a move is possible and the original card is needed. Give qualified preference to the contemporary civil record, entered eight days after death. Pneumonia does not exclude the contribution of starvation and ghetto conditions. The permanent-resident-register index 6207962 contains her double name under Ejzenszmidt, an additional confirmation of her maiden surname; the register page has not been read. Her mother’s maiden surname needs verification."
+      "26.12.2026: תעודת המקור נקראה בצד שמאל. השם הכפול המלא, העיר ושנת הפטירה תואמים לנישואי שלמה 667/1928 ולרשומת הגטו 4610799. התעודה מוסיפה את שם הנעורים ושמות הוריה, ותאריך המדווח שונה ביום אחד: 16.2.1942 לעומת 17.2 ברשימת הגטו. שנת הלידה 1862 לעומת 1860; אין תעודת לידה. כתובת רחוב 5 מס׳ 58 אינה זהה בכתיב לדבורסקה 25/16; ייתכן מעבר, נדרש כרטיס מקורי. מקור אזרחי בן הזמן נרשם שמונה ימים לאחר המוות, והעדפה מסויגת לו לגבי מועד הפטירה. סיבת המוות דלקת ריאות אינה שוללת תרומת רעב ותנאי הגטו. מפתח מרשם התושבים 6207962 כולל את שמה הכפול תחת Ejzenszmidt, חיזוק נוסף לשם הנעורים; עמוד המרשם עצמו לא נקרא. שם נעורי אמה טעון אימות נוסף.\n\n26.12.2026 — דפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.",
+      "26 Dec 2026: The original left-hand act was visually read. Her full two-part name, town and death year match Szlama’s marriage act 667/1928 and ghetto record 4610799. It adds her maiden surname and parents; the reported death date differs by one day, 16 Feb 1942 versus 17 Feb in the ghetto list. Birth year 1862 versus 1860; birth act not yet found. Coded 5. Straße 58 differs from Dworska 25/16 as written; a move is possible and the original card is needed. Give qualified preference to the contemporary civil record, entered eight days after death. Pneumonia does not exclude the contribution of starvation and ghetto conditions. The permanent-resident-register index 6207962 contains her double name under Ejzenszmidt, an additional confirmation of her maiden surname; the register page has not been read. Her mother’s maiden surname needs verification.\n\n26.12.2026 — Moshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women."
     ],
     "links": {
       "Metryki · תעודת מקור 3306, צד שמאל / original act": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942df&kt=1&plik=3306-3307.jpg",
@@ -14677,7 +14691,18 @@ const RECORDS = [
       "WA-1928-M667",
       "WA-YV-LodzGhetto-Dwojra4610799",
       "WA-YV-LodzGhetto-Szloma4610811",
-      "WA-YV-LodzGhetto-Chana4610798"
+      "WA-YV-LodzGhetto-Chana4610798",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Dwojra385866",
+      "WA-YV-Poznerson-Chaja1988578",
+      "WA-YV-Poznerson-Hersch386257",
+      "WA-YV-Poznerson-Scheindel379475",
+      "WA-YV-Poznerson-Abraham385865",
+      "WA-YV-Poznerson-Jehuda379465",
+      "WA-YV-Poznerson-Genendel1104175",
+      "WA-YV-Poznerson-YehudaTraub1105670",
+      "WA-YV-Poznerson-Esther474160",
+      "WA-YV-Poznerson-Tauba1280371"
     ],
     "relations": [
       {
@@ -14699,8 +14724,8 @@ const RECORDS = [
         "Eight days from death to registration; birth and parent data were supplied about 80 years after birth."
       ],
       "evidence": [
-        "מקור אזרחי ראשוני, דיווח מנהלת הגטו, ללא נוכחות המנוחה. תאריך הפטירה, שנת הלידה והכתובת סותרים חלק מפרטי מרשם 4610799; חשוב לשמור את שתי הגרסאות. שם הנעורים נתמך במפתח מרשם התושבים; אין תעודת לידה.",
-        "Contemporary civil source, ghetto administration report, deceased not present. Death date, birth year and address differ from record 4610799; retain both. Maiden name is supported by the resident-register index; birth certificate not yet located."
+        "מקור אזרחי ראשוני, דיווח מנהלת הגטו, ללא נוכחות המנוחה. תאריך הפטירה, שנת הלידה והכתובת סותרים חלק מפרטי מרשם 4610799; חשוב לשמור את שתי הגרסאות. שם הנעורים נתמך במפתח מרשם התושבים; אין תעודת לידה.\n\nדפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.",
+        "Contemporary civil source, ghetto administration report, deceased not present. Death date, birth year and address differ from record 4610799; retain both. Maiden name is supported by the resident-register index; birth certificate not yet located.\n\nMoshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women."
       ]
     }
   },
@@ -14735,8 +14760,8 @@ const RECORDS = [
       "Dwojra Mariem Poznerson, born 1860, age 82. Permanent residence Moltke 65; ghetto address Dworska 25, flat 16. Reported death on 17 February 1942 in the Łódź ghetto."
     ],
     "notes": [
-      "26.12.2026: שלמה וחנה בינה מופיעים באותן שתי כתובות. תעודה 3306 המקורית נותנת יום קודם, 16.2.1942, שנת לידה 1862 וכתובת אחרת; אין ליישב את הסתירה בלי כרטיס תקופתי.",
-      "26 Dec 2026: Szloma and Chana Bina have the same two addresses. Original act 3306 gives 16 February, birth year 1862 and a different address; preserve the disagreement pending the original card."
+      "26.12.2026: שלמה וחנה בינה מופיעים באותן שתי כתובות. תעודה 3306 המקורית נותנת יום קודם, 16.2.1942, שנת לידה 1862 וכתובת אחרת; אין ליישב את הסתירה בלי כרטיס תקופתי.\n\n26.12.2026 — דפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.",
+      "26 Dec 2026: Szloma and Chana Bina have the same two addresses. Original act 3306 gives 16 February, birth year 1862 and a different address; preserve the disagreement pending the original card.\n\n26.12.2026 — Moshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women."
     ],
     "links": {
       "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/4610799"
@@ -14746,7 +14771,8 @@ const RECORDS = [
       "WA-1928-M667",
       "WA-1942-D3306-Poznerson",
       "WA-YV-LodzGhetto-Szloma4610811",
-      "WA-YV-LodzGhetto-Chana4610798"
+      "WA-YV-LodzGhetto-Chana4610798",
+      "WA-YV-Poznerson-Dwojra385866"
     ],
     "transcript": null,
     "signatures": null,
@@ -14757,8 +14783,8 @@ const RECORDS = [
         "The digital record is derived from the 1940–1944 register published in 1994; original entry date is unknown."
       ],
       "evidence": [
-        "הרישום, נישואי 667 והאנציקלופדיה תומכים בזיהוי. תעודת 3306 מאמתת את הפטירה אך סותרת את היום.",
-        "The register, marriage 667 and encyclopedia support identification. Act 3306 confirms her death but differs on the date."
+        "הרישום, נישואי 667 והאנציקלופדיה תומכים בזיהוי. תעודת 3306 מאמתת את הפטירה אך סותרת את היום.\n\nדפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.",
+        "The register, marriage 667 and encyclopedia support identification. Act 3306 confirms her death but differs on the date.\n\nMoshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women."
       ]
     }
   },
@@ -15008,7 +15034,7 @@ const RECORDS = [
       "Page of Testimony · Izchak Tobiyash, son of Beniamin Moshe and Rivka Rakhel"
     ],
     "event": null,
-    "written": null,
+    "written": "1956-01-13",
     "people": [
       {
         "person": "it",
@@ -15036,14 +15062,14 @@ const RECORDS = [
       "Wald"
     ],
     "scan": null,
-    "source": "Yad Vashem Page of Testimony 431644; digital transcription only",
+    "source": "Yad Vashem · Page of Testimony 431644; original image visually inspected 26 Dec 2026",
     "text": [
       "הנתונים הדיגיטליים של דף העד: יצחק טוביאש, יליד 1880 בראווה מזובייצקה, בן בנימין משה ורבקה רחל, נשוי, פקיד בלודז׳. מקום פטירה גטו לודז׳; אין יום או שנה. מוסר העדות יחיאל טוביאש, יחס קרבה: קרוב משפחה.",
       "Digitized Page of Testimony data: Izchak Tobiyash, born 1880 in Rawa Mazowiecka, son of Beniamin Moshe and Rivka Rakhel; married, clerk in Łódź. Death place the Łódź ghetto, no day or year. Submitter Yekhiel Tobiyash, relationship: relative."
     ],
     "notes": [
-      "שמות שני ההורים מתאימים במובהק לתעודת הנישואין 443/1911 (בנימין משה ורבקה לבית ולד). דף העד תומך בגורל בגטו אך שנת הלידה ומקום הלידה סותרים את תעודת הנישואין בנוכחות החתן (לודז׳, בן 23) ואת המרשם 1885. יש להעדיף מסמך מוקדם לפרטים אלה עד שתימצא לידה מקורית. דף העד הדיגיטלי נקרא; הצילום עצמו טרם נבדק. לא להניח שמוסר העדות היה אח ללא אימות.",
-      "Both parents’ names match marriage act 443/1911 (Benjamin Moszek and Rywka née Wald), strongly identifying him. The testimony supports death in the ghetto but conflicts with the marriage (Łódź, age 23) and 1885 register on birth. Prefer the earlier attending-party act pending an original birth record. The digital transcription was examined, not the image. Do not infer the submitter was his brother without verification."
+      "שמות שני ההורים מתאימים במובהק לתעודת הנישואין 443/1911 (בנימין משה ורבקה לבית ולד). דף העד תומך בגורל בגטו אך שנת הלידה ומקום הלידה סותרים את תעודת הנישואין בנוכחות החתן (לודז׳, בן 23) ואת המרשם 1885. יש להעדיף מסמך מוקדם לפרטים אלה עד שתימצא לידה מקורית. דף העד הדיגיטלי נקרא; הצילום עצמו טרם נבדק. לא להניח שמוסר העדות היה אח ללא אימות.\n\n26.12.2026 — צילום דף העד נבדק: חתום ב־13.1.1956 בידי יחיאל טוביאש, המציין קרבה כללית (״קרוב״), שלושה ילדים, שם בת הזוג ״לא ידוע״. אינו מוסר את שמות הילדים. דפי עד מאותו מוסר על אידה ושיינדל בלימה מתאימים לתעודות לידה 81–82 של בנות אותם הורים. אין לראות בכך הוכחת קרבה מדויקת של יחיאל ללא מסמך נוסף.",
+      "Both parents’ names match marriage act 443/1911 (Benjamin Moszek and Rywka née Wald), strongly identifying him. The testimony supports death in the ghetto but conflicts with the marriage (Łódź, age 23) and 1885 register on birth. Prefer the earlier attending-party act pending an original birth record. The digital transcription was examined, not the image. Do not infer the submitter was his brother without verification.\n\n26.12.2026 — Original image examined: signed 13 Jan 1956 by Yekhiel Tobiash, describes relationship as relative, three children, wife’s name unknown; children not named. Same informant’s forms for Ida and Scheindel Blima match birth acts 81–82 naming same parents. Exact kinship of Yekhiel requires further evidence."
     ],
     "links": {
       "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/431644"
@@ -15051,19 +15077,21 @@ const RECORDS = [
     "related": [
       "WA-1911-M443",
       "WA-YV-LodzGhetto-Icek4655017",
-      "WA-YV-LodzGhetto-Laja4655056"
+      "WA-YV-LodzGhetto-Laja4655056",
+      "WA-1884-B81-Tobiasz",
+      "WA-1884-B82-Tobiasz"
     ],
     "transcript": null,
     "signatures": null,
     "relations": [],
     "researchAssessment": {
       "delay": [
-        "מועד העדות ומועד המוות המדויק אינם מוצגים בתמלול; פער הזמנים לא ניתן לחישוב.",
-        "Testimony date and precise death date are not shown in the transcription; delay cannot be calculated."
+        "נמסר 13.1.1956, כ־11 שנים לאחר תום המלחמה; יום הפטירה לא נרשם.",
+        "Submitted 13 Jan 1956, approximately 11 years after war; death day not stated."
       ],
       "evidence": [
-        "שמות שני ההורים תואמים לנישואי 443, ולכן זיהוי חזק. תאריך ומקום הלידה סותרים מקורות מוקדמים; מועד הפטירה לא מוכח.",
-        "Both parents match 443, giving a strong identification. Birth date/place conflict with earlier sources; precise death date not verified."
+        "שמות שני ההורים תואמים לנישואי 443, ולכן זיהוי חזק. תאריך ומקום הלידה סותרים מקורות מוקדמים; מועד הפטירה לא מוכח.\n\nצילום דף העד נבדק: חתום ב־13.1.1956 בידי יחיאל טוביאש, המציין קרבה כללית (״קרוב״), שלושה ילדים, שם בת הזוג ״לא ידוע״. אינו מוסר את שמות הילדים. דפי עד מאותו מוסר על אידה ושיינדל בלימה מתאימים לתעודות לידה 81–82 של בנות אותם הורים. אין לראות בכך הוכחת קרבה מדויקת של יחיאל ללא מסמך נוסף.",
+        "Both parents match 443, giving a strong identification. Birth date/place conflict with earlier sources; precise death date not verified.\n\nOriginal image examined: signed 13 Jan 1956 by Yekhiel Tobiash, describes relationship as relative, three children, wife’s name unknown; children not named. Same informant’s forms for Ida and Scheindel Blima match birth acts 81–82 naming same parents. Exact kinship of Yekhiel requires further evidence."
       ]
     }
   },
@@ -17626,6 +17654,1790 @@ const RECORDS = [
       "evidence": [
         "התאמה חזקה לעץ ולדפי העד אך מוסר משותף, לא עדויות עצמאיות. נדרשת תעודת נישואין ומקור מתקופת המלחמה.",
         "Strong match to tree and testimony forms, but common informant, not independent. Marriage and wartime records needed."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "relations": [
+      {
+        "pair": [
+          "ben",
+          "wald"
+        ],
+        "children": [
+          "tobiasz-scheindel-blima"
+        ],
+        "probable": false
+      }
+    ],
+    "related": [
+      "WA-1884-B82-Tobiasz",
+      "WA-1911-M443",
+      "WA-YV-Tobiyash-Izchak431644",
+      "WA-YV-Tobiasz-Scheindel1533241",
+      "WA-YV-Tobiasz-Ida360789",
+      "WA-1907-M-Gostinski-Munich"
+    ],
+    "written": "1884-12-20",
+    "event": "1882-03-16",
+    "id": "WA-1884-B81-Tobiasz",
+    "type": "B",
+    "kind": "excerpt",
+    "number": "81",
+    "places": [
+      "Rawa Mazowiecka"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Wald"
+    ],
+    "people": [
+      {
+        "person": "tobiasz-scheindel-blima",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wald",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "title": [
+      "לידת שיינדל בלימה טוביאש",
+      "Birth of Scheindel Blima Tobiasz"
+    ],
+    "source": "State Archive Warsaw, Grodzisk Mazowiecki branch · Jewish civil registers Rawa, 73/1031/0; Skanoteka 1884 UMZ, birth act 81 (right page), original visually read 26 Dec 2026",
+    "text": [
+      "ראווה, 8/20 בדצמבר 1884, בשעה 9 בבוקר. הופיע בנימין משה טוביאש, סוחר בן 26, תושב ראווה, בפני שני עדים (הראשון בן 32 והשני רפאל פרנקל, שמש/עובד בית ספר בן 58, קריאה מסויגת), והציג ילדה שנולדה בראווה ב־4/16 במרץ 1882 בשעה 9 בבוקר, מאשתו החוקית רבקה לבית ולד, בת 22. ניתן לה השם שיינדל־בלימה. הרישום המאוחר נערך לפי רצון האב; נערך והוקרא ונחתם על ידי הרשם והעדים; האב הצהיר שאינו יודע לחתום.",
+      "Rawa, 8/20 December 1884, 9 a.m. Benjamin Moszek Tobiasz, merchant aged 26, resident in Rawa, appeared with two witnesses (first aged 32; second Rafael Frankel, school attendant aged 58, tentative reading) and presented a girl born in Rawa 4/16 March 1882 at 9 a.m., to lawful wife Rywka née Wald, aged 22. Named Szajndla Blima. Late declaration at the father’s wish; read and signed by registrar and witnesses, father declared unable to sign."
+    ],
+    "notes": [
+      "שני רישומי האחיות סמוכים, נערכו באותה שעה ובאותו מעמד בנוכחות האב והעדים; אין מדובר בתאומות. תאריך הלידה נכתב בפירוש ומשקלו גבוה מאשר בדף עד מאוחר. גילי ההורים הם בגיל הרישום. קריאת שמות העדים מסויגת.",
+      "The adjacent sisters’ acts were entered at the same hour with their father and the same witnesses; they were not twins. The birth date is explicit and carries greater weight than later testimony. Parents’ ages are at registration. Witness-name readings tentative."
+    ],
+    "links": {
+      "Skanoteka · original act": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=324&sy=1884&kt=1&plik=79-82.jpg",
+      "Skanoteka · original index": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=324&sy=1884&kt=1&plik=SkU-2.jpg"
+    },
+    "researchAssessment": {
+      "delay": [
+        "1,010 ימים, כ־2 שנים ו־9 חודשים; האב דיווח.",
+        "1,010 days, about 2 years 9 months; father reported."
+      ],
+      "evidence": [
+        "תעודת מקור: האב הופיע והציג את הילדה; האיחור נרשם לבקשת האב. שמות שני ההורים, העיר ושמות האחיות תואמים למסורות ולרשומות מינכן, ומאששים שהענף שייך למשפחה. דפי העד ומינכן חלוקים בחלק מתאריכי ומקומות הלידה.",
+        "Original father-present act; father presented the child, and the late filing was at his request. Both parent names, town and sisters’ names align with Munich and testimony, establishing the branch. Some birth dates and places differ in later accounts."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "relations": [
+      {
+        "pair": [
+          "ben",
+          "wald"
+        ],
+        "children": [
+          "tobiasz-ida-aidla"
+        ],
+        "probable": false
+      }
+    ],
+    "related": [
+      "WA-1884-B81-Tobiasz",
+      "WA-1911-M443",
+      "WA-YV-Tobiyash-Izchak431644",
+      "WA-YV-Tobiasz-Scheindel1533241",
+      "WA-YV-Tobiasz-Ida360789",
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1942-T17-Gostinski"
+    ],
+    "written": "1884-12-20",
+    "event": "1884-11-15",
+    "id": "WA-1884-B82-Tobiasz",
+    "type": "B",
+    "kind": "excerpt",
+    "number": "82",
+    "places": [
+      "Rawa Mazowiecka"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Wald"
+    ],
+    "people": [
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wald",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "title": [
+      "לידת אידס איידלה טוביאש",
+      "Birth of Idess Aidla Tobiasz"
+    ],
+    "source": "State Archive Warsaw, Grodzisk Mazowiecki branch · Jewish civil registers Rawa, 73/1031/0; Skanoteka 1884 UMZ, birth act 82 (right page), original visually read 26 Dec 2026",
+    "text": [
+      "ראווה, 8/20 בדצמבר 1884, בשעה 9 בבוקר. הופיע בנימין משה טוביאש, סוחר בן 26, תושב ראווה, עם אותם שני עדים כמו תעודה 81. הציג ילדה שנולדה בראווה ב־3/15 בנובמבר 1884 בשעה 6 בבוקר, מאשתו החוקית רבקה לבית ולד, בת 22. ניתן לה השם אידס־איידלה (קריאת האיות). הרישום המאוחר לפי רצון האב. נחתם על ידי הרשם והעדים; האב לא ידע לחתום.",
+      "Rawa, 8/20 December 1884, 9 a.m. Benjamin Moszek Tobiasz, merchant aged 26 resident in Rawa, appeared with the same two witnesses as act 81. Presented a girl born in Rawa 3/15 November 1884 at 6 a.m. to lawful wife Rywka née Wald, aged 22. Named Idess Aidla (spelling tentative). Late filing at the father’s wish. Registrar and witnesses signed; father unable to sign."
+    ],
+    "notes": [
+      "שני רישומי האחיות סמוכים, נערכו באותה שעה ובאותו מעמד בנוכחות האב והעדים; אין מדובר בתאומות. תאריך הלידה נכתב בפירוש ומשקלו גבוה מאשר בדף עד מאוחר. גילי ההורים הם בגיל הרישום. קריאת שמות העדים מסויגת.",
+      "The adjacent sisters’ acts were entered at the same hour with their father and the same witnesses; they were not twins. The birth date is explicit and carries greater weight than later testimony. Parents’ ages are at registration. Witness-name readings tentative."
+    ],
+    "links": {
+      "Skanoteka · original act": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=324&sy=1884&kt=1&plik=79-82.jpg",
+      "Skanoteka · original index": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=324&sy=1884&kt=1&plik=SkU-2.jpg"
+    },
+    "researchAssessment": {
+      "delay": [
+        "35 ימים אחרי הלידה; האב עצמו דיווח.",
+        "35 days after birth; father personally reported."
+      ],
+      "evidence": [
+        "תעודת מקור: האב הופיע והציג את הילדה; האיחור נרשם לבקשת האב. שמות שני ההורים, העיר ושמות האחיות תואמים למסורות ולרשומות מינכן, ומאששים שהענף שייך למשפחה. דפי העד ומינכן חלוקים בחלק מתאריכי ומקומות הלידה.",
+        "Original father-present act; father presented the child, and the late filing was at his request. Both parent names, town and sisters’ names align with Munich and testimony, establishing the branch. Some birth dates and places differ in later accounts."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Chaim401304",
+    "type": "D",
+    "kind": "testimony",
+    "number": "401304",
+    "title": [
+      "דף עד · חיים מרדכי פוזנרסון",
+      "Page of Testimony · Chaim Mordchai Posnersohn"
+    ],
+    "event": "1942",
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-chaim-mordchai",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-josef-naftali",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "poznerson-dwojra-mariem",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-josef-naftali",
+          "poznerson-dwojra-mariem"
+        ],
+        "children": [
+          "poznerson-chaim-mordchai"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "poznerson-chaim-mordchai",
+          "poznerson-chaja-rifka"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 401304; digital record examined 26 Dec 2026",
+    "text": [
+      "חיים מרדכי פוזנרסון, יליד לודז׳ 1888, בנם של יוסף נפתלי ודבורה. סוחר, נשוי לחיה רבקה; נספה בגטו לודז׳ ב־1942. בנו משה פוזנרסון מסר את העדות; הצילום נקרא.",
+      "Chaim Mordchai Posnersohn, born Łódź 1888, son of Yosef Naftali and Dvora. Merchant, married Chaja Rifka; murdered in the Łódź ghetto in 1942 according to his son Moshe’s testimony; original image examined."
+    ],
+    "notes": [
+      "השערה חזקה כי זה אחיו של שלמה (אותו צירוף הורים, אותה עיר ודור). אין לקבוע האם אח מלא או למחצה: דף עד 385866 על הסבתא נותן שם נעורים והורים אחרים מתעודה 3306.",
+      "Strong hypothesis that he was Szlama’s brother (same parent combination, city and generation). Full or half-brother status unresolved: grandmother’s testimony 385866 differs from civil death act 3306 on maiden name and parents."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Dwojra385866",
+      "WA-YV-Poznerson-Chaja1988578",
+      "WA-YV-Poznerson-Hersch386257",
+      "WA-YV-Poznerson-Scheindel379475",
+      "WA-YV-Poznerson-Abraham385865",
+      "WA-YV-Poznerson-Jehuda379465",
+      "WA-YV-Poznerson-Genendel1104175",
+      "WA-YV-Poznerson-Tauba1280371"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/401304"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Dwojra385866",
+    "type": "D",
+    "kind": "testimony",
+    "number": "385866",
+    "title": [
+      "דף עד · דבורה פוזנרסון, זהות הסבתא לא הוכרעה",
+      "Page of Testimony · Debora Posnersohn, grandmother identification unresolved"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-dwojra-mariem",
+        "role": "deceased",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 385866; digital record examined 26 Dec 2026",
+    "text": [
+      "דבורה פוזנרסון ילידת לודז׳ 1860, לפי דף העד לבית צדרבאום, בת משה ושיינדל, עקרת בית ונשואה. לפי נכדה משה פוזנרסון נספתה בגטו לודז׳. הצילום נבדק; השם צדרבאום נמסר בתמלול הדיגיטלי.",
+      "Debora Posnersohn, born Łódź 1860, recorded in the digital testimony as née Tzederbaum, daughter of Moshe and Sheindl, housewife, married; reported murdered in the Łódź ghetto by her grandson Moshe Posnersohn. Image examined; maiden name follows digital transcription."
+    ],
+    "notes": [
+      "השם ושנת הלידה מתאימים לרשומת הגטו 4610799, אך תעודת הפטירה המקורית 3306 מציינת לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (מסויג), ילידת 1862. ייתכן שמדובר בשתי נשים שונות או טעות מדווח. אין למזג זהויות או להחליף את ההורים; נדרשות תעודות נישואין ולידה.",
+      "Name and birth year match ghetto record 4610799, but primary death act 3306 states née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), born 1862. Possibly two women or informant error; no identity merge or parental replacement pending marriage/birth acts."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-LodzGhetto-Dwojra4610799"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/385866"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Chaja1988578",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1988578",
+    "title": [
+      "דף עד · חיה רבקה פוזנרסון לבית לומנר",
+      "Page of Testimony · Chaja Rifka Posnersohn née Lomner"
+    ],
+    "event": "1942",
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaim-mordchai",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-chaim-mordchai",
+          "poznerson-chaja-rifka"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 1988578; digital record examined 26 Dec 2026",
+    "text": [
+      "חיה רבקה לבית לומנר נולדה במייכוב ב־1889, בת מאיר וחנה. נשואה לחיים מרדכי פוזנרסון, עקרת בית, תושבת לודז׳. נרצחה בגטו ב־1942 לפי בנה משה.",
+      "Chaja Rifka née Lomner, born Miechów 1889, daughter of Meir and Khana. Married Chaim Mordchai Posnersohn, housewife resident Łódź. Murdered in the ghetto in 1942 according to son Moshe."
+    ],
+    "notes": [
+      "התאמה הדדית לדף העד של בעלה. שם נעוריה ומקום הלידה מוסיפים כיוון לבדיקת נישואין ולידה; אין לצרף הוריה ללא ראיה נוספת.",
+      "Reciprocal match to husband’s testimony. Maiden surname and birthplace provide a route to a marriage and birth act; do not attach her parents until corroborated."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Hersch386257",
+      "WA-YV-Poznerson-Scheindel379475",
+      "WA-YV-Poznerson-Abraham385865",
+      "WA-YV-Poznerson-Jehuda379465"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1988578"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Hersch386257",
+    "type": "D",
+    "kind": "testimony",
+    "number": "386257",
+    "title": [
+      "דף עד · צבי ראובן פוזנרסון",
+      "Page of Testimony · Hersch Reuven Posnersohn"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-hersch-reuven",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaim-mordchai",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-chaim-mordchai",
+          "poznerson-chaja-rifka"
+        ],
+        "children": [
+          "poznerson-hersch-reuven"
+        ],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 386257; digital record examined 26 Dec 2026",
+    "text": [
+      "צבי ראובן פוזנרסון, יליד/ת לודז׳ 1911, בנם/בתם של חיים מרדכי וחיה רבקה. נשוי, עובד טקסטיל; שהה ונספה לפי העדות בגטו סוסנוביץ׳. דף עד נוסף 639152 מאותו אח מתאר אותם פרטים. משה פוזנרסון, אחיו/אחיה, מסר את העדות.",
+      "Hersch Reuven Posnersohn, born Łódź 1911, child of Chaim Mordchai and Chaja Rifka. Married textile worker; lived and died according to testimony in Sosnowiec ghetto. Second testimony 639152 from same brother repeats details. Brother Moshe submitted the testimony."
+    ],
+    "notes": [
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Chaja1988578"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/386257",
+      "יד ושם · דף עד נוסף": "https://collections.yadvashem.org/en/names/639152",
+      "רשומה מקובצת": "https://collections.yadvashem.org/en/names/13519967"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Scheindel379475",
+    "type": "D",
+    "kind": "testimony",
+    "number": "379475",
+    "title": [
+      "דף עד · שיינדל פוזנרסון",
+      "Page of Testimony · Scheindel Posnersohn"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-scheindel",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaim-mordchai",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-chaim-mordchai",
+          "poznerson-chaja-rifka"
+        ],
+        "children": [
+          "poznerson-scheindel"
+        ],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 379475; digital record examined 26 Dec 2026",
+    "text": [
+      "שיינדל פוזנרסון, יליד/ת לודז׳ 1914, בנם/בתם של חיים מרדכי וחיה רבקה. רווקה, תלמידה; שהתה בזמן המלחמה בברית המועצות, נספתה לפי העדות; מקום ויום פטירה אינם נקובים. משה פוזנרסון, אחיו/אחיה, מסר את העדות.",
+      "Scheindel Posnersohn, born Łódź 1914, child of Chaim Mordchai and Chaja Rifka. Single student; in USSR during war; reported murdered, death place/day not stated. Brother Moshe submitted the testimony."
+    ],
+    "notes": [
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Chaja1988578"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/379475"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Abraham385865",
+    "type": "D",
+    "kind": "testimony",
+    "number": "385865",
+    "title": [
+      "דף עד · אברהם אליהו פוזנרסון",
+      "Page of Testimony · Abraham Eliahu Posnersohn"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-abraham-eliahu",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaim-mordchai",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-chaim-mordchai",
+          "poznerson-chaja-rifka"
+        ],
+        "children": [
+          "poznerson-abraham-eliahu"
+        ],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 385865; digital record examined 26 Dec 2026",
+    "text": [
+      "אברהם אליהו פוזנרסון, יליד/ת לודז׳ 1919, בנם/בתם של חיים מרדכי וחיה רבקה. רווק, תלמיד; שהה בגטו לודז׳ ונספה לפי העדות. אין תאריך או מקום פטירה מדויקים. משה פוזנרסון, אחיו/אחיה, מסר את העדות.",
+      "Abraham Eliahu Posnersohn, born Łódź 1919, child of Chaim Mordchai and Chaja Rifka. Single student; in Łódź ghetto, reported murdered. Exact death date/place unknown. Brother Moshe submitted the testimony."
+    ],
+    "notes": [
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Chaja1988578"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/385865"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Jehuda379465",
+    "type": "D",
+    "kind": "testimony",
+    "number": "379465",
+    "title": [
+      "דף עד · יהודה אריה לייב פוזנרסון",
+      "Page of Testimony · Jehuda Arie Leib Posnersohn"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-jehuda-arie-leib",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaim-mordchai",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-chaim-mordchai",
+          "poznerson-chaja-rifka"
+        ],
+        "children": [
+          "poznerson-jehuda-arie-leib"
+        ],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 379465; digital record examined 26 Dec 2026",
+    "text": [
+      "יהודה אריה לייב פוזנרסון, יליד/ת לודז׳ 1922, בנם/בתם של חיים מרדכי וחיה רבקה. רווק, תלמיד; שהה בגטו לודז׳ ונספה לפי העדות. אין תאריך מדויק. משה פוזנרסון, אחיו/אחיה, מסר את העדות.",
+      "Jehuda Arie Leib Posnersohn, born Łódź 1922, child of Chaim Mordchai and Chaja Rifka. Single student; in Łódź ghetto, reported murdered. Exact date unknown. Brother Moshe submitted the testimony."
+    ],
+    "notes": [
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Chaja1988578"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/379465"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Genendel1104175",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1104175",
+    "title": [
+      "דף עד · גננדל טראוב לבית פוזנרסון",
+      "Page of Testimony · Genendel Traub née Poznerzon"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-genendel-traub",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-josef-naftali",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "poznerson-dwojra-mariem",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "traub-yehuda",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-josef-naftali",
+          "poznerson-dwojra-mariem"
+        ],
+        "children": [
+          "poznerson-genendel-traub"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "poznerson-genendel-traub",
+          "traub-yehuda"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 1104175; digital record examined 26 Dec 2026",
+    "text": [
+      "גננדל ילידת לודז׳ 1889, בת יוסף נפתלי ודבורה, אשת יהודה טראוב, עקרת בית. שהתה בגטו לודז׳ ונספתה לפי דף העד שמסר אחיינה משה.",
+      "Genendel born Łódź 1889, daughter of Yosef Naftali and Dvora, wife of Yehuda Traub, housewife. In Łódź ghetto and murdered according to nephew Moshe."
+    ],
+    "notes": [
+      "ההורים והקרבה למוסר תואמים לחיים מרדכי ומצביעים על אחות נוספת משוערת של שלמה; תעודת נישואין נחוצה.",
+      "Parent names and informant relationship match Chaim Mordchai and suggest another sister of Szlama; marriage act needed."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-YehudaTraub1105670",
+      "WA-YV-Poznerson-Esther474160",
+      "WA-YV-Poznerson-Tauba1280371"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1104175"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-YehudaTraub1105670",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1105670",
+    "title": [
+      "דף עד · יהודה טראוב",
+      "Page of Testimony · Yehuda Traub"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "traub-yehuda",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-genendel-traub",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-genendel-traub",
+          "traub-yehuda"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 1105670; digital record examined 26 Dec 2026",
+    "text": [
+      "יהודה טראוב, יליד 1889, סוחר, בעלה של גננדל ותושב לודז׳. שהה בגטו ונספה לפי עדות האחיין משה. מקום לידה ויום פטירה אינם מצוינים.",
+      "Yehuda Traub, born 1889, merchant, husband of Genendel and resident in Łódź. In ghetto, murdered according to nephew Moshe. Birthplace and death day unstated."
+    ],
+    "notes": [
+      "העדות מאששת שם בן הזוג, אך מאותו מוסר.",
+      "Reciprocal spouse evidence from the same informant."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Genendel1104175",
+      "WA-YV-Poznerson-Esther474160"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1105670",
+      "רשומה מקובצת": "https://collections.yadvashem.org/en/names/14871973"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Esther474160",
+    "type": "D",
+    "kind": "testimony",
+    "number": "474160",
+    "title": [
+      "דף עד · אסתר ליברמן",
+      "Page of Testimony · Esther Liebermann"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "traub-esther",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "traub-yehuda",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "poznerson-genendel-traub",
+        "role": "m",
+        "probable": true
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "traub-yehuda",
+          "poznerson-genendel-traub"
+        ],
+        "children": [
+          "traub-esther"
+        ],
+        "probable": true
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 474160; digital record examined 26 Dec 2026",
+    "text": [
+      "אסתר ליברמן, ילידת לודז׳ 1918, עקרת בית, נשואה; בת יהודה וגננדל. לפי בן דודה משה פוזנרסון נספתה בגטו לודז׳. שם הנעורים בתמלול: פוזנרסון.",
+      "Esther Liebermann, born Łódź 1918, married housewife, daughter of Yehuda and Genendel. Her cousin Moshe Posnersohn reported murder in Łódź ghetto. Digital transcription gives maiden surname Poznerzon."
+    ],
+    "notes": [
+      "התאמת ההורים הכפולה והקרבה למוסר מחזקות קשר עם יהודה וגננדל טראוב. שם הנעורים פוזנרסון סותר ציפייה לטראוב; הקשר ושם הנעורים מסויגים עד תעודת לידה/נישואין.",
+      "Both parent names and cousin relationship support link to Yehuda and Genendel Traub. Maiden surname Poznerzon conflicts with expected Traub; retain uncertainty pending vital records."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Genendel1104175",
+      "WA-YV-Poznerson-YehudaTraub1105670"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/474160"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Poznerson-Tauba1280371",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1280371",
+    "title": [
+      "דף עד · טובה אוקנו לבית פוזנרסון",
+      "Page of Testimony · Tauba Okno née Poznerzon"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-tauba-okno",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "poznerson-josef-naftali",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "poznerson-dwojra-mariem",
+        "role": "m",
+        "probable": true
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "poznerson-josef-naftali",
+          "poznerson-dwojra-mariem"
+        ],
+        "children": [
+          "poznerson-tauba-okno"
+        ],
+        "probable": true
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "source": "Yad Vashem · Page of Testimony 1280371; digital record examined 26 Dec 2026",
+    "text": [
+      "טובה אוקנו לבית פוזנרסון נולדה בלודז׳ ב־1914, בת יוסף נפתלי ודבורה, נשואה ועקרת בית. לפי אחיינה משה נספתה בביאליסטוק. שם בעלה אינו ידוע.",
+      "Tauba Okno née Poznerzon, born Łódź 1914, daughter of Yosef Naftali and Dvora, married housewife. Her nephew Moshe reported death in Białystok; husband’s given name unknown."
+    ],
+    "notes": [
+      "צירוף שמות ההורים והמוסר מתאים לענף. עם זאת, אם דבורה זו נולדה ב־1860–1862, גילה בעת הלידה יהיה 52–54; ייתכנו שנת לידה שגויה, אישה אחרת או קשר למחצה. אין להכריע.",
+      "Parent names and informant match the branch. Yet if same Dwojra was born 1860–62, maternal age would be 52–54; wrong year, different woman, or half-sibling relationship possible. No conclusion."
+    ],
+    "related": [
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-Poznerson-Chaim401304",
+      "WA-YV-Poznerson-Genendel1104175"
+    ],
+    "links": {
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1280371"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות אחרי השואה; אין יום פטירה מדויק או מועד מסירה מאומת.",
+        "Postwar testimony; precise death and submission dates not verified."
+      ],
+      "evidence": [
+        "דף עד מאוחר, המסירה על ידי קרוב משפחה; כמה דפים של אותו מוסר אינם ראיות עצמאיות. השוואה לנישואי שלמה 667/1928 מעלה התאמה בשמו הכפול של האב יוסף נפתלי ובשם דבורה. מאחר שדף העד של הסבתא מציג הורים אחרים, קשרי האחים לשלמה מסומנים כהשערה חזקה עד איתור תעודות מקור. גישה חוזרת לעץ Geni לא התאפשרה.",
+        "Postwar testimony by a relative; multiple forms by the same informant are not independent. Szlama’s marriage act 667/1928 matches the father’s double given name Josef Naftali and Dwojra. Because the grandmother’s testimony names different parents, sibling links to Szlama remain a strong hypothesis until civil records resolve this. Direct recheck of Geni unavailable."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": null,
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "ben",
+          "wald"
+        ],
+        "children": [
+          "tobiasz-scheindel-blima"
+        ],
+        "probable": false
+      }
+    ],
+    "id": "WA-YV-Tobiasz-Scheindel1533241",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1533241",
+    "title": [
+      "דף עד · שיינדל בלימה זיידל לבית טוביאש",
+      "Page of Testimony · Scheindel Blima Zaidel née Tobiasz"
+    ],
+    "people": [
+      {
+        "person": "tobiasz-scheindel-blima",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wald",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "source": "Yad Vashem · Page of Testimony 1533241 · digital record examined 26 Dec 2026",
+    "text": [
+      "שיינדל בלימה, ילידת ראווה 1882, בת בנימין משה ורבקה רחל; נשואה, תושבת סטריקוב, עקרת בית. יחיאל טוביאש מסר שנספתה בשואה. שם הבעל בתמלול זיידל, ייתכן שהועתק שם המשפחה; מקום ויום הפטירה אינם ידועים.",
+      "Scheindel Blima, born Rawa 1882, daughter of Beniamin Moshe and Rivka Rakhel; married housewife in Stryków. Yekhiel Tobiash reported she was murdered. Husband’s name indexed as Zeidel, possibly just surname; death place/day unknown."
+    ],
+    "notes": [
+      "תעודת לידה 81/1884 מוכיחה את זהותה ושמות ההורים. ספר הזיכרון של מינכן מוסיף שהיא אחות אידה; מקום הלידה שם לודז׳, אולם המקור ברָאווה עדיף. לא ניתן לזהות את בעלה.",
+      "Birth act 81/1884 confirms her identity and parents. Munich memorial lists her as Ida’s sister but birthplace Łódź; prefer original Rawa register. Husband not identified."
+    ],
+    "related": [
+      "WA-1884-B81-Tobiasz",
+      "WA-1884-B82-Tobiasz",
+      "WA-1911-M443",
+      "WA-YV-Tobiasz-Ida360789"
+    ],
+    "links": {
+      "יד ושם / Yad Vashem": "https://collections.yadvashem.org/en/names/1533241",
+      "Munich memorial · sister": "https://gedenkbuch.muenchen.de/index.php?gid=3962&id=gedenkbuch_link"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר השואה, מועד המסירה לא אומת; לא תעודת פטירה.",
+        "Postwar testimony; submission date not verified; not a death certificate."
+      ],
+      "evidence": [
+        "תעודת לידה 81/1884 מוכיחה את זהותה ושמות ההורים. ספר הזיכרון של מינכן מוסיף שהיא אחות אידה; מקום הלידה שם לודז׳, אולם המקור ברָאווה עדיף. לא ניתן לזהות את בעלה.",
+        "Birth act 81/1884 confirms her identity and parents. Munich memorial lists her as Ida’s sister but birthplace Łódź; prefer original Rawa register. Husband not identified."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": null,
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "ben",
+          "wald"
+        ],
+        "children": [
+          "tobiasz-ida-aidla"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "tobiasz-ida-aidla",
+          "gostinski-samuel-elias"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "id": "WA-YV-Tobiasz-Ida360789",
+    "type": "D",
+    "kind": "testimony",
+    "number": "360789",
+    "title": [
+      "דף עד · אידה אנה גוסטינסקי לבית טוביאש",
+      "Page of Testimony · Anna Gostinski née Tobiyash"
+    ],
+    "people": [
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wald",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "gostinski-samuel-elias",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "source": "Yad Vashem · Page of Testimony 360789 · digital record examined 26 Dec 2026",
+    "text": [
+      "אנה לבית טוביאש, לפי הדף ילידת ראווה 1882, בת בנימין משה ורבקה רחל, אשת שלמה אליהו; תושבת מינכן, עקרת בית, בזמן המלחמה בבלגיה ונרצחה באושוויץ לפי יחיאל טוביאש.",
+      "Anna née Tobiyash, recorded born Rawa 1882, daughter of Beniamin Moshe and Rivka Rakhel, wife of Shlomo Eli; resident Munich, housewife, in Belgium during war and murdered in Auschwitz according to Yekhiel Tobiash."
+    ],
+    "notes": [
+      "תעודת לידה 82/1884 ושילוח XVII נותנים 15.11.1884, עדיפות למקור האזרחי שבו נכח האב. ספר הזיכרון במינכן ורשומות השילוח מאששים בעל, שם נעורים וגורל. לא להכריע על בסיס דף העד לבדו.",
+      "Birth act 82/1884 and Transport XVII give 15 Nov 1884; prefer father-present civil act. Munich memorial and deportation records corroborate spouse, maiden surname and fate. Do not rely on testimony alone."
+    ],
+    "related": [
+      "WA-1884-B82-Tobiasz",
+      "WA-1884-B81-Tobiasz",
+      "WA-1942-T17-Gostinski",
+      "WA-1907-M-Gostinski-Munich",
+      "WA-YV-Tobiasz-Scheindel1533241"
+    ],
+    "links": {
+      "יד ושם / Yad Vashem": "https://collections.yadvashem.org/en/names/360789",
+      "Munich memorial": "https://gedenkbuch.muenchen.de/index.php?gid=3962&id=gedenkbuch_link"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר השואה, מועד המסירה לא אומת; לא תעודת פטירה.",
+        "Postwar testimony; submission date not verified; not a death certificate."
+      ],
+      "evidence": [
+        "תעודת לידה 82/1884 ושילוח XVII נותנים 15.11.1884, עדיפות למקור האזרחי שבו נכח האב. ספר הזיכרון במינכן ורשומות השילוח מאששים בעל, שם נעורים וגורל. לא להכריע על בסיס דף העד לבדו.",
+        "Birth act 82/1884 and Transport XVII give 15 Nov 1884; prefer father-present civil act. Munich memorial and deportation records corroborate spouse, maiden surname and fate. Do not rely on testimony alone."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": null,
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "gostinski-samuel-elias",
+          "tobiasz-ida-aidla"
+        ],
+        "children": [
+          "gostinski-grete"
+        ],
+        "probable": false
+      }
+    ],
+    "id": "WA-YV-Tobiasz-Grete1114770",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1114770",
+    "title": [
+      "דף עד · גרטה טוקוס לבית גוסטינסקי",
+      "Page of Testimony · Gretel Tokus née Gostinski"
+    ],
+    "people": [
+      {
+        "person": "gostinski-grete",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "gostinski-samuel-elias",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "source": "Yad Vashem · Page of Testimony 1114770 · digital record examined 26 Dec 2026",
+    "text": [
+      "גרטה, ילידת מינכן 1908, בת שלמה אליהו ואנה גוסטינסקי, נשואה. יחיאל טוביאש מסר כי נהרגה בדכאו.",
+      "Grete, born Munich 1908, daughter of Shlomo Eli and Anna Gostinski, married. Yekhiel Tobiash reported she was killed in Dachau."
+    ],
+    "notes": [
+      "ההורים והשם תואמים למקורות מינכן, אך יעד דכאו בדף העד סותר את רשימת שילוח XIX מבלגיה לאושוויץ ב־15.1.1943. לרשומת השילוח בת הזמן עדיפות לגבי היעד.",
+      "Parents and name match Munich records, but Dachau in the testimony conflicts with Transport XIX from Belgium to Auschwitz on 15 Jan 1943. Prefer the wartime transport source for destination."
+    ],
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1927-M-Tockus-Munich",
+      "WA-1943-T19-Tockus"
+    ],
+    "links": {
+      "יד ושם / Yad Vashem": "https://collections.yadvashem.org/en/names/1114770",
+      "רשומה מקובצת / grouped": "https://collections.yadvashem.org/en/names/13569137",
+      "Munich memorial": "https://erinnerungszeichen.de/en/biografien/biografie/5876.0--Grete-%28Gerda%2C-Gretel%29-Tockus.html"
+    },
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר השואה, מועד המסירה לא אומת; לא תעודת פטירה.",
+        "Postwar testimony; submission date not verified; not a death certificate."
+      ],
+      "evidence": [
+        "ההורים והשם תואמים למקורות מינכן, אך יעד דכאו בדף העד סותר את רשימת שילוח XIX מבלגיה לאושוויץ ב־15.1.1943. לרשומת השילוח בת הזמן עדיפות לגבי היעד.",
+        "Parents and name match Munich records, but Dachau in the testimony conflicts with Transport XIX from Belgium to Auschwitz on 15 Jan 1943. Prefer the wartime transport source for destination."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": "1907-06-01",
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "ben",
+          "wald"
+        ],
+        "children": [
+          "tobiasz-ida-aidla"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "tobiasz-ida-aidla",
+          "gostinski-samuel-elias"
+        ],
+        "children": [
+          "gostinski-grete",
+          "gostinski-sophie"
+        ],
+        "probable": false
+      }
+    ],
+    "id": "WA-1907-M-Gostinski-Munich",
+    "type": "M",
+    "kind": "secondary",
+    "number": "1.6.1907",
+    "title": [
+      "נישואי אידה טוביאש ושלמה אליהו גוסטינסקי · ספר זיכרון מינכן",
+      "Marriage of Ida Tobiasz and Samuel Elias Gostinski · Munich memorial"
+    ],
+    "people": [
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "gostinski-samuel-elias",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "wald",
+        "role": "mBride",
+        "probable": false
+      },
+      {
+        "person": "gostinski-grete",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "gostinski-sophie",
+        "role": "child",
+        "probable": false
+      }
+    ],
+    "source": "City of Munich · Gedenkbuch der Münchener Juden, entries 3962 and 3961; biographical archive summaries",
+    "text": [
+      "על פי פנקס ההנצחה העירוני של מינכן, אידה איידלה אנה טוביאש ושלמה אליהו גוסטינסקי נישאו בראווה ב־1.6.1907. היא בת בנימין משה ורבקה רחל מלכה לבית ולד. הוא יליד לודז׳ 16/28.8.1880. בנותיהם גרטה (3.4.1908 מינכן) וסופי (17.11.1911 מינכן). בני הזוג היגרו לאיטליה ולבלגיה, ונרצחו בשואה. סופי שרדה ונפטרה בניו יורק ב־1975.",
+      "According to the municipal Munich memorial book, Ida Aidla Anna Tobiasz and Samuel Elias Gostinski married in Rawa on 1 June 1907. She was daughter of Moses Benjamin and Rivka Rachel Malka née Wald. He was born in Łódź 16/28 Aug 1880. Daughters Grete (3 Apr 1908, Munich) and Sophie (17 Nov 1911, Munich). Couple emigrated to Italy and Belgium and were murdered in the Holocaust. Sophie survived and died in New York in 1975."
+    ],
+    "notes": [
+      "מקור משני מוסדי, לא תעודת הנישואין. תעודת לידה 82 מאמתת את ההורים ותאריך הלידה; ראווה עדיפה על לודז׳ בכותרת אחת של מינכן. ספר הנישואין לשנת 1907 אינו מופיע בקטלוג, אך תיקי מסמכים נלווים (alegata) קיימים. יום השילוח של הבעל של גרטה נבדל מהשילוח שלה לפי הרשומה המקורית. אירועים נוספים באותו ערב לא אומתו.",
+      "Institutional secondary source, not a marriage act. Birth act 82 confirms parents and birth date; Rawa preferred over Łódź in one Munich heading. 1907 marriage book absent from accessible catalogue, but marriage supplements exist. Transport date of Grete’s husband differs from her own per the deportation register. Other weddings on same evening unverified."
+    ],
+    "links": {
+      "Munich · Ida": "https://gedenkbuch.muenchen.de/index.php?gid=3962&id=gedenkbuch_link",
+      "Munich · Samuel": "https://gedenkbuch.muenchen.de/index.php?gid=3961&id=gedenkbuch_link",
+      "State archive · marriage supplements": "https://www.szukajwarchiwach.gov.pl/en/zespol?_Zespol_cur=1&_Zespol_id_zespolu=90009913&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=pradziad&_Zespol_rowId=9000048506&p_p_id=Zespol"
+    },
+    "related": [
+      "WA-1884-B82-Tobiasz",
+      "WA-1884-B81-Tobiasz",
+      "WA-YV-Tobiasz-Ida360789",
+      "WA-1942-T17-Gostinski",
+      "WA-1927-M-Tockus-Munich",
+      "WA-YV-Tobiasz-Grete1114770"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "סיכום מוסדי מאוחר; פער הרישום האזרחי לא ידוע.",
+        "Later institutional summary; original civil registration interval unknown."
+      ],
+      "evidence": [
+        "המקורות העירוניים, תעודת לידה 82 והשילוח מחזקים את הזיהוי; תעודת נישואין או נספחים נדרשים לפרטי הטקס וההורים.",
+        "Municipal records, birth act 82 and transport support identification; marriage act or supplements needed for ceremony and parent details."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": "1927-12-22",
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "gostinski-samuel-elias",
+          "tobiasz-ida-aidla"
+        ],
+        "children": [
+          "gostinski-grete"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "gostinski-grete",
+          "tockus-walter"
+        ],
+        "children": [
+          "tockus-ruth",
+          "tockus-ernst"
+        ],
+        "probable": false
+      }
+    ],
+    "id": "WA-1927-M-Tockus-Munich",
+    "type": "M",
+    "kind": "secondary",
+    "number": "22.12.1927",
+    "title": [
+      "נישואי גרטה גוסטינסקי וולטר טוקוס · ספר הזיכרון במינכן",
+      "Marriage of Grete Gostinski and Walter Tockus · Munich memorial"
+    ],
+    "people": [
+      {
+        "person": "gostinski-grete",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "tockus-walter",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "gostinski-samuel-elias",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "mBride",
+        "probable": false
+      },
+      {
+        "person": "tockus-ruth",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "tockus-ernst",
+        "role": "child",
+        "probable": false
+      }
+    ],
+    "source": "City of Munich · Gedenkbuch, entry 5875 and Erinnerungszeichen biography 5876",
+    "text": [
+      "גרטה, בתם של שלמה אליהו ואידה, נולדה במינכן ב־3.4.1908. נישאה לוולטר לייב טוקוס, יליד פרנקפורט 8.1.1904, ב־22.12.1927 במינכן. ילדיהם רות (22.3.1931 במקור העירוני) וארנסט (28.9.1936). המשפחה עברה לאנטוורפן ב־1938; רשומות שילוח מאוחרות מתעדות את הגירוש לאושוויץ.",
+      "Grete, daughter of Samuel Elias and Ida, was born Munich 3 Apr 1908; married Walter Leib Tockus, born Frankfurt 8 Jan 1904, in Munich on 22 Dec 1927. Children Ruth (22 Mar 1931 according to Munich) and Ernst (28 Sep 1936). Family moved to Antwerp in 1938; transport entries document deportation to Auschwitz."
+    ],
+    "notes": [
+      "סיכום עירוני אינו תעודת נישואין. תאריך לידת רות שונה באינדקס השילוח (20.5.1931), ויש לאתר לידה מקורית; תאריכי הגירוש במקור העירוני אינם עקביים. לפי המקורות מתקופת המלחמה האב גורש בנפרד ב־10.10.1942; האם והילדים ב־15.1.1943. טקסים נוספים באותו הערב לא אומתו.",
+      "Municipal summary is not a marriage certificate. Ruth’s birth differs in the deportation index (20 May 1931), awaiting original birth act; city sources differ on deportation dates. Wartime registers show father deported separately on 10 Oct 1942, mother and children on 15 Jan 1943. Other wedding ceremonies that evening unverified."
+    ],
+    "links": {
+      "Munich · Walter": "https://gedenkbuch.muenchen.de/index.php?gid=5875&id=gedenkbuch_link",
+      "Munich · Grete": "https://erinnerungszeichen.de/en/biografien/biografie/5876.0--Grete-%28Gerda%2C-Gretel%29-Tockus.html"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-YV-Tobiasz-Grete1114770",
+      "WA-1942-T12-Tockus",
+      "WA-1943-T19-Tockus"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "פרסום מאוחר, לא ידוע זמן הרישום המקורי.",
+        "Later publication; original registration interval unknown."
+      ],
+      "evidence": [
+        "מקורות עירוניים ורשומות שילוח מאששים את בני הזוג והילדים; נדרשת תעודת נישואין ותעודות לידה.",
+        "Municipal sources and transports support spouses and children; marriage and birth certificates still needed."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": "1942-10-31",
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "tobiasz-ida-aidla",
+          "gostinski-samuel-elias"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "id": "WA-1942-T17-Gostinski",
+    "type": "T",
+    "kind": "index",
+    "number": "XVII · 892–893",
+    "title": [
+      "אידה ושלמה אליהו גוסטינסקי · שילוח XVII",
+      "Idessa and Samuel Elias Gostinski · Transport XVII"
+    ],
+    "people": [
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "gostinski-samuel-elias",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "source": "Kazerne Dossin / Jewish Museum of Deportation and Resistance, list of Jews deported from Belgium; Yad Vashem digital transcription, examined 26 Dec 2026",
+    "text": [
+      "רשומת שילוח 892: שמואל אלש גוסטינסקי, יליד לודז׳ 16.8.1880, סוכן נוסע, חסר אזרחות, נשוי לאידסה איידלה לבית טוביאש. 893: אידסה איידלה, ילידת Riva (ראווה) 15.11.1884, עקרת בית חסרת אזרחות, אשת שמואל. שניהם גורשו ממכלן לאושוויץ ב־31.10.1942.",
+      "Transport no. 892: Samuel Elasz Gostinski, born Łódź 16 Aug 1880, commercial traveller, stateless, married Idessa Ajdla née Tobias. No. 893: Idessa Ajdla, born Riva (Rawa) 15 Nov 1884, stateless housewife, married Samuel. Both deported Mechelen to Auschwitz 31 Oct 1942."
+    ],
+    "notes": [
+      "שמות בני הזוג הדדיים והמספרים סמוכים. תאריך אידה תואם לתעודת לידה 82; יום לידה של שמואל 16.8 לעומת 28.8 בספר מינכן כנראה יוליאני/גרגוריאני. תמלול השילוח וספר מינכן אינם תעודת פטירה, אך מאששים את גורלם. דף העד של אידה מציין שנת 1882, שנדחית לגבי תאריך הלידה.",
+      "Reciprocal spouses and adjacent numbers; Ida’s birth matches original act 82. Samuel 16 Aug versus 28 Aug in Munich probably Julian/Gregorian. Transport transcription and memorial are not death acts but corroborate fate. Ida’s testimony birth year 1882 is superseded on birth by the original act."
+    ],
+    "links": {
+      "יד ושם · אידה": "https://collections.yadvashem.org/en/names/7862482",
+      "יד ושם · שמואל": "https://collections.yadvashem.org/en/names/7847213",
+      "יד ושם · שילוח XVII": "https://collections.yadvashem.org/en/deportations/7620318",
+      "Munich memorial": "https://gedenkbuch.muenchen.de/index.php?gid=3962&id=gedenkbuch_link"
+    },
+    "related": [
+      "WA-1884-B82-Tobiasz",
+      "WA-1907-M-Gostinski-Munich",
+      "WA-YV-Tobiasz-Ida360789",
+      "WA-1942-T12-Tockus",
+      "WA-1943-T19-Tockus"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד השילוח מתועד, לא מועד הפטירה; מועד הרישום המקורי ברשימה לא ידוע.",
+        "Transport date documented, not individual death date; original entry date unknown."
+      ],
+      "evidence": [
+        "שמות בני הזוג הדדיים והמספרים סמוכים. תאריך אידה תואם לתעודת לידה 82; יום לידה של שמואל 16.8 לעומת 28.8 בספר מינכן כנראה יוליאני/גרגוריאני. תמלול השילוח וספר מינכן אינם תעודת פטירה, אך מאששים את גורלם. דף העד של אידה מציין שנת 1882, שנדחית לגבי תאריך הלידה.",
+        "Reciprocal spouses and adjacent numbers; Ida’s birth matches original act 82. Samuel 16 Aug versus 28 Aug in Munich probably Julian/Gregorian. Transport transcription and memorial are not death acts but corroborate fate. Ida’s testimony birth year 1882 is superseded on birth by the original act."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": "1942-10-10",
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "gostinski-grete",
+          "tockus-walter"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "id": "WA-1942-T12-Tockus",
+    "type": "T",
+    "kind": "index",
+    "number": "XII · 462",
+    "title": [
+      "ולטר טוקוס · שילוח XII",
+      "Walter Tockus · Transport XII"
+    ],
+    "people": [
+      {
+        "person": "tockus-walter",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "gostinski-grete",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "source": "Kazerne Dossin / Jewish Museum of Deportation and Resistance, list of Jews deported from Belgium; Yad Vashem digital transcription, examined 26 Dec 2026",
+    "text": [
+      "ולטר טוקוס, יליד פרנקפורט 8.1.1904, סוחר וחסר אזרחות; נשוי לגרטה לבית Gustinsky. גורש ממכלן לאושוויץ ב־10.10.1942, נוסע 462 בשילוח XII.",
+      "Walter Tockus, born Frankfurt 8 Jan 1904, merchant, stateless; married Grete née Gustinsky. Deported Mechelen to Auschwitz on 10 Oct 1942, transport XII no. 462."
+    ],
+    "notes": [
+      "המספר ומועד השילוח תואמים לפנקס הזיכרון; אין להסיק שהמשפחה כולה גורשה באותו שילוח. גרטה וילדיה נשלחו בנפרד בינואר 1943.",
+      "Number and deportation date match memorial. Do not infer whole family deported together: Grete and children separately sent January 1943."
+    ],
+    "links": {
+      "יד ושם · ולטר": "https://collections.yadvashem.org/en/names/7862490",
+      "Munich memorial": "https://gedenkbuch.muenchen.de/index.php?gid=5875&id=gedenkbuch_link"
+    },
+    "related": [
+      "WA-1927-M-Tockus-Munich",
+      "WA-1942-T17-Gostinski",
+      "WA-1943-T19-Tockus"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד השילוח מתועד, לא מועד הפטירה; מועד הרישום המקורי ברשימה לא ידוע.",
+        "Transport date documented, not individual death date; original entry date unknown."
+      ],
+      "evidence": [
+        "המספר ומועד השילוח תואמים לפנקס הזיכרון; אין להסיק שהמשפחה כולה גורשה באותו שילוח. גרטה וילדיה נשלחו בנפרד בינואר 1943.",
+        "Number and deportation date match memorial. Do not infer whole family deported together: Grete and children separately sent January 1943."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "event": "1943-01-15",
+    "written": null,
+    "places": [
+      "Rawa Mazowiecka",
+      "Łódź",
+      "Munich",
+      "Belgium",
+      "Auschwitz"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Gostinski",
+      "Tockus"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "gostinski-grete",
+          "tockus-walter"
+        ],
+        "children": [
+          "tockus-ruth",
+          "tockus-ernst"
+        ],
+        "probable": false
+      }
+    ],
+    "id": "WA-1943-T19-Tockus",
+    "type": "T",
+    "kind": "index",
+    "number": "XIX · 337–339",
+    "title": [
+      "גרטה, רות וארנסט טוקוס · שילוח XIX",
+      "Grete, Ruth and Ernst Tockus · Transport XIX"
+    ],
+    "people": [
+      {
+        "person": "gostinski-grete",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "tockus-ruth",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "tockus-ernst",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "tockus-walter",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "source": "Kazerne Dossin / Jewish Museum of Deportation and Resistance, list of Jews deported from Belgium; Yad Vashem digital transcription, examined 26 Dec 2026",
+    "text": [
+      "337 גרטה לבית גוסטינסקי, ילידת מינכן 3.4.1908, נשואה, עקרת בית וחסרת אזרחות; 338 רות, ילידת מינכן 20.5.1931 לפי הרשימה, תלמידה; 339 ארנסט, יליד מינכן 28.9.1936, תלמיד. שלושתם גורשו ממכלן לאושוויץ ב־15.1.1943. האב ולטר גורש קודם לכן; אינו רשום בשלוש השורות.",
+      "337 Grete née Gostinsky, born Munich 3 Apr 1908, married stateless housewife; 338 Ruth, born Munich 20 May 1931 per transport index, pupil; 339 Ernst, born Munich 28 Sep 1936, pupil. All three deported Mechelen to Auschwitz on 15 Jan 1943. Father Walter deported earlier and not on these three entries."
+    ],
+    "notes": [
+      "שלושה מספרים רצופים, מקור עירוני מפורש על ההורים ותאריך השילוח מחזקים את הזיהוי. לידת רות 22.3 לפי העיר מול 20.5 ברשימה; דף העד של גרטה כותב דכאו; יש להעדיף את רשומת השילוח לגבי יעד ותאריך ולא להסיק יום מוות. הביוגרפיה המקומית מציינת 18.1.1943; המקור הארכיוני מתעד 15.1.",
+      "Three consecutive numbers, explicit municipal parentage and matching transport date corroborate identity. Ruth born 22 Mar per city versus 20 May in list; Grete’s testimony says Dachau; prefer deportation record for destination and date, not death day. Local biography states 18 Jan 1943; archival entry states 15 Jan."
+    ],
+    "links": {
+      "יד ושם · גרטה": "https://collections.yadvashem.org/en/names/7847214",
+      "יד ושם · רות": "https://collections.yadvashem.org/en/names/7862489",
+      "יד ושם · ארנסט": "https://collections.yadvashem.org/en/names/7862488",
+      "יד ושם · שילוח XIX": "https://collections.yadvashem.org/en/deportations/7620327",
+      "Munich biography": "https://erinnerungszeichen.de/en/biografien/biografie/5876.0--Grete-%28Gerda%2C-Gretel%29-Tockus.html"
+    },
+    "related": [
+      "WA-1927-M-Tockus-Munich",
+      "WA-1942-T12-Tockus",
+      "WA-1942-T17-Gostinski",
+      "WA-YV-Tobiasz-Grete1114770"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד השילוח מתועד, לא מועד הפטירה; מועד הרישום המקורי ברשימה לא ידוע.",
+        "Transport date documented, not individual death date; original entry date unknown."
+      ],
+      "evidence": [
+        "שלושה מספרים רצופים, מקור עירוני מפורש על ההורים ותאריך השילוח מחזקים את הזיהוי. לידת רות 22.3 לפי העיר מול 20.5 ברשימה; דף העד של גרטה כותב דכאו; יש להעדיף את רשומת השילוח לגבי יעד ותאריך ולא להסיק יום מוות. הביוגרפיה המקומית מציינת 18.1.1943; המקור הארכיוני מתעד 15.1.",
+        "Three consecutive numbers, explicit municipal parentage and matching transport date corroborate identity. Ruth born 22 Mar per city versus 20 May in list; Grete’s testimony says Dachau; prefer deportation record for destination and date, not death day. Local biography states 18 Jan 1943; archival entry states 15 Jan."
       ]
     }
   }

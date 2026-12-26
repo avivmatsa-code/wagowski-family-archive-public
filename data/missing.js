@@ -98,5 +98,17 @@ const MISSING = [
   [
     "אברהם איצק שולמייסטר · לידה 392/1882 נמצאה, נדרשים נישואין עם שמות ההורים; פטירה 16.7.1942 לפי מרשם הגטו, מקור טרם אותר",
     "Abram Icek Szulmajster · birth 392/1882 found; seek marriage naming parents; death 16 July 1942 in ghetto register, original not located"
+  ],
+  [
+    "פוזנרסון · תעודת נישואין יוסף נפתלי ודבורה, לידות חיים מרדכי/גננדל/טובה; סתירת דף עד 385866 מול פטירה 3306, אין למזג",
+    "Poznerson · marriage Josef Naftali/Dwojra, births Chaim Mordchai/Genendel/Tauba; testimony 385866 conflicts with death act 3306; do not merge"
+  ],
+  [
+    "אידה טוביאש ושלמה אליהו גוסטינסקי · נספחי נישואין ראווה 1907 ותעודת נישואין מקורית; רות טוקוס · לידה מינכן 1931, תאריך סותר",
+    "Ida Tobiasz and Samuel Elias Gostinski · Rawa 1907 marriage supplements and original marriage act; Ruth Tockus · Munich birth 1931, conflicting dates"
+  ],
+  [
+    "שיינדל בלימה טוביאש · נישואין לזיידל בסטריקוב וראיות לגורל בשואה; לידה 81/1884 נמצאה",
+    "Scheindel Blima Tobiasz · marriage to Zeidel at Stryków and wartime fate; birth act 81/1884 located"
   ]
 ];

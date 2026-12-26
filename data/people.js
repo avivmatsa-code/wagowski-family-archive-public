@@ -1886,5 +1886,149 @@ const PEOPLE = {
     ],
     "aliases": "Malka Tzivia Friedland",
     "geni": null
+  },
+  "tobiasz-scheindel-blima": {
+    "name": [
+      "שיינדל בלימה זיידל לבית טוביאש",
+      "Scheindel Blima Zaidel née Tobiasz"
+    ],
+    "aliases": "Shaindel Blima Zeidel",
+    "geni": null
+  },
+  "tobiasz-ida-aidla": {
+    "name": [
+      "אידה איידלה גוסטינסקי לבית טוביאש",
+      "Ida (Idessa Aidla) Anna Gostinsky née Tobiasz"
+    ],
+    "aliases": "Idessa Ajdla Gostinski Tobiash Tobiasch",
+    "geni": null
+  },
+  "gostinski-samuel-elias": {
+    "name": [
+      "שלמה אליהו גוסטינסקי",
+      "Samuel Elias (Szlama Elasz) Gostinski"
+    ],
+    "aliases": "Gostinsky",
+    "geni": null
+  },
+  "gostinski-grete": {
+    "name": [
+      "גרטה טוקוס לבית גוסטינסקי",
+      "Grete (Gretel) Tockus née Gostinsky"
+    ],
+    "aliases": "Gerda Greta Tokus",
+    "geni": null
+  },
+  "gostinski-sophie": {
+    "name": [
+      "סופי קראוטהמר לבית גוסטינסקי",
+      "Sophie Krauthamer née Gostinsky"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "tockus-walter": {
+    "name": [
+      "ולטר לייב טוקוס",
+      "Walter Leib Tockus"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "tockus-ruth": {
+    "name": [
+      "רות טוקוס",
+      "Ruth Tockus"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "tockus-ernst": {
+    "name": [
+      "ארנסט טוקוס",
+      "Ernst Tockus"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "poznerson-chaim-mordchai": {
+    "name": [
+      "חיים מרדכי פוזנרסון",
+      "Chaim Mordchai Posnersohn"
+    ],
+    "aliases": "Khaim Mordekhai Poznerzon",
+    "geni": null
+  },
+  "poznerson-chaja-rifka": {
+    "name": [
+      "חיה רבקה פוזנרסון לבית לומנר",
+      "Chaja Rifka Posnersohn née Lomner"
+    ],
+    "aliases": "Khaia Rivka",
+    "geni": null
+  },
+  "poznerson-hersch-reuven": {
+    "name": [
+      "צבי ראובן פוזנרסון",
+      "Hersch Reuven Posnersohn"
+    ],
+    "aliases": "Hersh Reuwen",
+    "geni": null
+  },
+  "poznerson-scheindel": {
+    "name": [
+      "שיינדל פוזנרסון",
+      "Scheindel Posnersohn"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "poznerson-abraham-eliahu": {
+    "name": [
+      "אברהם אליהו פוזנרסון",
+      "Abraham Eliahu Posnersohn"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "poznerson-jehuda-arie-leib": {
+    "name": [
+      "יהודה אריה לייב פוזנרסון",
+      "Jehuda Arie Leib Posnersohn"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "poznerson-genendel-traub": {
+    "name": [
+      "גננדל טראוב לבית פוזנרסון",
+      "Genendel Traub née Poznerzon"
+    ],
+    "aliases": "Genendl",
+    "geni": null
+  },
+  "traub-yehuda": {
+    "name": [
+      "יהודה טראוב",
+      "Yehuda Traub"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "traub-esther": {
+    "name": [
+      "אסתר ליברמן לבית טראוב (שם נעורים בדף העד: פוזנרסון)",
+      "Esther Liebermann, née Traub? (testimony: Poznerzon)"
+    ],
+    "aliases": "Ester Liberman",
+    "geni": null
+  },
+  "poznerson-tauba-okno": {
+    "name": [
+      "טובה אוקנו לבית פוזנרסון",
+      "Tauba Okno née Poznerzon"
+    ],
+    "aliases": "",
+    "geni": null
   }
 };
