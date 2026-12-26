@@ -588,7 +588,7 @@ const PEOPLE = {
       "גולדה ביילה וגובסקה",
       "Golda Bajla Wagowska"
     ],
-    "aliases": "",
+    "aliases": " Golda Gołda Bajla Glajberg Glejberg",
     "geni": null
   },
   "az": {
@@ -644,7 +644,7 @@ const PEOPLE = {
       "רבקה דובריש וגובסקה",
       "Rywka Dobrys Wagowska"
     ],
-    "aliases": "",
+    "aliases": " Rywka Dobrysz Malinberg Malenberg",
     "geni": null
   },
   "g9": {
@@ -1765,6 +1765,70 @@ const PEOPLE = {
       "Sara Auerbach"
     ],
     "aliases": "Orbach Orbakh Auerbakh",
+    "geni": null
+  },
+  "wagowski-reizel-jf": {
+    "name": [
+      "רייזל וגובסקה (אשת יעקב פישל)",
+      "Reizel Wagowska (wife of Jakub Fiszel)"
+    ],
+    "aliases": "Rojza Rajzel Reizl",
+    "geni": null
+  },
+  "wagowski-noach1908": {
+    "name": [
+      "נח וגובסקי",
+      "Noach Wagowski"
+    ],
+    "aliases": "Noah Nojch Vagovski",
+    "geni": null
+  },
+  "wagowski-bela1910": {
+    "name": [
+      "בלה וגובסקה",
+      "Bela Wagowska"
+    ],
+    "aliases": "Bella Bajla Vagovski",
+    "geni": null
+  },
+  "wagowski-avraham1912": {
+    "name": [
+      "אברהם וגובסקי",
+      "Avraham Wagowski"
+    ],
+    "aliases": "Abram Abraham Vagovski",
+    "geni": null
+  },
+  "wagowski-hersz1910": {
+    "name": [
+      "הירש צבי וגובסקי",
+      "Hersz Tzvi Wagowski"
+    ],
+    "aliases": "Hirsch Zvi Vagovski",
+    "geni": null
+  },
+  "wagowski-mordechai1912": {
+    "name": [
+      "מרדכי וגובסקי (1912)",
+      "Mordechai Wagowski (1912)"
+    ],
+    "aliases": "Mordka Mordekhai Vagovski",
+    "geni": null
+  },
+  "malinberg-szlama-majer": {
+    "name": [
+      "שלמה מאיר מלינברג",
+      "Szlama Majer Malinberg"
+    ],
+    "aliases": "Malenberg Malenberg Shlomo Meir",
+    "geni": null
+  },
+  "malinberg-frymet-fajga": {
+    "name": [
+      "פרימטה פייגה מלינברג",
+      "Frymet Fajga Malinberg"
+    ],
+    "aliases": "Frimet Feige Malenberg",
     "geni": null
   }
 };

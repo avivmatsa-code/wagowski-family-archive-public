@@ -2595,8 +2595,8 @@ const RECORDS = [
     ],
     "signatures": "✒",
     "notes": [
-      "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
-      "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
+      "פטירת פייגה ב־24.1.1913 תואמת לתעודה 84. בפנקס אין זיהוי מפורש של בעל גיטלה. וולק ווולף נשמרים כלשונם. הודעת 3511/A מחזקת זיהוי זוגי של גיטלה ועזריאל לפי שני השמות. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.\n\n26.12.2026: פרוטוקול זיהוי 468 מ־2.8.1942 עם תמונות ועדות בנוכחות גולדה ביילה מאשר את תאריך לידתה ושני הוריה, ומוסיף את שם נישואיה גלייברג ואת מקצועה כתופרת. רשומות הגטו תואמות; גורלה טרם ידוע.",
+      "Fajga’s death on 24 January 1913 agrees with act 84. Gitla’s husband is unnamed. Wolek and Wolf are preserved as written. Notice 3511/A supports pairing Gitla and Ezriel by both names. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny.\n\n26 Dec 2026: Identification protocol 468 dated 2 August 1942 with photographs and a statement in Golda Bajla's presence corroborates her exact birth date and both parents and adds married surname Glajberg and occupation as seamstress. Ghetto indexes agree; her fate remains unknown."
     ],
     "related": [
       "WA-1860-B78",
@@ -2608,7 +2608,9 @@ const RECORDS = [
       "WA-press-008",
       "WA-press-009",
       "WA-press-010",
-      "WA-1926-M469"
+      "WA-1926-M469",
+      "WA-YV-Golda-15042475",
+      "WA-YV-Golda-ghetto"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
@@ -2673,8 +2675,8 @@ const RECORDS = [
         "Volume 1903–1931 according to the catalogue. No single reporting date; closure 31 December 1930 and administrative signature in 1931. Individual update intervals unknown."
       ],
       "evidence": [
-        "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים. כרך 1903–1931 נפתח כ־43 שנה אחרי לידת מושק וולק (1860) ואף אחרי פטירתו ב־1902. לפיכך רישומו בכרך המאוחר הוא בוודאות לא עדות שנערכה במועד לידתו, וייתכן שהועתק ממרשם קודם. לידה 78/1860 ודף 353 הם מקורות עדיפים לתאריך הלידה. פרטי ילדיו ילידי 1891–1899 קדמו אף הם לפתיחת הכרך; יש לאמת אותם בתעודות המקור. פטירת פייגה ב־1913 היא עדכון בתוך תקופת הכרך ותעודה 84 מתעדת אותה יומיים לאחר האירוע.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
-        "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage. The 1903–1931 volume opened about 43 years after Moszek Wolf’s birth (1860) and after his death in 1902; this later volume is not a birth-time account and may copy an earlier register. Birth 78/1860 and page 353 are preferable for his birth date. His children born 1891–1899 also predate this volume; verify with individual acts. Fajga’s 1913 death falls within its coverage and act 84 was recorded two days afterward.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
+        "לידה 78/1860 ודף 353 מחזקים את מושק וולק; פטירה 84/1913 מאמתת את מועד פטירת אמו. שם אביה בפנקסים (וולף) שונה מן הקריאה בתעודת הפטירה (קלמן?); דרושה תעודת לידה. הודעת הסכם 3511/A מוסיפה עדות לזוגיות עזריאל וגיטלה; מודעות עסקיות אינן מוכיחות הורים. כרך 1903–1931 נפתח כ־43 שנה אחרי לידת מושק וולק (1860) ואף אחרי פטירתו ב־1902. לפיכך רישומו בכרך המאוחר הוא בוודאות לא עדות שנערכה במועד לידתו, וייתכן שהועתק ממרשם קודם. לידה 78/1860 ודף 353 הם מקורות עדיפים לתאריך הלידה. פרטי ילדיו ילידי 1891–1899 קדמו אף הם לפתיחת הכרך; יש לאמת אותם בתעודות המקור. פטירת פייגה ב־1913 היא עדכון בתוך תקופת הכרך ותעודה 84 מתעדת אותה יומיים לאחר האירוע.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.\n\n26.12.2026: פרוטוקול זיהוי 468 מ־2.8.1942 עם תמונות ועדות בנוכחות גולדה ביילה מאשר את תאריך לידתה ושני הוריה, ומוסיף את שם נישואיה גלייברג ואת מקצועה כתופרת. רשומות הגטו תואמות; גורלה טרם ידוע.",
+        "Birth 78/1860 and page 353 corroborate Moszek Wolf; death 84/1913 confirms his mother’s death date. Her father in registers (Wolf) differs from the tentative reading in her death act (Kalman?); her birth act is needed. Agreement notice 3511/A supports Ezriel–Gitla marriage; business notices cannot prove parentage. The 1903–1931 volume opened about 43 years after Moszek Wolf’s birth (1860) and after his death in 1902; this later volume is not a birth-time account and may copy an earlier register. Birth 78/1860 and page 353 are preferable for his birth date. His children born 1891–1899 also predate this volume; verify with individual acts. Fajga’s 1913 death falls within its coverage and act 84 was recorded two days afterward.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny.\n\n26 Dec 2026: Identification protocol 468 dated 2 August 1942 with photographs and a statement in Golda Bajla's presence corroborates her exact birth date and both parents and adds married surname Glajberg and occupation as seamstress. Ghetto indexes agree; her fate remains unknown."
       ]
     }
   },
@@ -2759,14 +2761,24 @@ const RECORDS = [
     ],
     "signatures": "✒",
     "notes": [
-      "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.",
-      "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence."
+      "מופיע מרדקה בלבד. הורים, שנת לידה והפניה מדף 353 תומכים בזיהוי. הפטירה ב־21.4.1921 היא הערת מרשם. מלכה נקשרת לשורה 5. טווח השנים בקטלוג הארכיון: 1903–1931 (לודז׳, בתים 135–140, 39/221/0/3.2.3/10035). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.\n\n26.12.2026: דפי עד של אייזיק וגובסקי מאשרים את זיהוי יעקב פישל, וולף 1888 ורבקה דובריש לפי הוריהם ושנות הלידה. הם מוסיפים את בני זוגם וחלק מצאצאיהם. רישומי הגטו מחזקים את זיהוי רבקה ושלמה מאיר מלינברג ומוסיפים מועדי פטירה. זיהוי פרימטה פייגה כבתם עדיין משוער.",
+      "Only Mordka is written. Parents, birth year and the reference from folio 353 support the match. Death on 21 April 1921 is a register annotation. Malka is linked to row 5. Archival catalogue coverage: 1903–1931 (Łódź, houses 135–140, 39/221/0/3.2.3/10035). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence.\n\n26 Dec 2026: Pages of Testimony by Aizik Wagowski corroborate Jakub Fiszel, Wolf 1888 and Rywka Dobrys by parents and birth years, adding spouses and some descendants. Ghetto indexes support identification of Rywka and Szlama Majer Malinberg and add death dates. Frymet Fajga's identification as their daughter remains probable."
     ],
     "related": [
       "WA-9893-R353",
       "WA-1921-D598",
       "WA-1915-D1647",
-      "WA-1915-D1220"
+      "WA-1915-D1220",
+      "WA-YV-JakubFiszel1458381",
+      "WA-YV-Noach747883",
+      "WA-YV-Bela748526",
+      "WA-YV-Avraham1360799",
+      "WA-YV-Wolf1888-815293",
+      "WA-YV-Hersz3894223",
+      "WA-YV-Mordechai815305",
+      "WA-YV-Rywka448696",
+      "WA-YV-Malinberg4585274",
+      "WA-YV-Frymet4585268"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
@@ -2836,8 +2848,8 @@ const RECORDS = [
         "Volume 1903–1931 according to the catalogue. Cumulative register: Mordka died 21 April 1921, confirmation 9 October 1921 (171 days); deletion probably 17 November 1921. Deaths in 1915 annotated in 1918. These are not civil death reporting dates."
       ],
       "evidence": [
-        "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665). כרך 1903–1931 נפתח כ־47 שנה אחרי לידת מרדקה (1856), כ־48 שנה אחרי לידת פרימטה (1855), ולאחר לידת חמשת ילדיהם הרשומים. זהו תיעוד מינהלי מאוחר, ייתכן מועתק; דף 353 משמר את הדור הקודם אך אינו בהכרח ראיה עצמאית. תאריכי הפטירה והמעבר נמסרים בהערות מתוארכות, אולם אין כאן תעודות הלידה או הנישואין המקוריות של כולם. עד לאיתורן יש לתת לנתונים מעמד של תאריכים מתועדים במרשם, לא אימות ודאי מפי ההורים.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.",
-        "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665). The 1903–1931 volume opened about 47 years after Mordka’s birth (1856), 48 after Prymeta’s (1855), and after the five listed children were born. This is later administrative evidence, potentially copied; page 353 preserves the earlier generation but is not necessarily independent. Dated annotations report deaths and moves, but not all original birth or marriage acts are available. Treat these as register-reported dates, not confirmed firsthand parental testimony.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence."
+        "דף 353 מחזק את ההורים ושנת הלידה של מרדקה; זהו המשך מרשם, לא מקור עצמאי לחלוטין. הערות מנהליות מוסיפות פטירות ומעברים; תעודות פטירה/נישואין ישירות עדיפות על העתקות מאוחרות. וולף בן מרדקה אינו וולף בן פנחס (דף 665). כרך 1903–1931 נפתח כ־47 שנה אחרי לידת מרדקה (1856), כ־48 שנה אחרי לידת פרימטה (1855), ולאחר לידת חמשת ילדיהם הרשומים. זהו תיעוד מינהלי מאוחר, ייתכן מועתק; דף 353 משמר את הדור הקודם אך אינו בהכרח ראיה עצמאית. תאריכי הפטירה והמעבר נמסרים בהערות מתוארכות, אולם אין כאן תעודות הלידה או הנישואין המקוריות של כולם. עד לאיתורן יש לתת לנתונים מעמד של תאריכים מתועדים במרשם, לא אימות ודאי מפי ההורים.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.\n\n26.12.2026: דפי עד של אייזיק וגובסקי מאשרים את זיהוי יעקב פישל, וולף 1888 ורבקה דובריש לפי הוריהם ושנות הלידה. הם מוסיפים את בני זוגם וחלק מצאצאיהם. רישומי הגטו מחזקים את זיהוי רבקה ושלמה מאיר מלינברג ומוסיפים מועדי פטירה. זיהוי פרימטה פייגה כבתם עדיין משוער.",
+        "Page 353 corroborates Mordka’s parents and year; this is a continuation, not wholly independent. Administrative annotations add deaths and moves; directly recorded death/marriage acts outrank later copies. Wolf son of Mordka is distinct from Wolf son of Pinkus (page 665). The 1903–1931 volume opened about 47 years after Mordka’s birth (1856), 48 after Prymeta’s (1855), and after the five listed children were born. This is later administrative evidence, potentially copied; page 353 preserves the earlier generation but is not necessarily independent. Dated annotations report deaths and moves, but not all original birth or marriage acts are available. Treat these as register-reported dates, not confirmed firsthand parental testimony.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence.\n\n26 Dec 2026: Pages of Testimony by Aizik Wagowski corroborate Jakub Fiszel, Wolf 1888 and Rywka Dobrys by parents and birth years, adding spouses and some descendants. Ghetto indexes support identification of Rywka and Szlama Majer Malinberg and add death dates. Frymet Fajga's identification as their daughter remains probable."
       ]
     }
   },
@@ -4870,8 +4882,8 @@ const RECORDS = [
     ],
     "signatures": null,
     "notes": [
-      "מועד השילוח אינו תאריך פטירה. הרישום הארכיוני מציב את השילוח ב־1944 לעומת 1943 במקור הספרותי.",
-      "The date refers to the transport and cannot establish death. The archive dates it to 1944 versus 1943 in the literary account."
+      "מועד השילוח אינו תאריך פטירה. הרישום הארכיוני מציב את השילוח ב־1944 לעומת 1943 במקור הספרותי.\n\n26.12.2026: נוספו קישורים לרשומות יד ושם הנגזרות מאותו שילוח. יש הבדל של שנה בתאריך לידה בין האינדקס לרשימה המקורית; יש להעדיף את הרשימה המקורית באופן זמני עד איתור תעודת לידה. אין זו ראיה עצמאית.",
+      "The date refers to the transport and cannot establish death. The archive dates it to 1944 versus 1943 in the literary account.\n\n26 Dec 2026: Added links to Yad Vashem entries derived from the same transport. A one-year birth-date discrepancy appears between index and original list; prefer the original provisionally pending a birth act. Not independent evidence."
     ],
     "related": [
       "WA-78-R665",
@@ -4879,7 +4891,9 @@ const RECORDS = [
     ],
     "links": {
       "Kazerne Dossin · 34": "https://beeldbank.kazernedossin.eu/portal/published/c4b6ff70f26a4af68dde3776da4f7c0e5049be336eb54169ab021034d94819b17fdc7a74e049468a80d1e357c56ceef9/details",
-      "Transport XXIII": "https://kazernedossin.memorial/transport/transport-23-en/?lang=en"
+      "Transport XXIII": "https://kazernedossin.memorial/transport/transport-23-en/?lang=en",
+      "יד ושם / Yad Vashem · 7865258": "https://collections.yadvashem.org/en/names/7865258",
+      "יד ושם / Yad Vashem · 7846355": "https://collections.yadvashem.org/en/names/7846355"
     },
     "transcript": null,
     "relations": [],
@@ -4889,8 +4903,8 @@ const RECORDS = [
         "Transport 15 January 1944; page heading 23 November 1943 (earlier registration), not death date. No single reporting interval."
       ],
       "evidence": [
-        "רשימת הארכיון הרשמית מחזקת את תאריך לידת וולף מול דף 665 ודוח 147/1935; מוסיפה את ז׳אן, עם הערות זוגיות. לתאריך השילוח יש להעדיף את הרשימה והכרונולוגיה הרשמית (15.1.1944) על תאריך ינואר 1943 בספרות. אין בה תאריך פטירה.",
-        "The official archive list confirms Wolf’s birth date against page 665 and report 147/1935; it adds Jeanne with spousal annotations. For transport date prefer the official list and chronology (15 January 1944) over January 1943 in literature. It does not establish death date."
+        "רשימת הארכיון הרשמית מחזקת את תאריך לידת וולף מול דף 665 ודוח 147/1935; מוסיפה את ז׳אן, עם הערות זוגיות. לתאריך השילוח יש להעדיף את הרשימה והכרונולוגיה הרשמית (15.1.1944) על תאריך ינואר 1943 בספרות. אין בה תאריך פטירה.\n\n26.12.2026: נוספו קישורים לרשומות יד ושם הנגזרות מאותו שילוח. יש הבדל של שנה בתאריך לידה בין האינדקס לרשימה המקורית; יש להעדיף את הרשימה המקורית באופן זמני עד איתור תעודת לידה. אין זו ראיה עצמאית.",
+        "The official archive list confirms Wolf’s birth date against page 665 and report 147/1935; it adds Jeanne with spousal annotations. For transport date prefer the official list and chronology (15 January 1944) over January 1943 in literature. It does not establish death date.\n\n26 Dec 2026: Added links to Yad Vashem entries derived from the same transport. A one-year birth-date discrepancy appears between index and original list; prefer the original provisionally pending a birth act. Not independent evidence."
       ]
     }
   },
@@ -14366,7 +14380,7 @@ const RECORDS = [
   {
     "id": "WA-1940-D8199-Szumiraj",
     "type": "D",
-    "kind": "primary",
+    "kind": "excerpt",
     "number": "8199",
     "title": [
       "פטירת אברהם בער שומיראי בגטו לודז׳",
@@ -14461,7 +14475,7 @@ const RECORDS = [
   {
     "id": "WA-1942-D7305-Perel",
     "type": "D",
-    "kind": "primary",
+    "kind": "excerpt",
     "number": "7305",
     "title": [
       "פטירת ביילה פרל לבית הופמן בגטו לודז׳",
@@ -14548,7 +14562,7 @@ const RECORDS = [
   {
     "id": "WA-1942-D3306-Poznerson",
     "type": "D",
-    "kind": "primary",
+    "kind": "excerpt",
     "number": "3306",
     "title": [
       "פטירת דבורה מרים פוזנרסון לבית אייזנשמידט",
@@ -15538,5 +15552,948 @@ const RECORDS = [
         "Two submitters identify the same parents; name agrees with the memorial list. Spouse is unidentified and exact death date unknown."
       ]
     }
+  },
+  {
+    "id": "WA-YV-Golda-15042475",
+    "title": [
+      "פרוטוקול זיהוי 468 · גולדה ביילה גלייברג",
+      "Identification protocol 468 · Golda Bajla Glajberg"
+    ],
+    "type": "A",
+    "kind": "excerpt",
+    "number": "15042475",
+    "event": "1942-08-02",
+    "written": "1942-08-02",
+    "people": [
+      {
+        "person": "gb",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "mw",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "eng",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Engel",
+      "Glajberg"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · original identification protocol · 15042475",
+    "text": [
+      "בפרוטוקול זיהוי מס' 468 בגטו לודז' מיום 2 באוגוסט 1942 נרשמה גולדה ביילה גלייברג, לבית וגובסקה, ילידת לודז' 25.9.1899, בת מושק וולק וחיה לבית אנגל. תופרת, נשואה. ברנרד בלומנפלד ומאיר סוקול העידו בנוכחותה כי הם מכירים אותה. הוצג פנקס משפחה לודז' (מספר 1080/39, קריאה מסויגת), ולא הוצגה תעודת זהות או תעודה אזרחית. צורפו שתי תמונות זיהוי; היא חתמה/אישרה את ההצהרה.",
+      "Ghetto identification protocol no. 468, Łódź, 2 August 1942 records Golda Bajla Glajberg née Wagowska, born Łódź on 25 September 1899 to Mosiek Wolek and Chaja née Engel. Seamstress, married. Bernard Blumenfeld and Meier Sokol testified in her presence that they knew her. A Łódź family book (no. 1080/39, tentative reading) was presented, not an identity or civil certificate. Two identification photographs were attached; she signed/assented to the statement."
+    ],
+    "notes": [
+      "המקור המצולם נקרא חזותית. תאריך הלידה המדויק ושני ההורים תואמים למרשם בית 135 (13/25.9.1899), ומוכיחים זיהוי חזק מאוד. זו ראיה ישירה לשם הנישואין ולמקצוע ב־1942, לא הוכחה לתאריך נישואיה או לשם בעלה. העדות בנוכחותה מחזקת את הפרטים; תעודת לידה מקורית, אם תימצא, עדיפה על אישור זה לתאריך הלידה. אין כאן ידיעה על גורלה. הסריקה אינה מועתקת לאתר; הקישור מאפשר צפייה במקור, כולל תמונתה.",
+      "The original image was visually read. Exact birth date and both parents agree with house 135 register (13/25 September 1899), providing very strong identification. Direct evidence of married name and occupation in 1942, not marriage date or husband's name. Her presence strengthens the evidence; an original birth act, if found, outranks this confirmation for birth. No fate established. The scan is not reproduced; the link leads to the original including portrait."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 15042475": "https://collections.yadvashem.org/en/names/15042475",
+      "אוסף פרוטוקולי הזיהוי / Identification protocol collection": "https://collections.yadvashem.org/en/documents/12098943"
+    },
+    "related": [
+      "WA-26-R3",
+      "WA-YV-Golda-ghetto"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "הצהרת הזיהוי נרשמה באותו יום, כ־42 שנים ו־10 חודשים לאחר הלידה. מועד הרישום האזרחי של הלידה אינו ידוע.",
+        "Identification recorded the same day, about 42 years and 10 months after birth. Original civil birth-registration date unknown."
+      ],
+      "evidence": [
+        "המקור המצולם נקרא חזותית. תאריך הלידה המדויק ושני ההורים תואמים למרשם בית 135 (13/25.9.1899), ומוכיחים זיהוי חזק מאוד. זו ראיה ישירה לשם הנישואין ולמקצוע ב־1942, לא הוכחה לתאריך נישואיה או לשם בעלה. העדות בנוכחותה מחזקת את הפרטים; תעודת לידה מקורית, אם תימצא, עדיפה על אישור זה לתאריך הלידה. אין כאן ידיעה על גורלה. הסריקה אינה מועתקת לאתר; הקישור מאפשר צפייה במקור, כולל תמונתה.",
+        "The original image was visually read. Exact birth date and both parents agree with house 135 register (13/25 September 1899), providing very strong identification. Direct evidence of married name and occupation in 1942, not marriage date or husband's name. Her presence strengthens the evidence; an original birth act, if found, outranks this confirmation for birth. No fate established. The scan is not reproduced; the link leads to the original including portrait."
+      ]
+    },
+    "years": [
+      "1899",
+      "1942"
+    ]
+  },
+  {
+    "id": "WA-YV-Golda-ghetto",
+    "title": [
+      "רישומי גטו · גולדה ביילה גלייברג",
+      "Ghetto registers · Golda Bajla Glajberg"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "14972520, 13892686, 4658556",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "gb",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Glajberg"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Łódź Ghetto population records · 14972520, 13892686, 4658556",
+    "text": [
+      "רשומות האוכלוסין של גולדה ביילה גלייברג/וגובסקה מוסרות תאריך לידה 25.9.1899, כתובת קבע Alexanderhof 39 (לימנובסקייגו) וכתובת בגטו Bazarowa 10/24. באינדקס נוסף מופיעה כתובת Limanowskiego 39/30. במרשם האלפביתי 1941–1942 מופיעים שם הלידה ושם הנישואין.",
+      "Population entries for Golda Bajla Glajberg/Wagowska give birth date 25 September 1899, permanent address Alexanderhof 39 (Limanowskiego) and ghetto address Bazarowa 10/24. Another index gives Limanowskiego 39/30. The alphabetical register for 1941–1942 includes maiden and married names."
+    ],
+    "notes": [
+      "אינדקסים של רשומות גטו, לא בהכרח מקורות עצמאיים זה מזה. תאריך ושמות מתאימים לפרוטוקול 468 ולמרשם המשפחה. אין ברשומות אלה תאריך פטירה או מידע מוכח על גורלה.",
+      "Ghetto-register indexes, not necessarily independent of one another. Names and birth date agree with protocol 468 and family register. These records do not establish a death date or fate."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 14972520": "https://collections.yadvashem.org/en/names/14972520",
+      "יד ושם / Yad Vashem · 13892686": "https://collections.yadvashem.org/en/names/13892686",
+      "יד ושם / Yad Vashem · 4658556": "https://collections.yadvashem.org/en/names/4658556"
+    },
+    "related": [
+      "WA-YV-Golda-15042475",
+      "WA-26-R3"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "מרשם אלפביתי 1941–1942; מרשמים מתעדכנים ולא מפקד ביום יחיד. יום הרישום אינו ידוע.",
+        "Alphabetical register 1941–1942; cumulative registers, not a single-day census. Exact entry dates unknown."
+      ],
+      "evidence": [
+        "אינדקסים של רשומות גטו, לא בהכרח מקורות עצמאיים זה מזה. תאריך ושמות מתאימים לפרוטוקול 468 ולמרשם המשפחה. אין ברשומות אלה תאריך פטירה או מידע מוכח על גורלה.",
+        "Ghetto-register indexes, not necessarily independent of one another. Names and birth date agree with protocol 468 and family register. These records do not establish a death date or fate."
+      ]
+    },
+    "years": [
+      "1899",
+      "1941",
+      "1942"
+    ]
+  },
+  {
+    "id": "WA-YV-JakubFiszel1458381",
+    "title": [
+      "דף עד · יעקב פישל וגובסקי",
+      "Page of Testimony · Jakub Fiszel Wagowski"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "1458381",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "jf",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "mo",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "pr",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "wagowski-reizel-jf",
+        "role": "v",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 1458381",
+    "text": [
+      "אייזיק וגובסקי מסר דף עד על אביו יעקב, יליד לודז' 1882, בן מרדכי יוסף ופרימט, סוחר, נשוי לרייזל ואב לחמישה ילדים. מסר כי נרצח בגטו לודז', ללא תאריך מדויק.",
+      "Aizik Wagowski submitted testimony for his father Yaakov, born in Łódź in 1882 to Mordka Josef and Frimet, merchant, married to Reizel and father of five children. He reported that his father was murdered in the Łódź ghetto, without an exact date."
+    ],
+    "notes": [
+      "דף העד נקרא חזותית. שני ההורים, שנת ועיר הלידה תואמים ליעקב פישל במרשם בית 135. עדות הבן חזקה לקשר המשפחתי, אך לא תעודת פטירה. בדפים נפרדים זוהו שלושה ילדים בשמם; מוסר העדות הוא בן רביעי, החמישי טרם זוהה. אין להסיק את גורל רייזל מדף זה.",
+      "The original testimony was visually read. Both parents, year and birthplace match Jakub Fiszel in house 135 register. His son's testimony is strong evidence of relationship, not a civil death act. Three children are identified by name on separate forms; the submitter is a fourth son; the fifth is unidentified. Reizel's fate is not established."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 1458381": "https://collections.yadvashem.org/en/names/1458381"
+    },
+    "related": [
+      "WA-26-R12",
+      "WA-YV-Noach747883",
+      "WA-YV-Bela748526",
+      "WA-YV-Avraham1360799"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "jf",
+          "wagowski-reizel-jf"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "דף העד נקרא חזותית. שני ההורים, שנת ועיר הלידה תואמים ליעקב פישל במרשם בית 135. עדות הבן חזקה לקשר המשפחתי, אך לא תעודת פטירה. בדפים נפרדים זוהו שלושה ילדים בשמם; מוסר העדות הוא בן רביעי, החמישי טרם זוהה. אין להסיק את גורל רייזל מדף זה.",
+        "The original testimony was visually read. Both parents, year and birthplace match Jakub Fiszel in house 135 register. His son's testimony is strong evidence of relationship, not a civil death act. Three children are identified by name on separate forms; the submitter is a fourth son; the fifth is unidentified. Reizel's fate is not established."
+      ]
+    },
+    "years": [
+      "1882"
+    ]
+  },
+  {
+    "id": "WA-YV-Noach747883",
+    "title": [
+      "דף עד · נח וגובסקי",
+      "Page of Testimony · Noach Wagowski"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "747883",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "wagowski-noach1908",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "jf",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wagowski-reizel-jf",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 747883",
+    "text": [
+      "נח וגובסקי, יליד/ת לודז' 1908, ילד/ה של יעקב ורייזל; עדות של אייזיק, האח; סוחר, נשוי. לפי דף העד נרצח/ה בגטו לודז'.",
+      "Noach Wagowski, born Łódź 1908, child of Yaakov and Reizel; testimony by brother Aizik; merchant, married. Reported murdered in the Łódź ghetto."
+    ],
+    "notes": [
+      "שם ההורים תואם לדף העד של יעקב פישל, ומרשם בית 135 מקשר את אביו למשפחה. אותו מוסר עדות, לכן אין לראות בדפים ראיה עצמאית זה מזה. אין יום פטירה מוכח.",
+      "Parents agree with Jakub Fiszel's testimony; house 135 links the father to the family. Same submitter, so these forms are not independent. No established death date."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 747883": "https://collections.yadvashem.org/en/names/747883"
+    },
+    "related": [
+      "WA-YV-JakubFiszel1458381",
+      "WA-26-R12"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "jf",
+          "wagowski-reizel-jf"
+        ],
+        "children": [
+          "wagowski-noach1908"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "שם ההורים תואם לדף העד של יעקב פישל, ומרשם בית 135 מקשר את אביו למשפחה. אותו מוסר עדות, לכן אין לראות בדפים ראיה עצמאית זה מזה. אין יום פטירה מוכח.",
+        "Parents agree with Jakub Fiszel's testimony; house 135 links the father to the family. Same submitter, so these forms are not independent. No established death date."
+      ]
+    },
+    "years": [
+      "1908"
+    ]
+  },
+  {
+    "id": "WA-YV-Bela748526",
+    "title": [
+      "דף עד · בלה וגובסקה",
+      "Page of Testimony · Bela Wagowska"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "748526",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "wagowski-bela1910",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "jf",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wagowski-reizel-jf",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 748526",
+    "text": [
+      "בלה וגובסקה, יליד/ת לודז' 1910, ילד/ה של יעקב ורייזל; עדות של אייזיק, האח; נשואה. לפי דף העד נרצח/ה בגטו לודז'.",
+      "Bela Wagowska, born Łódź 1910, child of Yaakov and Reizel; testimony by brother Aizik; married. Reported murdered in the Łódź ghetto."
+    ],
+    "notes": [
+      "שם ההורים תואם לדף העד של יעקב פישל, ומרשם בית 135 מקשר את אביו למשפחה. אותו מוסר עדות, לכן אין לראות בדפים ראיה עצמאית זה מזה. אין יום פטירה מוכח.",
+      "Parents agree with Jakub Fiszel's testimony; house 135 links the father to the family. Same submitter, so these forms are not independent. No established death date."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 748526": "https://collections.yadvashem.org/en/names/748526"
+    },
+    "related": [
+      "WA-YV-JakubFiszel1458381",
+      "WA-26-R12"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "jf",
+          "wagowski-reizel-jf"
+        ],
+        "children": [
+          "wagowski-bela1910"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "שם ההורים תואם לדף העד של יעקב פישל, ומרשם בית 135 מקשר את אביו למשפחה. אותו מוסר עדות, לכן אין לראות בדפים ראיה עצמאית זה מזה. אין יום פטירה מוכח.",
+        "Parents agree with Jakub Fiszel's testimony; house 135 links the father to the family. Same submitter, so these forms are not independent. No established death date."
+      ]
+    },
+    "years": [
+      "1910"
+    ]
+  },
+  {
+    "id": "WA-YV-Avraham1360799",
+    "title": [
+      "דף עד · אברהם וגובסקי",
+      "Page of Testimony · Avraham Wagowski"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "1360799",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "wagowski-avraham1912",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "jf",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wagowski-reizel-jf",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 1360799",
+    "text": [
+      "אברהם וגובסקי, יליד/ת לודז' 1912, ילד/ה של יעקב ורייזל; עדות של אייזיק, האח; נשוי. לפי דף העד נרצח/ה בגטו לודז'.",
+      "Avraham Wagowski, born Łódź 1912, child of Yaakov and Reizel; testimony by brother Aizik; married. Reported murdered in the Łódź ghetto."
+    ],
+    "notes": [
+      "שם ההורים תואם לדף העד של יעקב פישל, ומרשם בית 135 מקשר את אביו למשפחה. אותו מוסר עדות, לכן אין לראות בדפים ראיה עצמאית זה מזה. אין יום פטירה מוכח.",
+      "Parents agree with Jakub Fiszel's testimony; house 135 links the father to the family. Same submitter, so these forms are not independent. No established death date."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 1360799": "https://collections.yadvashem.org/en/names/1360799"
+    },
+    "related": [
+      "WA-YV-JakubFiszel1458381",
+      "WA-26-R12"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "jf",
+          "wagowski-reizel-jf"
+        ],
+        "children": [
+          "wagowski-avraham1912"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "שם ההורים תואם לדף העד של יעקב פישל, ומרשם בית 135 מקשר את אביו למשפחה. אותו מוסר עדות, לכן אין לראות בדפים ראיה עצמאית זה מזה. אין יום פטירה מוכח.",
+        "Parents agree with Jakub Fiszel's testimony; house 135 links the father to the family. Same submitter, so these forms are not independent. No established death date."
+      ]
+    },
+    "years": [
+      "1912"
+    ]
+  },
+  {
+    "id": "WA-YV-Wolf1888-815293",
+    "title": [
+      "דף עד · וולף וגובסקי יליד 1888",
+      "Page of Testimony · Wolf Wagowski, born 1888"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "815293",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "w8",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "mo",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "pr",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "mal",
+        "role": "v",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 815293",
+    "text": [
+      "אייזיק וגובסקי מסר דף עד על דודו זאב/וולף וגובסקי, יליד לודז' 1888, בן מרדכי יוסף ופרימט, סוחר, בעלה של מלכה ואב לשלושה ילדים. מסר שנרצח בגטו לודז'.",
+      "Eizig Wagowski submitted testimony for his uncle Zeev/Wolf Wagowski, born Łódź in 1888 to Mordechai Josef and Frimet, merchant, husband of Malka and father of three children. Reported murdered in the Łódź ghetto."
+    ],
+    "notes": [
+      "דף העד נקרא חזותית. ההורים, שנת הלידה ושם האישה תואמים לבית 135 (6/18.7.1888). אין לערבב עם וולף יליד 1898 בן פנחס מאיר שגורש מבלגיה. שניים משלושת הילדים זוהו בדפי עד נפרדים; השלישי טרם זוהה. אין יום פטירה מדויק.",
+      "The original testimony was visually read. Parents, year and spouse match house 135 (6/18 July 1888). Distinct from Wolf born 1898, son of Pinkus Meir, deported from Belgium. Two of three children identified on separate forms; third unknown. No exact death date."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 815293": "https://collections.yadvashem.org/en/names/815293"
+    },
+    "related": [
+      "WA-26-R12",
+      "WA-YV-Hersz3894223",
+      "WA-YV-Mordechai815305"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "דף העד נקרא חזותית. ההורים, שנת הלידה ושם האישה תואמים לבית 135 (6/18.7.1888). אין לערבב עם וולף יליד 1898 בן פנחס מאיר שגורש מבלגיה. שניים משלושת הילדים זוהו בדפי עד נפרדים; השלישי טרם זוהה. אין יום פטירה מדויק.",
+        "The original testimony was visually read. Parents, year and spouse match house 135 (6/18 July 1888). Distinct from Wolf born 1898, son of Pinkus Meir, deported from Belgium. Two of three children identified on separate forms; third unknown. No exact death date."
+      ]
+    },
+    "years": [
+      "1888"
+    ]
+  },
+  {
+    "id": "WA-YV-Hersz3894223",
+    "title": [
+      "דף עד · הירש צבי וגובסקי",
+      "Page of Testimony · Hersz Tzvi Wagowski"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "3894223",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "wagowski-hersz1910",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "w8",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "mal",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 3894223",
+    "text": [
+      "הירש צבי וגובסקי, יליד/ת לודז' 1910, בן זאב ומלכה; דף עד של אייזיק, בן דודו; רווק. לפי דף העד נרצח/ה בגטו לודז'.",
+      "Hersz Tzvi Wagowski, born Łódź 1910, son of Zeev and Malka; testimony by cousin Eizig; single. Reported murdered in the Łódź ghetto."
+    ],
+    "notes": [
+      "ההורים תואמים לדף העד על וולף 1888 ולמרשם בית 135. מוסר העדות זהה ולכן אין כאן ראיות בלתי תלויות. לא זוהו תעודות לידה או פטירה.",
+      "Parents match Wolf 1888 testimony and house 135 register. Same submitter, therefore not independent evidence. Birth and death acts not located."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 3894223": "https://collections.yadvashem.org/en/names/3894223"
+    },
+    "related": [
+      "WA-YV-Wolf1888-815293",
+      "WA-26-R12"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "w8",
+          "mal"
+        ],
+        "children": [
+          "wagowski-hersz1910"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "ההורים תואמים לדף העד על וולף 1888 ולמרשם בית 135. מוסר העדות זהה ולכן אין כאן ראיות בלתי תלויות. לא זוהו תעודות לידה או פטירה.",
+        "Parents match Wolf 1888 testimony and house 135 register. Same submitter, therefore not independent evidence. Birth and death acts not located."
+      ]
+    },
+    "years": [
+      "1910"
+    ]
+  },
+  {
+    "id": "WA-YV-Mordechai815305",
+    "title": [
+      "דף עד · מרדכי וגובסקי",
+      "Page of Testimony · Mordechai Wagowski"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "815305",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "wagowski-mordechai1912",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "w8",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "mal",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 815305",
+    "text": [
+      "מרדכי וגובסקי, יליד/ת לודז' 1912, בן זאב ומלכה; דף עד של אייזיק, בן דודו. לפי דף העד נרצח/ה בגטו לודז'.",
+      "Mordechai Wagowski, born Łódź 1912, son of Zeev and Malka; testimony by cousin Eizig. Reported murdered in the Łódź ghetto."
+    ],
+    "notes": [
+      "ההורים תואמים לדף העד על וולף 1888 ולמרשם בית 135. מוסר העדות זהה ולכן אין כאן ראיות בלתי תלויות. לא זוהו תעודות לידה או פטירה.",
+      "Parents match Wolf 1888 testimony and house 135 register. Same submitter, therefore not independent evidence. Birth and death acts not located."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 815305": "https://collections.yadvashem.org/en/names/815305"
+    },
+    "related": [
+      "WA-YV-Wolf1888-815293",
+      "WA-26-R12"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "w8",
+          "mal"
+        ],
+        "children": [
+          "wagowski-mordechai1912"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "ההורים תואמים לדף העד על וולף 1888 ולמרשם בית 135. מוסר העדות זהה ולכן אין כאן ראיות בלתי תלויות. לא זוהו תעודות לידה או פטירה.",
+        "Parents match Wolf 1888 testimony and house 135 register. Same submitter, therefore not independent evidence. Birth and death acts not located."
+      ]
+    },
+    "years": [
+      "1912"
+    ]
+  },
+  {
+    "id": "WA-YV-Rywka448696",
+    "title": [
+      "דף עד · רבקה דובריש מלינברג לבית וגובסקה",
+      "Page of Testimony · Rywka Dobrys Malinberg née Wagowska"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "448696, 9013157, 9013158, 9013159, 9013160",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "rd",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "mo",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "pr",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "malinberg-szlama-majer",
+        "role": "v",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Malinberg"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Pages of Testimony · 448696, 9013157, 9013158, 9013159, 9013160",
+    "text": [
+      "אייזיק וגובסקי מסר דף עד על דודתו רבקה דובריש, ילידת לודז' 1890, בת מרדכי יוסף ופרימט, אשת שלמה מאיר מלנברג. נרשמו ארבעה ילדים ללא שמות, בגילים 15, 13, 11, 9; ארבע רשומות הילדים המקושרות נגזרו מאותו טופס.",
+      "Eizig Wagowski submitted testimony for his aunt Rywka Dobrys, born Łódź in 1890 to Mordechai Josef and Frimet, wife of Shlomo Meir Malenberg. Four unnamed children aged 15, 13, 11 and 9 are listed; the four linked child entries derive from this same form."
+    ],
+    "notes": [
+      "הטופס נקרא חזותית. שני ההורים, השם הכפול ושנת הלידה תואמים למרשם בית 135 (2/14.12.1890). רישומי גטו משלימים את שם הנישואין, בעלה ותאריכי הפטירה; ארבעת הילדים אינם ארבע עדויות עצמאיות ולכן לא נפתחו להם ארבעה פרופילים אלמוניים. זהות הפרימטה פייגה המופיעה באותה כתובת היא השערה חזקה בלבד.",
+      "The form was visually read. Both parents, double name and birth year match family register (2/14 December 1890). Ghetto entries add married name, spouse and dates of death; the four linked entries are not independent testimonies, so no four unnamed profiles were created. Identification of Frymet Fajga at the same address is a strong hypothesis only."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 448696": "https://collections.yadvashem.org/en/names/448696",
+      "יד ושם / Yad Vashem · 9013157": "https://collections.yadvashem.org/en/names/9013157",
+      "יד ושם / Yad Vashem · 9013158": "https://collections.yadvashem.org/en/names/9013158",
+      "יד ושם / Yad Vashem · 9013159": "https://collections.yadvashem.org/en/names/9013159",
+      "יד ושם / Yad Vashem · 9013160": "https://collections.yadvashem.org/en/names/9013160"
+    },
+    "related": [
+      "WA-26-R12",
+      "WA-YV-Malinberg4585274",
+      "WA-YV-Frymet4585268"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "malinberg-szlama-majer",
+          "rd"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד לאחר המלחמה; יום הפטירה ויום הדיווח המדויק אינם מאומתים. אין לחשב פער מדויק.",
+        "Postwar testimony; exact date of death and reporting date not verified. Exact delay cannot be calculated."
+      ],
+      "evidence": [
+        "הטופס נקרא חזותית. שני ההורים, השם הכפול ושנת הלידה תואמים למרשם בית 135 (2/14.12.1890). רישומי גטו משלימים את שם הנישואין, בעלה ותאריכי הפטירה; ארבעת הילדים אינם ארבע עדויות עצמאיות ולכן לא נפתחו להם ארבעה פרופילים אלמוניים. זהות הפרימטה פייגה המופיעה באותה כתובת היא השערה חזקה בלבד.",
+        "The form was visually read. Both parents, double name and birth year match family register (2/14 December 1890). Ghetto entries add married name, spouse and dates of death; the four linked entries are not independent testimonies, so no four unnamed profiles were created. Identification of Frymet Fajga at the same address is a strong hypothesis only."
+      ]
+    },
+    "years": [
+      "1890"
+    ]
+  },
+  {
+    "id": "WA-YV-Malinberg4585274",
+    "title": [
+      "גטו לודז' · פטירות רבקה דובריש ושלמה מאיר מלינברג",
+      "Łódź Ghetto · deaths of Rywka Dobrys and Szlama Majer Malinberg"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4585274, 4585277",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "rd",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "malinberg-szlama-majer",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Malinberg"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Łódź Ghetto population records · 4585274, 4585277",
+    "text": [
+      "רבקה דובריש מלינברג, ילידת 1890, נפטרה לפי אינדקס הגטו ב־27.7.1942; שלמה מאיר מלינברג, יליד 1894, נפטר לפי האינדקס ב־31.3.1942. לשניהם כתובות זהות: Kilińskiego 18 ו־Dworska 69/8.",
+      "Rywka Dobrysz Malinberg, born 1890, died according to the ghetto index on 27 July 1942; Szlama Majer Malinberg, born 1894, died according to the index on 31 March 1942. Their addresses agree exactly: Kilińskiego 18 and Dworska 69/8."
+    ],
+    "notes": [
+      "השם הכפול, שנת הלידה ושם המשפחה של רבקה מתאימים לדף העד 448696; שם הבעל והכתובות הזהות מחזקים את זיהויו. אלו אינדקסים ולא תעודות פטירה מקוריות; סיבת הפטירה אינה ידועה. רבקה אחרת ילידת 1890 (וייצמן) מכתובת אחרת אינה מזוהה עם רבקה זו.",
+      "Double name, year and married surname match testimony 448696; husband's name and matching addresses corroborate his identification. These are indexes, not original death acts; cause unknown. Another Rywka, born 1890 (Wajcman) at a different address is not identified as this person."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 4585274": "https://collections.yadvashem.org/en/names/4585274",
+      "יד ושם / Yad Vashem · 4585277": "https://collections.yadvashem.org/en/names/4585277"
+    },
+    "related": [
+      "WA-YV-Rywka448696",
+      "WA-YV-Frymet4585268",
+      "WA-26-R12"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "יום הפטירה נמסר באינדקס; לא תאריך הרישום. מועד עריכת הרשומה המקורית אינו ידוע.",
+        "The index gives dates of death, not recording dates. Exact original entry dates unknown."
+      ],
+      "evidence": [
+        "השם הכפול, שנת הלידה ושם המשפחה של רבקה מתאימים לדף העד 448696; שם הבעל והכתובות הזהות מחזקים את זיהויו. אלו אינדקסים ולא תעודות פטירה מקוריות; סיבת הפטירה אינה ידועה. רבקה אחרת ילידת 1890 (וייצמן) מכתובת אחרת אינה מזוהה עם רבקה זו.",
+        "Double name, year and married surname match testimony 448696; husband's name and matching addresses corroborate his identification. These are indexes, not original death acts; cause unknown. Another Rywka, born 1890 (Wajcman) at a different address is not identified as this person."
+      ]
+    },
+    "years": [
+      "1890",
+      "1894",
+      "1942"
+    ],
+    "milestones": [
+      {
+        "person": "rd",
+        "date": "1942-07-27",
+        "label": [
+          "פטירה לפי אינדקס הגטו",
+          "Death per ghetto index"
+        ]
+      },
+      {
+        "person": "malinberg-szlama-majer",
+        "date": "1942-03-31",
+        "label": [
+          "פטירה לפי אינדקס הגטו",
+          "Death per ghetto index"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WA-YV-Frymet4585268",
+    "title": [
+      "רישום גטו · פרימטה פייגה מלינברג (קשר משוער)",
+      "Ghetto register · Frymet Fajga Malinberg (probable relationship)"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4585268",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "malinberg-frymet-fajga",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "rd",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "malinberg-szlama-majer",
+        "role": "f",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Malinberg"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Collections · Łódź Ghetto population records · 4585268",
+    "text": [
+      "פרימטה פייגה מלינברג, ילידת 1925, מופיעה באינדקס הגטו באותן שתי כתובות של רבקה דובריש ושלמה מאיר: Kilińskiego 18 ו־Dworska 69/8.",
+      "Frymet Fajga Malinberg, born 1925, appears in the ghetto index at the same two addresses as Rywka Dobrys and Szlama Majer: Kilińskiego 18 and Dworska 69/8."
+    ],
+    "notes": [
+      "השערה חזקה: שם פרימטה פייגה מתאים לשמות הסבתא והסבתא־רבתא בענף, שתי הכתובות זהות, וגילה עשוי להתאים לאחד מארבעת הילדים בדף העד. האינדקס אינו מוסר את שמות הוריה. הקשר מסומן כמשוער עד שתימצא תעודה או עדות ישירה; אין להסיק מועד פטירה.",
+      "Strong hypothesis: Frymet Fajga matches grandmother/great-grandmother names in the branch, both addresses agree, and her age may fit one of the four children on the testimony. The index does not give her parents. Relationship marked probable pending direct evidence; no death date inferred."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 4585268": "https://collections.yadvashem.org/en/names/4585268"
+    },
+    "related": [
+      "WA-YV-Rywka448696",
+      "WA-YV-Malinberg4585274"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "malinberg-szlama-majer",
+          "rd"
+        ],
+        "children": [
+          "malinberg-frymet-fajga"
+        ],
+        "probable": true
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "תאריך לידה לפי שנתון; מועד רישום מדויק במרשם הגטו אינו ידוע.",
+        "Birth year only; exact ghetto-register entry date unknown."
+      ],
+      "evidence": [
+        "השערה חזקה: שם פרימטה פייגה מתאים לשמות הסבתא והסבתא־רבתא בענף, שתי הכתובות זהות, וגילה עשוי להתאים לאחד מארבעת הילדים בדף העד. האינדקס אינו מוסר את שמות הוריה. הקשר מסומן כמשוער עד שתימצא תעודה או עדות ישירה; אין להסיק מועד פטירה.",
+        "Strong hypothesis: Frymet Fajga matches grandmother/great-grandmother names in the branch, both addresses agree, and her age may fit one of the four children on the testimony. The index does not give her parents. Relationship marked probable pending direct evidence; no death date inferred."
+      ]
+    },
+    "years": [
+      "1925",
+      "1942"
+    ]
   }
 ];
