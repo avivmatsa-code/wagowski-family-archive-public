@@ -748,15 +748,15 @@ const PEOPLE = {
       "ביילה הופמן",
       "Bajla Hofman"
     ],
-    "aliases": "Hoffman Breuer ברויאר פרל",
+    "aliases": "Hoffman Breuer ברויאר פרל Brener Brenner ברנר",
     "geni": null
   },
   "mos": {
     "name": [
-      "משה ברויאר",
-      "Moszek Breuer"
+      "משה ברנר (ברויאר/ברויר בתעודות מאוחרות)",
+      "Moszek Brener (Breuer in later records)"
     ],
-    "aliases": "",
+    "aliases": "Moshe Brenner Breuer Breuerz Brener",
     "geni": null
   },
   "bp": {
@@ -1337,10 +1337,10 @@ const PEOPLE = {
   },
   "dvora-perel-szulmajster": {
     "name": [
-      "דבורה שולמייסטר (פרל/ברנר – בירור)",
-      "Dwora Szulmajster (Perel/Brener – disputed)"
+      "דבורה שולמייסטר לבית ברנר",
+      "Dwojra Szulmajster née Brener"
     ],
-    "aliases": "Dvora Dwojra Perl Szulmeister Brener Brezner Brenner",
+    "aliases": "Dvora Dwojra Perl Szulmeister Brener Brezner Brenner daughter of Bajla Hofman stepfamily Perel",
     "geni": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233"
   },
   "lotka-szulmajster": {
@@ -1853,22 +1853,6 @@ const PEOPLE = {
       "Estera Lea Zajd"
     ],
     "aliases": "Lea Ester Esther Leah Zeid Zaid",
-    "geni": null
-  },
-  "brener-moszek": {
-    "name": [
-      "משה ברנר",
-      "Moszek Brener"
-    ],
-    "aliases": "Moshe Brenner",
-    "geni": null
-  },
-  "brener-bajla-berman": {
-    "name": [
-      "ביילה ברנר לבית ברמן (קריאה מסויגת)",
-      "Bajla Brener née Berman (tentative reading)"
-    ],
-    "aliases": "Beila Baila Borman",
     "geni": null
   },
   "szulmajster-lejb-ber": {
