@@ -3613,8 +3613,8 @@ const RECORDS = [
     ],
     "signatures": null,
     "notes": [
-      "זיהוי מסופק עקב שנת לידה שונה. יעד השילוח אינו מופיע בכותרת הדף. פרטי נוסעות אחרות הושמטו.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.",
-      "Identification is tentative because the birth year differs. The page heading does not give a destination. Other passengers’ details have been omitted.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts."
+      "זיהוי מסופק עקב שנת לידה שונה. יעד השילוח אינו מופיע בכותרת הדף. פרטי נוסעות אחרות הושמטו.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — יד ושם מזהה את היעד כרוונסבריק בפריטי 7729283, 7729292 ו־7728462, בתיק העתקים O.41/989, 5339552. תאריכי רגינה וחנה תואמים לרשימה 111; לפלה תאריך לידה 25.1.1921 בתמלול מול 25.4.1921 במקור. סיווגי גורל משוערים אינם הוכחת פטירה. רשומת פלה מסווגת כניצולה; רשימת ניצולים משנת 1945 כוללת גם רגינה טוביאש בלודז׳, התאמה סבירה ללא גיל. אין בכך הוכחת הישארות יחד עד שחרור. רשימת מורים מדצמבר 1940 מציינת רגינה טוביאש כמורה לגיל הרך, ללא גיל וכתובת; מועמדת בלבד.",
+      "Identification is tentative because the birth year differs. The page heading does not give a destination. Other passengers’ details have been omitted.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Yad Vashem identifies Ravensbrück as destination in items 7729283, 7729292 and 7728462, copy dossier O.41/989, 5339552. Regina and Hanna dates match list 111; Fella has 25 Jan 1921 in the digital entry versus 25 Apr in the original. Presumed fate is not proof of death. Fella is marked survived; a 1945 survivor list gives Regina Tobiasz in Łódź, a plausible match without age. This does not prove they remained together until liberation. The December 1940 teacher list names Regina Tobiasz as a preschool teacher, without age/address; candidate only."
     ],
     "related": [
       "WA-lodz-C224",
@@ -3622,10 +3622,21 @@ const RECORDS = [
       "WA-1915-B152",
       "WA-1911-M443",
       "WA-2017-L-Poznerson-Ghetto",
-      "WA-1942-D7305-Perel"
+      "WA-1942-D7305-Perel",
+      "WA-YV-LodzGhetto-Dwojra4610799",
+      "WA-YV-LodzGhetto-Chana4610798",
+      "WA-YV-LodzGhetto-Icek4655017",
+      "WA-YV-LodzGhetto-Laja4655056",
+      "WA-YV-Tobiyash-Izchak431644"
     ],
     "links": {
-      "Arolsen Archives · Litzmannstadt list material (collection)": "https://collections.arolsen-archives.org/en/archive/1-1-22-1"
+      "Arolsen Archives · Litzmannstadt list material (collection)": "https://collections.arolsen-archives.org/en/archive/1-1-22-1",
+      "יד ושם · תיק השילוח / transport dossier": "https://collections.yadvashem.org/en/documents/5339552",
+      "יד ושם · רגינה / Regina": "https://collections.yadvashem.org/en/names/7729283",
+      "יד ושם · פלה / Fella": "https://collections.yadvashem.org/en/names/7729292",
+      "יד ושם · חנה / Hanna": "https://collections.yadvashem.org/en/names/7728462",
+      "יד ושם · רשומת ניצולים אפשרית לרגינה / possible survivor record": "https://collections.yadvashem.org/en/names/6172672",
+      "יד ושם · רשימת מורים, מועמדת / teacher candidate": "https://collections.yadvashem.org/en/names/13879166"
     },
     "transcript": null,
     "milestones": [],
@@ -3837,8 +3848,8 @@ const RECORDS = [
     ],
     "signatures": "Szlama Poznerson · Chana Dina Perel · Wolek Toporek (?) · Dawid Lederbaum · ✒",
     "notes": [
-      "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nעדכון 25.12.2026: אנציקלופדיית גטו לודז׳ מאשרת כי אמו של שלמה דבורה מרים (1860–1942) התגוררה עמו, ומוסיפה פרטי כתובת ועיסוקו בגטו. עם זאת, היא מציינת לידה 4.3.1890, לעומת גיל 42 ב־1928. עדיין לא נמצאה תעודת פטירה מקורית לדבורה מרים.",
-      "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated).\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nUpdate 25 Dec 2026: The Łódź Ghetto Encyclopedia identifies Szlama’s mother Dwojra Mariem (1860–1942) as part of his household and adds addresses and his work in the ghetto. It gives birth on 4 March 1890 versus age 42 in the 1928 marriage act. Her original death certificate has not been found."
+      "הטקס והסכם 1416 נערכו ב־1926. הרישום האזרחי מאוחר בשנתיים. מקום הלידה תואם ל־440 וסותר את כרטיס מפקד 224 (סביב 1916, תיארוך משוער).\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nעדכון 25.12.2026: אנציקלופדיית גטו לודז׳ מאשרת כי אמו של שלמה דבורה מרים (1860–1942) התגוררה עמו, ומוסיפה פרטי כתובת ועיסוקו בגטו. עם זאת, היא מציינת לידה 4.3.1890, לעומת גיל 42 ב־1928. עדיין לא נמצאה תעודת פטירה מקורית לדבורה מרים.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.",
+      "The ceremony and agreement 1416 date to 1926. Registration followed two years later. Birthplace agrees with 440 and conflicts with census card 224 (circa 1916, estimated).\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nUpdate 25 Dec 2026: The Łódź Ghetto Encyclopedia identifies Szlama’s mother Dwojra Mariem (1860–1942) as part of his household and adds addresses and his work in the ghetto. It gives birth on 4 March 1890 versus age 42 in the 1928 marriage act. Her original death certificate has not been found.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records."
     ],
     "related": [
       "WA-78-R664",
@@ -3847,7 +3858,11 @@ const RECORDS = [
       "WA-1915-D207",
       "WA-1926-P341",
       "WA-1944-T111",
-      "WA-2017-L-Poznerson-Ghetto"
+      "WA-2017-L-Poznerson-Ghetto",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-LodzGhetto-Dwojra4610799",
+      "WA-YV-LodzGhetto-Szloma4610811",
+      "WA-YV-LodzGhetto-Chana4610798"
     ],
     "links": {
       "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=666-667.jpg&sy=1928bb",
@@ -4408,8 +4423,8 @@ const RECORDS = [
     ],
     "signatures": "Segal · A. Heber · J. Tajch (?) · И. А. Тобіяшъ · Л. Ваговская · ✒",
     "notes": [
-      "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, מפתח נוטריוני אותר (ראו עדכון להלן). הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.\n\nעדכון 25.12.2026 בשעה 22:24: אותר במפתח הנוטריוני המקורי כרך 47, סריקה 055, רישום 3638 על לאה וגובסקה ויצק אייזיק טוביאש. זהו אימות עצמאי נוסף לרישום ההסכם, לא ההסכם עצמו.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.",
-      "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, notarial index located (see update below). The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration.\n\nUpdate 25 Dec 2026, 22:24: original notarial index unit 47, scan 055, contains number 3638 naming Laja Wagowska and Icek Ajzyk Tobiasz. This is additional independent corroboration of the indexed agreement, not the agreement itself.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts."
+      "שם הכלה לאה. שרה לאה הוא נוסח משפחתי וב־GENI. החתן בן 23 לעומת העד בן 29 ב־1915, ולכן ההתאמה סבירה אך אינה ודאית. גיל הבר 61, 62 ואז 65 תומך בזיהוי. טייך נכתב Тайх. הסכם 3638 מ־29.5.1911, פליקס ריברסקי, חטיבה 39/145/0, מפתח נוטריוני אותר (ראו עדכון להלן). הגילים מצביעים על 1887–1888 לעומת 1885–1886. ראשי התיבות של טוביאש תואמים לחתימתו בתעודות 151 ו־152.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nעדכון 25.12.2026: כיוון מחקר: רבקה ולד, אמו של יצחק אייזיק טוביאש, נושאת אותו שם משפחה כמו שיינדלה מלכה לבית ולד, אשת יעקב אהרן אורבך, בת דוד וחנה לבית רומר בטומשוב (הודעת ירושה 1947). לא נמצאו שמות הורי רבקה או ראיות לקשר בין שני הענפים. זהו רמז בלבד.\n\nבדיקת מלאי 25.12.2026: תעודת 440/1911 באותו ערב היא מחקר השוואתי, לא תעודה משפחתית מוכחת: אם החתן המנוחה שרה לאה לבית פרל שייכת לדור מוקדם. אינדקס נישואין 5/1875 ינדז׳יוב של יודקה פרל, בן מרדכי דוד ושרה פילצר עם רבקה ויינשטאט, הוא כיוון לבדיקה בענף דז׳יאלושיצה בלבד. לא נוספו האנשים לעץ ללא הוכחה.\n\nעדכון 25.12.2026 בשעה 22:24: אותר במפתח הנוטריוני המקורי כרך 47, סריקה 055, רישום 3638 על לאה וגובסקה ויצק אייזיק טוביאש. זהו אימות עצמאי נוסף לרישום ההסכם, לא ההסכם עצמו.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — נמצאו דף עד 431644 על יצחק בן בנימין משה ורבקה רחל, ורישומי גטו 4655017 ו־4655056/4655023 ליצחק אייזיק ולאה באותה כתובת Wróbla 15/4A. דף העד מציין רצח בגטו; לאה ברישום נפטרה 29.8.1942 (זיהוי סביר מאוד, אך תאריך טעון מקור). אלה מחזקים את זיכרון המשפחה ואינם תעודות פטירה מקוריות.",
+      "The bride is Laja. Sara Lea is a family and GENI variant. The groom was 23 versus the witness aged 29 in 1915, so the match is probable, not certain. Heber’s ages 61, 62 and 65 support a match. Tajch reads Тайх. Agreement 3638, 29 May 1911, Feliks Rybarski, fonds 39/145/0, notarial index located (see update below). The respective ages imply 1887–88 versus 1885–86. Tobiasz’s initials agree with the witness name in acts 151 and 152.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nUpdate 25 Dec 2026: Research lead: Rywka Wald, mother of Icek Ajzyk Tobiasz, shares the surname of Szajndla Malka née Wald, wife of Jakub Aron Orbach, daughter of Dawid and Chana née Rommer in Tomaszów (1947 notice). Rywka’s parents and evidence linking the branches are not yet known. This is a lead only.\n\nAudit 25 Dec 2026: Act 440/1911 from that evening is comparative research, not a confirmed family record: the groom's deceased mother Sura Laja née Perel belongs to an earlier generation. Jędrzejów marriage index 5/1875 for Judka Perel son of Mordka Dawid and Sura Pylcer with Rywka Wajnsztadt is only a lead for the Działoszyce branch. These persons have not been attached to the tree without corroboration.\n\nUpdate 25 Dec 2026, 22:24: original notarial index unit 47, scan 055, contains number 3638 naming Laja Wagowska and Icek Ajzyk Tobiasz. This is additional independent corroboration of the indexed agreement, not the agreement itself.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Testimony 431644 for Izchak son of Beniamin Moshe/Rivka Rakhel and ghetto entries 4655017 and 4655056/4655023 record Icek Ajzyk and Laja at Wróbla 15/4A. The testimony reports his murder in the ghetto; Laja's entry states death 29 Aug 1942 (strong match, date needs original). These support family memory, but are not original death acts."
     ],
     "related": [
       "WA-78-R664",
@@ -4421,7 +4436,10 @@ const RECORDS = [
       "WA-1947-A19-Orbach",
       "WA-1911-A3638-Rybarski",
       "WA-2017-L-Poznerson-Ghetto",
-      "WA-1942-D7305-Perel"
+      "WA-1942-D7305-Perel",
+      "WA-YV-LodzGhetto-Icek4655017",
+      "WA-YV-LodzGhetto-Laja4655056",
+      "WA-YV-Tobiyash-Izchak431644"
     ],
     "links": {
       "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
@@ -9843,14 +9861,18 @@ const RECORDS = [
       "Summary of the entry on Szlama Poznerson, p. 167: it gives his birth as 4 March 1890. Before the war he lived at 65 Jaracza Street and in the ghetto at 25/16 Dworska Street with his wife Chana Bina (1886–1944?) and mother Dwojra Mariem (1860–1942). He was a co-manager of the ghetto carpentry workshop from 14 May 1941, first at 94 Zgierska Street and from 1 April 1943 at 24/26 Ciesielska Street. The entry cites the original ghetto records."
     ],
     "notes": [
-      "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.\n\nבדיקת מלאי 25.12.2026: אותר פנקס פטירות הגטו 1942–1944 כיעד להשלמת תאריך הפטירה של דבורה מרים ב־1942; טרם נמצאה רשומה אישית חדשה.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.",
-      "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate.\n\nAudit 25 Dec 2026: The 1942–1944 ghetto death ledger was located as a source to resolve Dwojra Mariem’s 1942 death date; no personal entry found yet.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts."
+      "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.\n\nבדיקת מלאי 25.12.2026: אותר פנקס פטירות הגטו 1942–1944 כיעד להשלמת תאריך הפטירה של דבורה מרים ב־1942; טרם נמצאה רשומה אישית חדשה.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.\n\n26.12.2026 — פריטי יד ושם 4610799, 4610811 ו־4610798 מתעדים שלושתם באותן כתובות: Moltke 65, Dworska 25/16. שלמה נרשם יליד 22.3.1889, חנה בינה 2.2.1886; לא מצוין מועד פטירה שלהם. הסיווג המשוער אינו מוכיח פטירה.",
+      "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate.\n\nAudit 25 Dec 2026: The 1942–1944 ghetto death ledger was located as a source to resolve Dwojra Mariem’s 1942 death date; no personal entry found yet.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records.\n\n26 Dec 2026 — Yad Vashem records 4610799, 4610811 and 4610798 give identical addresses: Moltke 65 and Dworska 25/16. Szloma born 22 Mar 1889, Chana Bina 2 Feb 1886; neither gives a death date. Presumed fate is not proof of death."
     ],
     "related": [
       "WA-1928-M667",
       "WA-1944-T111",
       "WA-1942-D7305-Perel",
-      "WA-1911-M443"
+      "WA-1911-M443",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-LodzGhetto-Dwojra4610799",
+      "WA-YV-LodzGhetto-Szloma4610811",
+      "WA-YV-LodzGhetto-Chana4610798"
     ],
     "links": {
       "אנציקלופדיית הגטו, עמ׳ 167 / edited publication p. 167": "https://www.academia.edu/35070330/Encyclopedia_of_the_Ghetto_The_Unfinished_Project_of_the_%C5%81%C3%B3d%C5%BA_Ghetto_Archivists",
@@ -14464,8 +14486,8 @@ const RECORDS = [
       "Litzmannstadt (Łódź), 23 April 1942: Bajla Perel, formerly Breuer in her first marriage (I voto Breuer), maiden surname unknown, without occupation, Jewish, resident of the ghetto at 20. Straße 16, died in the ghetto on 16 April 1942 at 6 a.m. Born in 1856 in Tomaszów Mazowiecki. Father Abram Jakob, surname not reported; mother Sura Laja, surname not reported. Widowed. Registered upon the written notification of the Elder of the Jews in the Litzmannstadt ghetto. Recorded cause of death: debility of old age (Altersschwäche)."
     ],
     "notes": [
-      "26.12.2026: נקראה חזותית תעודת המקור בצד ימין. צירוף שם הנישואין הראשון ברויאר, שני שמות ההורים, שם הנישואין פרל והגיל תואם לתעודת הנישואין 247/1921: זיהוי אלמנת דוד יוסק הוא ודאי. התעודה מאמתת את תאריך המוות ושנת הלידה 1856 המופיעים ברשומת גטו 15776979. היא סותרת את מקום הלידה מוגיילניצה בנישואין 1921 ואת שנת 1865 ובז׳ז׳יני בדף העד 1020699; לנישואין בהשתתפותה עדיפות ביחס למקום לידה. טומשוב הייתה מקום רישום הקבע שלה ב־1921. סיבת המוות הרשומה שונה מדף העד (רעב); זו אבחנה מנהלית היסטורית בתנאי הגטו, לא הוכחה שרעב לא תרם. מספר הבית 16 תואם מרשם הגטו, אך שם הרחוב בקוד 20 מצריך הצלבה; קודי הרחובות משתנים בין מפות, אין לקבוע שזו ריבנה או פילסודסקייגו. הסריקה המקורית זמינה בקישור.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.",
-      "26 Dec 2026: The right-hand original act was visually read. Former married name Breuer, both given names of parents, married name Perel and age match 247/1921: identity as Dawid Josek's widow is confirmed. This act confirms the death date and 1856 birth year in ghetto record 15776979. It conflicts with birthplace Mogielnica in the 1921 marriage and 1865/Brzeziny in testimony 1020699; prefer the marriage act for birthplace because she was present. Tomaszów was her permanent place of registration in 1921. The recorded cause differs from the testimony (starvation); this contemporary administrative diagnosis does not establish that starvation did not contribute. House number 16 matches the ghetto list but code 20 needs reconciliation; codes varied across maps, and do not establish that the street was Rybna or Piłsudskiego. Original image is available via link.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts."
+      "26.12.2026: נקראה חזותית תעודת המקור בצד ימין. צירוף שם הנישואין הראשון ברויאר, שני שמות ההורים, שם הנישואין פרל והגיל תואם לתעודת הנישואין 247/1921: זיהוי אלמנת דוד יוסק הוא ודאי. התעודה מאמתת את תאריך המוות ושנת הלידה 1856 המופיעים ברשומת גטו 15776979. היא סותרת את מקום הלידה מוגיילניצה בנישואין 1921 ואת שנת 1865 ובז׳ז׳יני בדף העד 1020699; לנישואין בהשתתפותה עדיפות ביחס למקום לידה. טומשוב הייתה מקום רישום הקבע שלה ב־1921. סיבת המוות הרשומה שונה מדף העד (רעב); זו אבחנה מנהלית היסטורית בתנאי הגטו, לא הוכחה שרעב לא תרם. מספר הבית 16 תואם מרשם הגטו, אך שם הרחוב בקוד 20 מצריך הצלבה; קודי הרחובות משתנים בין מפות, אין לקבוע שזו ריבנה או פילסודסקייגו. הסריקה המקורית זמינה בקישור.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.",
+      "26 Dec 2026: The right-hand original act was visually read. Former married name Breuer, both given names of parents, married name Perel and age match 247/1921: identity as Dawid Josek's widow is confirmed. This act confirms the death date and 1856 birth year in ghetto record 15776979. It conflicts with birthplace Mogielnica in the 1921 marriage and 1865/Brzeziny in testimony 1020699; prefer the marriage act for birthplace because she was present. Tomaszów was her permanent place of registration in 1921. The recorded cause differs from the testimony (starvation); this contemporary administrative diagnosis does not establish that starvation did not contribute. House number 16 matches the ghetto list but code 20 needs reconciliation; codes varied across maps, and do not establish that the street was Rybna or Piłsudskiego. Original image is available via link.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records."
     ],
     "links": {
       "Metryki · original death act 7305, right page": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942dm&kt=1&plik=7304-7305.jpg",
@@ -14480,7 +14502,9 @@ const RECORDS = [
       "WA-YV-BajlaPerel-1020699",
       "WA-2017-L-Poznerson-Ghetto",
       "WA-1944-T111",
-      "WA-1911-M443"
+      "WA-1911-M443",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-LodzGhetto-Dwojra4610799"
     ],
     "transcript": null,
     "signatures": "Der Standesbeamte, in Vertretung · signature unclear",
@@ -14502,6 +14526,451 @@ const RECORDS = [
       "evidence": [
         "מקור אזרחי בן הזמן, הודעת הנהלת הגטו בכתב; שם הנישואין הראשון וההורים מאמתים את 247/1921. התאריך ושנת הלידה נתמכים גם במרשם הגטו, שלא בהכרח עצמאי. תעודת הנישואין בנוכחות ביילה עדיפה למקום לידה ולשם נעורים (הופמן); דף העד המאוחר סותר פרטי לידה וסיבת מוות. לתעד את שניהם ולא להסיק שהנסיבות של תנאי הגטו נעדרו.",
         "Contemporary civil record from written ghetto administration report. Former married surname and parents establish a match with 247/1921. Ghetto index supports both death date and birth year, but may depend on related administrative material. Marriage act with Bajla present takes precedence for birthplace and maiden name (Hofman); later testimony conflicts on birth and cause of death. Preserve both and do not infer the absence of ghetto conditions."
+      ]
+    }
+  },
+  {
+    "id": "WA-1942-D3306-Poznerson",
+    "type": "D",
+    "kind": "primary",
+    "number": "3306",
+    "title": [
+      "פטירת דבורה מרים פוזנרסון לבית אייזנשמידט",
+      "Death of Dwojra Mariem Poznerson née Ejzenszmidt"
+    ],
+    "event": "1942-02-16",
+    "written": "1942-02-24",
+    "people": [
+      {
+        "person": "poznerson-dwojra-mariem",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "ejzenszmidt-abram",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "ejzenszmidt-ester-hendlik",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson",
+      "Ejzenszmidt"
+    ],
+    "scan": null,
+    "source": "Archiwum Państwowe w Łodzi · USC Łódź fond 2736, Jewish death register 1942df, act 3306, p.307; Metryki/PTG; original image visually examined 26 Dec 2026",
+    "text": [
+      "ליצמנשטט, 24.2.1942: דבורה מרים פוזנרסון (Dwojra Mariem Poznerson), לבית אייזנשמידט (Ejzenszmidt), ללא מקצוע, יהודייה, תושבת הגטו ברחוב 5 מס׳ 58, נפטרה בגטו ב־16.2.1942 בשעה 17:00. נולדה בשנת 1862 בלודז׳. אביה אברהם אייזנשמידט, נפטר בלודז׳; אמה אסתר אייזנשמידט לבית Hendlik (קריאה מסויגת), נפטרה בלודז׳. המנוחה הייתה אלמנה. הרישום נערך בעקבות הודעה בכתב של זקן היהודים בגטו. סיבת המוות הרשומה: דלקת ריאות (Lungenentzündung).",
+      "Litzmannstadt, 24 February 1942: Dwojra Mariem Poznerson, née Ejzenszmidt, no occupation, Jewish, resident in the ghetto at 5. Straße 58, died in the ghetto on 16 February 1942 at 17:00. Born in 1862 in Łódź. Father Abram Ejzenszmidt, died in Łódź; mother Ester Ejzenszmidt née Hendlik (tentative reading), died in Łódź. The deceased was widowed. Registered upon written notification of the Elder of the Jews in the ghetto. Recorded cause of death: pneumonia (Lungenentzündung)."
+    ],
+    "notes": [
+      "26.12.2026: תעודת המקור נקראה בצד שמאל. השם הכפול המלא, העיר ושנת הפטירה תואמים לנישואי שלמה 667/1928 ולרשומת הגטו 4610799. התעודה מוסיפה את שם הנעורים ושמות הוריה, ותאריך המדווח שונה ביום אחד: 16.2.1942 לעומת 17.2 ברשימת הגטו. שנת הלידה 1862 לעומת 1860; אין תעודת לידה. כתובת רחוב 5 מס׳ 58 אינה זהה בכתיב לדבורסקה 25/16; ייתכן מעבר, נדרש כרטיס מקורי. מקור אזרחי בן הזמן נרשם שמונה ימים לאחר המוות, והעדפה מסויגת לו לגבי מועד הפטירה. סיבת המוות דלקת ריאות אינה שוללת תרומת רעב ותנאי הגטו. מפתח מרשם התושבים 6207962 כולל את שמה הכפול תחת Ejzenszmidt, חיזוק נוסף לשם הנעורים; עמוד המרשם עצמו לא נקרא. שם נעורי אמה טעון אימות נוסף.",
+      "26 Dec 2026: The original left-hand act was visually read. Her full two-part name, town and death year match Szlama’s marriage act 667/1928 and ghetto record 4610799. It adds her maiden surname and parents; the reported death date differs by one day, 16 Feb 1942 versus 17 Feb in the ghetto list. Birth year 1862 versus 1860; birth act not yet found. Coded 5. Straße 58 differs from Dworska 25/16 as written; a move is possible and the original card is needed. Give qualified preference to the contemporary civil record, entered eight days after death. Pneumonia does not exclude the contribution of starvation and ghetto conditions. The permanent-resident-register index 6207962 contains her double name under Ejzenszmidt, an additional confirmation of her maiden surname; the register page has not been read. Her mother’s maiden surname needs verification."
+    ],
+    "links": {
+      "Metryki · תעודת מקור 3306, צד שמאל / original act": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942df&kt=1&plik=3306-3307.jpg",
+      "יד ושם · רשומת גטו / ghetto record": "https://collections.yadvashem.org/en/names/4610799",
+      "ארכיון לודז׳ · מפתח מרשם תושבים לפי שם נעורים / index under maiden name": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207962?_Jednostka_cur=26&_Jednostka_delta=20&_Jednostka_resetCur=false&refererPlid=20136"
+    },
+    "related": [
+      "WA-2017-L-Poznerson-Ghetto",
+      "WA-1928-M667",
+      "WA-YV-LodzGhetto-Dwojra4610799",
+      "WA-YV-LodzGhetto-Szloma4610811",
+      "WA-YV-LodzGhetto-Chana4610798"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "ejzenszmidt-abram",
+          "ejzenszmidt-ester-hendlik"
+        ],
+        "children": [
+          "poznerson-dwojra-mariem"
+        ],
+        "probable": false
+      }
+    ],
+    "transcript": "Dwojra Mariem Poznerson, geborene Ejzenszmidt · Abram Ejzenszmidt · Ester Ejzenszmidt, geborene Hendlik (?) · Lungenentzündung",
+    "signatures": "Der Standesbeamte, in Vertretung · signature unclear",
+    "researchAssessment": {
+      "delay": [
+        "8 ימים מהפטירה לרישום; פרטי הלידה וההורים נמסרו כ־80 שנה לאחר הלידה.",
+        "Eight days from death to registration; birth and parent data were supplied about 80 years after birth."
+      ],
+      "evidence": [
+        "מקור אזרחי ראשוני, דיווח מנהלת הגטו, ללא נוכחות המנוחה. תאריך הפטירה, שנת הלידה והכתובת סותרים חלק מפרטי מרשם 4610799; חשוב לשמור את שתי הגרסאות. שם הנעורים נתמך במפתח מרשם התושבים; אין תעודת לידה.",
+        "Contemporary civil source, ghetto administration report, deceased not present. Death date, birth year and address differ from record 4610799; retain both. Maiden name is supported by the resident-register index; birth certificate not yet located."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-LodzGhetto-Dwojra4610799",
+    "type": "R",
+    "kind": "summary",
+    "number": "4610799",
+    "title": [
+      "דבורה מרים פוזנרסון · רשימת תושבי הגטו",
+      "Dwojra Mariem Poznerson · Łódź ghetto register"
+    ],
+    "event": "1942-02-17",
+    "written": null,
+    "people": [
+      {
+        "person": "poznerson-dwojra-mariem",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "source": "Yad Vashem, Łódź-Names: List of the Ghetto Inhabitants, 1940–1944 (1994); individual digital record 4610799",
+    "text": [
+      "דבורה מרים פוזנרסון, ילידת 1860, בת 82. כתובת קבועה: מולטקה 65; בגטו: דבורסקה 25, דירה 16. תאריך פטירה הרשום: 17.2.1942 בגטו לודז׳.",
+      "Dwojra Mariem Poznerson, born 1860, age 82. Permanent residence Moltke 65; ghetto address Dworska 25, flat 16. Reported death on 17 February 1942 in the Łódź ghetto."
+    ],
+    "notes": [
+      "26.12.2026: שלמה וחנה בינה מופיעים באותן שתי כתובות. תעודה 3306 המקורית נותנת יום קודם, 16.2.1942, שנת לידה 1862 וכתובת אחרת; אין ליישב את הסתירה בלי כרטיס תקופתי.",
+      "26 Dec 2026: Szloma and Chana Bina have the same two addresses. Original act 3306 gives 16 February, birth year 1862 and a different address; preserve the disagreement pending the original card."
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/4610799"
+    },
+    "related": [
+      "WA-2017-L-Poznerson-Ghetto",
+      "WA-1928-M667",
+      "WA-1942-D3306-Poznerson",
+      "WA-YV-LodzGhetto-Szloma4610811",
+      "WA-YV-LodzGhetto-Chana4610798"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "המקור הדיגיטלי מבוסס על מרשם 1940–1944 שפורסם ב־1994; מועד הרישום המקורי אינו ידוע.",
+        "The digital record is derived from the 1940–1944 register published in 1994; original entry date is unknown."
+      ],
+      "evidence": [
+        "הרישום, נישואי 667 והאנציקלופדיה תומכים בזיהוי. תעודת 3306 מאמתת את הפטירה אך סותרת את היום.",
+        "The register, marriage 667 and encyclopedia support identification. Act 3306 confirms her death but differs on the date."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-LodzGhetto-Szloma4610811",
+    "type": "R",
+    "kind": "summary",
+    "number": "4610811",
+    "title": [
+      "שלמה פוזנרסון · רשימת תושבי הגטו",
+      "Szloma Poznerson · Łódź ghetto register"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "sz",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "source": "Yad Vashem, Łódź-Names: List of the Ghetto Inhabitants, 1940–1944 (1994); individual digital record 4610811",
+    "text": [
+      "שלמה פוזנרסון (Szloma), יליד 22.3.1889. מולטקה 65; בגטו דבורסקה 25 דירה 16. אין תאריך פטירה ברשומה.",
+      "Szloma Poznerson, born 22 March 1889. Moltke 65; ghetto address Dworska 25 flat 16. No death date is given."
+    ],
+    "notes": [
+      "26.12.2026: שם, כתובות והקשר של האם ואשתו תומכים בזיהוי. שנת הלידה שונה מזו שבאנציקלופדיה (4.3.1890) ומהגיל בתעודת נישואין 667. סיווג האלגוריתם כנספה משוער אינו ראיה לפטירה, במיוחד מול עדויות משפחתיות; לא לשנות גורלו.",
+      "26 Dec 2026: Names, addresses and household context support identification. Birth differs from encyclopedia (4 March 1890) and age in marriage 667. The 'presumably murdered' label is not proof of death, particularly against family evidence; do not change his fate."
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/4610811"
+    },
+    "related": [
+      "WA-2017-L-Poznerson-Ghetto",
+      "WA-1928-M667",
+      "WA-YV-LodzGhetto-Dwojra4610799",
+      "WA-YV-LodzGhetto-Chana4610798",
+      "WA-1942-D3306-Poznerson"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "המקור הדיגיטלי מבוסס על מרשם 1940–1944 שפורסם ב־1994; מועד הרישום המקורי אינו ידוע.",
+        "The digital record is derived from the 1940–1944 register published in 1994; original entry date is unknown."
+      ],
+      "evidence": [
+        "שם וכתובת מאומתים בשלושה פריטי מרשם, שעשויים לנבוע מאותו מרשם. אין הוכחת פטירה.",
+        "Three entries corroborate name/address but may derive from the same register. No death is established."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-LodzGhetto-Chana4610798",
+    "type": "R",
+    "kind": "summary",
+    "number": "4610798",
+    "title": [
+      "חנה בינה פוזנרסון · רשימת תושבי הגטו",
+      "Chana Bina Poznerson · Łódź ghetto register"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "cd",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "scan": null,
+    "source": "Yad Vashem, Łódź-Names: List of the Ghetto Inhabitants, 1940–1944 (1994); individual digital record 4610798",
+    "text": [
+      "חנה בינה פוזנרסון, ילידת 2.2.1886. כתובת קבועה מולטקה 65; בגטו דבורסקה 25 דירה 16. לא צוין תאריך פטירה.",
+      "Chana Bina Poznerson, born 2 February 1886. Permanent address Moltke 65; ghetto Dworska 25 flat 16. No death date is given."
+    ],
+    "notes": [
+      "השערה חזקה: ככל הנראה חנה דינה, אשת שלמה. השם Bina מול Dina ושנת הלידה ברשימת השילוח (1895) מחייבים זהירות. שני בני הבית האחרים רשומים באותן כתובות, והאנציקלופדיה מציינת את אשת שלמה. לא להסיק פטירה מהסיווג המשוער.",
+      "Strong hypothesis: likely Chana Dina, wife of Szlama. Bina versus Dina and the transport list birth year 1895 require caution. The other household members share both addresses; the encyclopedia describes Szlama's wife. No death may be inferred from the presumed status."
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/4610798"
+    },
+    "related": [
+      "WA-2017-L-Poznerson-Ghetto",
+      "WA-1928-M667",
+      "WA-1944-T111",
+      "WA-YV-LodzGhetto-Dwojra4610799",
+      "WA-YV-LodzGhetto-Szloma4610811",
+      "WA-1942-D3306-Poznerson"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "המקור הדיגיטלי מבוסס על מרשם 1940–1944 שפורסם ב־1994; מועד הרישום המקורי אינו ידוע.",
+        "The digital record is derived from the 1940–1944 register published in 1994; original entry date is unknown."
+      ],
+      "evidence": [
+        "כתובות, שם נשוי ושנת 1886 תומכים בזיהוי; 667, 440 והכרטיסים המוקדמים עדיפים בפרטי משפחה. השילוח דורש הצלבה.",
+        "Addresses, married name and 1886 support identification; marriage acts and early cards are preferable for family details. Transport data should be reconciled."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-LodzGhetto-Icek4655017",
+    "type": "R",
+    "kind": "summary",
+    "number": "4655017",
+    "title": [
+      "יצחק אייזיק טוביאש · רשימת תושבי הגטו",
+      "Icek Ajzyk Tobiasz · Łódź ghetto register"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "it",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski"
+    ],
+    "scan": null,
+    "source": "Yad Vashem, Łódź-Names: List of the Ghetto Inhabitants, 1940–1944 (1994); individual digital record 4655017",
+    "text": [
+      "יצחק אייזיק טוביאש, יליד 29.8.1885; כתובת בגטו וורובלה (Sperling Gasse) 15, דירה 4א. הרשומה אינה מציינת תאריך פטירה.",
+      "Icek Ajzyk Tobiasz, born 29 August 1885, resident at Wróbla (Sperling Gasse) 15, apartment 4a in the ghetto. No death date given."
+    ],
+    "notes": [
+      "השערה חזקה כי מדובר בבעלה של לאה: שני שמותיו זהים לנישואי 443/1911, הגיל קרוב לגיל העד ב־1915, ולאה טוביאש ילידת 1885 מופיעה באותה כתובת. בשני הפריטים מופיע אותו יום לידה, ייתכן שיבוש העתקה (29.8). דף עד 431644 מזהה יצחק בן בנימין משה ורבקה רחל, אך נותן 1880 ומקום לידה ראווה. אין לקבוע את יום הלידה או הפטירה ללא תעודה.",
+      "Strong hypothesis that he is Laja’s husband: both given names match marriage 443/1911; age is near the 1915 witness age, and Laja Tobiasz born 1885 appears at the same address. Both entries give the identical birthday, possibly a copying error (29 Aug). Testimony 431644 identifies Izchak son of Beniamin Moshe/Rivka Rakhel but gives 1880 and Rawa. Do not settle his birth or death date without original evidence."
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/4655017"
+    },
+    "related": [
+      "WA-1911-M443",
+      "WA-YV-LodzGhetto-Laja4655056",
+      "WA-YV-Tobiyash-Izchak431644",
+      "WA-1944-T111"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "המקור הדיגיטלי מבוסס על מרשם 1940–1944 שפורסם ב־1994; מועד הרישום המקורי אינו ידוע.",
+        "The digital record is derived from the 1940–1944 register published in 1994; original entry date is unknown."
+      ],
+      "evidence": [
+        "שם כפול וכתובת של בת זוג תומכים בזיהוי, אך תאריכי הלידה סותרים. גורלו נמסר בדף עד, לא ברשומה זו.",
+        "Double name and shared address support identity; birth dates conflict. His fate is reported in the testimony, not in this register."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-LodzGhetto-Laja4655056",
+    "type": "R",
+    "kind": "summary",
+    "number": "4655056",
+    "title": [
+      "לאה טוביאש · מותה ברשימת הגטו (זיהוי סביר מאוד)",
+      "Laja Tobjasz · ghetto death entry (strong identification)"
+    ],
+    "event": "1942-08-29",
+    "written": null,
+    "people": [
+      {
+        "person": "la",
+        "role": "deceased",
+        "probable": true
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski"
+    ],
+    "scan": null,
+    "source": "Yad Vashem, Łódź-Names: List of the Ghetto Inhabitants, 1940–1944 (1994); individual digital record 4655056",
+    "text": [
+      "לאה טוביאש (Tobjasz), ילידת 1885; כתובת קבועה SUD 21; בגטו Wróbla 15, דירה 4A. תאריך פטירה 29.8.1942 בגטו. רשומה 4655023 בשם Tobiasz באותה כתובת מוסרת 29.8.1885 כתאריך לידה.",
+      "Laja Tobjasz, born 1885; permanent address SUD 21, ghetto Wróbla 15 flat 4A. Reported death 29 August 1942 in the ghetto. Record 4655023 under Tobiasz at the same address gives date of birth 29 August 1885."
+    ],
+    "notes": [
+      "השערה חזקה מאוד כי זו לאה לבית וגובסקי, אשת יצחק אייזיק: שם נשוי, גיל קרוב לגיל 27 ב־1911 וכתובת משותפת זהה. אין תיעוד שם נעורים ברשימה. יום 29.8 מופיע גם בלידת הרשומה וגם בפטירה וגם בלידת יצחק; ייתכן שיבוש, חובה לאמת בכרטיס המקורי. תעודת פטירה מאוגוסט 1942 אינה בסדרת Metryki היהודית המסתיימת ביוני. מועמדת אחרת 4655022, ילידת 1888, כתובת אחרת, לא שויכה; דף עד 664011 מזהה לאה אחרת לבית שפירא, ואינו שייך לענף.",
+      "Very strong hypothesis that this is Laja née Wagowska, wife of Icek Ajzyk: married surname, age near 27 in 1911, and identical address. Maiden surname absent. 29 August appears as her birthday and death date and Icek's birthday, possibly a copying problem; check original cards. August 1942 lies beyond the Metryki Jewish-deaths series ending June. Separate 1888 candidate 4655022 has a different address, not assigned; testimony 664011 identifies a different Lea née Shapira, not this branch."
+    ],
+    "links": {
+      "יד ושם · רשומת הפטירה הדיגיטלית / death entry": "https://collections.yadvashem.org/en/names/4655056",
+      "יד ושם · רשומת גטו נוספת / additional entry": "https://collections.yadvashem.org/en/names/4655023",
+      "יד ושם · מועמדת אחרת שלא שויכה / unassigned candidate": "https://collections.yadvashem.org/en/names/4655022",
+      "יד ושם · לאה לבית שפירא (לא משויכת) / unrelated née Shapira": "https://collections.yadvashem.org/en/names/664011"
+    },
+    "related": [
+      "WA-1911-M443",
+      "WA-YV-LodzGhetto-Icek4655017",
+      "WA-YV-Tobiyash-Izchak431644",
+      "WA-1944-T111"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "המקור הדיגיטלי מבוסס על מרשם 1940–1944 שפורסם ב־1994; מועד הרישום המקורי אינו ידוע.",
+        "The digital record is derived from the 1940–1944 register published in 1994; original entry date is unknown."
+      ],
+      "evidence": [
+        "שם, גיל וכתובת משותפת תומכים בזיהוי ובזיכרון המשפחתי; המקור הדיגיטלי אינו תעודת פטירה. נדרשת ראיה לשם נעורים ולאימות התאריך.",
+        "Name, age and shared address support identity and family recollection; the digital register is not a civil death certificate. Maiden surname and date need original confirmation."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Tobiyash-Izchak431644",
+    "type": "D",
+    "kind": "testimony",
+    "number": "431644",
+    "title": [
+      "דף עד · יצחק טוביאש, בן בנימין משה ורבקה רחל",
+      "Page of Testimony · Izchak Tobiyash, son of Beniamin Moshe and Rivka Rakhel"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "it",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "wald",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź",
+      "Rawa Mazowiecka"
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski",
+      "Wald"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Page of Testimony 431644; digital transcription only",
+    "text": [
+      "הנתונים הדיגיטליים של דף העד: יצחק טוביאש, יליד 1880 בראווה מזובייצקה, בן בנימין משה ורבקה רחל, נשוי, פקיד בלודז׳. מקום פטירה גטו לודז׳; אין יום או שנה. מוסר העדות יחיאל טוביאש, יחס קרבה: קרוב משפחה.",
+      "Digitized Page of Testimony data: Izchak Tobiyash, born 1880 in Rawa Mazowiecka, son of Beniamin Moshe and Rivka Rakhel; married, clerk in Łódź. Death place the Łódź ghetto, no day or year. Submitter Yekhiel Tobiyash, relationship: relative."
+    ],
+    "notes": [
+      "שמות שני ההורים מתאימים במובהק לתעודת הנישואין 443/1911 (בנימין משה ורבקה לבית ולד). דף העד תומך בגורל בגטו אך שנת הלידה ומקום הלידה סותרים את תעודת הנישואין בנוכחות החתן (לודז׳, בן 23) ואת המרשם 1885. יש להעדיף מסמך מוקדם לפרטים אלה עד שתימצא לידה מקורית. דף העד הדיגיטלי נקרא; הצילום עצמו טרם נבדק. לא להניח שמוסר העדות היה אח ללא אימות.",
+      "Both parents’ names match marriage act 443/1911 (Benjamin Moszek and Rywka née Wald), strongly identifying him. The testimony supports death in the ghetto but conflicts with the marriage (Łódź, age 23) and 1885 register on birth. Prefer the earlier attending-party act pending an original birth record. The digital transcription was examined, not the image. Do not infer the submitter was his brother without verification."
+    ],
+    "links": {
+      "יד ושם · רשומה דיגיטלית / individual digital record": "https://collections.yadvashem.org/en/names/431644"
+    },
+    "related": [
+      "WA-1911-M443",
+      "WA-YV-LodzGhetto-Icek4655017",
+      "WA-YV-LodzGhetto-Laja4655056"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "מועד העדות ומועד המוות המדויק אינם מוצגים בתמלול; פער הזמנים לא ניתן לחישוב.",
+        "Testimony date and precise death date are not shown in the transcription; delay cannot be calculated."
+      ],
+      "evidence": [
+        "שמות שני ההורים תואמים לנישואי 443, ולכן זיהוי חזק. תאריך ומקום הלידה סותרים מקורות מוקדמים; מועד הפטירה לא מוכח.",
+        "Both parents match 443, giving a strong identification. Birth date/place conflict with earlier sources; precise death date not verified."
       ]
     }
   }
