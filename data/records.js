@@ -9571,8 +9571,8 @@ const RECORDS = [
       "Translated summary, items 17 and 19: Jankiel also called Jakub-Aron Orbach, son of Abram and Czarna née Denker, is recorded as deceased in Tomaszów Mazowiecki on 2 Oct 1942 according to item 17, but 2 Nov 1942 according to item 19. Item 17 concerns his interest in property police no. 382, mortgage register no. 212. Item 19 identifies Jakub-Aron and his wife Szajndla-Malka née Wald, daughter of Dawid and Chana née Rommer; her death is also stated as 2 Nov 1942 in Tomaszów. Both are listed as owners of the left half of property police no. 380, mortgage register no. 167. The notice concerns inheritance proceedings. The surname appears in three spellings, read here as Anerbach/Oerbach/Orbach. Item 21 records Szajndla-Malka’s brother Jakub-Majer Wald and his wife Rywka née Kalman as joint owners of the right half of the same property. Item 20 names her sister Ela Lachmanowicz née Wald, owner of the left half of a different property (police no. 321, mortgage no. 385)."
     ],
     "notes": [
-      "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות. ספר יזכור טומשוב מ־1969 מונה את יעקב אהרן אורבך (מס׳ 43) ומלכה אורבך לבית ולד (מס׳ 92) ברשימת הנספים, ובכך מחזק את זיהוים כנספי השואה. לפי מוזיאון טומשוב, פינוי הגטו וגירוש לטרבלינקה התרחשו בסוף אוקטובר ותחילת נובמבר 1942. אין הוכחה אישית ליעד הגירוש, למקום או ליום הפטירה.\n\nעדכון 25.12.2026: כיוון מחקר: משפחת ולד מופיעה גם בענף טוביאש: רבקה ולד, אם יצחק אייזיק (נישואין 443/1911). הוריה טרם זוהו; שם משפחה זהה אינו הוכחת קרבה, ואין קישור בעץ.",
-      "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history. The 1969 Tomaszów memorial book lists Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92) among Holocaust victims, corroborating their likely fate. According to the Tomaszów Museum, liquidation of the ghetto and deportation to Treblinka occurred in late October/early November 1942. No individual evidence yet establishes their destination or place or day of death.\n\nUpdate 25 Dec 2026: Research lead: the Wald surname also appears in the Tobiasz branch: Rywka Wald, mother of Icek Ajzyk (marriage 443/1911). Her parents have not been identified. The surname alone is not evidence of kinship; no tree link is made."
+      "25.12.2026: עמוד העיתון הרשמי נבדק חזותית. ההתאמה המלאה של שמות שני ההורים, שם הנעורים דנקר והעיר למרשם ולנישואי ביילה פריידלה 22/1878 מצביעה בסבירות גבוהה על אחיה. אין תעודת לידתו ואין הוכחה עצמאית לתאריך הפטירה. אין לזהות את דוד ולד עם אדם אחר בעל שם זה ללא תיעוד. קריאה חוזרת של הצילום: סעיף 17 מציין 2.10.1942 וסעיף 19 מציין 2.11.1942 לאותו יעקב אהרן. זוהי סתירה בתוך הפרסום עצמו ולא בין שני מקורות. מועד סיום הליכי הירושה נקבע ל־7.5.1947. תיקי המקרקעין מס׳ 212 ו־167 עשויים לזהות יורשים וקשרי בעלות. ספר יזכור טומשוב מ־1969 מונה את יעקב אהרן אורבך (מס׳ 43) ומלכה אורבך לבית ולד (מס׳ 92) ברשימת הנספים, ובכך מחזק את זיהוים כנספי השואה. לפי מוזיאון טומשוב, פינוי הגטו וגירוש לטרבלינקה התרחשו בסוף אוקטובר ותחילת נובמבר 1942. אין הוכחה אישית ליעד הגירוש, למקום או ליום הפטירה.\n\nעדכון 25.12.2026: כיוון מחקר: משפחת ולד מופיעה גם בענף טוביאש: רבקה ולד, אם יצחק אייזיק (נישואין 443/1911). הוריה טרם זוהו; שם משפחה זהה אינו הוכחת קרבה, ואין קישור בעץ.\n\n26.12.2026 — דפי העד 1845890 ו־1845785, שנקראו בצילום, מציינים את יעקב אהרן ושיינדלה מלכה כבני זוג והורים לעשרה ילדים; יעקב קצב. דף הבן אברהם מזהה את אביו כבן אברהם יצחק וגולדה לאה, בניגוד לשם האם צארנה לבית דנקר בהודעת 1947. לכן הזיהוי עם בעל העסק והנכס חזק, אבל קישור לאחיה של ביילה פריידלה נותר מסויג. דפי עד של הנכד מציינים טרבלינקה, אך הזמנים והמקום אינם מוכחים בתעודת פטירה.",
+      "25 Dec 2026: the official gazette page was visually examined. Matching both parents’ names, Denker maiden surname and town against the register and Bajla Frajdla’s marriage 22/1878 strongly suggests he was her brother. No birth act or independent death-date evidence has yet been found. Do not merge Dawid Wald with another person of the same name without documentation. Rereading the scan: item 17 states 2 Oct 1942 and item 19 states 2 Nov 1942 for Jakub Aron, an internal contradiction within the same publication. Closure of inheritance proceedings was scheduled for 7 May 1947. Mortgage files 212 and 167 may identify heirs and ownership history. The 1969 Tomaszów memorial book lists Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92) among Holocaust victims, corroborating their likely fate. According to the Tomaszów Museum, liquidation of the ghetto and deportation to Treblinka occurred in late October/early November 1942. No individual evidence yet establishes their destination or place or day of death.\n\nUpdate 25 Dec 2026: Research lead: the Wald surname also appears in the Tobiasz branch: Rywka Wald, mother of Icek Ajzyk (marriage 443/1911). Her parents have not been identified. The surname alone is not evidence of kinship; no tree link is made.\n\n26 Dec 2026 — Testimonies 1845890 and 1845785, visually read, name Jacob Aron and Sheindl Malka as spouses with ten children; Jacob was a butcher. Son Avraham names the father's parents as Avraham Yitzhak and Golda Lea, conflicting with Czarna née Denker in the legal notice. Identity of the butcher and property owner is strong, but his relationship as Bajla Frajdla's brother remains tentative. The grandson's testimonies report Treblinka, without a civil death act confirming date or place."
     ],
     "related": [
       "WA-Tomaszow-R312-Arbach",
@@ -9581,7 +9581,14 @@ const RECORDS = [
       "WA-1921-M247",
       "WA-1927-P4330-Orbach",
       "WA-1969-L-Orbach-Yizkor",
-      "WA-1911-M443"
+      "WA-1911-M443",
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-YV-Orbach-meir962220",
+      "WA-YV-Orbach-lea883437",
+      "WA-YV-Orbach-yeshayahu6407091",
+      "WA-YV-Orbach-moshe6407090",
+      "WA-YV-Orbach-sara1375482"
     ],
     "links": {
       "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4",
@@ -9698,11 +9705,13 @@ const RECORDS = [
     ],
     "signatures": null,
     "notes": [
-      "25.12.2026: שער הגיליון ועמוד 5 נבדקו חזותית. הארכיון הממלכתי בפיוטרקוב מזהה תיק מסחרי 48/243/0/9/9852, 1927–1936, 23 סריקות. הסריקות בתיק טרם נבדקו. ייתכן שהבעלים הוא יעקב אהרן אורבך, בן אברהם וצארנה, שנזכר בהודעת הירושה; אין שם האב, שם שני, או התאמת כתובת במקור זה, ולכן אין לקבוע זיהוי ודאי. נחוצה בדיקת תיק העסק מול תיקי המקרקעין 167 ו־212. השנה 1897 מתייחסת לפתיחת העסק, לא בהכרח לתחילת בעלותו של יעקב.",
-      "25 Dec 2026: issue cover and page 5 visually checked. The state archive in Piotrków identifies commercial file 48/243/0/9/9852, 1927–1936, 23 scans; these scans have not been examined. The proprietor may be Jakub Aron Orbach, son of Abram and Czarna, mentioned in the inheritance notice; this source lacks a father's name, second given name or corroborating address, so the identification remains unproved. Compare business file with mortgage files 167 and 212. 1897 dates the business establishment, not necessarily the start of Jakub's ownership."
+      "25.12.2026: שער הגיליון ועמוד 5 נבדקו חזותית. הארכיון הממלכתי בפיוטרקוב מזהה תיק מסחרי 48/243/0/9/9852, 1927–1936, 23 סריקות. הסריקות בתיק טרם נבדקו. ייתכן שהבעלים הוא יעקב אהרן אורבך, בן אברהם וצארנה, שנזכר בהודעת הירושה; אין שם האב, שם שני, או התאמת כתובת במקור זה, ולכן אין לקבוע זיהוי ודאי. נחוצה בדיקת תיק העסק מול תיקי המקרקעין 167 ו־212. השנה 1897 מתייחסת לפתיחת העסק, לא בהכרח לתחילת בעלותו של יעקב.\n\n26.12.2026 — שני דפי עד 1845890 ו־6407092 מעידים על יעקב אהרן אורבך כקצב בטומשוב, דבר המחזק מאוד את זיהוי בעל העסק, בנוסף לשם ולעיר. עדיין אין תעודה המחברת את כתובת העסק לנכס.",
+      "25 Dec 2026: issue cover and page 5 visually checked. The state archive in Piotrków identifies commercial file 48/243/0/9/9852, 1927–1936, 23 scans; these scans have not been examined. The proprietor may be Jakub Aron Orbach, son of Abram and Czarna, mentioned in the inheritance notice; this source lacks a father's name, second given name or corroborating address, so the identification remains unproved. Compare business file with mortgage files 167 and 212. 1897 dates the business establishment, not necessarily the start of Jakub's ownership.\n\n26 Dec 2026 — Two testimonies 1845890 and 6407092 identify Jacob Aron as a butcher in Tomaszów, strongly corroborating the business identification in addition to name and town. No document connects the business address to the property yet."
     ],
     "related": [
-      "WA-1947-A19-Orbach"
+      "WA-1947-A19-Orbach",
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785"
     ],
     "links": {
       "פרסום רשמי · עמ׳ 5 / official notice p. 5": "https://jbc.bj.uj.edu.pl/Content/431116/PDF/NDIGCZAS019313_67785327.pdf#page=5",
@@ -9770,11 +9779,18 @@ const RECORDS = [
       "The victims list includes Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92). Other Orbach entries include Jakob (91), Malka (44) and repeated names Golda Lea, Meir, Mosze, Jeszayahu and Sara. The number sequences 43–49 and 91–97 may reflect duplicate submissions for a family, but do not establish parentage or any family relationship; do not link the others as children without suitable evidence."
     ],
     "notes": [
-      "25.12.2026: תעתיק דיגיטלי של רשימת ההנצחה, בה חברי הקהילה מסרו שמות קרובים וחברים; ספר 1969 מאוחר ואינו תעודת פטירה. ההתאמה של שמו הכפול של יעקב אהרן ושל שמה של מלכה לבית ולד, עם העיר, להודעה הרשמית מ־1947 מחזקת באופן משמעותי את הזיהוי. הרשימה אינה מספקת תאריך או מקום פטירה אישיים.",
-      "25 Dec 2026: digital transcription of a memorial list compiled from relatives and friends of victims. The 1969 book is retrospective, not a death certificate. The matching double given name of Jakob Aharon and Malka’s maiden name Wald, in the same town, significantly corroborate the 1947 official notice. The list does not give individual death dates or locations."
+      "25.12.2026: תעתיק דיגיטלי של רשימת ההנצחה, בה חברי הקהילה מסרו שמות קרובים וחברים; ספר 1969 מאוחר ואינו תעודת פטירה. ההתאמה של שמו הכפול של יעקב אהרן ושל שמה של מלכה לבית ולד, עם העיר, להודעה הרשמית מ־1947 מחזקת באופן משמעותי את הזיהוי. הרשימה אינה מספקת תאריך או מקום פטירה אישיים.\n\n26.12.2026 — דפי העד של אברהם ויונה אורבך מזהים מילולית את ההורים של מאיר, ישעיהו, משה, שרה וגולדה לאה (לגולדה סתירה בשם האב השני). בכך נפתרה שאלת הקרבה ברשימת הספר ביחס לחמישה שמות; עשרה ילדים בדפי ההורים, והאחרים דורשים איתור. אין לקבוע תאריכי לידה לפי גילי דפי העד ללא תעודות.",
+      "25 Dec 2026: digital transcription of a memorial list compiled from relatives and friends of victims. The 1969 book is retrospective, not a death certificate. The matching double given name of Jakob Aharon and Malka’s maiden name Wald, in the same town, significantly corroborate the 1947 official notice. The list does not give individual death dates or locations.\n\n26 Dec 2026 — Avraham and Yona Auerbach's testimonies explicitly identify parents of Meir, Yeshayahu, Moshe, Sara and Golda Lea (Golda has a discrepancy in her father's second name). This clarifies the relationships of five names in the memorial list. The parents' forms report ten children; others need research. Do not infer precise birth dates from ages without records."
     ],
     "related": [
-      "WA-1947-A19-Orbach"
+      "WA-1947-A19-Orbach",
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-YV-Orbach-meir962220",
+      "WA-YV-Orbach-lea883437",
+      "WA-YV-Orbach-yeshayahu6407091",
+      "WA-YV-Orbach-moshe6407090",
+      "WA-YV-Orbach-sara1375482"
     ],
     "links": {
       "רשימת הנספים בספר יזכור / victims list": "https://www.jewishgen.org/yizkor/Tomaszow/tom629.html",
@@ -14971,6 +14987,555 @@ const RECORDS = [
       "evidence": [
         "שמות שני ההורים תואמים לנישואי 443, ולכן זיהוי חזק. תאריך ומקום הלידה סותרים מקורות מוקדמים; מועד הפטירה לא מוכח.",
         "Both parents match 443, giving a strong identification. Birth date/place conflict with earlier sources; precise death date not verified."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-Jacob1845890",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1845890, 6407092",
+    "title": [
+      "דפי עד · יעקב אהרן אורבך, קצב בטומשוב",
+      "Pages of Testimony · Jacob Aron Auerbach, butcher in Tomaszów"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-jakub-aron",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "v",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 1845890, 6407092",
+    "text": [
+      "בדף העד 1845890 שמסר אברהם אורבך, בן יעקב אהרן, נרשם אביו יליד 1876 בטומשוב מזובייצקה, קצב, בן אברהם יצחק וגולדה לאה, נשוי לשיינדל מלכה ולד ואב לעשרה ילדים; גיל 66 לפי כתב היד, מועד ומקום הפטירה אינם ידועים למוסר. בדף נוסף 6407092 של נכדו יונה אורבך מופיע השם אהרן יעקב, קצב יליד טומשוב, שנרצח בטרבלינקה.",
+      "On testimony 1845890 by his son Avraham Auerbach, Jacob Aron is recorded born in 1876 in Tomaszów Mazowiecki, a butcher, son of Avraham Yitzhak and Golda Lea, husband of Sheindl Malka Wald and father of ten children; age 66 in the handwriting, date and place of death unknown to this submitter. Additional testimony 6407092 from his grandson Yona gives Aharon Yaakov, a butcher born in Tomaszów, murdered in Treblinka."
+    ],
+    "notes": [
+      "צילום 1845890 נקרא חזותית. שם כפול, שם רעיה, העיר והמקצוע מצטרפים להודעת ירושה 1947, דף עסק 1927 וספר 1969; זיהוי חזק ביותר של יעקב אהרן עצמו. אך דף העד סותר את שם האם צארנה לבית דנקר שבהודעת הירושה; אין להחליף או לשייך אם אחרת ללא תעודת לידה. לפיכך הקשר כאח של ביילה פריידלה עדיין השערה חזקה ולא ודאות. העדויות שונות לגבי מקום המוות; העובדה שאברהם לא ידע אינה מפריכה את עדות הנכד, אך אינה הוכחת מקום/יום פטירה. עשרה ילדים הוא נתון ישיר בדף העד, לא אומדן לפי רשימת הנספים.",
+      "Image 1845890 was visually read. The double name, spouse, town and occupation agree with the 1947 legal notice, 1927 business notice and 1969 memorial list; very strong identity of Jacob Aron himself. But the mother's name conflicts with Czarna née Denker in the inheritance notice. Do not replace or identify a different mother without a birth record. His relationship as Bajla Frajdla’s brother remains a strong hypothesis rather than established. The testimonies differ on death location; Avraham's lack of knowledge does not refute his grandson's account but is not proof of date/place. Ten children is a direct report, not a count inferred from the memorial list."
+    ],
+    "links": {
+      "יד ושם · דף עד 1845890 / Page of Testimony": "https://collections.yadvashem.org/en/names/1845890",
+      "יד ושם · דף עד 6407092 / Page of Testimony": "https://collections.yadvashem.org/en/names/6407092"
+    },
+    "related": [
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor",
+      "WA-1927-P4330-Orbach",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-YV-Orbach-meir962220",
+      "WA-YV-Orbach-lea883437",
+      "WA-YV-Orbach-yeshayahu6407091",
+      "WA-YV-Orbach-moshe6407090",
+      "WA-YV-Orbach-sara1375482"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "דף העד 1845890 נמסר ככל הנראה ב־26.11.1955 (קריאה מסויגת), כ־13 שנים לאחר 1942. יום פטירה לא נמסר.",
+        "Testimony 1845890 appears dated 26 Nov 1955 (tentative reading), about 13 years after 1942. No exact death date."
+      ],
+      "evidence": [
+        "צילום 1845890 נקרא חזותית. שם כפול, שם רעיה, העיר והמקצוע מצטרפים להודעת ירושה 1947, דף עסק 1927 וספר 1969; זיהוי חזק ביותר של יעקב אהרן עצמו. אך דף העד סותר את שם האם צארנה לבית דנקר שבהודעת הירושה; אין להחליף או לשייך אם אחרת ללא תעודת לידה. לפיכך הקשר כאח של ביילה פריידלה עדיין השערה חזקה ולא ודאות. העדויות שונות לגבי מקום המוות; העובדה שאברהם לא ידע אינה מפריכה את עדות הנכד, אך אינה הוכחת מקום/יום פטירה. עשרה ילדים הוא נתון ישיר בדף העד, לא אומדן לפי רשימת הנספים.",
+        "Image 1845890 was visually read. The double name, spouse, town and occupation agree with the 1947 legal notice, 1927 business notice and 1969 memorial list; very strong identity of Jacob Aron himself. But the mother's name conflicts with Czarna née Denker in the inheritance notice. Do not replace or identify a different mother without a birth record. His relationship as Bajla Frajdla’s brother remains a strong hypothesis rather than established. The testimonies differ on death location; Avraham's lack of knowledge does not refute his grandson's account but is not proof of date/place. Ten children is a direct report, not a count inferred from the memorial list."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-Malka1845785",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1845785, 961067",
+    "title": [
+      "דפי עד · שיינדלה מלכה אורבך לבית ולד",
+      "Pages of Testimony · Scheindl Malka Auerbach née Wald"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-szajndla",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "orbach-jakub-aron",
+        "role": "v",
+        "probable": false
+      },
+      {
+        "person": "wald-dawid-1947",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "rommer-chana",
+        "role": "m",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 1845785, 961067",
+    "text": [
+      "אברהם אורבך מסר שדף העד 1845785 הוא על אמו שיינדלה מלכה, ילידת 1869 בטומשוב מזובייצקה, בת נפתלי דוד וחנה, עקרת בית, אשת יעקב אהרן ואם לעשרה ילדים. בכתב היד נרשם שם נעורים ולד (התמלול הממוחשב מקריא Wolf/Volf), ומקום המוות לא נמסר בבירור. דף נוסף 961067 מאת נכדה יונה מציין מלכה אורבך, מקום לידה טומשוב (המקום הדיגיטלי סווג כטומשוב לובלסקי), נספתה בטרבלינקה.",
+      "Avraham Auerbach reported his mother Scheindl Malka in 1845785, born 1869 in Tomaszów Mazowiecki, daughter of Naftali David and Chana, housewife, wife of Jacob Aron and mother of ten children. The handwritten maiden surname reads Wald (the machine transcription gives Wolf/Volf); death location not clearly stated. Additional testimony 961067 by grandson Yona gives Malka Auerbach, born Tomaszów (digital place resolves to Tomaszów Lubelski), murdered in Treblinka."
+    ],
+    "notes": [
+      "צילום 1845785 נקרא חזותית, לרבות עשרה ילדים ושם הבעל. הודעת ירושה 1947 נותנת דוד וחנה לבית רומר, ולד; דף העד אינו נותן שם נעורים של האם. גם דף הבן על ישעיהו 1845898 מציין במפורש Wald/Vald. שילוב שם כפול, שני שמות ההורים, בן הזוג והעיר מחזק מאוד את הזיהוי למרות פער התעתיק. לא להכריע במקום וביום הפטירה מתוך הודעה משפטית ודפי עד מאוחרים בלבד.",
+      "Image 1845785 was visually read, including ten children and husband's name. The 1947 notice gives Dawid and Chana née Rommer, Wald; her testimony omits mother's maiden surname. Son's testimony on Shiye 1845898 explicitly gives Wald/Vald. Two names, both parents, spouse and town strongly support identity despite the transcription difference. Do not settle place/date of death based only on the legal notice and later testimonies."
+    ],
+    "links": {
+      "יד ושם · דף עד 1845785 / Page of Testimony": "https://collections.yadvashem.org/en/names/1845785",
+      "יד ושם · דף עד 961067 / Page of Testimony": "https://collections.yadvashem.org/en/names/961067",
+      "יד ושם · דף עד 1845898 / Page of Testimony": "https://collections.yadvashem.org/en/names/1845898"
+    },
+    "related": [
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor",
+      "WA-1927-P4330-Orbach",
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-meir962220",
+      "WA-YV-Orbach-lea883437",
+      "WA-YV-Orbach-yeshayahu6407091",
+      "WA-YV-Orbach-moshe6407090",
+      "WA-YV-Orbach-sara1375482"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "הדפים מאוחרים, מועד מסירה מדויק לא אומת; מועד הפטירה 2.11.1942 מופיע בהודעה משפטית בלבד.",
+        "Retrospective forms; exact submission dates not verified. The 2 Nov 1942 death date appears only in the legal notice."
+      ],
+      "evidence": [
+        "צילום 1845785 נקרא חזותית, לרבות עשרה ילדים ושם הבעל. הודעת ירושה 1947 נותנת דוד וחנה לבית רומר, ולד; דף העד אינו נותן שם נעורים של האם. גם דף הבן על ישעיהו 1845898 מציין במפורש Wald/Vald. שילוב שם כפול, שני שמות ההורים, בן הזוג והעיר מחזק מאוד את הזיהוי למרות פער התעתיק. לא להכריע במקום וביום הפטירה מתוך הודעה משפטית ודפי עד מאוחרים בלבד.",
+        "Image 1845785 was visually read, including ten children and husband's name. The 1947 notice gives Dawid and Chana née Rommer, Wald; her testimony omits mother's maiden surname. Son's testimony on Shiye 1845898 explicitly gives Wald/Vald. Two names, both parents, spouse and town strongly support identity despite the transcription difference. Do not settle place/date of death based only on the legal notice and later testimonies."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-meir962220",
+    "type": "D",
+    "kind": "testimony",
+    "number": "962220, 1375483",
+    "title": [
+      "דפי עד · מאיר אורבך",
+      "Page(s) of Testimony · Meir Auerbach"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-meir",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "orbach-jakub-aron",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 962220, 1375483",
+    "text": [
+      "דף 962220 של נכד יונה מזהה בן יעקב אהרן ומלכה, יליד טומשוב; דף 1375483 של האח אברהם: בן יעקב אהרן ושיינדלה מלכה, נשוי, קצב, בן 53. מקום הפטירה בעדות יונה טרבלינקה, בעדות אברהם ברגן בלזן.",
+      "Yona's testimony 962220 identifies son of Jacob Aron and Malka, born Tomaszów. Brother Avraham's testimony 1375483 gives son of Jacob Aron and Sheindl Malka, married, butcher, age 53. Yona reports Treblinka, Avraham Bergen-Belsen."
+    ],
+    "notes": [
+      "שני מוסרי עדות קרובים נותנים אותם הורים ועיר, אך מקומות פטירה סותרים. גיל 53 ב־1942 יוצר גיל אב צעיר מאוד לפי 1876; אין להסיק שנת לידה ללא מקור. השם מופיע גם בספר יזכור.",
+      "Two related submitters name the same parents and town, but disagree on place of death. Age 53 in 1942 would imply a very young father if born 1876; do not infer a birth year. The name also appears in the memorial book."
+    ],
+    "links": {
+      "יד ושם · דף עד 962220 / Page of Testimony": "https://collections.yadvashem.org/en/names/962220",
+      "יד ושם · דף עד 1375483 / Page of Testimony": "https://collections.yadvashem.org/en/names/1375483"
+    },
+    "related": [
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "orbach-jakub-aron",
+          "orbach-szajndla"
+        ],
+        "children": [
+          "orbach-meir"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד מאוחר; מועד העדות המדויק לא אומת, אין תאריך פטירה מדויק.",
+        "Retrospective testimony; exact submission and death dates not verified."
+      ],
+      "evidence": [
+        "שני מוסרי עדות קרובים נותנים אותם הורים ועיר, אך מקומות פטירה סותרים. גיל 53 ב־1942 יוצר גיל אב צעיר מאוד לפי 1876; אין להסיק שנת לידה ללא מקור. השם מופיע גם בספר יזכור.",
+        "Two related submitters name the same parents and town, but disagree on place of death. Age 53 in 1942 would imply a very young father if born 1876; do not infer a birth year. The name also appears in the memorial book."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-lea883437",
+    "type": "D",
+    "kind": "testimony",
+    "number": "883437, 1826220",
+    "title": [
+      "דפי עד · גולדה לאה אורבך",
+      "Page(s) of Testimony · Golda Lea Auerbach"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-golda-lea",
+        "role": "deceased",
+        "probable": true
+      },
+      {
+        "person": "orbach-jakub-aron",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "m",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 883437, 1826220",
+    "text": [
+      "יונה מסר על דודתו גולדה לאה, בת יעקב אהרן ומלכה, ילידת טומשוב ונספתה בטרבלינקה. אברהם מסר על אחותו גולדה לאה אורבך/ברייטשטיין, בת יעקב אליהו ושיינדלה מלכה, נשואה למרדכי, בת 55.",
+      "Yona named his aunt Golda Lea, daughter of Jacob Aron and Malka, born Tomaszów and murdered in Treblinka. Avraham named his sister Golda Lea Auerbach/Breitshtein, daughter of Jacob Eliyahu and Sheindl Malka, married to Mordechai, age 55."
+    ],
+    "notes": [
+      "אותו שם כפול, אותה אם, עיר וקרבה לשני מוסרים מחזקים זיהוי, אבל שם האב השני אהרן לעומת אליהו וגיל 55 יוצרים סתירה; שם ברייטשטיין והבעל נרשמים כמועמדים ולא נוצר פרופיל נוסף בלי תעודת נישואין.",
+      "Same double name, mother, town and familial relationships support identification, but father's second name Aron versus Eliyahu and age 55 conflict. Breitshtein surname and husband remain candidates, not a new linked person without marriage documentation."
+    ],
+    "links": {
+      "יד ושם · דף עד 883437 / Page of Testimony": "https://collections.yadvashem.org/en/names/883437",
+      "יד ושם · דף עד 1826220 / Page of Testimony": "https://collections.yadvashem.org/en/names/1826220"
+    },
+    "related": [
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "orbach-jakub-aron",
+          "orbach-szajndla"
+        ],
+        "children": [
+          "orbach-golda-lea"
+        ],
+        "probable": true
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד מאוחר; מועד העדות המדויק לא אומת, אין תאריך פטירה מדויק.",
+        "Retrospective testimony; exact submission and death dates not verified."
+      ],
+      "evidence": [
+        "אותו שם כפול, אותה אם, עיר וקרבה לשני מוסרים מחזקים זיהוי, אבל שם האב השני אהרן לעומת אליהו וגיל 55 יוצרים סתירה; שם ברייטשטיין והבעל נרשמים כמועמדים ולא נוצר פרופיל נוסף בלי תעודת נישואין.",
+        "Same double name, mother, town and familial relationships support identification, but father's second name Aron versus Eliyahu and age 55 conflict. Breitshtein surname and husband remain candidates, not a new linked person without marriage documentation."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-yeshayahu6407091",
+    "type": "D",
+    "kind": "testimony",
+    "number": "6407091, 1845898",
+    "title": [
+      "דפי עד · ישעיהו אורבך",
+      "Page(s) of Testimony · Yeshayahu Auerbach"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-yeshayahu",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "orbach-jakub-aron",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 6407091, 1845898",
+    "text": [
+      "יונה מעיד על דודו ישעיהו, בן אהרן יעקב ומלכה, יליד טומשוב, נספה בטרבלינקה. אברהם מעיד על אחיו שייע (Schaja/Shiye), בן יעקב אהרן ושיינדלה מלכה לבית ולד, בן 46, תושב טומשוב.",
+      "Yona testifies about uncle Yeshayahu, son of Aron Jacob and Malka, born Tomaszów and murdered in Treblinka. Avraham reports brother Schaja/Shiye, son of Jacob Aron and Sheindl Malka née Wald, age 46, resident of Tomaszów."
+    ],
+    "notes": [
+      "השם העברי ישעיהו תואם את שייע; שם האם המלא כולל ולד בדף אברהם. שני הדפים ורשימת היזכור תומכים בקשר משפחתי; אין תאריך פטירה מדויק.",
+      "Yeshayahu corresponds to Shiye; Avraham's page gives the full maternal name including Wald. The two testimonies and memorial list support the relationship; exact death date unknown."
+    ],
+    "links": {
+      "יד ושם · דף עד 6407091 / Page of Testimony": "https://collections.yadvashem.org/en/names/6407091",
+      "יד ושם · דף עד 1845898 / Page of Testimony": "https://collections.yadvashem.org/en/names/1845898"
+    },
+    "related": [
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "orbach-jakub-aron",
+          "orbach-szajndla"
+        ],
+        "children": [
+          "orbach-yeshayahu"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד מאוחר; מועד העדות המדויק לא אומת, אין תאריך פטירה מדויק.",
+        "Retrospective testimony; exact submission and death dates not verified."
+      ],
+      "evidence": [
+        "השם העברי ישעיהו תואם את שייע; שם האם המלא כולל ולד בדף אברהם. שני הדפים ורשימת היזכור תומכים בקשר משפחתי; אין תאריך פטירה מדויק.",
+        "Yeshayahu corresponds to Shiye; Avraham's page gives the full maternal name including Wald. The two testimonies and memorial list support the relationship; exact death date unknown."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-moshe6407090",
+    "type": "D",
+    "kind": "testimony",
+    "number": "6407090",
+    "title": [
+      "דפי עד · משה אורבך",
+      "Page(s) of Testimony · Moshe Auerbach"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-moshe",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "orbach-jakub-aron",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 6407090",
+    "text": [
+      "דף העד של יונה על דודו משה אורבך, יליד טומשוב מזובייצקה, בן אהרן יעקב ומלכה, נרצח בטרבלינקה.",
+      "Yona's testimony on uncle Moshe Orbach, born Tomaszów Mazowiecki, son of Aron Jacob and Malka, murdered in Treblinka."
+    ],
+    "notes": [
+      "הורות מפורשת בדף העד; השם מופיע גם לצד ההורים ושאר הילדים בספר יזכור, אך מדובר במקורות מאוחרים. אין שנת לידה או תאריך פטירה.",
+      "Explicit parentage in the testimony; the name also appears alongside the parents and other children in the memorial book, but both are later sources. No birth year or death date."
+    ],
+    "links": {
+      "יד ושם · דף עד 6407090 / Page of Testimony": "https://collections.yadvashem.org/en/names/6407090"
+    },
+    "related": [
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "orbach-jakub-aron",
+          "orbach-szajndla"
+        ],
+        "children": [
+          "orbach-moshe"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד מאוחר; מועד העדות המדויק לא אומת, אין תאריך פטירה מדויק.",
+        "Retrospective testimony; exact submission and death dates not verified."
+      ],
+      "evidence": [
+        "הורות מפורשת בדף העד; השם מופיע גם לצד ההורים ושאר הילדים בספר יזכור, אך מדובר במקורות מאוחרים. אין שנת לידה או תאריך פטירה.",
+        "Explicit parentage in the testimony; the name also appears alongside the parents and other children in the memorial book, but both are later sources. No birth year or death date."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Orbach-sara1375482",
+    "type": "D",
+    "kind": "testimony",
+    "number": "1375482, 6407093",
+    "title": [
+      "דפי עד · שרה אורבך",
+      "Page(s) of Testimony · Sara Auerbach"
+    ],
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-sara",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "orbach-jakub-aron",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Auerbach",
+      "Wald"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "scan": null,
+    "source": "Yad Vashem Pages of Testimony, individual item(s) 1375482, 6407093",
+    "text": [
+      "אברהם מסר על אחותו שרה, בת יעקב אהרן ושיינדלה מלכה, ילידת טומשוב, נשואה, בת 41. יונה מסר על דודתו שרה, בת אהרן יעקב ומלכה, נספתה בטרבלינקה. שני הדפים מקובצים בעמוד יד ושם 13755516.",
+      "Avraham testified about his married sister Sara, daughter of Jacob Aron and Sheindl Malka, born Tomaszów, age 41. Yona testified about aunt Sara, daughter of Aron Jacob and Malka, murdered in Treblinka. Both forms are grouped on Yad Vashem page 13755516."
+    ],
+    "notes": [
+      "שני מוסרים מציינים אותה הורות; תואם שם בספר יזכור. בן זוג אינו מזוהה ולא ידוע יום פטירה מדויק.",
+      "Two submitters identify the same parents; name agrees with the memorial list. Spouse is unidentified and exact death date unknown."
+    ],
+    "links": {
+      "יד ושם · דף עד 13755516 / Page of Testimony": "https://collections.yadvashem.org/en/names/13755516",
+      "יד ושם · דף עד 1375482 / Page of Testimony": "https://collections.yadvashem.org/en/names/1375482",
+      "יד ושם · דף עד 6407093 / Page of Testimony": "https://collections.yadvashem.org/en/names/6407093"
+    },
+    "related": [
+      "WA-YV-Orbach-Jacob1845890",
+      "WA-YV-Orbach-Malka1845785",
+      "WA-1947-A19-Orbach",
+      "WA-1969-L-Orbach-Yizkor"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "orbach-jakub-aron",
+          "orbach-szajndla"
+        ],
+        "children": [
+          "orbach-sara"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "דף עד מאוחר; מועד העדות המדויק לא אומת, אין תאריך פטירה מדויק.",
+        "Retrospective testimony; exact submission and death dates not verified."
+      ],
+      "evidence": [
+        "שני מוסרים מציינים אותה הורות; תואם שם בספר יזכור. בן זוג אינו מזוהה ולא ידוע יום פטירה מדויק.",
+        "Two submitters identify the same parents; name agrees with the memorial list. Spouse is unidentified and exact death date unknown."
       ]
     }
   }
