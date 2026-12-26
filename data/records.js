@@ -17240,7 +17240,6 @@ const RECORDS = [
     "signatures": null,
     "transcript": null,
     "places": [
-      "Łódź",
       "Tomaszów Mazowiecki"
     ],
     "families": [
@@ -17264,7 +17263,7 @@ const RECORDS = [
     "type": "B",
     "kind": "excerpt",
     "number": "319",
-    "event": "1881-12-27",
+    "event": "1881-12-27?",
     "written": "1882-09-24",
     "years": [
       "1881",
@@ -17327,7 +17326,6 @@ const RECORDS = [
     "signatures": null,
     "transcript": null,
     "places": [
-      "Łódź",
       "Tomaszów Mazowiecki"
     ],
     "families": [
