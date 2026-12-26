@@ -19991,15 +19991,17 @@ const RECORDS = [
       "The heading reads Mordechai Yosef Wagowski. Remaining inscription is weathered; no full transcription yet. Jug and basin beside a bookcase."
     ],
     "notes": [
-      "השם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.",
-      "Double name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone."
+      "השם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.\n\n26.12.2026: פענוח חוזר לאחר הגברת ניגודיות: ״מרדכי יוסף וואגאווסקי״; ״פ״נ / אבינו היקר עטרת ראשנו / איש ... נכבד ומהולל / ...״; נראה גם ״הגה בתורה״, אולם ההמשך ושורת התאריך שחוקים. לא הושלם תעתיק. לפי תעודת 598/1921 נפטר ב־21.4.1921, י״ג בניסן תרפ״א (המרה, לא קריאה מן המצבה).",
+      "Double name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone.\n\n26.12.2026: Rereading after contrast enhancement: 'Mordechai Yosef Wagowski'; 'Here lies / our dear father, crown of our heads / a man … esteemed and praised / …'; also apparently 'studied Torah', but remaining text and date line are weathered. No full transcription. Act 598/1921 gives 21 Apr 1921, 13 Nisan 5681 (conversion, not a reading from the stone)."
     ],
     "related": [
       "WA-1921-D598",
       "WA-26-R12",
       "WA-grave-Wagowski-Pinkus"
     ],
-    "links": {},
+    "links": {
+      "Hebcal · Hebrew date conversion": "https://www.hebcal.com/hebcal?D=on&c=off&d=on&geo=zip&i=off&maj=on&mf=on&min=on&mod=on&nx=on&s=on&set=on&ss=on&v=1&year=1921&yt=G"
+    },
     "transcript": null,
     "relations": [],
     "scanCredit": [
@@ -20017,8 +20019,8 @@ const RECORDS = [
         "Photograph and erection dates unknown; supplied 26 Dec 2026."
       ],
       "evidence": [
-        "השם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.",
-        "Double name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone."
+        "השם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.\n\nפענוח חוזר לאחר הגברת ניגודיות: ״מרדכי יוסף וואגאווסקי״; ״פ״נ / אבינו היקר עטרת ראשנו / איש ... נכבד ומהולל / ...״; נראה גם ״הגה בתורה״, אולם ההמשך ושורת התאריך שחוקים. לא הושלם תעתיק. לפי תעודת 598/1921 נפטר ב־21.4.1921, י״ג בניסן תרפ״א (המרה, לא קריאה מן המצבה).",
+        "Double name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone.\n\nRereading after contrast enhancement: 'Mordechai Yosef Wagowski'; 'Here lies / our dear father, crown of our heads / a man … esteemed and praised / …'; also apparently 'studied Torah', but remaining text and date line are weathered. No full transcription. Act 598/1921 gives 21 Apr 1921, 13 Nisan 5681 (conversion, not a reading from the stone)."
       ]
     }
   },
@@ -20057,15 +20059,17 @@ const RECORDS = [
       "Family identifies the photograph as Pinkus Majer's gravestone. The given names are partly visible; lettering is mostly weathered. Jug and basin ornament."
     ],
     "notes": [
-      "נראה צמוד למצבת מרדכי יוסף, אחיו. תאריך הפטירה המוצג 3.9.1898 נלקח ממרשם 664, לא מהכיתוב על האבן. נדרש תצלום חד יותר לקריאה עצמאית מלאה.",
-      "Appears next to his brother Mordka Josef’s stone. Displayed death date 3 Sep 1898 comes from register 664, not from the carved inscription. A sharper image is needed for a complete independent reading."
+      "נראה צמוד למצבת מרדכי יוסף, אחיו. תאריך הפטירה המוצג 3.9.1898 נלקח ממרשם 664, לא מהכיתוב על האבן. נדרש תצלום חד יותר לקריאה עצמאית מלאה.\n\n26.12.2026: פענוח חוזר לאחר הגברת ניגודיות: ״רך בשנים הלך לעולמו / מ׳ פנחס מאיר ב״ר / [נראה יצחק ... ז״ל, קריאה מסויגת] / וואגאווסקי / ... אלול תרנ״ח ...״. התאריך מהמרשם 3.9.1898 מקביל לט״ז באלול תרנ״ח; היום על האבן אינו קריא דיו לאימות עצמאי. הביטוי רך בשנים מתאים לגיל 43 לפי המרשם.",
+      "Appears next to his brother Mordka Josef’s stone. Displayed death date 3 Sep 1898 comes from register 664, not from the carved inscription. A sharper image is needed for a complete independent reading.\n\n26.12.2026: Rereading after contrast enhancement: 'Young in years he went to his eternal home / Mr Pinkhas Meir son of R. / [apparently Yitzhak … of blessed memory, uncertain] / Wagowski / … Elul 5658 …'. Register death date 3 Sep 1898 corresponds to 16 Elul 5658; day on stone not clear enough for independent confirmation. 'Young in years' fits age 43 according to the register."
     ],
     "related": [
       "WA-78-R664",
       "WA-9893-R353",
       "WA-grave-Wagowski-Mordechai"
     ],
-    "links": {},
+    "links": {
+      "Hebcal · Hebrew date conversion": "https://www.hebcal.com/converter?g2h=1&gd=3&gm=9&gy=1898"
+    },
     "transcript": null,
     "relations": [],
     "scanCredit": [
@@ -20083,8 +20087,8 @@ const RECORDS = [
         "Photograph and erection dates unknown; supplied 26 Dec 2026."
       ],
       "evidence": [
-        "נראה צמוד למצבת מרדכי יוסף, אחיו. תאריך הפטירה המוצג 3.9.1898 נלקח ממרשם 664, לא מהכיתוב על האבן. נדרש תצלום חד יותר לקריאה עצמאית מלאה.",
-        "Appears next to his brother Mordka Josef’s stone. Displayed death date 3 Sep 1898 comes from register 664, not from the carved inscription. A sharper image is needed for a complete independent reading."
+        "נראה צמוד למצבת מרדכי יוסף, אחיו. תאריך הפטירה המוצג 3.9.1898 נלקח ממרשם 664, לא מהכיתוב על האבן. נדרש תצלום חד יותר לקריאה עצמאית מלאה.\n\nפענוח חוזר לאחר הגברת ניגודיות: ״רך בשנים הלך לעולמו / מ׳ פנחס מאיר ב״ר / [נראה יצחק ... ז״ל, קריאה מסויגת] / וואגאווסקי / ... אלול תרנ״ח ...״. התאריך מהמרשם 3.9.1898 מקביל לט״ז באלול תרנ״ח; היום על האבן אינו קריא דיו לאימות עצמאי. הביטוי רך בשנים מתאים לגיל 43 לפי המרשם.",
+        "Appears next to his brother Mordka Josef’s stone. Displayed death date 3 Sep 1898 comes from register 664, not from the carved inscription. A sharper image is needed for a complete independent reading.\n\nRereading after contrast enhancement: 'Young in years he went to his eternal home / Mr Pinkhas Meir son of R. / [apparently Yitzhak … of blessed memory, uncertain] / Wagowski / … Elul 5658 …'. Register death date 3 Sep 1898 corresponds to 16 Elul 5658; day on stone not clear enough for independent confirmation. 'Young in years' fits age 43 according to the register."
       ]
     }
   },
@@ -20123,13 +20127,15 @@ const RECORDS = [
       "Photograph supplied as ‘grave of Abraham Herz Wagowski.’ Dark and worn lettering prevents reliable independent transcription at present."
     ],
     "notes": [
-      "ייחוס לפי שם הקובץ וזיהוי המשפחה, לא אימות עצמאי של הכתובת. תאריך הפטירה 14.8.1894 לפי מרשם 353; שם האב במרשם סותר את הייחוס המשפחתי לאייזיק. אין להסיק מן הצילום על ההורות.",
-      "Attribution based on family identification and filename, not independently verified inscription. Death date 14 Aug 1894 from register 353; father’s name there conflicts with family attribution to Eyzyk. Photograph does not resolve parentage."
+      "ייחוס לפי שם הקובץ וזיהוי המשפחה, לא אימות עצמאי של הכתובת. תאריך הפטירה 14.8.1894 לפי מרשם 353; שם האב במרשם סותר את הייחוס המשפחתי לאייזיק. אין להסיק מן הצילום על ההורות.\n\n26.12.2026: פענוח חוזר: לאחר הגברת ניגודיות עולה אפשרות שנכתב ״... אב תרנ״ד״, אך לא ניתן לאשר את היום, השם המלא ושם האב באופן עצמאי. 14.8.1894 במרשם 353 הוא י״ב באב תרנ״ד. קנקן וקערה מופיעים גם על מצבה זו. הזיהוי המשפחתי כבן אייזיק נותר מסויג: במרשם 353 אברם הרש בן יעקב ופייגה בלומנשטיין, בעוד פנחס ומרדכי בני אייזיק ופייגה; ייתכן שנפלה שגיאה בשם האב, אך אין די ראיה לקבוע אם אח או קרוב אחר.",
+      "Attribution based on family identification and filename, not independently verified inscription. Death date 14 Aug 1894 from register 353; father’s name there conflicts with family attribution to Eyzyk. Photograph does not resolve parentage.\n\n26.12.2026: Rereading: contrast enhancement suggests '… Av 5654', but the day, full name and father's name cannot be confirmed independently. 14 Aug 1894 in register 353 corresponds to 12 Av 5654. Jug and basin also appear on this stone. Family attribution to Eyzyk remains tentative: register 353 lists Abram Hersz as son of Jakub and Fajga Blumenstein, whereas Pinkus and Mordka are sons of Eyzyk and Fajga; a clerical error is possible, but evidence is insufficient to decide brother versus another relative."
     ],
     "related": [
       "WA-9893-R353"
     ],
-    "links": {},
+    "links": {
+      "Hebcal · Hebrew date conversion": "https://www.hebcal.com/converter?h2g=1&hd=12&hm=Av&hy=5654"
+    },
     "transcript": null,
     "relations": [],
     "scanCredit": [
@@ -20147,8 +20153,8 @@ const RECORDS = [
         "Photograph and erection dates unknown; supplied 26 Dec 2026."
       ],
       "evidence": [
-        "ייחוס לפי שם הקובץ וזיהוי המשפחה, לא אימות עצמאי של הכתובת. תאריך הפטירה 14.8.1894 לפי מרשם 353; שם האב במרשם סותר את הייחוס המשפחתי לאייזיק. אין להסיק מן הצילום על ההורות.",
-        "Attribution based on family identification and filename, not independently verified inscription. Death date 14 Aug 1894 from register 353; father’s name there conflicts with family attribution to Eyzyk. Photograph does not resolve parentage."
+        "ייחוס לפי שם הקובץ וזיהוי המשפחה, לא אימות עצמאי של הכתובת. תאריך הפטירה 14.8.1894 לפי מרשם 353; שם האב במרשם סותר את הייחוס המשפחתי לאייזיק. אין להסיק מן הצילום על ההורות.\n\nפענוח חוזר: לאחר הגברת ניגודיות עולה אפשרות שנכתב ״... אב תרנ״ד״, אך לא ניתן לאשר את היום, השם המלא ושם האב באופן עצמאי. 14.8.1894 במרשם 353 הוא י״ב באב תרנ״ד. קנקן וקערה מופיעים גם על מצבה זו. הזיהוי המשפחתי כבן אייזיק נותר מסויג: במרשם 353 אברם הרש בן יעקב ופייגה בלומנשטיין, בעוד פנחס ומרדכי בני אייזיק ופייגה; ייתכן שנפלה שגיאה בשם האב, אך אין די ראיה לקבוע אם אח או קרוב אחר.",
+        "Attribution based on family identification and filename, not independently verified inscription. Death date 14 Aug 1894 from register 353; father’s name there conflicts with family attribution to Eyzyk. Photograph does not resolve parentage.\n\nRereading: contrast enhancement suggests '… Av 5654', but the day, full name and father's name cannot be confirmed independently. 14 Aug 1894 in register 353 corresponds to 12 Av 5654. Jug and basin also appear on this stone. Family attribution to Eyzyk remains tentative: register 353 lists Abram Hersz as son of Jakub and Fajga Blumenstein, whereas Pinkus and Mordka are sons of Eyzyk and Fajga; a clerical error is possible, but evidence is insufficient to decide brother versus another relative."
       ]
     }
   },
@@ -20187,8 +20193,8 @@ const RECORDS = [
       "Photograph supplied as ‘grave of Eyzyk Wagowski.’ Ground/slab covered in soil, leaves and snow; no readable inscription."
     ],
     "notes": [
-      "שיוך לפי המשפחה בלבד; אין ראיה עצמאית מן הצילום לשם או למועד. תאריך הפטירה 26.6.1900 נלקח ממרשם 353. אין להציג את הצילום כתעודת פטירה.",
-      "Family attribution only; photograph does not independently establish name or date. Death date 26 Jun 1900 from register 353. Not a death certificate."
+      "שיוך לפי המשפחה בלבד; אין ראיה עצמאית מן הצילום לשם או למועד. תאריך הפטירה 26.6.1900 נלקח ממרשם 353. אין להציג את הצילום כתעודת פטירה.\n\n26.12.2026: הגברה מקומית של ניגודיות אינה חושפת כיתוב מזוהה. אין להסיק פרטים שאינם נראים בתצלום. במרשם 353, אייזיק בן יעקב ודובריש, נפטר 26.6.1900; זה מקור עצמאי ביחס לדיווח המשפחתי.",
+      "Family attribution only; photograph does not independently establish name or date. Death date 26 Jun 1900 from register 353. Not a death certificate.\n\n26.12.2026: Local contrast enhancement did not reveal identifiable lettering. No information may be inferred beyond what is visible. Register 353 identifies Eyzyk son of Jakub and Dobrys, died 26 June 1900; this is independent of family attribution."
     ],
     "related": [
       "WA-9893-R353"
@@ -20211,8 +20217,8 @@ const RECORDS = [
         "Photograph and erection dates unknown; supplied 26 Dec 2026."
       ],
       "evidence": [
-        "שיוך לפי המשפחה בלבד; אין ראיה עצמאית מן הצילום לשם או למועד. תאריך הפטירה 26.6.1900 נלקח ממרשם 353. אין להציג את הצילום כתעודת פטירה.",
-        "Family attribution only; photograph does not independently establish name or date. Death date 26 Jun 1900 from register 353. Not a death certificate."
+        "שיוך לפי המשפחה בלבד; אין ראיה עצמאית מן הצילום לשם או למועד. תאריך הפטירה 26.6.1900 נלקח ממרשם 353. אין להציג את הצילום כתעודת פטירה.\n\nהגברה מקומית של ניגודיות אינה חושפת כיתוב מזוהה. אין להסיק פרטים שאינם נראים בתצלום. במרשם 353, אייזיק בן יעקב ודובריש, נפטר 26.6.1900; זה מקור עצמאי ביחס לדיווח המשפחתי.",
+        "Family attribution only; photograph does not independently establish name or date. Death date 26 Jun 1900 from register 353. Not a death certificate.\n\nLocal contrast enhancement did not reveal identifiable lettering. No information may be inferred beyond what is visible. Register 353 identifies Eyzyk son of Jakub and Dobrys, died 26 June 1900; this is independent of family attribution."
       ]
     }
   }
