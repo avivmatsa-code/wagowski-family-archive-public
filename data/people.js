@@ -2014,5 +2014,13 @@ const PEOPLE = {
     ],
     "aliases": "",
     "geni": null
+  },
+  "torner-mojzesz-majer-1924": {
+    "name": [
+      "משה מאיר (מוניק) טורנר",
+      "Mojżesz Majer (Monik) Torner"
+    ],
+    "aliases": "Moshe Meir Turner Majer Torner מאיר מוניק טורנר Moniek Torner",
+    "geni": null
   }
 };
