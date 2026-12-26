@@ -6709,8 +6709,8 @@ const RECORDS = [
       "Page of Testimony submitted by Moshe Zamir on 15 June 1956 for his father Motel Cymerman. According to the testimony, born in Garwolin in 1890, child of Kiwa and Chaya Cymerman. Tailor, resident of Łódź, father of two. The Page of Testimony reports death in the Łódź ghetto in 1941."
     ],
     "notes": [
-      "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. בתמלול הדיגיטלי של דף העד האב נקרא Riva, אולם במקור בכתב יד כתוב קיבא; בעברית שם הרחוב פיוטרקובסקה 46 בלודז׳, ולא העיר פיוטרקוב טריבונלסקי המופיעה בתמלול. רשימות הגטו 4477361 ו־4477460 דווחו בכתובות חופפות לפרידה (4477299), אך תאריך המוות 15.5.1943 ברשימה סותר 1941 בדף העד; נדרש מקור מקורי לאימות. תעודה 728/1913 מאמתת את קיבא וחיה ואת מקום הלידה גרבולין.",
-      "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. The digital transcription reads father Riva, but the original handwritten form reads Kiwa; the address is Piotrkowska 46 in Łódź, not the city Piotrków Trybunalski in the transcription. Ghetto entries 4477361 and 4477460 overlap Frajda's addresses (4477299); death in the list on 15 May 1943 conflicts with 1941 in the testimony. Original records are needed. Act 728/1913 confirms Kiwa and Chaja and birthplace Garwolin."
+      "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. בתמלול הדיגיטלי של דף העד האב נקרא Riva, אולם במקור בכתב יד כתוב קיבא; בעברית שם הרחוב פיוטרקובסקה 46 בלודז׳, ולא העיר פיוטרקוב טריבונלסקי המופיעה בתמלול. רשימות הגטו 4477361 ו־4477460 דווחו בכתובות חופפות לפרידה (4477299), אך תאריך המוות 15.5.1943 ברשימה סותר 1941 בדף העד; נדרש מקור מקורי לאימות. תעודה 728/1913 מאמתת את קיבא וחיה ואת מקום הלידה גרבולין.\n\n26.12.2026: שני פרסומים מ־26–27.4.1939, שם וכתובת פיוטרקובסקה 46, מחזקים את דף העד. תיק העסק 109300 הוא מועמד בלבד; לא נקרא המקור.",
+      "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. The digital transcription reads father Riva, but the original handwritten form reads Kiwa; the address is Piotrkowska 46 in Łódź, not the city Piotrków Trybunalski in the transcription. Ghetto entries 4477361 and 4477460 overlap Frajda's addresses (4477299); death in the list on 15 May 1943 conflicts with 1941 in the testimony. Original records are needed. Act 728/1913 confirms Kiwa and Chaja and birthplace Garwolin.\n\n26 Dec 2026: Two notices of 26–27 Apr 1939, exact name and 46 Piotrkowska address, corroborate the testimony. Business file 109300 is a candidate only; its original has not been read."
     ],
     "links": {
       "Yad Vashem – individual digital record": "https://collections.yadvashem.org/en/names/743505",
@@ -6729,7 +6729,10 @@ const RECORDS = [
       "WA-YV-LodzGhetto-Motel4477361",
       "WA-YV-LodzGhetto-Motel4477460",
       "WA-YV-LodzGhetto-Frajda4477299",
-      "WA-1913-M728"
+      "WA-1913-M728",
+      "WA-1939-P114-Cymerman",
+      "WA-1939-P115-Cymerman",
+      "WA-1939-A109300-Cymerman"
     ],
     "milestones": [
       {
@@ -7447,8 +7450,8 @@ const RECORDS = [
       "Recorded in Łódź on 16/29 September 1913 at 11 a.m. Deputy rabbi Icek Menachem Segal, with witnesses Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, declared that the previous evening, 15/28 September at 8 p.m., a religious wedding was solemnized between Motek Cymerman, bachelor aged 23, merchant born and permanently registered in Garwolin, living in Łódź, son of Kiwa (second given name tentatively Mela) and Chaja née Liebhaber/Libhaber (tentative reading), and Frajda Goldberg, maiden aged 24, born and permanently registered in Przedbórz and living in Łódź with her mother, daughter of the late Moszek and Chana née Bankier. Banns recorded on 10, 17 and 24 August. No prenuptial agreement."
     ],
     "notes": [
-      "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\nקטלוג המרשם הקבוע מציין פריידה ומשה ברק גולדברג בבית 175; לא נקראה הרשומה עצמה. ספר לידות 1888 אותר כיחידה 48/334/0/-/17.",
-      "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\nPermanent register catalog lists Frajda and Moszek Berek Goldberg at house 175; original page not read. Birth book 1888 located as unit 48/334/0/-/17."
+      "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\nקטלוג המרשם הקבוע מציין פריידה ומשה ברק גולדברג בבית 175; לא נקראה הרשומה עצמה. ספר לידות 1888 אותר כיחידה 48/334/0/-/17.\n\n26.12.2026: שני פרסומים מ־26–27.4.1939, שם וכתובת פיוטרקובסקה 46, מחזקים את דף העד. תיק העסק 109300 הוא מועמד בלבד; לא נקרא המקור.",
+      "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\nPermanent register catalog lists Frajda and Moszek Berek Goldberg at house 175; original page not read. Birth book 1888 located as unit 48/334/0/-/17.\n\n26 Dec 2026: Two notices of 26–27 Apr 1939, exact name and 46 Piotrkowska address, corroborate the testimony. Business file 109300 is a candidate only; its original has not been read."
     ],
     "links": {
       "Metryki – original act 728": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=728-729.jpg",
@@ -7475,7 +7478,10 @@ const RECORDS = [
       "WA-1921-M246",
       "WA-1917-B2098-Bankier",
       "WA-1920-B3401A-Bankier",
-      "WA-1921-B2581-Bankier"
+      "WA-1921-B2581-Bankier",
+      "WA-1939-P114-Cymerman",
+      "WA-1939-P115-Cymerman",
+      "WA-1939-A109300-Cymerman"
     ],
     "researchAssessment": {
       "delay": [
@@ -14122,6 +14128,186 @@ const RECORDS = [
       "evidence": [
         "רשומת קבורה מתומללת, מועמד בלבד; אינה הוכחת זהות.",
         "Transcribed burial index, candidate only; not identification proof."
+      ]
+    }
+  },
+  {
+    "type": "P",
+    "kind": "ocr",
+    "number": "",
+    "event": null,
+    "people": [
+      {
+        "person": "motel-cymerman",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "id": "WA-1939-P114-Cymerman",
+    "title": [
+      "מוטל צימרמן · תרומה לקרן ההגנה הלאומית",
+      "Motel Cymerman · National Defence Fund donation"
+    ],
+    "written": "1939-04-26",
+    "source": "Ilustrowana Republika, no. 114, 26 Apr 1939, PDF p. 10, list entry 32 · indexed text; accessed 26 Dec 2026",
+    "text": [
+      "ברשימת תרומות לקרן ההגנה הלאומית (FON) נרשם מוטל צימרמן, רחוב פיוטרקובסקה 46 בלודז׳, עם תרומה בסך 25 זלוטי.",
+      "The National Defence Fund (FON) donor list records Motel Cymerman, 46 Piotrkowska Street, Łódź, with a donation of 25 złoty."
+    ],
+    "notes": [
+      "השם והכתובת זהים לדף העד שמסר בנו ב־1956. זהו חיזוק חיצוני משמעותי לכתובת לפני המלחמה. הפרסום המקביל ב־27.4 עשוי לשקף אותה רשימת תרומות, לא תרומה שנייה. הטקסט זמין באינדקס העיתון; הסריקה לא נקראה חזותית עקב שגיאת גישה.",
+      "Both name and address match the 1956 testimony by his son, independent corroboration of the prewar address. The parallel notice on 27 April may reproduce the same list, not a second donation. Indexed newspaper text was read; the scan could not be visually inspected because of an access error."
+    ],
+    "links": {
+      "Ilustrowana Republika · PDF p.10": "https://bc.wbp.lodz.pl/Content/30890/IlustrowanaRepublika1939kwIINr114.pdf#page=10",
+      "Kurjer Łódzki · PDF p.5": "https://bc.wbp.lodz.pl/Content/95096/Kurjer_Lodzki_1939_nr_115a.pdf#page=5"
+    },
+    "publication": {
+      "journal": "Ilustrowana Republika",
+      "issue": "114",
+      "page": "PDF 10",
+      "date": "1939-04-26"
+    },
+    "related": [
+      "WA-YV-Cymerman-Motel",
+      "WA-1913-M728",
+      "WA-1939-P115-Cymerman",
+      "WA-1939-A109300-Cymerman"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "פורסם 26.4.1939; מועד התרומה לא מצוין, ולכן לא ניתן לחשב פער.",
+        "Published 26 Apr 1939; the donation date is not stated, so the reporting interval cannot be calculated."
+      ],
+      "evidence": [
+        "שם וכתובת מדויקת תואמים לדף העד 743505. פרסום 27.4 משקף כנראה אותה רשימה; אין לספור כשתי תרומות. המקור בן הזמן מחזק את עדותו המאוחרת של הבן.",
+        "Exact name and address match testimony 743505. The 27 April report likely reproduces the same list, so do not count two donations. The contemporary source independently corroborates the later testimony."
+      ]
+    }
+  },
+  {
+    "type": "P",
+    "kind": "ocr",
+    "number": "",
+    "event": null,
+    "people": [
+      {
+        "person": "motel-cymerman",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "id": "WA-1939-P115-Cymerman",
+    "title": [
+      "מוטל צימרמן · פרסום מקביל בעיתון קורייר לודזקי",
+      "Motel Cymerman · parallel Kurjer Łódzki notice"
+    ],
+    "written": "1939-04-27",
+    "source": "Kurjer Łódzki, no. 115, 27 Apr 1939, PDF p. 5 · indexed text; accessed 26 Dec 2026",
+    "text": [
+      "העיתון מונה את מוטל צימרמן מרחוב פיוטרקובסקה 46 בלודז׳ בין התורמים ומציין 25 זלוטי.",
+      "The newspaper lists Motel Cymerman of 46 Piotrkowska Street, Łódź, among donors, with 25 złoty."
+    ],
+    "notes": [
+      "פרסום מקביל לזה מ־26.4 ברפובליקה; ככל הנראה מקור מנהלי משותף, ולא עדות לתרומה נוספת. הטקסט נבדק באינדקס בלבד; הסריקה לא ניתנה לקריאה חזותית.",
+      "Parallel to the 26 April Republika notice; likely the same administrative source, not another donation. Indexed text was checked, but the scan was unavailable for visual reading."
+    ],
+    "links": {
+      "Kurjer Łódzki · PDF p.5": "https://bc.wbp.lodz.pl/Content/95096/Kurjer_Lodzki_1939_nr_115a.pdf#page=5"
+    },
+    "publication": {
+      "journal": "Kurjer Łódzki",
+      "issue": "115",
+      "page": "PDF 5",
+      "date": "1939-04-27"
+    },
+    "related": [
+      "WA-YV-Cymerman-Motel",
+      "WA-1913-M728",
+      "WA-1939-P114-Cymerman"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "פורסם 27.4.1939, יום לאחר הפרסום המקביל. תאריך התרומה לא ידוע.",
+        "Published 27 Apr 1939, one day after the parallel notice. Donation date unknown."
+      ],
+      "evidence": [
+        "אותו שם, כתובת וסכום בפרסום 26.4; חיזוק לקריאת הטקסט, אך לא ראיה עצמאית נוספת לאירוע.",
+        "Same name, address and sum as 26 April; confirms the reading, but not a separate independent event."
+      ]
+    }
+  },
+  {
+    "id": "WA-1939-A109300-Cymerman",
+    "type": "A",
+    "kind": "index",
+    "number": "39/221/0/4.19/109300",
+    "event": "1939",
+    "written": null,
+    "title": [
+      "מוטל צימרמן · מועמד לתיק עסקי משנת 1939",
+      "Motel Cymerman · candidate 1939 business file"
+    ],
+    "people": [
+      {
+        "person": "motel-cymerman",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Archiwum Państwowe w Łodzi · Akta miasta Łodzi · 39/221/0/4.19/109300 · 1939 · 0 scans · catalogue accessed 26 Dec 2026",
+    "text": [
+      "קטלוג הארכיון מציין תיק משנת 1939 לקבלת הזמנות לעבודות פרווה ברחוב פילסודסקי 65 בלודז׳, בעל העסק מוטל צימרמן. אין סריקות זמינות.",
+      "The archive catalogue identifies a 1939 file for taking orders for fur work at 65 Piłsudskiego Street in Łódź, owner Motel Cymerman. No scans are available."
+    ],
+    "notes": [
+      "שם, עיר ותחום הלבוש מתאימים לחייט/סוחר הידוע מתעודת הנישואין ודף העד. כתובת העסק שונה מפיוטרקובסקה 46. השערה אפשרית בלבד; בלי קריאת התיק אין לקבוע שזהו אותו אדם או כתובת מגורים.",
+      "Name, town and clothing trade fit the tailor/merchant in the marriage act and testimony. The business address differs from 46 Piotrkowska. Possible hypothesis only; until the file is read do not establish identity or residential address."
+    ],
+    "links": {
+      "State Archive · archival unit": "https://www.szukajwarchiwach.gov.pl/ru/web/guest/jednostka/-/jednostka/9588583?refererPlid=20136",
+      "State Archive · series listing": "https://www.szukajwarchiwach.gov.pl/pl/seria?_Seria_cur=48&_Seria_delta=200&_Seria_id_serii=308548&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+    },
+    "related": [
+      "WA-YV-Cymerman-Motel",
+      "WA-1913-M728",
+      "WA-1939-P114-Cymerman"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "התיק מתוארך ל־1939; תאריך האירוע והרישום המדויק לא ידועים.",
+        "File dated 1939; exact event and registration dates unknown."
+      ],
+      "evidence": [
+        "השם, העיר ותחום עיסוק דומה מחזקים אפשרות, אך כתובת שונה ושם משפחה נפוץ מחייבים בדיקה. דרוש התיק עצמו.",
+        "Name, city and similar occupation support the possibility, but differing address and common surname require further evidence. Obtain the file itself."
       ]
     }
   }
