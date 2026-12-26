@@ -48,12 +48,12 @@ const MISSING = [
     "Frajda Cymerman death 7 Aug 1942 and Motel 15 May 1943 (candidate) · Łódź ghetto death/hospital records RG-05.008M"
   ],
   [
-    "ביילה פרל לבית הופמן · תעודת פטירה בגטו אפריל 1942 (זיהוי מסויג); כרטיס מקורי ושמות בני משפחה",
-    "Bajla Perl née Hofman · candidate April 1942 ghetto death and original resident card/family identifiers"
+    "ביילה פרל לבית הופמן · תעודת הפטירה 7305/1942 נמצאה; בירור כתובת הגטו וכרטיס מקורי",
+    "Bajla Perl née Hofman · death act 7305/1942 found; reconcile ghetto address and locate original card"
   ],
   [
-    "דבורה מרים פוזנרסון · תעודת פטירה 1942 וכרטיס גטו Dworska 25/16",
-    "Dwojra Mariem Poznerson · 1942 death act and original ghetto card, Dworska 25/16"
+    "דבורה מרים פוזנרסון · תעודת הפטירה 3306/1942 נמצאה; כרטיס גטו Dworska 25/16, תעודות לידה ונישואין",
+    "Dwojra Mariem Poznerson · death act 3306/1942 found; original ghetto card, birth and marriage acts"
   ],
   [
     "משפחות שולמייסטר, טורנר, הלפרן וורשביאק · כרטיסי גטו, אשפוזים, פטירה ושילוח; תשומת לב לוורשה ולודז׳",
@@ -86,5 +86,13 @@ const MISSING = [
   [
     "טורנר · תיק מסחרי 14052/A (1928–1935), מפעל שמואל יצחק, זהות הילדים וגורלם",
     "Torner · business file 14052/A (1928–1935), Szmul Icek's factory, children’s identities and fates"
+  ],
+  [
+    "יוכבד גולדברג־זייד · לידתה בפשדבוז׳ (סביב 1890–1891), לידת ילדיה וגורל אברהם; תעודת פטירת משה 4777/1941 נמצאה.",
+    "Juchweta Goldberg-Zajd · birth Przedbórz circa 1890–91, children's births and Abram's fate; Mojżesz death act 4777/1941 located."
+  ],
+  [
+    "רבקה חנה זייד · לברר שילוח ומועד פטירה 1943/1944; אסתר לאה ושרה זייד · תיעוד שילוח ופטירה.",
+    "Rebeka Hena Zajd · resolve deportation and death year 1943/1944; Estera Lea and Sara Zajd · transport and death evidence."
   ]
 ];

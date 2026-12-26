@@ -1156,7 +1156,7 @@ const PEOPLE = {
       "יוכבד גולדברג",
       "Juchweta Goldberg"
     ],
-    "aliases": "Jochewed Yocheved Juchweta יוכווטה",
+    "aliases": "Jochewed Yocheved Juchweta יוכווטה Jochweta Jochewet Yokheved Zajd Zeid",
     "geni": "https://www.geni.com/people/Jochwet-Zajd/6000000009346381002"
   },
   "abram-zajd": {
@@ -1829,6 +1829,30 @@ const PEOPLE = {
       "Frymet Fajga Malinberg"
     ],
     "aliases": "Frimet Feige Malenberg",
+    "geni": null
+  },
+  "zajd-sara": {
+    "name": [
+      "שרה זייד",
+      "Sara Zajd"
+    ],
+    "aliases": "Sarah Zeid Zaid",
+    "geni": null
+  },
+  "zajd-rebeka-hena": {
+    "name": [
+      "רבקה חנה זייד",
+      "Rebeka Hena Zajd"
+    ],
+    "aliases": "Rivka Chana Riwka Hena Zeid Zaid",
+    "geni": null
+  },
+  "zajd-estera-lea": {
+    "name": [
+      "אסתר לאה זייד",
+      "Estera Lea Zajd"
+    ],
+    "aliases": "Lea Ester Esther Leah Zeid Zaid",
     "geni": null
   }
 };

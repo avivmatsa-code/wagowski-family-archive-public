@@ -7488,8 +7488,8 @@ const RECORDS = [
       "Recorded in Łódź on 16/29 September 1913 at 11 a.m. Deputy rabbi Icek Menachem Segal, with witnesses Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, declared that the previous evening, 15/28 September at 8 p.m., a religious wedding was solemnized between Motek Cymerman, bachelor aged 23, merchant born and permanently registered in Garwolin, living in Łódź, son of Kiwa (second given name tentatively Mela) and Chaja née Liebhaber/Libhaber (tentative reading), and Frajda Goldberg, maiden aged 24, born and permanently registered in Przedbórz and living in Łódź with her mother, daughter of the late Moszek and Chana née Bankier. Banns recorded on 10, 17 and 24 August. No prenuptial agreement."
     ],
     "notes": [
-      "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\nקטלוג המרשם הקבוע מציין פריידה ומשה ברק גולדברג בבית 175; לא נקראה הרשומה עצמה. ספר לידות 1888 אותר כיחידה 48/334/0/-/17.\n\n26.12.2026: שני פרסומים מ־26–27.4.1939, שם וכתובת פיוטרקובסקה 46, מחזקים את דף העד. תיק העסק 109300 הוא מועמד בלבד; לא נקרא המקור.",
-      "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\nPermanent register catalog lists Frajda and Moszek Berek Goldberg at house 175; original page not read. Birth book 1888 located as unit 48/334/0/-/17.\n\n26 Dec 2026: Two notices of 26–27 Apr 1939, exact name and 46 Piotrkowska address, corroborate the testimony. Business file 109300 is a candidate only; its original has not been read."
+      "התעודה מאמתת את הוריו של מוטל והורי פריידה ומוסיפה שמות נעורים. מקום הולדת פריידה פשדבוז׳, ולא לודז׳ לפי דף העד שמסר בנה ב־1956; המקור בן הזמן עדיף. גיל 24 מתיישב עם לידה ב־1888–1889. העדים הבר ומילגרם מופיעים גם בתעודות פרל משנת 1915; אין בכך הוכחה לקרבה. שם שני לקיבא וכתיב ליבהבר דורשים קריאה חוזרת. פרויקט JRI בפשדבוז׳ הכולל חילוץ מפורט ל־1887–1900 נמצא במעבר למערכת החדשה; תעודת הלידה המקורית של פריידה עדיין חסרה. תעודה 725, שנרשמה באותו יום, מתעדת נישואי עמנואל בנקר ורחל שומיראי בערב 28.9.1913, שעה לפני נישואי מוטל ופרידה לפי הרישומים. שתי התעודות מציינות אותו רב ועדים. ההשערה היא שפרידה ועמנואל בני דודים ראשונים; נדרש אימות סופי של הוריהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\nקטלוג המרשם הקבוע מציין פריידה ומשה ברק גולדברג בבית 175; לא נקראה הרשומה עצמה. ספר לידות 1888 אותר כיחידה 48/334/0/-/17.\n\n26.12.2026: שני פרסומים מ־26–27.4.1939, שם וכתובת פיוטרקובסקה 46, מחזקים את דף העד. תיק העסק 109300 הוא מועמד בלבד; לא נקרא המקור.\n\n26.12.2026: דפי עד של בנה של יוכבד זייד לבית גולדברג (818442) ושל בני המשפחה (1986677) מחזקים את הקשר לאחות פרידה דרך שמות ההורים משה וחנה ושם נעוריה. נישואיה 246/1921 ופטירת בנה 4777/1941 תואמים; זוהו עוד שלוש בנות המשפחה.",
+      "The act verifies the parents of both spouses and adds maiden names. Frajda’s birthplace is Przedbórz, rather than Łódź in her son's 1956 testimony; prefer the contemporary record. Age 24 is consistent with birth in 1888–1889. Witnesses Heber and Milgram also appear in the Perel records of 1915; this does not prove kinship. Kiwa’s second given name and spelling of Liebhaber require rechecking. JRI Przedbórz project with detailed 1887–1900 extracts is still migrating to the new system; Frajda's original birth act remains missing. Act 725, registered the same day, records marriage of Emanuel Banker and Rachla Szumeraj on the evening of 28 September 1913, an hour before Motek and Frajda according to the acts. Both name the same rabbi and witnesses. Frajda and Emanuel are probably first cousins, pending full parentage verification.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\nPermanent register catalog lists Frajda and Moszek Berek Goldberg at house 175; original page not read. Birth book 1888 located as unit 48/334/0/-/17.\n\n26 Dec 2026: Two notices of 26–27 Apr 1939, exact name and 46 Piotrkowska address, corroborate the testimony. Business file 109300 is a candidate only; its original has not been read.\n\n26 Dec 2026: Pages of Testimony from Juchweta Zajd née Goldberg's son (818442) and family (1986677) corroborate relationship to Frida via parents Moshe and Chana and maiden surname. Marriage 246/1921 and son’s death 4777/1941 agree; three daughters of the family identified."
     ],
     "links": {
       "Metryki – original act 728": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=728-729.jpg",
@@ -7519,7 +7519,10 @@ const RECORDS = [
       "WA-1921-B2581-Bankier",
       "WA-1939-P114-Cymerman",
       "WA-1939-P115-Cymerman",
-      "WA-1939-A109300-Cymerman"
+      "WA-1939-A109300-Cymerman",
+      "WA-YV-Zajd-Juchweta1986677",
+      "WA-YV-Zajd-4671934-household",
+      "WA-1941-D4777-Zajd"
     ],
     "researchAssessment": {
       "delay": [
@@ -7527,8 +7530,8 @@ const RECORDS = [
         "One day from ceremony to registration."
       ],
       "evidence": [
-        "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.",
-        "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier."
+        "תעודה ראשונית חתומה של נישואין בנוכחות בני הזוג ועדים; עדיפה לגבי גילם, מקומות לידתם והוריהם על דפי עד מאוחרים. דפי העד ורישומי הגטו מאמתים את הזוג; דף העד של פריידה סותר את מקום הלידה. נישואי 1881/12 בפשדבוז׳ מתאימים להורי הכלה, אך טרם נבדק המקור. תעודת 725/1913 ורישום לידת הרש אבא (1850/99) מוסיפים כיוון חזק לקשר בנקר; התאריך הזהה והעדים הזהים אינם לבדם הוכחה לקרבה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על החופה הנדונה. 724 – 18:00; 725 (עמנואל בנקר ורחל שומיראי) – 19:00; 726 – 19:30; 727 ו־728 (מוטל ופרידה) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. זהו מידע על סדר החופות שתועד בפנקס, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 246/1921 מאשרת את אחות פרידה, יוכבד.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\n26.12.2026: דפי עד של בנה של יוכבד זייד לבית גולדברג (818442) ושל בני המשפחה (1986677) מחזקים את הקשר לאחות פרידה דרך שמות ההורים משה וחנה ושם נעוריה. נישואיה 246/1921 ופטירת בנה 4777/1941 תואמים; זוהו עוד שלוש בנות המשפחה.",
+        "Signed contemporary marriage act with the spouses and witnesses present; stronger for age, birthplaces and parentage than later Pages of Testimony. Testimonies and ghetto records corroborate the couple; Frajda’s testimony conflicts on birthplace. Przedbórz marriage 1881/12 matches the bride’s parents but the original has not yet been inspected. Act 725/1913 and Hersz Aba’s 1850/99 birth index add a strong Bankier link; identical dates and witnesses do not independently prove kinship.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides this one. 724 – 6 p.m.; 725 (Emanuel Bankier and Rachla Szumiraj) – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek and Frida) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The documented sequence is historical context, not proof of a combined celebration or kinship. Act 246/1921 identifies Frida’s sister Juchweta.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\n26 Dec 2026: Pages of Testimony from Juchweta Zajd née Goldberg's son (818442) and family (1986677) corroborate relationship to Frida via parents Moshe and Chana and maiden surname. Marriage 246/1921 and son’s death 4777/1941 agree; three daughters of the family identified."
       ]
     }
   },
@@ -9098,13 +9101,20 @@ const RECORDS = [
     ],
     "signatures": "A. Zajd · I. Frydel · Jakub Rawski (?) · M. Lewin · civil registrar",
     "notes": [
-      "שמות ההורים ומקום הלידה תואמים באופן חזק לתעודה 728/1913 של פרידה גולדברג, ולכן יוכבד אחותה. החופה של דוד יוסק פרל 247 התקיימה שלושה ימים לפני חופה זו, אך שתי התעודות נרשמו ב־22.3 בשעה 13:00. אין ראיה לטקס משותף. נדרשת תעודת לידה של יוכבד ושל משה זייד.",
-      "Parents and birthplace strongly match Frida Goldberg's 1913 act 728, establishing Juchweta as her sister. Dawid Josek Perel's act 247 concerns a wedding three days earlier, although both acts were registered at 1 p.m. on 22 March. Not evidence of a joint ceremony. Seek birth records for Juchweta and Mojżesz Zajd."
+      "שמות ההורים ומקום הלידה תואמים באופן חזק לתעודה 728/1913 של פרידה גולדברג, ולכן יוכבד אחותה. החופה של דוד יוסק פרל 247 התקיימה שלושה ימים לפני חופה זו, אך שתי התעודות נרשמו ב־22.3 בשעה 13:00. אין ראיה לטקס משותף. נדרשת תעודת לידה של יוכבד ושל משה זייד.\n\n26.12.2026: תעודת פטירה 4777/1941 של משה זייד, נרשם 9.7.1941, מאמתת את תאריך לידתו המדויק 9.11.1920 ושני שמות הוריו; נפטר בגטו 16.5.1941 ב־4:00, יום לאחר התאריך בדף העד של אחיו. דפי עד ורשומות גטו מזהים את אחיותיו שרה, רבקה חנה ואסתר לאה ומוסיפים את כתובות המשפחה. יוכבד ילידת 1890 לפי הגטו, מול 1892/1897 בדפי עד; מקום הלידה פשדבוז׳ בתעודת הנישואין עדיף על לודז׳ בדפי העד. גורלו המדויק של אברהם אינו ידוע מן הרשומות. עדויות על ילד נוסף טעונות בירור.",
+      "Parents and birthplace strongly match Frida Goldberg's 1913 act 728, establishing Juchweta as her sister. Dawid Josek Perel's act 247 concerns a wedding three days earlier, although both acts were registered at 1 p.m. on 22 March. Not evidence of a joint ceremony. Seek birth records for Juchweta and Mojżesz Zajd.\n\n26 Dec 2026: Death act 4777/1941 for Mojżesz Zajd, registered 9 July 1941, confirms exact birth date 9 November 1920 and both parents' given names; died in the ghetto on 16 May 1941 at 4 a.m., one day after his brother's testimony date. Pages of Testimony and ghetto registers identify sisters Sara, Rebeka Hena and Estera Lea and give family addresses. Juchweta's 1890 birth per ghetto vs 1892/1897 on testimony; Przedbórz in the marriage act preferred over Łódź in testimony. Abram's exact fate remains unknown. Evidence on another child needs resolution."
     ],
     "related": [
       "WA-1913-M728",
       "WA-1881-M12-Goldberg",
-      "WA-1921-M247"
+      "WA-1921-M247",
+      "WA-1941-D4777-Zajd",
+      "WA-YV-Zajd-Juchweta1986677",
+      "WA-YV-Zajd-Moshe14886969",
+      "WA-YV-Zajd-Sara8646337",
+      "WA-YV-Zajd-Rebeka14750422",
+      "WA-YV-Zajd-Estera14935698",
+      "WA-YV-Zajd-4671934-household"
     ],
     "links": {
       "Metryki – original act 246 (left page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg"
@@ -9148,8 +9158,8 @@ const RECORDS = [
         "One day after the wedding."
       ],
       "evidence": [
-        "תעודת מקור שנרשמה למחרת; החתן חתם והכלה לא ידעה לכתוב. זהות ההורים נתמכת בשם האם הנדיר, בשם האב ובעיר הלידה בתעודה 728. הכרה בילד מפורשת ומספקת תאריך לידה לפני החופה. רישום 247 הסמוך אינו הוכחה לחופה באותו זמן.",
-        "Original recorded the next day, signed by the groom; bride illiterate. The distinctive maternal surname, father's name and birthplace corroborate the family in act 728. The explicit acknowledgement provides a birth date before the marriage. Adjacent 247 is not evidence of a simultaneous ceremony."
+        "תעודת מקור שנרשמה למחרת; החתן חתם והכלה לא ידעה לכתוב. זהות ההורים נתמכת בשם האם הנדיר, בשם האב ובעיר הלידה בתעודה 728. הכרה בילד מפורשת ומספקת תאריך לידה לפני החופה. רישום 247 הסמוך אינו הוכחה לחופה באותו זמן.\n\n26.12.2026: תעודת פטירה 4777/1941 של משה זייד, נרשם 9.7.1941, מאמתת את תאריך לידתו המדויק 9.11.1920 ושני שמות הוריו; נפטר בגטו 16.5.1941 ב־4:00, יום לאחר התאריך בדף העד של אחיו. דפי עד ורשומות גטו מזהים את אחיותיו שרה, רבקה חנה ואסתר לאה ומוסיפים את כתובות המשפחה. יוכבד ילידת 1890 לפי הגטו, מול 1892/1897 בדפי עד; מקום הלידה פשדבוז׳ בתעודת הנישואין עדיף על לודז׳ בדפי העד. גורלו המדויק של אברהם אינו ידוע מן הרשומות. עדויות על ילד נוסף טעונות בירור.",
+        "Original recorded the next day, signed by the groom; bride illiterate. The distinctive maternal surname, father's name and birthplace corroborate the family in act 728. The explicit acknowledgement provides a birth date before the marriage. Adjacent 247 is not evidence of a simultaneous ceremony.\n\n26 Dec 2026: Death act 4777/1941 for Mojżesz Zajd, registered 9 July 1941, confirms exact birth date 9 November 1920 and both parents' given names; died in the ghetto on 16 May 1941 at 4 a.m., one day after his brother's testimony date. Pages of Testimony and ghetto registers identify sisters Sara, Rebeka Hena and Estera Lea and give family addresses. Juchweta's 1890 birth per ghetto vs 1892/1897 on testimony; Przedbórz in the marriage act preferred over Łódź in testimony. Abram's exact fate remains unknown. Evidence on another child needs resolution."
       ]
     }
   },
@@ -16494,6 +16504,577 @@ const RECORDS = [
     "years": [
       "1925",
       "1942"
+    ]
+  },
+  {
+    "id": "WA-1941-D4777-Zajd",
+    "title": [
+      "פטירת משה זייד בגטו לודז׳ · 4777/1941",
+      "Death of Mojżesz Zajd in Łódź ghetto · 4777/1941"
+    ],
+    "number": "4777",
+    "type": "D",
+    "kind": "excerpt",
+    "event": "1941-05-16",
+    "written": "1941-07-09",
+    "people": [
+      {
+        "person": "mojzesz-zajd",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "abram-zajd",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "juchweta-goldberg",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Standesamt Litzmannstadt · Jewish deaths 1941 · unit 2736/1941dh · act 4777 · page 578 (right) · Metryki / State Archive Łódź · accessed 26 Dec 2026",
+    "text": [
+      "מס' 4777, ליצמנשטט (לודז׳), 9 ביולי 1941. החייט משה זייד, יהודי, תושב גטו ליצמנשטט, Dunklegasse 9, נפטר בגטו ביום 16 במאי 1941 בשעה 4 לפנות בוקר. המנוח נולד ב־9 בנובמבר 1920 בליצמנשטט. אב: אברם; אם: יוכווטה; שמות המשפחה של שניהם לא נמסרו. המנוח לא היה נשוי. רישום על סמך הודעה בכתב של זקן היהודים בגטו. אימות החתום בתאריך 9.7.1941, חתימות פקיד המרשם אינן מפוענחות בביטחון. סיבת המוות: לא ידועה (unbekannt).",
+      "No. 4777, Litzmannstadt (Łódź), 9 July 1941. The tailor Mojzesz Zajd, Jewish, resident of Litzmannstadt ghetto, Dunklegasse 9, died in the ghetto on 16 May 1941 at 4 a.m. Born 9 November 1920 in Litzmannstadt. Father: Abram; mother: Jochweta; neither parent's surname was supplied. The deceased was unmarried. Registered on written notification of the Elder of the Jews in the ghetto. Certification dated 9 July 1941; registrar signatures not securely deciphered. Cause of death unknown (unbekannt)."
+    ],
+    "notes": [
+      "הצילום המקורי נקרא (עמוד ימני). יום הלידה המדויק 9.11.1920 ושני שמות ההורים זהים להצהרת ההכרה בילד בתעודת הנישואין 246/1921. כתובת Dunklegasse 9 תואמת את כתובת מרשם הגטו של יתר המשפחה; זיהוי ודאי מעשית. דף עד של אחיו יהושע מוסר 15.5.1941, יום אחד מוקדם יותר, ודף עד של בן דודו משה צמיר מוסר מקצוע חייט. תעודת הפטירה היא ראיה ראשונית חזקה יותר לתאריך הרשום, אך נסמכת על הודעה מנהלית מאוחרת; אין לטעון שהמדווח נכח במותו. סיבת המוות אינה ידועה. התעודות הסמוכות 4770–4799 הן בעיקר פטירות 15–16 במאי, נרשמו 9 ביולי; אין כאן רישום ביום האירוע. הצילום מקושר ולא מועתק.",
+      "The original image was visually read (right page). Exact birth date, 9 November 1920, and both given names of his parents agree with the child acknowledgment in marriage act 246/1921. Dunklegasse 9 matches the family ghetto register address; identification is effectively certain. Brother Yehoshua's testimony gives 15 May 1941, one day earlier, and cousin Moshe Tzamir's testimony gives the tailoring occupation. The death act is stronger primary evidence of the recorded date, but rests on a delayed administrative notification; the declarant is not shown to have witnessed the death. Cause unknown. Nearby acts 4770–4799 are mostly deaths on 15–16 May, registered on 9 July; not contemporaneous same-day entries. Scan linked, not reproduced."
+    ],
+    "links": {
+      "Metryki · צילום תעודת הפטירה, צד ימין / original death act, right": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1941dh&kt=1&plik=4776-4777.jpg",
+      "יד ושם / Yad Vashem · 14886969": "https://collections.yadvashem.org/en/names/14886969"
+    },
+    "related": [
+      "WA-1921-M246",
+      "WA-YV-Zajd-Moshe14886969",
+      "WA-YV-Zajd-4671934-household"
+    ],
+    "transcript": null,
+    "signatures": "✒",
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "54 ימים: פטירה 16.5.1941, רישום 9.7.1941. ההודעה המינהלית נמסרה בכתב; מועד מסירתה המדויק אינו מופיע.",
+        "54 days: death 16 May 1941, registration 9 July 1941. Administrative notification in writing; precise notification date not given."
+      ],
+      "evidence": [
+        "הצילום המקורי נקרא (עמוד ימני). יום הלידה המדויק 9.11.1920 ושני שמות ההורים זהים להצהרת ההכרה בילד בתעודת הנישואין 246/1921. כתובת Dunklegasse 9 תואמת את כתובת מרשם הגטו של יתר המשפחה; זיהוי ודאי מעשית. דף עד של אחיו יהושע מוסר 15.5.1941, יום אחד מוקדם יותר, ודף עד של בן דודו משה צמיר מוסר מקצוע חייט. תעודת הפטירה היא ראיה ראשונית חזקה יותר לתאריך הרשום, אך נסמכת על הודעה מנהלית מאוחרת; אין לטעון שהמדווח נכח במותו. סיבת המוות אינה ידועה. התעודות הסמוכות 4770–4799 הן בעיקר פטירות 15–16 במאי, נרשמו 9 ביולי; אין כאן רישום ביום האירוע. הצילום מקושר ולא מועתק.",
+        "The original image was visually read (right page). Exact birth date, 9 November 1920, and both given names of his parents agree with the child acknowledgment in marriage act 246/1921. Dunklegasse 9 matches the family ghetto register address; identification is effectively certain. Brother Yehoshua's testimony gives 15 May 1941, one day earlier, and cousin Moshe Tzamir's testimony gives the tailoring occupation. The death act is stronger primary evidence of the recorded date, but rests on a delayed administrative notification; the declarant is not shown to have witnessed the death. Cause unknown. Nearby acts 4770–4799 are mostly deaths on 15–16 May, registered on 9 July; not contemporaneous same-day entries. Scan linked, not reproduced."
+      ]
+    },
+    "years": [
+      "1920",
+      "1941"
+    ]
+  },
+  {
+    "id": "WA-YV-Zajd-Juchweta1986677",
+    "title": [
+      "דפי עד · יוכבד זייד לבית גולדברג",
+      "Pages of Testimony · Juchweta Zajd née Goldberg"
+    ],
+    "number": "1986677, 818442, 1212728",
+    "type": "D",
+    "kind": "testimony",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "juchweta-goldberg",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "abram-zajd",
+        "role": "v",
+        "probable": false
+      },
+      {
+        "person": "moshe-goldberg-father",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "chana-goldberg-mother",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Pages of Testimony · 1986677, 818442, 1212728 · accessed 26 Dec 2026",
+    "text": [
+      "דף עד 1986677 (מוסר/ים לפי אינדקס Golda Moshe Tzamir) מוסר יוכבד זייד לבית גולדברג, ילידת לודז׳ 1892, בת משה וחנה, נשואה לאברהם. חייתה בגטו ונרצחה במחנה שלא פורש. בצילום נרשמו גם רבקה ושרה, בגילים 12 ו־9. דף 818442 של בנה יהושע זייד מוסר אותם שמות הורים ובעל, לידה 1897 בלודז׳, רצח באושוויץ בשנת 1944 בגיל 47. דף 1212728 של חברה סוניה שורד מוסר שנת לידה 1890, מוות בשנת 1944, גיל 54, מחנה לא מזוהה.",
+      "Page 1986677 (indexed submitter Golda Moshe Tzamir) reports Jochewet Zajd née Goldberg, born Łódź in 1892, daughter of Moshe and Chana, wife of Avraham. Lived in the ghetto and was murdered in an unspecified camp. The image also lists Rivka and Sara, aged 12 and 9. Page 818442 by her son Yehoshua Zeid gives the same parents and husband, birth in Łódź in 1897, murder at Auschwitz in 1944 at age 47. Page 1212728 by friend Sonia Shored gives birth year 1890, death in 1944 at age 54, camp not specified."
+    ],
+    "notes": [
+      "צילומי 1986677 ו־818442 נקראו חזותית; 1212728 לפי תמלול האינדקס. שני ההורים, שם הלידה והבעל מאמתים את זיהויה כאחות פרידה גולדברג, כפי שהוכח בתעודה 246/1921. נוכחותה בנישואין והגיל 30 בשנת 1921 (ילידת בערך 1890–1891) מתאימים יותר לרישום הגטו 1890 ולעדות סוניה מאשר לשנות 1892/1897. יש להעדיף פשדבוז׳ כמקום הלידה הרשום בנישואיה לעומת לודז׳ בדפי העד, עד תעודת לידה. שנת 1944 נתמכת בידי הבן והחברה; מקום אושוויץ נמסר רק בידי הבן, לא ראיה לשילוח מסוים. רישומי הילדות של דף 1986677 נגזרו מאותו טופס ולכן אינם עצמאיים ממנו.",
+      "Images of 1986677 and 818442 were visually read; 1212728 is from the index transcription. Both parents, maiden name and spouse confirm identification as Frida Goldberg's sister, established by act 246/1921. Her presence at marriage and the reported age 30 in 1921 (birth circa 1890–91) agree better with the ghetto register's 1890 and Sonia's testimony than 1892/1897. Prefer Przedbórz as recorded in the marriage act over Łódź on testimony pending birth act. 1944 is supported by son and friend; Auschwitz is reported by the son only, not proof of a specific transport. Child records derived from page 1986677 are not independent of that form."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 1986677": "https://collections.yadvashem.org/en/names/1986677",
+      "יד ושם / Yad Vashem · 818442": "https://collections.yadvashem.org/en/names/818442",
+      "יד ושם / Yad Vashem · 1212728": "https://collections.yadvashem.org/en/names/1212728"
+    },
+    "related": [
+      "WA-1921-M246",
+      "WA-YV-Zajd-4671934-household",
+      "WA-YV-Zajd-Moshe14886969",
+      "WA-YV-Zajd-Sara8646337",
+      "WA-YV-Zajd-Rebeka14750422",
+      "WA-YV-Zajd-Estera14935698"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר המלחמה; תאריך מסירת העדות המדויק לא אומת. אין לחשב פער מדויק ללא תאריך פטירה ותאריך מסירה מאומתים.",
+        "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
+      ],
+      "evidence": [
+        "צילומי 1986677 ו־818442 נקראו חזותית; 1212728 לפי תמלול האינדקס. שני ההורים, שם הלידה והבעל מאמתים את זיהויה כאחות פרידה גולדברג, כפי שהוכח בתעודה 246/1921. נוכחותה בנישואין והגיל 30 בשנת 1921 (ילידת בערך 1890–1891) מתאימים יותר לרישום הגטו 1890 ולעדות סוניה מאשר לשנות 1892/1897. יש להעדיף פשדבוז׳ כמקום הלידה הרשום בנישואיה לעומת לודז׳ בדפי העד, עד תעודת לידה. שנת 1944 נתמכת בידי הבן והחברה; מקום אושוויץ נמסר רק בידי הבן, לא ראיה לשילוח מסוים. רישומי הילדות של דף 1986677 נגזרו מאותו טופס ולכן אינם עצמאיים ממנו.",
+        "Images of 1986677 and 818442 were visually read; 1212728 is from the index transcription. Both parents, maiden name and spouse confirm identification as Frida Goldberg's sister, established by act 246/1921. Her presence at marriage and the reported age 30 in 1921 (birth circa 1890–91) agree better with the ghetto register's 1890 and Sonia's testimony than 1892/1897. Prefer Przedbórz as recorded in the marriage act over Łódź on testimony pending birth act. 1944 is supported by son and friend; Auschwitz is reported by the son only, not proof of a specific transport. Child records derived from page 1986677 are not independent of that form."
+      ]
+    },
+    "years": [
+      "1890",
+      "1892",
+      "1897",
+      "1944"
+    ]
+  },
+  {
+    "id": "WA-YV-Zajd-Moshe14886969",
+    "title": [
+      "דפי עד · משה זייד, בן אברהם ויוכבד",
+      "Pages of Testimony · Mojżesz Zajd, son of Abram and Juchweta"
+    ],
+    "number": "320910, 686490",
+    "type": "D",
+    "kind": "testimony",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "mojzesz-zajd",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "abram-zajd",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "juchweta-goldberg",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Pages of Testimony · 320910, 686490 · accessed 26 Dec 2026",
+    "text": [
+      "דף 320910 של אחיו יהושע: משה זייד יליד לודז׳ 1920, בן אברהם ויוכבד, רווק, תלמיד; נרצח בגטו לודז׳ לפי העדות ב־15.5.1941. דף 686490 של בן דודו משה צמיר מוסר אותם הורים, רווק וחייט, נרצח בגטו ללא יום מדויק.",
+      "Page 320910 by brother Yehoshua: Mojsze Zajd born Łódź in 1920, son of Avraham and Yokheved, single, pupil; reported murdered in Łódź ghetto on 15 May 1941. Page 686490 by cousin Moshe Tzamir reports the same parents, single and tailor, murdered in the ghetto without an exact date."
+    ],
+    "notes": [
+      "תמלולים דיגיטליים של שני דפים נפרדים. תעודת הנישואין 246/1921 והפטירה 4777/1941 קושרות אותו בוודאות להורים. המקצוע חייט תואם לתעודת הפטירה, ותאריך מותו הרשום בה 16.5.1941, יום לאחר עדות האח. תעודת הפטירה עדיפה לתאריך שנרשם, אף שנרשמה באיחור מינהלי 54 ימים. אין להסיק סיבה מעבר ל'לא ידועה'.",
+      "Digital transcriptions of two distinct testimony sheets. Marriage 246/1921 and death 4777/1941 securely link him to his parents. Tailoring occupation agrees with the death act, which records death on 16 May 1941, one day later than the brother's testimony. Prefer the death act for the recorded date, although administratively reported 54 days later. Cause remains unknown."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 14886969": "https://collections.yadvashem.org/en/names/14886969"
+    },
+    "related": [
+      "WA-1941-D4777-Zajd",
+      "WA-1921-M246",
+      "WA-YV-Zajd-Juchweta1986677"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר המלחמה; תאריך מסירת העדות המדויק לא אומת. אין לחשב פער מדויק ללא תאריך פטירה ותאריך מסירה מאומתים.",
+        "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
+      ],
+      "evidence": [
+        "תמלולים דיגיטליים של שני דפים נפרדים. תעודת הנישואין 246/1921 והפטירה 4777/1941 קושרות אותו בוודאות להורים. המקצוע חייט תואם לתעודת הפטירה, ותאריך מותו הרשום בה 16.5.1941, יום לאחר עדות האח. תעודת הפטירה עדיפה לתאריך שנרשם, אף שנרשמה באיחור מינהלי 54 ימים. אין להסיק סיבה מעבר ל'לא ידועה'.",
+        "Digital transcriptions of two distinct testimony sheets. Marriage 246/1921 and death 4777/1941 securely link him to his parents. Tailoring occupation agrees with the death act, which records death on 16 May 1941, one day later than the brother's testimony. Prefer the death act for the recorded date, although administratively reported 54 days later. Cause remains unknown."
+      ]
+    },
+    "years": [
+      "1920",
+      "1941"
+    ]
+  },
+  {
+    "id": "WA-YV-Zajd-Sara8646337",
+    "title": [
+      "דף עד · שרה זייד, בת אברהם ויוכבד",
+      "Page of Testimony · Sara Zajd, daughter of Abram and Juchweta"
+    ],
+    "number": "8646337",
+    "type": "D",
+    "kind": "testimony",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "zajd-sara",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "abram-zajd",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "juchweta-goldberg",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Pages of Testimony · 8646337 · accessed 26 Dec 2026",
+    "text": [
+      "שרה, בת אברהם ויוכבד לבית גולדברג, נרשמה בגיל 9, גרה בלודז׳ והייתה בגטו לודז׳; נמסר שנרצחה בשואה. המידע מופיע גם בשורת הילדים של צילום דף 1986677 על אמה.",
+      "Sara, daughter of Avraham and Yokheved née Goldberg, is recorded aged 9, resident of Łódź and in its ghetto; reported murdered in the Shoah. The same information appears in the child row of the image of page 1986677 for her mother."
+    ],
+    "notes": [
+      "הדף הדיגיטלי ומקור האם הם אותה עדות משפחתית, לא מקורות עצמאיים. אין שנת לידה או תאריך פטירה מדויקים, ולא אותר רישום גטו מתאים עבורה. אין לגזור שנת לידה מהגיל ללא תאריך הייחוס.",
+      "Digital child entry and mother's form are the same family testimony, not independent sources. Exact birth year and death date unknown; no matching ghetto entry located. Do not infer birth year from age without the reference date."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 8646337": "https://collections.yadvashem.org/en/names/8646337",
+      "יד ושם / Yad Vashem · 1986677": "https://collections.yadvashem.org/en/names/1986677"
+    },
+    "related": [
+      "WA-1921-M246",
+      "WA-YV-Zajd-Juchweta1986677",
+      "WA-YV-Zajd-Rebeka14750422",
+      "WA-YV-Zajd-4671934-household"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "abram-zajd",
+          "juchweta-goldberg"
+        ],
+        "children": [
+          "zajd-sara"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר המלחמה; תאריך מסירת העדות המדויק לא אומת. אין לחשב פער מדויק ללא תאריך פטירה ותאריך מסירה מאומתים.",
+        "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
+      ],
+      "evidence": [
+        "הדף הדיגיטלי ומקור האם הם אותה עדות משפחתית, לא מקורות עצמאיים. אין שנת לידה או תאריך פטירה מדויקים, ולא אותר רישום גטו מתאים עבורה. אין לגזור שנת לידה מהגיל ללא תאריך הייחוס.",
+        "Digital child entry and mother's form are the same family testimony, not independent sources. Exact birth year and death date unknown; no matching ghetto entry located. Do not infer birth year from age without the reference date."
+      ]
+    },
+    "years": []
+  },
+  {
+    "id": "WA-YV-Zajd-Rebeka14750422",
+    "title": [
+      "דפי עד · רבקה חנה זייד",
+      "Pages of Testimony · Rebeka Hena Zajd"
+    ],
+    "number": "328040, 8646336, 8900102, 1826969",
+    "type": "D",
+    "kind": "testimony",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "zajd-rebeka-hena",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "abram-zajd",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "juchweta-goldberg",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Pages of Testimony · 328040, 8646336, 8900102, 1826969 · accessed 26 Dec 2026",
+    "text": [
+      "יהושע זייד, אחיה, מסר בדף 328040 כי רבקה חנה נולדה בלודז׳ בשנת 1925, בת אברהם ויוכבד, תלמידה רווקה, נרצחה לפי העדות באושוויץ ב־1943. רשומה 8900102 שלו מציינת אותם הורים ושם נעוריה של האם. רשומה 8646336, בת 12, נגזרת מדף העד על אמה. בדף 1826969 של חברתה סוניה שורד נרשמו תאריך הלידה 17.7.1925, האם יוכבד, גיל 19, מוות בשנת 1944 במחנה לא מפורש.",
+      "Her brother Yehoshua Zeid reported in page 328040 that Rebeka Hena was born Łódź in 1925, daughter of Avraham and Yokheved, single pupil, murdered according to his testimony at Auschwitz in 1943. His entry 8900102 gives the same parents and mother's maiden name. Entry 8646336, aged 12, derives from her mother's form. Friend Sonia Shored's page 1826969 gives exact birth date 17 July 1925, mother Jochweta, age 19, death in 1944 in an unspecified camp."
+    ],
+    "notes": [
+      "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.",
+      "Indexes read, not all original images. Parents, double name and exact 17 July 1925 birth are independently supported by ghetto entry 4671941 and the parental household address. Family identification is very strong. Explicit conflict: 1943 Auschwitz (brother) vs 1944 unspecified camp (friend); age 19 fits 1944 and age 12 on mother's form does not fit that birth year in the 1940–44 ghetto period. Leave death date unresolved pending transport/death source. Multiple indexes may derive from one family testimony."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 14750422": "https://collections.yadvashem.org/en/names/14750422",
+      "יד ושם / Yad Vashem · 15011354": "https://collections.yadvashem.org/en/names/15011354"
+    },
+    "related": [
+      "WA-1921-M246",
+      "WA-YV-Zajd-Juchweta1986677",
+      "WA-YV-Zajd-4671934-household",
+      "WA-YV-Zajd-Estera14935698",
+      "WA-YV-Zajd-Sara8646337"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "abram-zajd",
+          "juchweta-goldberg"
+        ],
+        "children": [
+          "zajd-rebeka-hena"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר המלחמה; תאריך מסירת העדות המדויק לא אומת. אין לחשב פער מדויק ללא תאריך פטירה ותאריך מסירה מאומתים.",
+        "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
+      ],
+      "evidence": [
+        "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.",
+        "Indexes read, not all original images. Parents, double name and exact 17 July 1925 birth are independently supported by ghetto entry 4671941 and the parental household address. Family identification is very strong. Explicit conflict: 1943 Auschwitz (brother) vs 1944 unspecified camp (friend); age 19 fits 1944 and age 12 on mother's form does not fit that birth year in the 1940–44 ghetto period. Leave death date unresolved pending transport/death source. Multiple indexes may derive from one family testimony."
+      ]
+    },
+    "years": [
+      "1925",
+      "1943",
+      "1944"
+    ]
+  },
+  {
+    "id": "WA-YV-Zajd-Estera14935698",
+    "title": [
+      "דפי עד · אסתר לאה זייד",
+      "Pages of Testimony · Estera Lea Zajd"
+    ],
+    "number": "318022, 8900103, 1211721",
+    "type": "D",
+    "kind": "testimony",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "zajd-estera-lea",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "abram-zajd",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "juchweta-goldberg",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Yad Vashem · Pages of Testimony · 318022, 8900103, 1211721 · accessed 26 Dec 2026",
+    "text": [
+      "בדף 318022 של האח יהושע נרשם אסתר לאה זייד, ילידת לודז׳ 1928, בת אברהם ויוכבד, רווקה ותלמידה, נרצחה באושוויץ בשנת 1944. בדף 8900103 שהאח מסר השם לאה, גיל 16 ושם נעורי האם גולדברג. בדף 1211721 של ידיד המשפחה חיים קוזניצקי נמסרו תאריך לידה 4.11.1928, האם יוכבד, גיל 16 ומוות ב־1944.",
+      "Brother Yehoshua's page 318022 lists Estera Lea Zajd, born Łódź in 1928, daughter of Avraham and Yokheved, single pupil, murdered at Auschwitz in 1944. His entry 8900103 gives the name Lea, age 16 and mother's maiden name Goldberg. Family friend Khaim Kuznitzki's page 1211721 records birth 4 November 1928, mother Jochweta, age 16 and death in 1944."
+    ],
+    "notes": [
+      "תמלולים דיגיטליים, לא צילומים. שנת הלידה והשם הכפול תואמים את רשומת הגטו 4671928, ובה גם תאריך 4.11.1928 וכתובת זהה להורים. עדות האח והידיד מחזקות זו את זו לגבי 1944, אך אושוויץ נמסר רק בידי האח. אין יום פטירה או תעודת שילוח מקורית.",
+      "Digital transcriptions, not original images. Birth year and double name agree with ghetto entry 4671928, which also gives 4 November 1928 and the same parental address. Brother and friend independently support 1944, while Auschwitz is reported by the brother alone. No exact death date or original transport act."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 14935698": "https://collections.yadvashem.org/en/names/14935698",
+      "יד ושם / Yad Vashem · 1211721": "https://collections.yadvashem.org/en/names/1211721"
+    },
+    "related": [
+      "WA-1921-M246",
+      "WA-YV-Zajd-Juchweta1986677",
+      "WA-YV-Zajd-4671934-household",
+      "WA-YV-Zajd-Rebeka14750422"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [
+      {
+        "pair": [
+          "abram-zajd",
+          "juchweta-goldberg"
+        ],
+        "children": [
+          "zajd-estera-lea"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "עדות לאחר המלחמה; תאריך מסירת העדות המדויק לא אומת. אין לחשב פער מדויק ללא תאריך פטירה ותאריך מסירה מאומתים.",
+        "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
+      ],
+      "evidence": [
+        "תמלולים דיגיטליים, לא צילומים. שנת הלידה והשם הכפול תואמים את רשומת הגטו 4671928, ובה גם תאריך 4.11.1928 וכתובת זהה להורים. עדות האח והידיד מחזקות זו את זו לגבי 1944, אך אושוויץ נמסר רק בידי האח. אין יום פטירה או תעודת שילוח מקורית.",
+        "Digital transcriptions, not original images. Birth year and double name agree with ghetto entry 4671928, which also gives 4 November 1928 and the same parental address. Brother and friend independently support 1944, while Auschwitz is reported by the brother alone. No exact death date or original transport act."
+      ]
+    },
+    "years": [
+      "1928",
+      "1944"
+    ]
+  },
+  {
+    "id": "WA-YV-Zajd-4671934-household",
+    "title": [
+      "מרשם הגטו · בית משפחת אברהם ויוכבד זייד",
+      "Ghetto register · household of Abram and Juchweta Zajd"
+    ],
+    "number": "4671914, 4671934, 4671928, 4671941",
+    "type": "R",
+    "kind": "index",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "abram-zajd",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "juchweta-goldberg",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "zajd-rebeka-hena",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "zajd-estera-lea",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "mojzesz-zajd",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Zajd"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": null,
+    "source": "Lodz Names · List of the ghetto inhabitants 1940–1944 · Jerusalem, Yad Vashem and Organization of former residents of Lodz in Israel, 1994 · indexed items 4671914, 4671934, 4671928, 4671941 · accessed 26 Dec 2026",
+    "text": [
+      "ארבע רשומות של אברהם זייד (לידה 22.7.1895), יוכבד (1890), רבקה חנה (17.7.1925) ואסתר לאה (4.11.1928) מוסרות בדיוק אותן כתובות: Nord Strasse 21 (רחוב Północna) ומגורים בגטו Dunkle Gasse (Ciemna) 9, דירה 2. בתעודת פטירה 4777 של משה זייד מופיעה כתובת הגטו Dunklegasse 9.",
+      "Four records for Abram Zajd (born 22 July 1895), Jochweta (1890), Rebeka Hena (17 July 1925) and Estera Lea (4 November 1928) give exactly the same two addresses: Nord Strasse 21 (Północna street) and in the ghetto Dunkle Gasse (Ciemna) 9, flat 2. Death act 4777 for Mojżesz Zajd gives ghetto address Dunklegasse 9."
+    ],
+    "notes": [
+      "המרשם הוא אינדקס שפורסם ב־1994, המבוסס על מרשם מתמשך של הגטו 1940–1944, לא מפקד ביום יחיד. התאמת שתי כתובות, גיל ושם לדפי העד ולתעודת 246/1921 מוכיחה זיהוי חזק מאוד. גיל יוכבד (1890) מתאים לנישואיה יותר מדפי עד 1892/1897. הרשומות אינן מוסרות תאריך פטירה לאברהם או לילדות; סטטוס משוער במאגר אינו ראיה למועד/מקום מוות. הכתובת המדויקת היא כיוון זיהוי לכרטיסי המקור.",
+      "An index published in 1994 from the cumulative ghetto register 1940–1944, not a single-day census. Matching two addresses, names and ages to the testimonies and 246/1921 marriage provides very strong identification. Juchweta's 1890 birth year fits her marriage better than testimony 1892/1897. The entries give no death dates for Abram or the girls; a database presumptive status does not prove date/place of death. Exact addresses are leads to the original cards."
+    ],
+    "links": {
+      "יד ושם / Yad Vashem · 4671914": "https://collections.yadvashem.org/en/names/4671914",
+      "יד ושם / Yad Vashem · 4671934": "https://collections.yadvashem.org/en/names/4671934",
+      "יד ושם / Yad Vashem · 4671928": "https://collections.yadvashem.org/en/names/4671928",
+      "יד ושם / Yad Vashem · 15011354": "https://collections.yadvashem.org/en/names/15011354"
+    },
+    "related": [
+      "WA-1921-M246",
+      "WA-1941-D4777-Zajd",
+      "WA-YV-Zajd-Juchweta1986677",
+      "WA-YV-Zajd-Rebeka14750422",
+      "WA-YV-Zajd-Estera14935698",
+      "WA-YV-Zajd-Moshe14886969"
+    ],
+    "transcript": null,
+    "signatures": null,
+    "relations": [],
+    "researchAssessment": {
+      "delay": [
+        "מרשם 1940–1944; אינדקס 1994. מועדי הרישום המקוריים האישיים אינם ידועים.",
+        "Register 1940–1944; index published 1994. Exact original individual entry dates unknown."
+      ],
+      "evidence": [
+        "המרשם הוא אינדקס שפורסם ב־1994, המבוסס על מרשם מתמשך של הגטו 1940–1944, לא מפקד ביום יחיד. התאמת שתי כתובות, גיל ושם לדפי העד ולתעודת 246/1921 מוכיחה זיהוי חזק מאוד. גיל יוכבד (1890) מתאים לנישואיה יותר מדפי עד 1892/1897. הרשומות אינן מוסרות תאריך פטירה לאברהם או לילדות; סטטוס משוער במאגר אינו ראיה למועד/מקום מוות. הכתובת המדויקת היא כיוון זיהוי לכרטיסי המקור.",
+        "An index published in 1994 from the cumulative ghetto register 1940–1944, not a single-day census. Matching two addresses, names and ages to the testimonies and 246/1921 marriage provides very strong identification. Juchweta's 1890 birth year fits her marriage better than testimony 1892/1897. The entries give no death dates for Abram or the girls; a database presumptive status does not prove date/place of death. Exact addresses are leads to the original cards."
+      ]
+    },
+    "years": [
+      "1890",
+      "1895",
+      "1925",
+      "1928",
+      "1940",
+      "1941",
+      "1942",
+      "1943",
+      "1944"
     ]
   }
 ];
