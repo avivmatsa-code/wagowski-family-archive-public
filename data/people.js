@@ -2021,7 +2021,7 @@ const PEOPLE = {
       "Mojżesz Majer (Monik) Torner"
     ],
     "aliases": "Moshe Meir Turner Majer Torner מאיר מוניק טורנר Moniek Torner",
-    "geni": null
+    "geni": "https://www.geni.com/people/%D7%9E%D7%95%D7%A0%D7%99%D7%A7-%D7%98%D7%95%D7%A8%D7%A0%D7%A8/6000000009344708882"
   },
   "wolf-blumenstein": {
     "name": [
