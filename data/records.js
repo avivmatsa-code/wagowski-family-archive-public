@@ -5841,8 +5841,8 @@ const RECORDS = [
       "This took place in the city of Łódź on 22 March 1921 at one o’clock in the afternoon. Witnesses Abram Senior, aged 41, and Izrael Landau, aged 51, both merchants residing in Łódź, appeared and declared that in Łódź, on 18 March of the current year, at seven o’clock in the evening, the following entered into a religious marriage: Dawid Josek Perel, a merchant, aged 62, born in Żarki, residing in Łódź, of the Mosaic faith, permanent resident of the settlement of Koziegłowy, Będzin county, widower of Bajla née Auerbach, who died in Tomaszów in 1915, son of Szlama and Fajgla, spouses Perel, and Bajla Breuer, aged 64, born in Mogielnica, residing in Łódź, of the Mosaic faith, permanent resident of the town of Tomaszów Rawski, widow of Moszek Breuer, who died in Tomaszów in 1883, daughter of Abram Jakub and Sura Laja, spouses Hofman. The marriage was preceded by three announcements at the local synagogue on 22 and 29 January and 5 February of the current year. The religious marriage was performed by a member of the local rabbinate, Josel Lajbus Rozenberg. The newlyweds entered into a prenuptial agreement on 17 March of the current year, under number 422 of the notarial register with the local notary Władysław Jeżewski. The wife is illiterate. Read aloud, accepted and signed."
     ],
     "notes": [
-      "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.\n\nעדכון 25.12.2026: דף העד 1020699 מציין את ביילה אשת דוד יוסף ומותה מרעב בגטו לודז׳, אך שנת 1865 ומקום בז׳ז׳יני סותרים את גיל 64 ומוגיילניצה בתעודה זו. עדיפות לתעודת הנישואין שנערכה בנוכחותה. רשומת גטו 15776979 (ילידת 1856, פטירה 16.4.1942) היא מועמדת חזקה לפי שם, גיל וזיכרון משפחתי בלבד; אין לאשר תאריך זה עד זיהוי נוסף.\n\n25.12.2026: תעודה 887/1919 מאמתת את ביילה אורבך כאם הבת שרה לאה. אין הוכחה שהאם חיה ב־1919.",
-      "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Page of Testimony 1020699 identifies Bajla, wife of David Yosef, and her death from starvation in the Łódź ghetto; birth 1865 in Brzeziny conflicts with age 64 and Mogielnica here. Prefer the marriage act recorded in her presence. Ghetto record 15776979 (born 1856, death 16 Apr 1942) is a strong candidate by name, age and family memory only; do not establish the date without further corroboration.\n\n25 Dec 2026: Act 887/1919 establishes Bajla Orbach as mother of daughter Sara Laja; does not show mother was alive in 1919."
+      "שתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.\n\nעדכון 25.12.2026: דף העד 1020699 מציין את ביילה אשת דוד יוסף ומותה מרעב בגטו לודז׳, אך שנת 1865 ומקום בז׳ז׳יני סותרים את גיל 64 ומוגיילניצה בתעודה זו. עדיפות לתעודת הנישואין שנערכה בנוכחותה. רשומת גטו 15776979 (ילידת 1856, פטירה 16.4.1942) היא מועמדת חזקה לפי שם, גיל וזיכרון משפחתי בלבד; אין לאשר תאריך זה עד זיהוי נוסף.\n\n25.12.2026: תעודה 887/1919 מאמתת את ביילה אורבך כאם הבת שרה לאה. אין הוכחה שהאם חיה ב־1919.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
+      "Two distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Page of Testimony 1020699 identifies Bajla, wife of David Yosef, and her death from starvation in the Łódź ghetto; birth 1865 in Brzeziny conflicts with age 64 and Mogielnica here. Prefer the marriage act recorded in her presence. Ghetto record 15776979 (born 1856, death 16 Apr 1942) is a strong candidate by name, age and family memory only; do not establish the date without further corroboration.\n\n25 Dec 2026: Act 887/1919 establishes Bajla Orbach as mother of daughter Sara Laja; does not show mother was alive in 1919.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
     ],
     "source": "Łódź · 1921 · 247",
     "people": [
@@ -5919,7 +5919,8 @@ const RECORDS = [
       "WA-YV-BajlaPerel-1020699",
       "WA-Kozieglowy-R170-Perel",
       "WA-1928-D1826-Perel",
-      "WA-1919-M887-Torner"
+      "WA-1919-M887-Torner",
+      "WA-1942-D7305-Perel"
     ],
     "links": {
       "Metryki": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
@@ -9868,8 +9869,8 @@ const RECORDS = [
   {
     "id": "WA-YV-LodzGhetto-BajlaPerel15776979",
     "title": [
-      "ביילה פרל · רשימת תושבי גטו לודז׳ (זיהוי סביר מאוד)",
-      "Bajla Perel · Łódź ghetto inhabitants (strong candidate)"
+      "ביילה פרל · רשימת תושבי גטו לודז׳ (זיהוי מאומת)",
+      "Bajla Perel · Łódź ghetto register (identification confirmed)"
     ],
     "type": "R",
     "number": "15776979",
@@ -9885,7 +9886,7 @@ const RECORDS = [
       {
         "person": "bh",
         "role": "deceased",
-        "probable": true
+        "probable": false
       }
     ],
     "families": [
@@ -9906,12 +9907,13 @@ const RECORDS = [
       "The digital list records Bajla Perel born in 1856, addresses Rybna 16 apartment 3 and Gnieźnieńska 17, and death date 16 April 1942. The precise place of death is not specified. No parents, maiden surname or spouse appear in this record."
     ],
     "notes": [
-      "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\nבדיקת מלאי 25.12.2026: התאריך 16.4.1942 נופל בפער הכיסוי של רשימות פטירות בתי החולים בין 9.3 ל־21.6.1942. לכן היעדר תוצאה במאגר זה לא יפריך את ההשערה. יש לבדוק את פנקס פטירות הגטו ואת תיק תעודות פטירה פברואר–מאי 1942.",
-      "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\nAudit 25 Dec 2026: 16 April 1942 falls within the hospital-death register coverage gap between 9 March and 21 June 1942. A negative result there would not disprove the hypothesis. Check the death ledger and February–May 1942 death-act file."
+      "25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\nבדיקת מלאי 25.12.2026: התאריך 16.4.1942 נופל בפער הכיסוי של רשימות פטירות בתי החולים בין 9.3 ל־21.6.1942. לכן היעדר תוצאה במאגר זה לא יפריך את ההשערה. יש לבדוק את פנקס פטירות הגטו ואת תיק תעודות פטירה פברואר–מאי 1942.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
+      "25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\nAudit 25 Dec 2026: 16 April 1942 falls within the hospital-death register coverage gap between 9 March and 21 June 1942. A negative result there would not disprove the hypothesis. Check the death ledger and February–May 1942 death-act file.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
     ],
     "related": [
       "WA-1921-M247",
-      "WA-YV-BajlaPerel-1020699"
+      "WA-YV-BajlaPerel-1020699",
+      "WA-1942-D7305-Perel"
     ],
     "links": {
       "יד ושם · הרשומה האישית / individual digital record": "https://collections.yadvashem.org/en/names/15776979",
@@ -9927,8 +9929,8 @@ const RECORDS = [
         "Published in 1994, about 52 years after the stated death date. The original entry date is unknown."
       ],
       "evidence": [
-        "התאמה חזקה של שם נשוי, שנת לידה משוערת, עיר וזיכרון משפחתי לתעודת נישואין 247/1921. הרשומה הדיגיטלית אינה מסמך מקורי ולא מספקת הורות או בן זוג. תאריך המוות ישויך לביילה הופמן בסימון השערה חזקה עד להצלבה. דף העד החדש מאמת את הגורל אך אינו מאמת את תאריך 16.4.1942, ויש סתירת שנת לידה וכתובות.",
-        "Strong match on married name, approximate birth year, city and family memory to marriage act 247/1921. The digital register is not an original image and lacks parentage/spouse. Attribute the reported death date to Bajla Hofman only as a strong hypothesis pending corroboration. The newly identified Page of Testimony corroborates the fate, not 16 Apr 1942, and gives conflicting birth and address details."
+        "תעודה מקורית 7305/1942 מאמתת את הזיהוי ומאששת את שנת הלידה ואת תאריך הפטירה. ייתכן קשר בין שני המרשמים, ולכן לא בהכרח בלתי תלויים.",
+        "Original act 7305/1942 confirms identification, birth year and death date. Two registers may be related administrative sources, not necessarily independent."
       ]
     }
   },
@@ -9984,15 +9986,16 @@ const RECORDS = [
       "Visually examined Page of Testimony: Bajla Perl, wife of David Yosef, born 1865 in Brzeziny, prewar address 17 Piłsudskiego Street, Łódź. It reports death from starvation in the Łódź ghetto. The submitter described the relationship as 'my wife's grandmother', apparently Moshe Zamir, husband of Sara Lea Perel; the submission date appears to be 15 June 1956. The number of children appears to be five, a tentative reading."
     ],
     "notes": [
-      "25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.",
-      "25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses."
+      "25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
+      "25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
     ],
     "related": [
       "WA-1921-M247",
       "WA-YV-LodzGhetto-BajlaPerel15776979",
       "WA-Perel-Cymerman-Family",
       "WA-YV-Szulmajster-Dvora800743",
-      "WA-YV-Turner-Shlomo832387"
+      "WA-YV-Turner-Shlomo832387",
+      "WA-1942-D7305-Perel"
     ],
     "links": {
       "יד ושם · דף העד הדיגיטלי / individual Page of Testimony": "https://collections.yadvashem.org/en/names/1020699"
@@ -12006,13 +12009,14 @@ const RECORDS = [
       "Łódź, 28 November 1928. Before the undersigned civil registrar appeared Szmul Prager and Hersz [Lifszycowski? uncertain reading], adult employees of the religious community residing in Łódź. They declared that on 27 November of the current year at two o’clock in the afternoon Dawid Josek Perel died in Łódź, aged seventy, born in Żarki, permanent resident of Żarki, of the Jewish faith, son of Chaim Szlama and Fajga, spouses Perel. The deceased left a widow, Bajla née Hofman. After personally ascertaining Dawid Josek Perel’s death, the act was read, approved and signed."
     ],
     "notes": [
-      "25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.",
-      "25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan."
+      "25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
+      "25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
     ],
     "related": [
       "WA-1921-M247",
       "WA-1878-M22",
-      "WA-Kozieglowy-R170-Perel"
+      "WA-Kozieglowy-R170-Perel",
+      "WA-1942-D7305-Perel"
     ],
     "links": {
       "Metryki · התעודה מימין למעלה / original upper-right act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1928cd&kt=1&plik=1824-1827.jpg"
@@ -14408,6 +14412,88 @@ const RECORDS = [
       "evidence": [
         "מקור אזרחי בן הזמן, המבוסס על הודעה בכתב של הנהלת הגטו ולא נוכחות הנפטר. שני ההורים, מקום הלידה, בת הזוג ושם כפול מאמתים זיהוי ודאי ביחד עם 645/1921; רשומת הקבורה תומכת בתאריך המוות. תאריך לידה מדויק מתקבל כממצא מתועד אך טעון תעודת לידה עצמאית; אין לקבוע סיבת מוות שאינה רשומה.",
         "Contemporary civil record based on written notification by ghetto administration, not presence of the deceased. Both parents, birthplace, spouse and double name establish identity with 645/1921; burial entry corroborates date of death. Exact birth date is documented but needs an independent birth act; do not infer an unstated cause of death."
+      ]
+    }
+  },
+  {
+    "id": "WA-1942-D7305-Perel",
+    "type": "D",
+    "kind": "primary",
+    "number": "7305",
+    "title": [
+      "פטירת ביילה פרל לבית הופמן בגטו לודז׳",
+      "Death of Bajla Perel née Hofman in the Łódź ghetto"
+    ],
+    "event": "1942-04-16",
+    "written": "1942-04-23",
+    "people": [
+      {
+        "person": "bh",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "ajh",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "slh",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź",
+      "Tomaszów Mazowiecki"
+    ],
+    "families": [
+      "Perel",
+      "Hofman",
+      "Breuer"
+    ],
+    "scan": null,
+    "source": "Archiwum Państwowe w Łodzi · USC Łódź fond 2736, 1942dm (Jewish death register), act 7305, p.106 · Metryki/PTG · visually read 26 Dec 2026",
+    "text": [
+      "ליצמנשטט (לודז׳), 23 באפריל 1942: ביילה פרל, בנישואיה הראשונים ברויאר (I voto Breuer), שם נעוריה לא ידוע, ללא מקצוע, יהודייה, תושבת הגטו ברחוב 20 מס׳ 16, נפטרה בגטו ב־16 באפריל 1942 בשעה 6 בבוקר. נולדה בשנת 1856 בטומשוב מזובייצקי. אביה אברהם יעקב, שם המשפחה לא צוין; אמה שרה לאה, שם המשפחה לא צוין. הייתה אלמנה. נרשם בעקבות הודעה בכתב של זקן היהודים בגטו ליצמנשטט. סיבת הפטירה הרשומה: חולשת זקנה (Altersschwäche).",
+      "Litzmannstadt (Łódź), 23 April 1942: Bajla Perel, formerly Breuer in her first marriage (I voto Breuer), maiden surname unknown, without occupation, Jewish, resident of the ghetto at 20. Straße 16, died in the ghetto on 16 April 1942 at 6 a.m. Born in 1856 in Tomaszów Mazowiecki. Father Abram Jakob, surname not reported; mother Sura Laja, surname not reported. Widowed. Registered upon the written notification of the Elder of the Jews in the Litzmannstadt ghetto. Recorded cause of death: debility of old age (Altersschwäche)."
+    ],
+    "notes": [
+      "26.12.2026: נקראה חזותית תעודת המקור בצד ימין. צירוף שם הנישואין הראשון ברויאר, שני שמות ההורים, שם הנישואין פרל והגיל תואם לתעודת הנישואין 247/1921: זיהוי אלמנת דוד יוסק הוא ודאי. התעודה מאמתת את תאריך המוות ושנת הלידה 1856 המופיעים ברשומת גטו 15776979. היא סותרת את מקום הלידה מוגיילניצה בנישואין 1921 ואת שנת 1865 ובז׳ז׳יני בדף העד 1020699; לנישואין בהשתתפותה עדיפות ביחס למקום לידה. טומשוב הייתה מקום רישום הקבע שלה ב־1921. סיבת המוות הרשומה שונה מדף העד (רעב); זו אבחנה מנהלית היסטורית בתנאי הגטו, לא הוכחה שרעב לא תרם. מספר הבית 16 תואם מרשם הגטו, אך שם הרחוב בקוד 20 מצריך הצלבה; קודי הרחובות משתנים בין מפות, אין לקבוע שזו ריבנה או פילסודסקייגו. הסריקה המקורית זמינה בקישור.",
+      "26 Dec 2026: The right-hand original act was visually read. Former married name Breuer, both given names of parents, married name Perel and age match 247/1921: identity as Dawid Josek's widow is confirmed. This act confirms the death date and 1856 birth year in ghetto record 15776979. It conflicts with birthplace Mogielnica in the 1921 marriage and 1865/Brzeziny in testimony 1020699; prefer the marriage act for birthplace because she was present. Tomaszów was her permanent place of registration in 1921. The recorded cause differs from the testimony (starvation); this contemporary administrative diagnosis does not establish that starvation did not contribute. House number 16 matches the ghetto list but code 20 needs reconciliation; codes varied across maps, and do not establish that the street was Rybna or Piłsudskiego. Original image is available via link."
+    ],
+    "links": {
+      "Metryki · original death act 7305, right page": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942dm&kt=1&plik=7304-7305.jpg",
+      "JewishGen · street codes and caveats": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
+      "Yad Vashem · ghetto list": "https://collections.yadvashem.org/en/names/15776979",
+      "Yad Vashem · testimony": "https://collections.yadvashem.org/en/names/1020699"
+    },
+    "related": [
+      "WA-1921-M247",
+      "WA-1928-D1826-Perel",
+      "WA-YV-LodzGhetto-BajlaPerel15776979",
+      "WA-YV-BajlaPerel-1020699"
+    ],
+    "transcript": null,
+    "signatures": "Der Standesbeamte, in Vertretung · signature unclear",
+    "milestones": [
+      {
+        "person": "bh",
+        "date": "1856",
+        "label": [
+          "שנת לידה לפי תעודת הפטירה ומרשם הגטו",
+          "Birth year per death act and ghetto register"
+        ]
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "שבעה ימים בין הפטירה ב־16.4.1942 לרישום ב־23.4.1942. שנת הלידה דווחה לאחר כ־86 שנה.",
+        "Seven days between death 16 Apr and registration 23 Apr 1942. Birth year reported approximately 86 years later."
+      ],
+      "evidence": [
+        "מקור אזרחי בן הזמן, הודעת הנהלת הגטו בכתב; שם הנישואין הראשון וההורים מאמתים את 247/1921. התאריך ושנת הלידה נתמכים גם במרשם הגטו, שלא בהכרח עצמאי. תעודת הנישואין בנוכחות ביילה עדיפה למקום לידה ולשם נעורים (הופמן); דף העד המאוחר סותר פרטי לידה וסיבת מוות. לתעד את שניהם ולא להסיק שהנסיבות של תנאי הגטו נעדרו.",
+        "Contemporary civil record from written ghetto administration report. Former married surname and parents establish a match with 247/1921. Ghetto index supports both death date and birth year, but may depend on related administrative material. Marriage act with Bajla present takes precedence for birthplace and maiden name (Hofman); later testimony conflicts on birth and cause of death. Preserve both and do not infer the absence of ghetto conditions."
       ]
     }
   }
