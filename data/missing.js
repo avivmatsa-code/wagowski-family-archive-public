@@ -1,5 +1,13 @@
 const MISSING = [
   [
+    "לודז׳, הנוטריון יז׳בסקי 1921 (39/162/0): ההסכמים המלאים 422 ו־423 וצוואת דוד יוסף פרל 813 (מספר מסויג). מפתח מקורי יחידה 59 סריקות 004, 028, 033 אותר.",
+    "Łódź, notary Jeżewski 1921 (39/162/0): full agreements 422, 423 and Dawid Józef Perel's will 813 (tentative). Original index unit 59 scans 004, 028, 033 found."
+  ],
+  [
+    "פטירת משה ברנר/ברויאר · טומשוב 1883 לפי נישואין 247/1921; JRI מפתח סרטי LDS מס׳ 1733563, ספר פטירות 1866–1885",
+    "Death of Moszek Brener/Breuer · Tomaszów 1883 per marriage 247/1921; JRI LDS film 1733563, death register 1866–1885"
+  ],
+  [
     "פטירת ביילה אורבך · טומשוב 1915 לפי תעודה 247",
     "Death of Bajla Auerbach · Tomaszów 1915 per act 247"
   ],
