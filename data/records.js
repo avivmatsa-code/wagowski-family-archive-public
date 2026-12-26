@@ -7130,11 +7130,12 @@ const RECORDS = [
       "Moshe Zamir submitted a Page of Testimony for his mother Frajda Cymerman née Goldberg: born in Łódź in 1888, daughter of Moshe and Chana, married to Motel, mother of two children. She lived in Łódź and its ghetto. The Page of Testimony appears to give death year 1944, whereas the ghetto list gives 7 August 1942."
     ],
     "notes": [
-      "דף העד המקורי נבדק; רישום הגטו עם שם נעורים גולדברג ושנת לידה 1888 מספק חיזוק בלתי תלוי. כתובות הגטו ומגורי הקבע ברשומה 4477299 זהות לרשומת מוטל 4477361 (Zgierska 72; Wróbla 12 דירה 26). שנת הלידה וההורים אינם תעודת לידה; תאריך המוות בדף העד דורש אימות במקור הרישום. תעודה מקורית 728/1913 מציינת ילידת פשדבוז׳, ולא לודז׳ כפי שנכתב בדף העד; המקור בן הזמן עדיף. אם הכלה חנה לבית בנקייר.",
-      "The original Page of Testimony was read; the ghetto list with maiden name Goldberg and birth year 1888 is independent corroboration. Permanent and ghetto addresses in entry 4477299 match Motel entry 4477361 (Zgierska 72; Wróbla 12 apt. 26). Birth year and parentage are not a birth act; the death date needs primary-register confirmation. Contemporary act 728/1913 gives birthplace Przedbórz, not Łódź in this testimony; prefer the contemporary act. Bride's mother Chana née Bankier."
+      "דף העד המקורי נבדק; רישום הגטו עם שם נעורים גולדברג ושנת לידה 1888 מספק חיזוק בלתי תלוי. כתובות הגטו ומגורי הקבע ברשומה 4477299 זהות לרשומת מוטל 4477361 (Zgierska 72; Wróbla 12 דירה 26). שנת הלידה וההורים אינם תעודת לידה; תאריך המוות בדף העד דורש אימות במקור הרישום. תעודה מקורית 728/1913 מציינת ילידת פשדבוז׳, ולא לודז׳ כפי שנכתב בדף העד; המקור בן הזמן עדיף. אם הכלה חנה לבית בנקייר.\n\n26.12.2026: באוסף המקוון Metryki 2736 של פטירות יהודיות בלודז׳, הכרך האחרון בשנת 1942 (1942dt, מס׳ 11426) מסתיים ב־30.6.1942; לכן תאריך 7.8.1942 אינו בתחום הכיסוי של הסדרה הזו. זהו גבול החיפוש בלבד, לא ראיה שלא הייתה תעודת פטירה.",
+      "The original Page of Testimony was read; the ghetto list with maiden name Goldberg and birth year 1888 is independent corroboration. Permanent and ghetto addresses in entry 4477299 match Motel entry 4477361 (Zgierska 72; Wróbla 12 apt. 26). Birth year and parentage are not a birth act; the death date needs primary-register confirmation. Contemporary act 728/1913 gives birthplace Przedbórz, not Łódź in this testimony; prefer the contemporary act. Bride's mother Chana née Bankier.\n\n26 Dec 2026: The final online 1942 volume (1942dt, act 11426) of Łódź Jewish death acts in Metryki fond 2736 closes on 30 June 1942. The reported 7 Aug 1942 death falls outside that online run; this is a coverage limit, not proof that no death act existed."
     ],
     "links": {
-      "Yad Vashem – testimony and ghetto entry": "https://collections.yadvashem.org/en/names/15336190"
+      "Yad Vashem – testimony and ghetto entry": "https://collections.yadvashem.org/en/names/15336190",
+      "Metryki · last Jewish death act in online 1942 series (coverage limit)": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942dt&kt=1&plik=11426.jpg"
     },
     "related": [
       "WA-Perel-Cymerman-Family",
@@ -7328,8 +7329,8 @@ const RECORDS = [
       "Born 1888, maiden name Goldberg, home Zgierska 72, ghetto address Wróbla 12 apt. 26; death 7 August 1942 according to the list."
     ],
     "notes": [
-      "רשומה דיגיטלית מתוך רשימת הגטו לשנים 1940–1944, שפורסמה ב־1994; לא צילום כרטיס מקורי. מועדי עריכת הכרטיס ועדכוניו לא ידועים. אין לאחד את שתי רשומות מוטל בוודאות או להכריע בין מועדי המוות בדפי העד וברישומי הגטו לפני איתור מקור ראשוני.\n\nבדיקת מלאי 25.12.2026: רשימת פטירות בתי החולים כוללת את השבוע שהחל ב־3 באוגוסט 1942 (11 עמודים); התאריך 7.8.1942 נכלל בטווח, אך טרם אותרה שורה אישית. פנקס פטירות 1942–1944 הוא מקור נוסף לבדיקה.",
-      "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records.\n\nAudit 25 Dec 2026: Hospital death registers include the week beginning 3 August 1942 (11 pages); 7 August 1942 falls within it, but no individual line has been found yet. The 1942–1944 death ledger is another source to examine."
+      "רשומה דיגיטלית מתוך רשימת הגטו לשנים 1940–1944, שפורסמה ב־1994; לא צילום כרטיס מקורי. מועדי עריכת הכרטיס ועדכוניו לא ידועים. אין לאחד את שתי רשומות מוטל בוודאות או להכריע בין מועדי המוות בדפי העד וברישומי הגטו לפני איתור מקור ראשוני.\n\nבדיקת מלאי 25.12.2026: רשימת פטירות בתי החולים כוללת את השבוע שהחל ב־3 באוגוסט 1942 (11 עמודים); התאריך 7.8.1942 נכלל בטווח, אך טרם אותרה שורה אישית. פנקס פטירות 1942–1944 הוא מקור נוסף לבדיקה.\n\n26.12.2026: באוסף המקוון Metryki 2736 של פטירות יהודיות בלודז׳, הכרך האחרון בשנת 1942 (1942dt, מס׳ 11426) מסתיים ב־30.6.1942; לכן תאריך 7.8.1942 אינו בתחום הכיסוי של הסדרה הזו. זהו גבול החיפוש בלבד, לא ראיה שלא הייתה תעודת פטירה.",
+      "Digital extract of the 1940–1944 ghetto list published in 1994, not an original card image. Compilation and update dates of the underlying card are unknown. Do not conclusively merge the two Motel records or resolve conflicts in reported death dates without original records.\n\nAudit 25 Dec 2026: Hospital death registers include the week beginning 3 August 1942 (11 pages); 7 August 1942 falls within it, but no individual line has been found yet. The 1942–1944 death ledger is another source to examine.\n\n26 Dec 2026: The final online 1942 volume (1942dt, act 11426) of Łódź Jewish death acts in Metryki fond 2736 closes on 30 June 1942. The reported 7 Aug 1942 death falls outside that online run; this is a coverage limit, not proof that no death act existed."
     ],
     "links": {
       "Yad Vashem – digital record": "https://collections.yadvashem.org/en/names/15336190",
@@ -7337,7 +7338,8 @@ const RECORDS = [
       "JewishGen · רשימת תושבי הגטו / Łódź ghetto database": "https://www.jewishgen.org/databases/Poland/LodzGhetto.html",
       "JewishGen · כרך חמישי / supplementary volume five": "https://jewishgen.org/databases/Poland/LodzGhettoVol5.html",
       "JewishGen · רישומי פטירת בית חולים / coverage and database": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
-      "ארכיון לודז׳ · פנקס פטירות 1942–44 / original death ledger": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798146?refererPlid=20136"
+      "ארכיון לודז׳ · פנקס פטירות 1942–44 / original death ledger": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/2798146?refererPlid=20136",
+      "Metryki · last Jewish death act in online 1942 series (coverage limit)": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942dt&kt=1&plik=11426.jpg"
     },
     "related": [
       "WA-YV-Cymerman-Motel",
@@ -8121,8 +8123,8 @@ const RECORDS = [
       "Recorded in Łódź on 16/29 September 1913 at ten in the morning. Deputy local rabbi Icek Menachem Segal appeared with Abram Heber (63) and Berek Munesh Milgram (39), merchants resident in Łódź, and declared that the preceding evening at seven a religious marriage was solemnized between Emanuel Banker, bachelor aged 27, born in Przedbórz, son of the late Hersz Aba and Frimet née Gutman (tentative reading), spouses Banker, permanently registered in Przedbórz and actually living in Łódź; and Rachla Szumeraj, maiden aged 30, born in Ozorków, daughter of Lejb and Chaja Sura née Jakubowicz, spouses Szumeraj, permanently registered in Ozorków and living in Łódź with her parents. Banns in the Łódź synagogue on 15, 22 and 29 July as written. No prenuptial agreement. Read and signed; a note at the end concerns a deletion in the ninth line."
     ],
     "notes": [
-      "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.\n\n26.12.2026: מרשם פשדבוז׳, בית 179, מזכיר עמנואל ופרימטה בנקר; ההתאמה לשמות החתן ואמו ולמקום מגוריו בתעודת הנישואין חזקה. ספר נוסף מציין עמנואל ו־Fajgla Prywa Bankier בבית 179; אין די פרטים לזיהוי פייגלה. אינדקס תושבי לודז׳ מציין עמנואל בנקר יליד 1885, תואם לגיל 27–28 ב־1913. מועמד לקבורה בלודז׳ טעון אימות.",
-      "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card.\n\n26 Dec 2026: Przedbórz register index, house 179, names Emanuel and Frimeta Bankier; their names and town strongly match the groom and mother in this act. Another volume lists Emanuel and Fajgla Prywa Bankier at house 179; no identification of Fajgla is established. Łódź population index lists an Emanuel Banker born 1885, compatible with age 27–28 in 1913. A candidate cemetery index needs verification."
+      "אותו פנקס, יום רישום, יום חופה, רב ועדים כמו נישואי 728/1913 (מוטל ופרידה). הפרש מספרי התעודות 3 בלבד. הדבר מספק נסיבה משפחתית מסקרנת אך אינו הוכחת קרבה כשלעצמו. תעודת לידה 99/1850 מפשדבוז׳ מציינת הרש אבא (?) בנקר בן שייע ורבקה אברמוביץ׳, שמתאימה לשם אבי החתן ולעיר. חנה בנקר, אם פרידה, נישאה למשה ברק ב־1881 בת שייע ורבקה (שם הנעורים בתמלול SPEREN? אינו ודאי). ההשערה החזקה: הרש אבא וחנה אחים, וילדיהם עמנואל ופרידה בני דודים ראשונים; בניהם סלק ומשה צמיר בני דודים מדרגה שנייה. שמות נעורי אימו של החתן דורשים בדיקה חוזרת. רישום מקום לידת רחל באוזורקוב סותר את Głowno בעץ Ancestry; יש להעדיף את התעודה בת הזמן עד למציאת תעודת לידה.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 720–733): שבע חופות מתועדות בערב 28.9.1913; שש נוספות על חופת עמנואל ורחל. 724 – 18:00; 725 – 19:00; 726 – 19:30; 727 ו־728 (מוטל צימרמן ופרידה גולדברג) – 20:00; 729 – 20:30; 730 – 21:00. כל שבע החופות נרשמו למחרת עם סגן הרב יושקו מנחם סגל והעדים אברהם הבר וברקו מונש מילגרם. חמש מהן אינן קשורות למשפחה בקשר מוכח. התזמון הוא הקשר היסטורי, לא הוכחה לחגיגה משותפת או לקרבה. תעודה 645/1921 מזהה אח של רחל באמצעות פרטי ההורים ומקום הלידה.\n\n25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.\n\n26.12.2026: מרשם פשדבוז׳, בית 179, מזכיר עמנואל ופרימטה בנקר; ההתאמה לשמות החתן ואמו ולמקום מגוריו בתעודת הנישואין חזקה. ספר נוסף מציין עמנואל ו־Fajgla Prywa Bankier בבית 179; אין די פרטים לזיהוי פייגלה. אינדקס תושבי לודז׳ מציין עמנואל בנקר יליד 1885, תואם לגיל 27–28 ב־1913. מועמד לקבורה בלודז׳ טעון אימות.\n\n26.12.2026: נמצאה תעודת הפטירה המקורית 8199/1940, המאמתת את זהות אברהם בער באמצעות שם כפול, הורים, מקום לידה ובת זוג. נולד ב־16.4.1880 באוזורקוב ונפטר בגטו ב־25.12.1940; הרישום למחרת. הזיהוי ברשימת הקבורה P-V 654 מאומת כעת.",
+      "Same register, registration day, ceremony day, rabbi and witnesses as act 728/1913 (Motek and Frajda), only three act numbers apart. This intriguing circumstance does not itself prove kinship. Przedbórz birth index 99/1850 names Hersz Aba (?) Bankier, son of Szyia and Rywka Abramowicz, matching the groom’s father and town. Hana, Frajda’s mother, married Mosiek Berek in 1881, daughter of Szaja and Rywka (the tentative SPEREN? transcription remains unresolved). Strong hypothesis: Hersz Aba and Hana were siblings, their children Emanuel and Frajda first cousins, and their sons Salek and Moshe Zamir second cousins. Recheck the maiden name Gutman; Rachla’s recorded birthplace Ozorków conflicts with Głowno in an Ancestry tree; prioritize the contemporary act until her birth act is found.\n\nHistorical context (25 Dec 2026, review of acts 720–733): seven weddings are recorded on 28 Sep 1913, six besides Emanuel and Rachla’s. 724 – 6 p.m.; 725 – 7 p.m.; 726 – 7:30 p.m.; 727 and 728 (Motek Cymerman and Frida Goldberg) – 8 p.m.; 729 – 8:30 p.m.; 730 – 9 p.m. All seven were registered the next day with deputy rabbi Joszko Menachem Segal and witnesses Abram Heber and Berko Munesh Milgram. Five have no established family connection. The timing supplies historical context, not proof of a combined celebration or kinship. Act 645/1921 identifies Rachla’s brother by parental details and birthplace.\n\n25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card.\n\n26 Dec 2026: Przedbórz register index, house 179, names Emanuel and Frimeta Bankier; their names and town strongly match the groom and mother in this act. Another volume lists Emanuel and Fajgla Prywa Bankier at house 179; no identification of Fajgla is established. Łódź population index lists an Emanuel Banker born 1885, compatible with age 27–28 in 1913. A candidate cemetery index needs verification.\n\n26 Dec 2026: Original death act 8199/1940 establishes Abram Ber's identity by double name, parents, birthplace and spouse. Born 16 Apr 1880 in Ozorków; died in the ghetto 25 Dec 1940, registered the following day. The identification in burial list P-V 654 is now corroborated."
     ],
     "links": {
       "Metryki – original act 725": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1913ba&kt=1&plik=724-725.jpg",
@@ -8145,7 +8147,8 @@ const RECORDS = [
       "WA-1940-D-Szumiraj-PV654",
       "WA-Przedborz-R179-Bankier",
       "WA-Lodz-R1885-Emanuel-Bankier",
-      "WA-Lodz-C-Emanuel-Bankier-candidate"
+      "WA-Lodz-C-Emanuel-Bankier-candidate",
+      "WA-1940-D8199-Szumiraj"
     ],
     "researchAssessment": {
       "delay": [
@@ -9178,13 +9181,14 @@ const RECORDS = [
     ],
     "signatures": "A. Szumraj · M. N. Król (?) · Maurycy [unclear] · Ch. Zelkowicz (?) · civil registrar",
     "notes": [
-      "שמות ההורים, שם נעורי האם ואוזורקוב זהים לרישום נישואי רחל שומיראי 725/1913: אחיה של רחל במידה גבוהה של ודאות. 646 נרשמה באותה שעה אך חופת ברוך פרל התקיימה ב־11.7, שלושה ימים לאחר חופה זו. קריאות השמות של משפחת הכלה מחייבות אימות נוסף.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
-      "Both parents, maternal maiden name and Ozorków match Rachla Szumiraj's marriage act 725/1913: very strong evidence Abram was her brother. Act 646 was registered at the same hour but Boruch Perel married three days later, 11 July. The bride's family names require further verification.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
+      "שמות ההורים, שם נעורי האם ואוזורקוב זהים לרישום נישואי רחל שומיראי 725/1913: אחיה של רחל במידה גבוהה של ודאות. 646 נרשמה באותה שעה אך חופת ברוך פרל התקיימה ב־11.7, שלושה ימים לאחר חופה זו. קריאות השמות של משפחת הכלה מחייבות אימות נוסף.\n\nהצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.\n\n26.12.2026: נמצאה תעודת הפטירה המקורית 8199/1940, המאמתת את זהות אברהם בער באמצעות שם כפול, הורים, מקום לידה ובת זוג. נולד ב־16.4.1880 באוזורקוב ונפטר בגטו ב־25.12.1940; הרישום למחרת. הזיהוי ברשימת הקבורה P-V 654 מאומת כעת.",
+      "Both parents, maternal maiden name and Ozorków match Rachla Szumiraj's marriage act 725/1913: very strong evidence Abram was her brother. Act 646 was registered at the same hour but Boruch Perel married three days later, 11 July. The bride's family names require further verification.\n\nVery strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card.\n\n26 Dec 2026: Original death act 8199/1940 establishes Abram Ber's identity by double name, parents, birthplace and spouse. Born 16 Apr 1880 in Ozorków; died in the ghetto 25 Dec 1940, registered the following day. The identification in burial list P-V 654 is now corroborated."
     ],
     "related": [
       "WA-1913-M725",
       "WA-1921-M646",
-      "WA-1940-D-Szumiraj-PV654"
+      "WA-1940-D-Szumiraj-PV654",
+      "WA-1940-D8199-Szumiraj"
     ],
     "links": {
       "Metryki – original act 645 (right page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=644-645.jpg"
@@ -13677,12 +13681,12 @@ const RECORDS = [
       {
         "person": "abram-ber-szumiraj",
         "role": "deceased",
-        "probable": true
+        "probable": false
       },
       {
         "person": "lejb-szumiraj",
         "role": "f",
-        "probable": true
+        "probable": false
       }
     ],
     "families": [
@@ -13699,8 +13703,8 @@ const RECORDS = [
       "Abram Ber Szumiraj son of Lajb, died 25 Dec 1940 age 60, 25 Kislev 5701. Section P-V grave 654."
     ],
     "notes": [
-      "הצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
-      "Very strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
+      "הצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.\n\n26.12.2026: נמצאה תעודת הפטירה המקורית 8199/1940, המאמתת את זהות אברהם בער באמצעות שם כפול, הורים, מקום לידה ובת זוג. נולד ב־16.4.1880 באוזורקוב ונפטר בגטו ב־25.12.1940; הרישום למחרת. הזיהוי ברשימת הקבורה P-V 654 מאומת כעת.",
+      "Very strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card.\n\n26 Dec 2026: Original death act 8199/1940 establishes Abram Ber's identity by double name, parents, birthplace and spouse. Born 16 Apr 1880 in Ozorków; died in the ghetto 25 Dec 1940, registered the following day. The identification in burial list P-V 654 is now corroborated."
     ],
     "links": {
       "Museum of Family History – R–S burial list": "https://www.museumoffamilyhistory.com/ce/ghetto/lodz-ghetto-cemetery-R-S.htm",
@@ -13708,7 +13712,8 @@ const RECORDS = [
     },
     "related": [
       "WA-1921-M645",
-      "WA-1913-M725"
+      "WA-1913-M725",
+      "WA-1940-D8199-Szumiraj"
     ],
     "relations": [],
     "signatures": null,
@@ -13719,8 +13724,8 @@ const RECORDS = [
         "Original recording date unknown; list transcribed later."
       ],
       "evidence": [
-        "הצלבה חזקה מאוד: שם כפול, אב לייב, גיל 40 בנישואי 1921 לעומת 60 ב־1940. מדובר ככל הנראה באחיה של רחל בנקר. דפי העד 800543 ו־1106967 מתייחסים לאברהם אחר, בעלה של רוחמה בריל, ו־1750301 מציין אב בשם יעקב. אין לאחד. הרשימה חלקית ומתומללת; דרוש כרטיס קבורה מקורי.",
-        "Very strong match: double name, father Lajb and age 40 in 1921 versus 60 in 1940, probably Rachla Bankier's brother. Testimonies 800543 and 1106967 concern a different Abram married to Rukhama Bril; 1750301 names a father Jakow. Do not merge. Partial transcribed list; seek original burial card."
+        "המקור המצולם 8199/1940 מאמת את זהות הנפטר והאב ואת תאריך הפטירה. גיל 60 תואם ללידה 16.4.1880; אין עדיין צילום פנקס הקבורה עצמו.",
+        "Original act 8199/1940 establishes the deceased and father, and the death date. Age 60 matches birth 16 Apr 1880; original burial register still uninspected."
       ]
     }
   },
@@ -14308,6 +14313,101 @@ const RECORDS = [
       "evidence": [
         "השם, העיר ותחום עיסוק דומה מחזקים אפשרות, אך כתובת שונה ושם משפחה נפוץ מחייבים בדיקה. דרוש התיק עצמו.",
         "Name, city and similar occupation support the possibility, but differing address and common surname require further evidence. Obtain the file itself."
+      ]
+    }
+  },
+  {
+    "id": "WA-1940-D8199-Szumiraj",
+    "type": "D",
+    "kind": "primary",
+    "number": "8199",
+    "title": [
+      "פטירת אברהם בער שומיראי בגטו לודז׳",
+      "Death of Abram Ber Szumeraj in the Łódź ghetto"
+    ],
+    "event": "1940-12-25",
+    "written": "1940-12-26",
+    "people": [
+      {
+        "person": "abram-ber-szumiraj",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "lejb-szumiraj",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "chaja-sura-jakubowicz",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "szajna-sura-gerkenwald",
+        "role": "v",
+        "probable": false
+      }
+    ],
+    "places": [
+      "Łódź",
+      "Ozorków"
+    ],
+    "families": [
+      "Szumiraj",
+      "Bankier"
+    ],
+    "scan": null,
+    "source": "Archiwum Państwowe w Łodzi · USC Łódź fond 2736, 1940do (Jewish death register), act 8199, p. 416 · Metryki/PTG · visually inspected 26 Dec 2026",
+    "text": [
+      "בליצמנשטט (לודז׳), 26 בדצמבר 1940: אברהם בער שומרַאי (Szumeraj), יהודי, עובד בייצור חלקי נעליים (Schäftemacher), תושב הגטו ברחוב Hohensteiner, מספר הנקרא בהיסוס 47, נפטר בגטו ב־25 בדצמבר 1940 בשעה 16:30. נולד ב־16 באפריל 1880 באוזורקוב. אביו לייב שומיראי, אמו חיה סורה שומיראי. נשוי לשיינה שומיראי לבית גרקנוולד. נרשם לפי הודעה בכתב של זקן היהודים בגטו ליצמנשטט. סיבת הפטירה: לא ידועה (unbekannt).",
+      "Litzmannstadt (Łódź), 26 December 1940: Abram Ber Szumeraj, Jewish, a shoe-upper maker (Schäftemacher), residing in the ghetto at Hohensteiner Straße, house number tentatively read as 47, died in the ghetto on 25 December 1940 at 16:30. Born on 16 April 1880 in Ozorków. Father Lejb Szumeraj; mother Chaja Sura Szumeraj. Married to Szajna Szumeraj née Gerkenwald. Registered upon written notification by the Elder of the Jews in the Litzmannstadt ghetto. Cause of death: unknown (unbekannt)."
+    ],
+    "notes": [
+      "26.12.2026: תעודת המקור נקראה חזותית בצד ימין של התצלום; האינדקס היהודי 1940, SkZ-134, מקשר את Szumeraj Abram Ber למספר 8199. שם כפול, שני ההורים, מקום הולדה ושם האישה תואמים במדויק לתעודת הנישואין 645/1921, המוכיחה גם קשר לרחל בנקר דרך ההורים (725/1913). התאריך 25.12.1940 וגיל 60 תואמים לרשומת הקבורה P-V 654. תאריך לידה מדויק נמסר לראשונה במקור זה; בנישואי 1921 גילו נכתב 40, לעומת 41 על פי תאריך הלידה כאן. שם הנעורים של האם אינו נמסר בתעודת הפטירה. שם הרחוב ברור, מספר הבית מסויג. הסריקה מקושרת באתר הארכיון; לא הועתקה.",
+      "26 Dec 2026: The right-hand original act was inspected visually; Jewish death index 1940, SkZ-134, links Szumeraj Abram Ber to act 8199. Double name, both parents, birthplace and wife's maiden name match marriage act 645/1921, also linking him to Rachla Bankier through parents (725/1913). Death date 25 Dec 1940 and age 60 match burial entry P-V 654. This act supplies an exact birth date; age 40 in 1921 would be 41 according to this date. Mother's maiden name is omitted. Street is clear, house number tentative. Original image linked, not copied."
+    ],
+    "links": {
+      "Metryki · original death act 8199, right page": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1940do&kt=1&plik=8198-8199.jpg",
+      "Metryki · Jewish death index, SkZ-134": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1940dp&kt=1&plik=SkZ-134.jpg"
+    },
+    "related": [
+      "WA-1921-M645",
+      "WA-1940-D-Szumiraj-PV654",
+      "WA-1913-M725"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "lejb-szumiraj",
+          "chaja-sura-jakubowicz"
+        ],
+        "children": [
+          "abram-ber-szumiraj"
+        ],
+        "probable": false
+      }
+    ],
+    "milestones": [
+      {
+        "person": "abram-ber-szumiraj",
+        "date": "1880-04-16",
+        "label": [
+          "תאריך לידה לפי תעודת פטירה 8199/1940",
+          "Birth date per death act 8199/1940"
+        ]
+      }
+    ],
+    "transcript": null,
+    "signatures": "Der Standesbeamte in Vertretung · signature appears Seeliger; later certification appears 2.10.1942 (tentative).",
+    "researchAssessment": {
+      "delay": [
+        "יום אחד: הפטירה 25.12.1940, רישום 26.12.1940. תאריך לידה דווח כ־60 שנה לאחר הלידה.",
+        "One day: death 25 Dec, registration 26 Dec 1940. Birth date reported about 60 years after birth."
+      ],
+      "evidence": [
+        "מקור אזרחי בן הזמן, המבוסס על הודעה בכתב של הנהלת הגטו ולא נוכחות הנפטר. שני ההורים, מקום הלידה, בת הזוג ושם כפול מאמתים זיהוי ודאי ביחד עם 645/1921; רשומת הקבורה תומכת בתאריך המוות. תאריך לידה מדויק מתקבל כממצא מתועד אך טעון תעודת לידה עצמאית; אין לקבוע סיבת מוות שאינה רשומה.",
+        "Contemporary civil record based on written notification by ghetto administration, not presence of the deceased. Both parents, birthplace, spouse and double name establish identity with 645/1921; burial entry corroborates date of death. Exact birth date is documented but needs an independent birth act; do not infer an unstated cause of death."
       ]
     }
   }
