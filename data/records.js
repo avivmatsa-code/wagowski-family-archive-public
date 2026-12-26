@@ -1975,8 +1975,8 @@ const RECORDS = [
     ],
     "signatures": "✒",
     "notes": [
-      "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה. טווח השנים בקטלוג הארכיון: 1864–1902 (לודז׳, רובע I, 39/221/0/3.2.3/9893). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.\n\n26.12.2026, סבב 1: רשימת שמות המשפחה הרשמית של JRI-Poland באויאזד (Ujazd, מחוז Brzeziny ההיסטורי) כוללת במפורש WAGOWSKI וגם את הכתיב החריג WAGAWSKSI; גם BLUMENSZTEJN מופיע. זה מחזק את כיוון החיפוש בעיירה אך אינו מזהה את אברם הרש או את הוריו. קטלוג FamilySearch 224825 מאמת כי סרט 748077, DGS 7954385, מכסה לידות 1826–1865, כולל 1847; סרט 748078/DGS 7954386 כולל נישואין ופטירות 1826–1858, ולכן אפשר לחפש בו גם נישואי ההורים. באוסף ארכיון לודז׳ 39/1706/0 אין סריקות באתר הרשמי; מיקרופילם קיים. החיפוש המלא ב-JRI דורש התחברות; לא נמצאה עדיין תעודת הלידה. כרטיסי קבורה בבראצקה: 39/228/0/-/744 (Wac–Wajng, 872 סריקות), טרם אותר כרטיס אישי. מאגר Steve Morse נשאר בשלב בדיקת אבטחה ואתר בית העלמין לא נטען. אין שינוי בייחוס האב.\n\n26.12.2026, סבב 2: באינדקס השנתי המקורי המצולם של ספר הלידות היהודי של אויאזד לשנת 1847, דף 233, מופיע אברם הרש וגובסקי (כתיב משתנה) עם הפניה לתעודת לידה מס׳ 29, דף 224 לפי קריאת האינדקס. התעודה עצמה טרם נקראה; יש לבדוק בה את שם האב, מול מרשם 353 המאוחר. אין שינוי בקשרי העץ בשלב זה. הסריקה לא הועתקה; אפשר לעיין במקור באמצעות הקישור או לפנות לאביב מצא.\n\n26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.",
-      "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda. Archival catalogue coverage: 1864–1902 (Łódź, district I, 39/221/0/3.2.3/9893). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence.\n\n26 Dec 2026, round 1: JRI-Poland's Ujazd (historic Brzeziny district) surname list explicitly includes WAGOWSKI and unusual spelling WAGAWSKSI; BLUMENSZTEJN is also listed. This strengthens the town as a research lead, but does not identify Abram Hersz or his parents. FamilySearch catalogue 224825 confirms birth film 748077, DGS 7954385, covers 1826–1865, including 1847; marriage and death film 748078/DGS 7954386 covers 1826–1858, useful for a possible parental marriage. Łódź archive fonds 39/1706/0 has no scans on the official site; microfilm exists. Full JRI search requires login; the birth act is not yet found. Bracka burial cards: 39/228/0/-/744 (Wac–Wajng, 872 scans); no personal card located. Steve Morse remained at security verification and cemetery site did not load. Parentage unchanged.\n\n26 Dec 2026, round 2: the photographed original annual index of the Ujazd Jewish birth book for 1847, folio 233, lists Abram Hersz Wagowski (variant spelling) and refers to birth act 29, folio 224 as read in the index. The actual act has not been read; the father's name must be checked against the later register 353. No tree relationship has yet been changed. The scan was not copied; consult the source link or contact Aviv Matsa.\n\n26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned."
+      "יעקב נולד ב־1786 ונפטר ב־27.9.1870 לפי המרשם, לעומת 1796–1871 בוויקיפדיה. אביו זלק. לפי עדות על המצבה נכתב פנחס הלוי. אין הוכחה לשם משולב. בשורה 7 נכתב יעקב כאבי אברם הרש, מול ייחוס משפחתי לאייזיק. אין הכרעה. אין לקבוע שגולדה אשת יעקב לפי הסמיכות בלבד. ריפקה ואלה רשומות כבנות וולף וגולדה. טווח השנים בקטלוג הארכיון: 1864–1902 (לודז׳, רובע I, 39/221/0/3.2.3/9893). זהו מרשם תושבים מתעדכן, לא מפקד ביום אחד. הטווח אינו תאריך רישום הלידות או הפטירות.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.\n\n26.12.2026, סבב 1: רשימת שמות המשפחה הרשמית של JRI-Poland באויאזד (Ujazd, מחוז Brzeziny ההיסטורי) כוללת במפורש WAGOWSKI וגם את הכתיב החריג WAGAWSKSI; גם BLUMENSZTEJN מופיע. זה מחזק את כיוון החיפוש בעיירה אך אינו מזהה את אברם הרש או את הוריו. קטלוג FamilySearch 224825 מאמת כי סרט 748077, DGS 7954385, מכסה לידות 1826–1865, כולל 1847; סרט 748078/DGS 7954386 כולל נישואין ופטירות 1826–1858, ולכן אפשר לחפש בו גם נישואי ההורים. באוסף ארכיון לודז׳ 39/1706/0 אין סריקות באתר הרשמי; מיקרופילם קיים. החיפוש המלא ב-JRI דורש התחברות; לא נמצאה עדיין תעודת הלידה. כרטיסי קבורה בבראצקה: 39/228/0/-/744 (Wac–Wajng, 872 סריקות), טרם אותר כרטיס אישי. מאגר Steve Morse נשאר בשלב בדיקת אבטחה ואתר בית העלמין לא נטען. אין שינוי בייחוס האב.\n\n26.12.2026, סבב 2: באינדקס השנתי המקורי המצולם של ספר הלידות היהודי של אויאזד לשנת 1847, דף 233, מופיע אברם הרש וגובסקי (כתיב משתנה) עם הפניה לתעודת לידה מס׳ 29, דף 224 לפי קריאת האינדקס. התעודה עצמה טרם נקראה; יש לבדוק בה את שם האב, מול מרשם 353 המאוחר. אין שינוי בקשרי העץ בשלב זה. הסריקה לא הועתקה; אפשר לעיין במקור באמצעות הקישור או לפנות לאביב מצא.\n\n26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+      "Register dates 1786 and 27 September 1870 conflict with Wikipedia’s 1796–1871. Father recorded as Zelka. A report of the gravestone gives Pinchas Halevi. A combined name is unproved. Row 7 gives Jakub as Abram Hersz’s father. Family accounts give Eyzyk. This remains unresolved. Proximity alone does not identify Golda as Jakub’s wife. Ryfka and Ela are listed as daughters of Wolf and Golda. Archival catalogue coverage: 1864–1902 (Łódź, district I, 39/221/0/3.2.3/9893). This is a cumulative population register, not a single-day census. The span is not the date of recording births or deaths.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence.\n\n26 Dec 2026, round 1: JRI-Poland's Ujazd (historic Brzeziny district) surname list explicitly includes WAGOWSKI and unusual spelling WAGAWSKSI; BLUMENSZTEJN is also listed. This strengthens the town as a research lead, but does not identify Abram Hersz or his parents. FamilySearch catalogue 224825 confirms birth film 748077, DGS 7954385, covers 1826–1865, including 1847; marriage and death film 748078/DGS 7954386 covers 1826–1858, useful for a possible parental marriage. Łódź archive fonds 39/1706/0 has no scans on the official site; microfilm exists. Full JRI search requires login; the birth act is not yet found. Bracka burial cards: 39/228/0/-/744 (Wac–Wajng, 872 scans); no personal card located. Steve Morse remained at security verification and cemetery site did not load. Parentage unchanged.\n\n26 Dec 2026, round 2: the photographed original annual index of the Ujazd Jewish birth book for 1847, folio 233, lists Abram Hersz Wagowski (variant spelling) and refers to birth act 29, folio 224 as read in the index. The actual act has not been read; the father's name must be checked against the later register 353. No tree relationship has yet been changed. The scan was not copied; consult the source link or contact Aviv Matsa.\n\n26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
     ],
     "related": [
       "WA-1839-D6",
@@ -1994,7 +1994,11 @@ const RECORDS = [
       "WA-grave-Wagowski-Abram",
       "WA-grave-Wagowski-Eyzyk",
       "WA-1847-B29-Wagowski",
-      "WA-1847-M1-Wagowski"
+      "WA-1847-M1-Wagowski",
+      "WA-1846-A536-Wagowski",
+      "WA-1847-A537-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract",
+      "WA-1824-B159-Wagowski-Extract"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959",
@@ -2113,8 +2117,8 @@ const RECORDS = [
         "Volume 1864–1902 according to the catalogue. No single interval: register updated over years, through at least 1900."
       ],
       "evidence": [
-        "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה. פתיחת הכרך ב־1864 היא כ־78 שנה אחרי שנת הלידה 1786 המיוחסת ליעקב וכ־40 שנה אחרי לידת אייזיק (1824). התאמת 1786 לדף 200 (1836–1841) מחזקת את עקביות הרישום, אך ייתכן שהנתון הועתק ולכן אין שני מקורות בלתי תלויים. לגבי אייזיק נרשם כאן יום לידה מלא, אולם תעודת לידה מתאימה טרם אותרה; לגבי פנחס ומושק וולק יש תעודות לידה ישירות 63/1855 ו־78/1860, והן עדיפות ליום הלידה ולהורים. אין להסיק שהאנשים מסרו את הפרטים אישית בעת פתיחת הכרך.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.\n\n26.12.2026, סבב 2: באינדקס השנתי המקורי המצולם של ספר הלידות היהודי של אויאזד לשנת 1847, דף 233, מופיע אברם הרש וגובסקי (כתיב משתנה) עם הפניה לתעודת לידה מס׳ 29, דף 224 לפי קריאת האינדקס. התעודה עצמה טרם נקראה; יש לבדוק בה את שם האב, מול מרשם 353 המאוחר. אין שינוי בקשרי העץ בשלב זה. הסריקה לא הועתקה; אפשר לעיין במקור באמצעות הקישור או לפנות לאביב מצא.\n\n26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.",
-        "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act. The volume opened in 1864, about 78 years after Jakub’s indicated birth in 1786 and 40 after Eyzyk’s birth in 1824. Agreement with page 200 (1836–1841) supports consistency but may reflect copying, not two independent sources. Eyzyk’s full birth date appears here but the matching birth act is not yet found; for Pinkus and Moszek Wolf the contemporary birth acts 63/1855 and 78/1860 take precedence for date and parents. Do not infer the individuals personally supplied details when the volume opened.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence.\n\n26 Dec 2026, round 2: the photographed original annual index of the Ujazd Jewish birth book for 1847, folio 233, lists Abram Hersz Wagowski (variant spelling) and refers to birth act 29, folio 224 as read in the index. The actual act has not been read; the father's name must be checked against the later register 353. No tree relationship has yet been changed. The scan was not copied; consult the source link or contact Aviv Matsa.\n\n26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned."
+        "דף 200 ופטירה 6/1839 מחזקים את יעקב וצירל. לידות 63/1855 ו־78/1860 מאמתות ילדים; דפים 664, 3 ו־12 מוסיפים המשך. שם אביו של אברם הרש סותר את הייחוס המשפחתי; לידה 73/1870 אינה מכריעה. המרשם עדיף על עץ משני, אך לא על תעודת לידה מקורית. מותו של יעקב במרשם עדיף על ביוגרפיה מאוחרת, כל עוד תעודת הפטירה חסרה. פתיחת הכרך ב־1864 היא כ־78 שנה אחרי שנת הלידה 1786 המיוחסת ליעקב וכ־40 שנה אחרי לידת אייזיק (1824). התאמת 1786 לדף 200 (1836–1841) מחזקת את עקביות הרישום, אך ייתכן שהנתון הועתק ולכן אין שני מקורות בלתי תלויים. לגבי אייזיק נרשם כאן יום לידה מלא, אולם תעודת לידה מתאימה טרם אותרה; לגבי פנחס ומושק וולק יש תעודות לידה ישירות 63/1855 ו־78/1860, והן עדיפות ליום הלידה ולהורים. אין להסיק שהאנשים מסרו את הפרטים אישית בעת פתיחת הכרך.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.\n\n25.12.2026: מקורות 1220/1915, 1647/1915 ו־598/1921 מאמתים את מועדי פטירות גרשון חנוך, פרימטה ומרדכי יוסף. 598 מאשר את שמו הכפול בעץ, אך שם נעוריה של אמו ורעייתו שונה ממקורות קודמים; אין לשנות את שמות המשפחה בלי מסמך עצמאי נוסף.\n\n26.12.2026, סבב 2: באינדקס השנתי המקורי המצולם של ספר הלידות היהודי של אויאזד לשנת 1847, דף 233, מופיע אברם הרש וגובסקי (כתיב משתנה) עם הפניה לתעודת לידה מס׳ 29, דף 224 לפי קריאת האינדקס. התעודה עצמה טרם נקראה; יש לבדוק בה את שם האב, מול מרשם 353 המאוחר. אין שינוי בקשרי העץ בשלב זה. הסריקה לא הועתקה; אפשר לעיין במקור באמצעות הקישור או לפנות לאביב מצא.\n\n26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+        "Page 200 and death 6/1839 corroborate Jakub and Cyrl. Births 63/1855 and 78/1860 establish children; pages 664, 3 and 12 extend their branches. Abram Hersz’s recorded father conflicts with family attribution; birth 73/1870 cannot settle this. A register outranks a secondary tree, but not an original birth act. Its death entry outranks a later biography pending the death act. The volume opened in 1864, about 78 years after Jakub’s indicated birth in 1786 and 40 after Eyzyk’s birth in 1824. Agreement with page 200 (1836–1841) supports consistency but may reflect copying, not two independent sources. Eyzyk’s full birth date appears here but the matching birth act is not yet found; for Pinkus and Moszek Wolf the contemporary birth acts 63/1855 and 78/1860 take precedence for date and parents. Do not infer the individuals personally supplied details when the volume opened.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son.\n\n25 Dec 2026: Acts 1220/1915, 1647/1915 and 598/1921 corroborate dates of death of Gerszon Henoch, Frymeta and Mordka Josef. 598 confirms his double name in Geni but maternal and spousal maiden names conflict with earlier records; do not change surnames without independent evidence.\n\n26 Dec 2026, round 2: the photographed original annual index of the Ujazd Jewish birth book for 1847, folio 233, lists Abram Hersz Wagowski (variant spelling) and refers to birth act 29, folio 224 as read in the index. The actual act has not been read; the father's name must be checked against the later register 353. No tree relationship has yet been changed. The scan was not copied; consult the source link or contact Aviv Matsa.\n\n26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
       ]
     }
   },
@@ -12494,7 +12498,7 @@ const RECORDS = [
       {
         "person": "d",
         "role": "m",
-        "probable": true
+        "probable": false
       }
     ],
     "relations": [
@@ -12515,8 +12519,8 @@ const RECORDS = [
       "Recorded in Łódź on 25 October 1824 before the parish priest acting as civil registrar for Łódź, Zgierz county, Mazovia province. Jakub [spelling appears Walkowski/Wałkowski], aged 30, Jewish tailor, resident at house no. 26, appeared and presented a child born at his home yesterday [24 October], exact time obscured by shadow, to his Jewish wife, daughter of Abraham (z Abramowny), aged 28; her given name obscured. Child named Jakób Heyzyk. Witnesses include a name appearing H(e)ber (40) and Szmul Litman (tentative, 38), Jewish residents of Łódź. Witnesses unable to write; signed by civil registrar. Index lists Heyzyk Jakób, Jewish, surname approximately Walkowski."
     ],
     "notes": [
-      "תאריך הלידה 24.10.1824 תואם בדיוק למרשם 353 (1864–1902), כמו גם השם אייזיק, האב יעקב החייט בלודז׳ והפטרונים אברהם של האם דובריש. 74/1822 ו־61/1824 קושרות את אותם הורים במישרין. איות שונה של שם המשפחה וכתם צילום אינם מבטלים את צירוף הראיות. השם הכפול יעקב הייזיק מופיע במקור ובמפתח. האב דיווח על גיל 30: תומך ביליד אמצע שנות ה־1790, ולא ב־1786 שבמרשם המאוחר. גם 1855/63 מציינת יעקב החייט בן 62. הגיל המדויק נותר פתוח.",
-      "Exact birth date agrees with folio 353 (1864–1902), as do Eyzyk’s name, father Jakub the tailor in Łódź and the mother’s Abram patronymic. Acts 74/1822 and 61/1824 directly connect the same parents. Variant surname spelling and dark edge do not negate this combined evidence. Double given name Jakób Heyzyk occurs in both original and index. Father's reported age 30 supports mid-1790s birth rather than 1786 in the later register; act 63/1855 also records Jakub the tailor aged 62. Exact year remains open."
+      "תאריך הלידה 24.10.1824 תואם בדיוק למרשם 353 (1864–1902), כמו גם השם אייזיק, האב יעקב החייט בלודז׳ והפטרונים אברהם של האם דובריש. 74/1822 ו־61/1824 קושרות את אותם הורים במישרין. איות שונה של שם המשפחה וכתם צילום אינם מבטלים את צירוף הראיות. השם הכפול יעקב הייזיק מופיע במקור ובמפתח. האב דיווח על גיל 30: תומך ביליד אמצע שנות ה־1790, ולא ב־1786 שבמרשם המאוחר. גם 1855/63 מציינת יעקב החייט בן 62. הגיל המדויק נותר פתוח.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+      "Exact birth date agrees with folio 353 (1864–1902), as do Eyzyk’s name, father Jakub the tailor in Łódź and the mother’s Abram patronymic. Acts 74/1822 and 61/1824 directly connect the same parents. Variant surname spelling and dark edge do not negate this combined evidence. Double given name Jakób Heyzyk occurs in both original and index. Father's reported age 30 supports mid-1790s birth rather than 1786 in the later register; act 63/1855 also records Jakub the tailor aged 62. Exact year remains open.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
     ],
     "links": {
       "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=1&plik=157-161.jpg",
@@ -12530,7 +12534,11 @@ const RECORDS = [
       "WA-1824-D61",
       "WA-1826-B21",
       "WA-1847-B29-Wagowski",
-      "WA-1847-M1-Wagowski"
+      "WA-1847-M1-Wagowski",
+      "WA-1846-A536-Wagowski",
+      "WA-1847-A537-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract",
+      "WA-1824-B159-Wagowski-Extract"
     ],
     "researchAssessment": {
       "delay": [
@@ -12538,8 +12546,8 @@ const RECORDS = [
         "One day between birth and registration."
       ],
       "evidence": [
-        "האב הציג את הילד ודיווח על הלידה למחרת; התאריך תואם בדיוק למרשם המאוחר. שם האם לא קריא במלואו, אך פטרונים אברהם וחיבור לתעודות האחים תומכים בזיהוי. העדות העצמית על גיל יעקב מוקדמת ממרשם 353, ולכן חשובה להכרעת שנת לידתו.",
-        "Father reported and presented child the following day; date exactly agrees with later register. Mother’s given name obscured, but Abram patronymic and siblings’ acts corroborate identity. Jakub’s own age report predates folio 353, so is significant for his birth-year conflict."
+        "האב הציג את הילד ודיווח על הלידה למחרת; התאריך תואם בדיוק למרשם המאוחר. שם האם לא קריא במלואו, אך פטרונים אברהם וחיבור לתעודות האחים תומכים בזיהוי. העדות העצמית על גיל יעקב מוקדמת ממרשם 353, ולכן חשובה להכרעת שנת לידתו.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+        "Father reported and presented child the following day; date exactly agrees with later register. Mother’s given name obscured, but Abram patronymic and siblings’ acts corroborate identity. Jakub’s own age report predates folio 353, so is significant for his birth-year conflict.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
       ]
     },
     "places": [
@@ -20566,8 +20574,8 @@ const RECORDS = [
       "Drawn up in Ujazd on 9 December 1847 at 8 a.m. Ayzyk Wagowski, a Jewish carpenter residing in Ujazd, aged 21, appeared in the presence of the Jewish witnesses Markus Sztaynberg (approximate spelling), synagogue attendant aged 52, and Herszek Wolf, carpenter aged 45, both residents of Ujazd. He presented a male child born here in Ujazd on 2 December of the current year at 3 p.m., to his wife Fayga Machla Wagowska née Blumsztajn, aged 18. At circumcision the child was given the names Abram Herszek. The act was read to the declarant and witnesses and signed. Ayzyk and the two witnesses signed in Hebrew script, and the civil registrar signed."
     ],
     "notes": [
-      "26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\nהמפתח מציין דף 224 במספור הפנימי; התצלום של התעודה הוא סריקה 232. התצלום לא פורסם; ניתן לעיין במקור או לפנות לאביב מצא לצפייה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.",
-      "26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\nThe index refers to folio 224 in its internal numbering; the actual photograph is scan 232. No photograph is republished; consult the source or contact Aviv Matsa to view it.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned."
+      "26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\nהמפתח מציין דף 224 במספור הפנימי; התצלום של התעודה הוא סריקה 232. התצלום לא פורסם; ניתן לעיין במקור או לפנות לאביב מצא לצפייה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+      "26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\nThe index refers to folio 224 in its internal numbering; the actual photograph is scan 232. No photograph is republished; consult the source or contact Aviv Matsa to view it.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
     ],
     "signatures": "Ayzyk Wagowski · Markus Sztaynberg · Herszek Wolf · registrar",
     "links": {
@@ -20583,7 +20591,11 @@ const RECORDS = [
       "WA-1870-B73",
       "WA-1921-D598",
       "WA-grave-Wagowski-Abram",
-      "WA-1847-M1-Wagowski"
+      "WA-1847-M1-Wagowski",
+      "WA-1846-A536-Wagowski",
+      "WA-1847-A537-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract",
+      "WA-1824-B159-Wagowski-Extract"
     ],
     "relations": [
       {
@@ -20614,8 +20626,8 @@ const RECORDS = [
         "Seven days after birth; father appeared with the child at 8 a.m. and signed."
       ],
       "evidence": [
-        "26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.",
-        "26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned."
+        "26.12.2026: התקבלה מאביב מצא סריקה 232 של ספר הלידות המקורי באויאזד; תעודה 29 מ־9.12.1847 מציינת במפורש את אייזיק וגובסקי (Ayzyk), נגר בן 21, ואת אשתו פייגה מחלה לבית בלומשטיין בת 18 כהורי אברם הרש, שנולד ב־2.12.1847. האב הופיע עם התינוק וחתם בעברית. התאמה מדויקת של השם, תאריך הלידה, המקום ושם האם למרשם 353 מכריעה לטובת ייחוסו לאייזיק ופייגה; הוא אחיהם המלא של פנחס מאיר, מרדכי יוסף ומשה וולף. שם האב יעקב במרשם המאוחר עשוי להיות שגיאה או שימוש בשם הכפול יעקב הייזיק שבתעודת 159/1824; אין ודאות מדוע נכתב כך. גיל אייזיק בתעודה צעיר בכשנתיים מחישוב לפי תעודת 1824; גיל האם מתאים לשנת 1829. זיהוי המצבה עדיין על פי המשפחה והכתובת אינה מפוענחת במלואה.\n\n27.12.2026: התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+        "26 Dec 2026: Aviv Matsa supplied scan 232 of the original Ujazd birth book. Act 29, registered 9 Dec 1847, explicitly names Ayzyk Wagowski, a 21-year-old carpenter, and his wife Fayga Machla née Blumsztajn, aged 18, as parents of Abram Herszek, born 2 Dec 1847. His father appeared, presented the child and signed in Hebrew script. The exact match of name, date, birthplace and mother with register 353 establishes his parentage and full sibling relationship to Pinkus Majer, Mordka Josef and Moshe Wolf. The later register's father name Jakub may reflect a clerical error or use of the double name Jakob Heyzyk in act 159/1824; the reason remains uncertain. Eyzyk's stated age is about two years younger than the age calculated from his 1824 birth; mother's age fits 1829. The gravestone identification remains family-supplied and its inscription has not been fully deciphered.\n\n27.12.2026: The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
       ]
     }
   },
@@ -20682,8 +20694,8 @@ const RECORDS = [
       "Drawn up in Ujazd on 31 January 1847 at five in the afternoon. Abram Kahan, the local rabbi, appeared together with Eyzyk Wagowski, Jewish bachelor aged 22, living with his parents in Łódź and born in that city to Jakub and Dobry née Abram, lawfully married Wagowski spouses who supported themselves there by tailoring; and the maiden Fayga Blumsztajn, aged 17, living with her parents in Ujazd and born there to Wolf and Ryfka née [maiden surname not securely deciphered], married Blumsztajn spouses who supported themselves by trade. In the presence of Jakub and Dobry Wagowski, the groom's parents, Wolf and Ryfka Blumsztajn, the bride's parents, and witnesses Markus Sztaynberg, synagogue attendant aged 52, and Tobiasz Hammer (tentative reading), merchant aged 62, both residents of Ujazd, the rabbi declared that on that day the religious marriage of bachelor Eyzyk Wagowski and maiden Fayga Blumsztajn was concluded before him. It was preceded by three banns in Ujazd on 12, 19 and 26 December of the preceding year and in Łódź on 19 and 26 December of the preceding year and 2 January of the current year. Both spouses' parents gave oral consent; no impediment emerged. The spouses declared they had concluded no prenuptial agreement. The act was read to those appearing and the witnesses and signed by the rabbi, witnesses, fathers and newlyweds; the mothers declared that they could not write."
     ],
     "notes": [
-      "התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\nהסריקה המקורית נמסרה על ידי אביב מצא ולא פורסמה; ניתן לעיין בספר הנישואין, סריקה 85, או לפנות לאביב מצא. טרם נבדקו הטקסים האחרים באותו יום בסריקות הסמוכות.",
-      "The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\nOriginal photograph supplied by Aviv Matsa; not republished. Consult the Ujazd marriage register, scan 85, or contact Aviv Matsa for viewing. Other marriages that day have not been verified from adjacent scans."
+      "התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\nהסריקה המקורית נמסרה על ידי אביב מצא ולא פורסמה; ניתן לעיין בספר הנישואין, סריקה 85, או לפנות לאביב מצא. טרם נבדקו הטקסים האחרים באותו יום בסריקות הסמוכות.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+      "The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\nOriginal photograph supplied by Aviv Matsa; not republished. Consult the Ujazd marriage register, scan 85, or contact Aviv Matsa for viewing. Other marriages that day have not been verified from adjacent scans.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
     ],
     "links": {
       "FamilySearch · catalog 224825 · film 748078 / DGS 7954386": "https://www.familysearch.org/search/catalog/224825",
@@ -20697,7 +20709,11 @@ const RECORDS = [
       "WA-9893-R353",
       "WA-1824-B159",
       "WA-1855-B63",
-      "WA-1860-B78"
+      "WA-1860-B78",
+      "WA-1846-A536-Wagowski",
+      "WA-1847-A537-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract",
+      "WA-1824-B159-Wagowski-Extract"
     ],
     "relations": [
       {
@@ -20735,8 +20751,388 @@ const RECORDS = [
         "Same day as the ceremony, at 5 p.m."
       ],
       "evidence": [
-        "התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.",
-        "The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned."
+        "התעודה נרשמה באותו יום בו נערך טקס הנישואין הדתי בנוכחות שני בני הזוג, ארבעת הוריהם, הרב ושני עדים. חתימות החתן והכלה ושני האבות הן ראיה ישירה לנוכחותם; האימהות הצהירו שאינן יודעות לכתוב. השמות יעקב ודוברה לבית אברם תואמים את המרשם 353 ולידת יעקב הייזיק 159/1824; גיל החתן 22 מתאים ללידה באוקטובר 1824. שמות הורי פייגה, וולף וריפקה, תואמים את מרשם 353; גיל 17 מתאים ללידה במרץ 1829. בחתונה נרשם שמה פייגה בלבד, ובלידת בנם אברם הרש 29/1847 היא נרשמה פייגה מחלה. לידה זו אירעה כעשרה חודשים לאחר החתונה. גיל האב 21 בלידת אברם סותר במעט את גיל 22 בנישואין ובתעודת הלידה שלו; אין בכך לבטל את צירוף השמות, מקום וזמן האירועים. העובדה שכל ארבעת ההורים נכחו בחתונה מחזקת מאוד את ייחוסם. שם נעוריה של ריפקה אמנם מופיע, אך הקריאה לא בטוחה ולא שויך שם משפחה ללא אימות נוסף.\n\n27.12.2026: ארבעה נספחים מהתיק 1847_24 (סריקות 536–539) מאמתים את ההכרזות באויאזד ובלודז׳ ואת תעודות הלידה של הזוג. העתק 8/1829 של פייגה (לידה 19.3.1829, אב וולף בן 30 ואם ריפקה בת 24) והעתק 159/1824 של אייזיק (לידה 24.10.1824, שם כפול יעקב הייזיק, אב יעקב בן 30 ואם דובריש בת 28) הוצאו לקראת חתונתם. ההעתקים אינם עדויות לידה עצמאיות; הזיקה המנהלית לתיק הנישואין מחזקת את הזיהוי. שם נעורי ריפקה באישור רב אויאזד נראה Czaynik/Czajnik, קריאה עדיין מסויגת.",
+        "The act was registered on the day of the religious ceremony in the presence of both spouses, all four parents, the rabbi and two witnesses. The signatures of the bride, groom and two fathers directly support their presence; both mothers stated they could not write. Jakub and Dobry née Abram agree with register 353 and the birth of Jakob Heyzyk in act 159/1824; the groom's age 22 fits an October 1824 birth. Fayga's parents Wolf and Ryfka agree with register 353; age 17 fits March 1829. The marriage gives Fayga's single forename; the birth of their son Abram Hersz (29/1847) gives Fayga Machla. The birth took place about ten months after marriage. The father's age 21 in his son's birth conflicts slightly with his marriage age 22 and own birth act; the matching names, places and timing provide strong evidence of identity. The presence of all four parents strongly supports parentage. Ryfka's maiden surname is written but not securely deciphered, so no surname has been assigned.\n\n27 Dec 2026: Four annexes in packet 1847_24 (scans 536–539) corroborate Ujazd and Łódź banns and the spouses' birth acts. Fayga's certified extract 8/1829 (born 19 Mar 1829, father Wolf 30 and mother Ryfka 24) and Eyzyk's extract of 159/1824 (born 24 Oct 1824, dual name Jakob Heyzyk, father Jakub 30 and mother Dobrys 28) were issued for their marriage. The extracts are not independent accounts of their births; their administrative connection to the marriage packet supports identity. Ryfka's maiden surname in the Ujazd rabbi certificate appears Czaynik/Czajnik, still tentative."
+      ]
+    }
+  },
+  {
+    "id": "WA-1846-A536-Wagowski",
+    "title": [
+      "אישור הכרזות נישואין · רב אויאזד",
+      "Ujazd rabbi · marriage banns certificate"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "event": "1846-12-31",
+    "written": "1846-12-31",
+    "number": null,
+    "year": "1846",
+    "years": [
+      "1846"
+    ],
+    "people": [
+      {
+        "person": "ey",
+        "role": "groom",
+        "probable": false
+      },
+      {
+        "person": "fm",
+        "role": "bride",
+        "probable": false
+      },
+      {
+        "person": "j",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "d",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "wolf-blumenstein",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "ryfka-blumenstein",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Blumenstein"
+    ],
+    "places": [
+      "Ujazd",
+      "Łódź"
+    ],
+    "source": "Archiwum Państwowe w Łodzi · Ujazd Jewish marriage annexes 1847_24 · GenBaza · supplied by Aviv Matsa · scan 536, right-hand page",
+    "scan": null,
+    "withheld": true,
+    "text": [
+      "רב מחוז בית הכנסת בעיר אויאזד מעיד כי ב־12, 19 ו־26 בדצמבר השנה הוכרזו בבית הכנסת המקומי, לפני הציבור המתפלל, שלוש הכרזות בדבר נישואי אייזיק וגובסקי, רווק בן 21 המתגורר בלודז׳ אצל הוריו המתפרנסים מחייטות, בנם של יעקב ודוברה לבית אברם, עם פייגה בלומשטיין, רווקה בת 17, בת וולף וריפקה לבית Czaynik (?) [קריאה מסויגת], בני הזוג בלומשטיין הסוחרים; היא מתגוררת באויאזד אצל הוריה. לא הועלתה מניעה לנישואין. אויאזד, 19/31 בדצמבר 1846. חתום אברהם קאהן, הרב. ראש עיריית אויאזד מאמת את חתימת הרב באותו תאריך; חותמת רשמית.",
+      "The rabbi of the synagogue district of Ujazd certifies that on 12, 19 and 26 December of this year three banns were proclaimed before the congregation at the local synagogue for Eyzyk Wagowski, bachelor aged 21, residing in Łódź with his parents who support themselves by tailoring, son of Jakub and Dobry née Abram, and Fayga Blumsztajn, maiden aged 17, daughter of Wolf and Ryfka née Czaynik (?) [tentative reading], married Blumsztajn merchants; she resides with her parents in Ujazd. No impediment to marriage arose. Ujazd, 19/31 December 1846, signed Abraham Kahan, rabbi. The mayor of Ujazd authenticates the rabbi's signature on the same date; official seal."
+    ],
+    "notes": [
+      "מסמך הכנה לנישואין, מקורי וחתום על ידי הרב וראש העיר. מאמת את שלושת מועדי ההכרזות ואת שמות ארבעת ההורים בתעודה 1/1847. גיל החתן כאן 21, גם באישור לודז׳, לעומת 22 בנישואין ו־21 בלידת אברם הרש. על פי תעודת לידתו היה בן 22 בזמן זה. שם נעורי ריפקה נכתב כאן באופן הדומה ל־Czaynik (Czajnik); גם בתעודת הנישואין נראה כתיב דומה, אך אין עדיין קריאה ודאית. אין ראיה שבני הזוג או ההורים נכחו בעת הוצאת האישור, בניגוד לנישואין עצמם.\nהסריקה לא פורסמה; ניתן לעיין בתיק הארכיוני או לפנות לאביב מצא כדי לצפות בה.",
+      "Original preparatory marriage certificate signed by rabbi and mayor. Corroborates the three bann dates and all four parents in marriage act 1/1847. Groom's age 21 here and in Łódź certificate versus 22 at marriage and 21 in Abram Hersz birth; birth act establishes he was 22 at that time. Ryfka's maiden surname looks like Czaynik (Czajnik), with similar letters in marriage act, but reading is not yet conclusive. Presence of spouses or parents at issuance of this certificate is not stated, unlike marriage act.\nOriginal scan not republished; consult the archival folder or contact Aviv Matsa for viewing."
+    ],
+    "links": {
+      "FamilySearch · Ujazd catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
+      "State Archive · Ujazd civil registers": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
+      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid"
+    },
+    "signatures": "✒",
+    "related": [
+      "WA-1847-M1-Wagowski",
+      "WA-1847-B29-Wagowski",
+      "WA-9893-R353",
+      "WA-1824-B159",
+      "WA-1847-A537-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract",
+      "WA-1824-B159-Wagowski-Extract"
+    ],
+    "transcript": null,
+    "relations": [],
+    "milestones": [],
+    "researchAssessment": {
+      "delay": [
+        "5 ימים לאחר ההכרזה השלישית (26.12), חודש לפני החתונה.",
+        "Five days after third bann (26 Dec), one month before marriage."
+      ],
+      "evidence": [
+        "מסמך הכנה לנישואין, מקורי וחתום על ידי הרב וראש העיר. מאמת את שלושת מועדי ההכרזות ואת שמות ארבעת ההורים בתעודה 1/1847. גיל החתן כאן 21, גם באישור לודז׳, לעומת 22 בנישואין ו־21 בלידת אברם הרש. על פי תעודת לידתו היה בן 22 בזמן זה. שם נעורי ריפקה נכתב כאן באופן הדומה ל־Czaynik (Czajnik); גם בתעודת הנישואין נראה כתיב דומה, אך אין עדיין קריאה ודאית. אין ראיה שבני הזוג או ההורים נכחו בעת הוצאת האישור, בניגוד לנישואין עצמם.",
+        "Original preparatory marriage certificate signed by rabbi and mayor. Corroborates the three bann dates and all four parents in marriage act 1/1847. Groom's age 21 here and in Łódź certificate versus 22 at marriage and 21 in Abram Hersz birth; birth act establishes he was 22 at that time. Ryfka's maiden surname looks like Czaynik (Czajnik), with similar letters in marriage act, but reading is not yet conclusive. Presence of spouses or parents at issuance of this certificate is not stated, unlike marriage act."
+      ]
+    }
+  },
+  {
+    "id": "WA-1847-A537-Wagowski",
+    "title": [
+      "אישור הכרזות נישואין · רב לודז׳",
+      "Łódź rabbi · marriage banns certificate"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "event": "1847-01-08",
+    "written": "1847-01-08",
+    "number": null,
+    "year": "1847",
+    "years": [
+      "1847"
+    ],
+    "people": [
+      {
+        "person": "ey",
+        "role": "groom",
+        "probable": false
+      },
+      {
+        "person": "fm",
+        "role": "bride",
+        "probable": false
+      },
+      {
+        "person": "j",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "d",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "wolf-blumenstein",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "ryfka-blumenstein",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Blumenstein"
+    ],
+    "places": [
+      "Łódź",
+      "Ujazd"
+    ],
+    "source": "Archiwum Państwowe w Łodzi · Ujazd Jewish marriage annexes 1847_24 · GenBaza · supplied by Aviv Matsa · scan 537, right-hand page",
+    "scan": null,
+    "withheld": true,
+    "text": [
+      "רב מחוז העיר לודז׳ מעיד כי שלוש הכרזות על נישואי אייזיק וגובסקי, רווק בן 21 המתגורר בלודז׳, בן יעקב ודוברה וגובסקי, עם העלמה פייגה בלומשטיין בת 17, המתגוררת באויאזד, בת וולף וריפקה בלומשטיין, הושמעו בבית הכנסת בעיר בשבתות 19 ו־26 בדצמבר ו־2 בינואר השנה. הדבר נמסר לידיעת הציבור ולא הועלתה מניעה לנישואין. לודז׳, 8 בינואר 1847. חתימת הרב, הנקרא כנראה חזקאל/השקיאל נאומברג (Haskiel Naumberg), וחותמת הרבנות. מתחתיה אימות חתימה בידי נציג נשיא העיר עם חותמת.",
+      "The rabbi of the Łódź city district certifies that three banns for Eyzyk Wagowski, bachelor aged 21 residing in Łódź, son of Jakub and Dobry Wagowski, and maiden Fayga Blumsztajn aged 17 residing in Ujazd, daughter of Wolf and Ryfka Blumsztajn, were made at the city synagogue on the Sabbaths of 19 and 26 December and 2 January of this year. Public notice was given and no impediment to marriage arose. Łódź, 8 January 1847. Signature of the rabbi, apparently Haskiel Naumberg, and rabbinical seal; authentication by representative of the city president and seal."
+    ],
+    "notes": [
+      "אישור נפרד של הרבנות בלודז׳, מאמת את מועדי ההכרזות בעיר ואת שמות ההורים הנזכרים בתעודת הנישואין ובאישור אויאזד. אינו מוכיח שההורים נכחו בעת ההכרזות; בתעודת הנישואין מצוינת נוכחותם במפורש. גיל החתן כאן 21 מול 22 בנישואין; תעודת לידה 159/1824 והעתקה המאומת בתיק זה עדיפים לקביעת גילו.\nהסריקה לא פורסמה; ניתן לעיין בתיק הארכיוני או לפנות לאביב מצא כדי לצפות בה.",
+      "Separate Łódź rabbinical certificate corroborates city bann dates and names of parents in marriage act and Ujazd certificate. Does not establish parents' presence at banns; marriage act explicitly documents their presence. Groom age 21 versus 22 at marriage; act 159/1824 and its certified extract in this packet take precedence for age.\nOriginal scan not republished; consult the archival folder or contact Aviv Matsa for viewing."
+    ],
+    "links": {
+      "FamilySearch · Ujazd catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
+      "State Archive · Ujazd civil registers": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
+      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid"
+    },
+    "signatures": "✒",
+    "related": [
+      "WA-1847-M1-Wagowski",
+      "WA-1847-B29-Wagowski",
+      "WA-9893-R353",
+      "WA-1824-B159",
+      "WA-1846-A536-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract",
+      "WA-1824-B159-Wagowski-Extract"
+    ],
+    "transcript": null,
+    "relations": [],
+    "milestones": [],
+    "researchAssessment": {
+      "delay": [
+        "6 ימים לאחר ההכרזה השלישית, 23 ימים לפני החתונה.",
+        "Six days after third bann, 23 days before wedding."
+      ],
+      "evidence": [
+        "אישור נפרד של הרבנות בלודז׳, מאמת את מועדי ההכרזות בעיר ואת שמות ההורים הנזכרים בתעודת הנישואין ובאישור אויאזד. אינו מוכיח שההורים נכחו בעת ההכרזות; בתעודת הנישואין מצוינת נוכחותם במפורש. גיל החתן כאן 21 מול 22 בנישואין; תעודת לידה 159/1824 והעתקה המאומת בתיק זה עדיפים לקביעת גילו.",
+        "Separate Łódź rabbinical certificate corroborates city bann dates and names of parents in marriage act and Ujazd certificate. Does not establish parents' presence at banns; marriage act explicitly documents their presence. Groom age 21 versus 22 at marriage; act 159/1824 and its certified extract in this packet take precedence for age."
+      ]
+    }
+  },
+  {
+    "id": "WA-1829-B8-Blumsztajn-Extract",
+    "title": [
+      "פייגה בלומשטיין · העתק מאומת של תעודת לידה 8/1829",
+      "Fayga Blumsztajn · certified birth extract 8/1829"
+    ],
+    "type": "B",
+    "kind": "excerpt",
+    "event": "1829-03-19",
+    "written": "1829-03-29",
+    "number": "8",
+    "year": "1829",
+    "years": [
+      "1829"
+    ],
+    "people": [
+      {
+        "person": "fm",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "wolf-blumenstein",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "ryfka-blumenstein",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Blumenstein"
+    ],
+    "places": [
+      "Ujazd"
+    ],
+    "source": "Archiwum Państwowe w Łodzi · Ujazd Jewish marriage annexes 1847_24 · GenBaza · supplied by Aviv Matsa · scan 538, right-hand page",
+    "scan": null,
+    "withheld": true,
+    "text": [
+      "העתק מספרי המעמד האזרחי הלא־נוצריים של אויאזד, תעודת לידה 8. נערך באויאזד ביום 29 במרץ 1829 בשעה שמונה בבוקר. הופיע וולף בלומשטיין, יהודי סוחר בן 30, בנוכחות שמואל וולף, שמש בית הכנסת בן 61, ומרקוס שטיינברג, שמש בית הכנסת בן 36 (קריאה מסויגת), תושבי אויאזד. הוא הציג ילדה שנולדה בעיר זו ביום 19 בחודש ובשנה הנוכחיים בשעה אחת־עשרה ביום, מאשתו ריפקה בת 24; לילדה ניתן השם פייגה. התעודה הוקראה למתייצב ולעדים ונחתמה, והחתימות מצוינות בהעתק ככתובות בעברית. פקיד המעמד האזרחי יוזף גרבסקי [קריאה מסויגת]. נאמנות ההעתק למקור המאוחסן במשרד אושרה באויאזד ב־19/31 בדצמבר 1846; חותמת וחתימה.",
+      "Extract from the non-Christian civil registers of Ujazd, birth act 8. Drawn up in Ujazd on 29 March 1829 at 8 a.m. Wolf Blumsztajn, Jewish merchant aged 30, appeared with witnesses Szmul Wolf, synagogue attendant aged 61, and Markus Sztajnberg, synagogue attendant aged 36 (tentative reading), residents of Ujazd. He presented a girl born in this town on the 19th of the current month and year at eleven in the day, to his wife Ryfka aged 24; she was named Fayga. The act was read to the declarant and witnesses and signed; the extract notes signatures in Hebrew script. Civil registrar Józef Grabski [tentative reading]. The conformity of this extract with the original held in the office was certified at Ujazd on 19/31 December 1846, with seal and signature."
+    ],
+    "notes": [
+      "התעודה הועתקה מהמקור לצורך נישואי פייגה; לא מדובר בעדות חדשה מ־1846 על הלידה. במקור האב עצמו הציג את הילדה וחתם, ולכן ראיה חזקה לתאריך 19.3.1829 ולהורים. תאריך תואם למרשם 353 ולגיל 17 בנישואין; שם הילדה פייגה בלבד, ובתעודת לידת בנה 29/1847 נוספה מחלה. גיל האב 30 מצביע בקירוב על שנת לידה 1798–1799, גיל האם 24 מצביע בקירוב על 1804–1805. אין לייחס את זיהוי האישה כשם נעורים Czaynik לתעודה זו, שאינה מוסרת את שם נעוריה. רצוי להשוות למקור 8/1829 כשתהיה גישה.\nהסריקה לא פורסמה; ניתן לעיין בתיק הארכיוני או לפנות לאביב מצא כדי לצפות בה.",
+      "Extract copied from original for Fayga's marriage; not a new 1846 witness account of the birth. The original father presented the child and signed, strong evidence for birth date 19 March 1829 and parentage. Date matches register 353 and marriage age 17; given name Fayga alone, with Machla added in her son's act 29/1847. Father's age 30 suggests circa 1798–99; mother's age 24 circa 1804–05. This extract does not record her maiden surname Czaynik. Compare with original 8/1829 when accessible.\nOriginal scan not republished; consult the archival folder or contact Aviv Matsa for viewing."
+    ],
+    "links": {
+      "FamilySearch · Ujazd catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
+      "State Archive · Ujazd civil registers": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
+      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid"
+    },
+    "signatures": "✒",
+    "related": [
+      "WA-1847-M1-Wagowski",
+      "WA-1847-B29-Wagowski",
+      "WA-9893-R353",
+      "WA-1824-B159",
+      "WA-1846-A536-Wagowski",
+      "WA-1847-A537-Wagowski",
+      "WA-1824-B159-Wagowski-Extract"
+    ],
+    "transcript": null,
+    "relations": [
+      {
+        "pair": [
+          "wolf-blumenstein",
+          "ryfka-blumenstein"
+        ],
+        "children": [
+          "fm"
+        ],
+        "probable": false
+      }
+    ],
+    "milestones": [
+      {
+        "person": "fm",
+        "date": "1829-03-19",
+        "label": [
+          "לידה באויאזד לפי העתק מאומת של 8/1829",
+          "Birth in Ujazd per certified extract of act 8/1829"
+        ]
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "10 ימים בין לידה לרישום; העתק מאומת הוצא כעבור 17 שנים, ב־31.12.1846.",
+        "Ten days between birth and registration; certified extract issued 17 years later on 31 Dec 1846."
+      ],
+      "evidence": [
+        "התעודה הועתקה מהמקור לצורך נישואי פייגה; לא מדובר בעדות חדשה מ־1846 על הלידה. במקור האב עצמו הציג את הילדה וחתם, ולכן ראיה חזקה לתאריך 19.3.1829 ולהורים. תאריך תואם למרשם 353 ולגיל 17 בנישואין; שם הילדה פייגה בלבד, ובתעודת לידת בנה 29/1847 נוספה מחלה. גיל האב 30 מצביע בקירוב על שנת לידה 1798–1799, גיל האם 24 מצביע בקירוב על 1804–1805. אין לייחס את זיהוי האישה כשם נעורים Czaynik לתעודה זו, שאינה מוסרת את שם נעוריה. רצוי להשוות למקור 8/1829 כשתהיה גישה.",
+        "Extract copied from original for Fayga's marriage; not a new 1846 witness account of the birth. The original father presented the child and signed, strong evidence for birth date 19 March 1829 and parentage. Date matches register 353 and marriage age 17; given name Fayga alone, with Machla added in her son's act 29/1847. Father's age 30 suggests circa 1798–99; mother's age 24 circa 1804–05. This extract does not record her maiden surname Czaynik. Compare with original 8/1829 when accessible."
+      ]
+    }
+  },
+  {
+    "id": "WA-1824-B159-Wagowski-Extract",
+    "title": [
+      "אייזיק וגובסקי · העתק מאומת של לידת יעקב הייזיק, 1824",
+      "Eyzyk Wagowski · certified extract of Jakob Heyzyk's 1824 birth"
+    ],
+    "type": "B",
+    "kind": "excerpt",
+    "event": "1824-10-24",
+    "written": "1824-10-25",
+    "number": "159 (original)",
+    "year": "1824",
+    "years": [
+      "1824"
+    ],
+    "people": [
+      {
+        "person": "ey",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "j",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "d",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Blumenstein"
+    ],
+    "places": [
+      "Łódź",
+      "Ujazd"
+    ],
+    "source": "Archiwum Państwowe w Łodzi · Ujazd Jewish marriage annexes 1847_24 · GenBaza · supplied by Aviv Matsa · scan 539, right-hand page",
+    "scan": null,
+    "withheld": true,
+    "text": [
+      "העתק מספרי המעמד האזרחי של קהילת לודז׳. בשנת 1824 ב־25 באוקטובר בשעה שבע בבוקר הופיע בפני הכומר בלודז׳, פקיד המעמד האזרחי של גמינת לודז׳ במחוז זגייז׳, היהודי יעקב וקובסקי (Jakób Wakowski, כתיב המסמך), בן 30, חייט בעיר לודז׳, בבית מס׳ 26. הוא הציג ילד ממין זכר שנולד בביתו אתמול בשעה אחת אחר הצהריים, והצהיר כי הילד שלו ושל אשתו היהודייה דובריש בת אברם, בת 28, וכי ברצונו לתת לו את השמות יעקב הייזיק. הדברים נאמרו בנוכחות שני עדים יהודים תושבי לודז׳, הראשון בשם לייבק הבר (קריאה מסויגת), בן 40, והשני שמואל ליטמן בן 38. התעודה הוקראה והפקיד חתם; האב והעדים הצהירו שאינם יודעים לכתוב. התאמת ההעתק למקור אושרה בלודז׳ ב־8 בינואר 1847, עם חותמת וחתימה.",
+      "Extract from the civil registers of the Łódź parish. On 25 October 1824 at 7 a.m., before the Łódź parish priest acting as civil registrar for Łódź commune in Zgierz district, appeared the Jew Jakób Wakowski (spelling in the extract), aged 30, tailor in Łódź, house 26. He presented a male child born in his house yesterday at one in the afternoon, declared the child his and his Jewish wife Dobrys daughter of Abram, aged 28, and wished to give him the names Jakób Heyzyk. This was stated in the presence of two Jewish witnesses resident in Łódź, the first apparently Lewek Heber aged 40 (tentative reading), and Szmul Litman aged 38. The act was read and the official signed; the father and witnesses stated they could not write. The conformity of this extract with the original was certified in Łódź on 8 January 1847, with seal and signature."
+    ],
+    "notes": [
+      "העתק מאומת מתעודה 159/1824, שנמצא בתיק הנישואין עצמו, מוכיח שהיילוד בשם יעקב הייזיק באיות Wakowski הוא אייזיק וגובסקי החתן של פייגה. הוא משלים את החלקים המוצללים במקור המקוון (שמה של האם דובריש ושעת הלידה). זו אינה עדות עצמאית שנייה על הלידה, אלא עותק רשמי של אותו רישום. לעומת זאת השימוש בהעתק בהליך נישואין משנת 1847 מחזק את הזיהוי. גיל האב 30 והאם 28 מצביעים על לידה סביב 1794 ו־1796 בהתאמה. תעודת 29/1847 של אברם הרש רושמת את אביו כאייזיק; שימוש בשם הכפול יעקב הייזיק מסביר באופן אפשרי את שם האב יעקב במרשם המאוחר, בלי להוכיח שזה המנגנון למעשה.\nהסריקה לא פורסמה; ניתן לעיין בתיק הארכיוני או לפנות לאביב מצא כדי לצפות בה.",
+      "Certified extract of act 159/1824, found within the marriage packet, establishes that the baby named Jakob Heyzyk under spelling Wakowski is the groom Eyzyk Wagowski who married Fayga. Completes obscured information in the online original (mother's name Dobrys and birth time). Not a second independent witness account; an official copy of the same registration. Its use in the 1847 marriage procedure nevertheless strengthens identity. Father's age 30 and mother's 28 indicate birth circa 1794 and 1796. Act 29/1847 names Abram Hersz's father Eyzyk; the double name Jakob Heyzyk may explain the later register's father name Jakub, but does not prove that was its actual mechanism.\nOriginal scan not republished; consult the archival folder or contact Aviv Matsa for viewing."
+    ],
+    "links": {
+      "FamilySearch · Ujazd catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
+      "State Archive · Ujazd civil registers": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
+      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid"
+    },
+    "signatures": "✒",
+    "related": [
+      "WA-1847-M1-Wagowski",
+      "WA-1847-B29-Wagowski",
+      "WA-9893-R353",
+      "WA-1824-B159",
+      "WA-1846-A536-Wagowski",
+      "WA-1847-A537-Wagowski",
+      "WA-1829-B8-Blumsztajn-Extract"
+    ],
+    "transcript": null,
+    "relations": [
+      {
+        "pair": [
+          "j",
+          "d"
+        ],
+        "children": [
+          "ey"
+        ],
+        "probable": false
+      }
+    ],
+    "milestones": [],
+    "researchAssessment": {
+      "delay": [
+        "יום אחד בין הלידה לרישום; העתק מאומת הוצא 22 שנים לאחר הלידה לצורך הנישואין.",
+        "One day between birth and registration; certified extract issued 22 years later for marriage."
+      ],
+      "evidence": [
+        "העתק מאומת מתעודה 159/1824, שנמצא בתיק הנישואין עצמו, מוכיח שהיילוד בשם יעקב הייזיק באיות Wakowski הוא אייזיק וגובסקי החתן של פייגה. הוא משלים את החלקים המוצללים במקור המקוון (שמה של האם דובריש ושעת הלידה). זו אינה עדות עצמאית שנייה על הלידה, אלא עותק רשמי של אותו רישום. לעומת זאת השימוש בהעתק בהליך נישואין משנת 1847 מחזק את הזיהוי. גיל האב 30 והאם 28 מצביעים על לידה סביב 1794 ו־1796 בהתאמה. תעודת 29/1847 של אברם הרש רושמת את אביו כאייזיק; שימוש בשם הכפול יעקב הייזיק מסביר באופן אפשרי את שם האב יעקב במרשם המאוחר, בלי להוכיח שזה המנגנון למעשה.",
+        "Certified extract of act 159/1824, found within the marriage packet, establishes that the baby named Jakob Heyzyk under spelling Wakowski is the groom Eyzyk Wagowski who married Fayga. Completes obscured information in the online original (mother's name Dobrys and birth time). Not a second independent witness account; an official copy of the same registration. Its use in the 1847 marriage procedure nevertheless strengthens identity. Father's age 30 and mother's 28 indicate birth circa 1794 and 1796. Act 29/1847 names Abram Hersz's father Eyzyk; the double name Jakob Heyzyk may explain the later register's father name Jakub, but does not prove that was its actual mechanism."
       ]
     }
   }
