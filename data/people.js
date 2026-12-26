@@ -1337,10 +1337,10 @@ const PEOPLE = {
   },
   "dvora-perel-szulmajster": {
     "name": [
-      "דבורה שולמייסטר לבית פרל",
-      "Dwora Szulmajster née Perel"
+      "דבורה שולמייסטר (פרל/ברנר – בירור)",
+      "Dwora Szulmajster (Perel/Brener – disputed)"
     ],
-    "aliases": "Dvora Dwojra Perl Szulmeister",
+    "aliases": "Dvora Dwojra Perl Szulmeister Brener Brezner Brenner",
     "geni": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233"
   },
   "lotka-szulmajster": {
@@ -1417,10 +1417,10 @@ const PEOPLE = {
   },
   "tova-szulmajster": {
     "name": [
-      "טובה שולמייסטר",
-      "Tova Szulmajster"
+      "טובה זמיירובסקי לבית שולמייסטר (זיהוי חזק)",
+      "Tauba Znamirowski née Szulmajster (strong match)"
     ],
-    "aliases": "Szulmeister",
+    "aliases": "Szulmeister Tauba Znamirowski Znamirovski",
     "geni": "https://www.geni.com/people/Tova-Szulmajster/6000000009344452708"
   },
   "zysla-perel-eibenschutz": {
@@ -1853,6 +1853,38 @@ const PEOPLE = {
       "Estera Lea Zajd"
     ],
     "aliases": "Lea Ester Esther Leah Zeid Zaid",
+    "geni": null
+  },
+  "brener-moszek": {
+    "name": [
+      "משה ברנר",
+      "Moszek Brener"
+    ],
+    "aliases": "Moshe Brenner",
+    "geni": null
+  },
+  "brener-bajla-berman": {
+    "name": [
+      "ביילה ברנר לבית ברמן (קריאה מסויגת)",
+      "Bajla Brener née Berman (tentative reading)"
+    ],
+    "aliases": "Beila Baila Borman",
+    "geni": null
+  },
+  "szulmajster-lejb-ber": {
+    "name": [
+      "לייב בר שולמייסטר",
+      "Lejb Ber Szulmajster"
+    ],
+    "aliases": "Leib Ber Shulmeister",
+    "geni": null
+  },
+  "szulmajster-malka-cywia-frydland": {
+    "name": [
+      "מלכה ציוויה שולמייסטר לבית פרידלנד (קריאה מסויגת)",
+      "Malka Cywia Szulmajster née Frydland (tentative reading)"
+    ],
+    "aliases": "Malka Tzivia Friedland",
     "geni": null
   }
 };

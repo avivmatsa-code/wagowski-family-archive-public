@@ -64,8 +64,8 @@ const MISSING = [
     "Marriage of Abram Icek and Dwora Szulmajster · resolve Brener/Berner/Perel; Tomaszów permanent residence"
   ],
   [
-    "ברוך ומוטל פרל, זיסלה אייבנשוץ וטובה שולמייסטר · רשומות פטירה או תיעוד השואה; הגורל לא אומת",
-    "Boruch and Motel Perel, Zysla Eibenschutz, Tova Szulmajster · death/Holocaust records; fate unverified"
+    "ברוך ומוטל פרל, זיסלה אייבנשוץ · תיעוד השואה; טובה שולמייסטר – דף עד 1498953 נמצא, נדרשת תעודת נישואין",
+    "Boruch and Motel Perel, Zysla Eibenschutz · Holocaust records; Tova Szulmajster – testimony 1498953 located, marriage still needed"
   ],
   [
     "הסכם קדם־הנישואין המלא של לאה וגובסקי ויצחק אייזיק טוביאש, 29.5.1911 · נוטריון ריברסקי 3638 (המפתח המקורי אותר, ההסכם טרם נמצא)",
@@ -94,5 +94,9 @@ const MISSING = [
   [
     "רבקה חנה זייד · לברר שילוח ומועד פטירה 1943/1944; אסתר לאה ושרה זייד · תיעוד שילוח ופטירה.",
     "Rebeka Hena Zajd · resolve deportation and death year 1943/1944; Estera Lea and Sara Zajd · transport and death evidence."
+  ],
+  [
+    "אברהם איצק שולמייסטר · לידה 392/1882 נמצאה, נדרשים נישואין עם שמות ההורים; פטירה 16.7.1942 לפי מרשם הגטו, מקור טרם אותר",
+    "Abram Icek Szulmajster · birth 392/1882 found; seek marriage naming parents; death 16 July 1942 in ghetto register, original not located"
   ]
 ];
