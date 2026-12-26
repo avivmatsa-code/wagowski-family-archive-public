@@ -2022,5 +2022,21 @@ const PEOPLE = {
     ],
     "aliases": "Moshe Meir Turner Majer Torner מאיר מוניק טורנר Moniek Torner",
     "geni": null
+  },
+  "wolf-blumenstein": {
+    "name": [
+      "וולף בלומשטיין",
+      "Wolf Blumsztajn"
+    ],
+    "aliases": "Wulf Wolff Blumstein Blumenstein",
+    "geni": null
+  },
+  "ryfka-blumenstein": {
+    "name": [
+      "ריפקה בלומשטיין",
+      "Ryfka Blumsztajn"
+    ],
+    "aliases": "Rywka Rivka Blumenstein",
+    "geni": null
   }
 };
