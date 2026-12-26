@@ -2029,7 +2029,7 @@ const PEOPLE = {
       "Wolf Blumsztajn"
     ],
     "aliases": "Wulf Wolff Blumstein Blumenstein",
-    "geni": null
+    "geni": "https://www.geni.com/people/Wolf-Blumsztajn/6000000084325752915"
   },
   "ryfka-blumenstein": {
     "name": [
@@ -2037,6 +2037,6 @@ const PEOPLE = {
       "Ryfka Blumsztajn"
     ],
     "aliases": "Rywka Rivka Blumenstein",
-    "geni": null
+    "geni": "https://www.geni.com/people/Ryfka-Blumsztajn/6000000084324943331"
   }
 };
