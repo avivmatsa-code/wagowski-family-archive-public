@@ -1321,10 +1321,10 @@ const PEOPLE = {
   },
   "poznerson-dwojra-mariem": {
     "name": [
-      "דבורה מרים פוזנרסון",
-      "Dwojra Mariem Poznerson"
+      "דבורה מרים פוזנרסון לבית אייזנשמידט",
+      "Dwojra Mariem Poznerson née Ejzenszmidt"
     ],
-    "aliases": "Dwora Miriam Posnersohn Poznersohn",
+    "aliases": "Dwora Miriam Posnersohn Poznersohn Ejzenszmidt Eisenschmidt Ajzenszmidt",
     "geni": null
   },
   "poznerson-josef-naftali": {
@@ -1709,6 +1709,22 @@ const PEOPLE = {
       "Gidla Wigdorowicz (mother of Marya)"
     ],
     "aliases": "",
+    "geni": null
+  },
+  "ejzenszmidt-abram": {
+    "name": [
+      "אברהם אייזנשמידט",
+      "Abram Ejzenszmidt"
+    ],
+    "aliases": "Eisenschmidt Ajzenszmidt",
+    "geni": null
+  },
+  "ejzenszmidt-ester-hendlik": {
+    "name": [
+      "אסתר אייזנשמידט לבית הנדליק (?)",
+      "Ester Ejzenszmidt née Hendlik (?)"
+    ],
+    "aliases": "Hendlik Hendlich Eisenschmidt",
     "geni": null
   }
 };
