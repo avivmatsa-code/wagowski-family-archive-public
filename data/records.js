@@ -1984,7 +1984,10 @@ const RECORDS = [
       "WA-1913-D84",
       "WA-1824-B159",
       "WA-1824-D61",
-      "WA-1921-D598"
+      "WA-1921-D598",
+      "WA-grave-Wagowski-Pinkus",
+      "WA-grave-Wagowski-Abram",
+      "WA-grave-Wagowski-Eyzyk"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959",
@@ -2223,7 +2226,8 @@ const RECORDS = [
       "WA-1911-M443",
       "WA-1874-M16",
       "WA-1894-M421",
-      "WA-1898-D980"
+      "WA-1898-D980",
+      "WA-grave-Wagowski-Pinkus"
     ],
     "links": {
       "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610",
@@ -2778,7 +2782,8 @@ const RECORDS = [
       "WA-YV-Mordechai815305",
       "WA-YV-Rywka448696",
       "WA-YV-Malinberg4585274",
-      "WA-YV-Frymet4585268"
+      "WA-YV-Frymet4585268",
+      "WA-grave-Wagowski-Mordechai"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/10035 (old 26) · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6208102",
@@ -12156,8 +12161,8 @@ const RECORDS = [
       "Łódź, 28 November 1928. Before the undersigned civil registrar appeared Szmul Prager and Hersz [Lifszycowski? uncertain reading], adult employees of the religious community residing in Łódź. They declared that on 27 November of the current year at two o’clock in the afternoon Dawid Josek Perel died in Łódź, aged seventy, born in Żarki, permanent resident of Żarki, of the Jewish faith, son of Chaim Szlama and Fajga, spouses Perel. The deceased left a widow, Bajla née Hofman. After personally ascertaining Dawid Josek Perel’s death, the act was read, approved and signed."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\nשם דוד יוסף ושלמה מחזקים את הזיהוי. י״ד בכסלו תרפ״ט חל ב־27.11.1928, יום הפטירה בתעודה 1826/1928. בתעודה גיל 70 ובמצבה נראה גיל 71; אין ליישב בכוח. שם האב בתעודה חיים שלמה. מועד חקיקת המצבה והצילום לא נמסרו.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\nDavid Yosef and Shlomo strengthen identification. 14 Kislev 5689 corresponds to 27 Nov 1928, the death date in act 1826/1928. Age 70 in the act versus apparent age 71 on the stone; do not force reconciliation. The civil act gives the father's name as Chaim Szlama. Erection and photograph dates unknown."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -12165,7 +12170,8 @@ const RECORDS = [
       "WA-1878-M22",
       "WA-Kozieglowy-R170-Perel",
       "WA-1942-D7305-Perel",
-      "WA-1921-A813-Perel-Testament"
+      "WA-1921-A813-Perel-Testament",
+      "WA-grave-Perel-Dawid"
     ],
     "links": {
       "Metryki · התעודה מימין למעלה / original upper-right act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1928cd&kt=1&plik=1824-1827.jpg"
@@ -12629,8 +12635,8 @@ const RECORDS = [
       "Registered in Łódź on 22 April 1921. Michał Rundberg (tentative reading), aged 35, and Pinkus Adel (25), both employees of the local religious community, appeared and declared that yesterday at midnight Mordka-Josef Wagowski, aged 65, broker, born and permanently registered in Łódź, died there. Son of Ajzyk and Fajga Machla née Bendermacher (as apparently written), the Wagowski spouses; widower of Frymeta/Frymeca née Blusztajn (tentative reading). Read, accepted and signed."
     ],
     "notes": [
-      "השם הכפול מרדכי יוסף מאומת במפורש בתעודה ובמפתח, תואם Geni; גיל 65, הורים, שם האישה ותאריך הפטירה תואמים את המרשם 12 (1903–1931). שם נעוריה של האם בתעודת הפטירה שונה מבלומנשטיין בתעודות הלידה וברשומה 84/1913. שם נעורי רעייתו שונה מליברמן בתעודת פטירתה 1647/1915 ובפטירת הבן 1220/1915. סביר שזו שגיאת דיווח או רישום; אין להסיק נישואין נוספים או לשנות שמות לפני ראיה עצמאית.",
-      "Double name Mordka-Josef is explicit in act and index and agrees with Geni; age 65, parents’ given names, wife’s given name and death date match folio 12 (1903–1931). The mother’s maiden name conflicts with Blumenstein in birth acts and 84/1913. Wife’s maiden name conflicts with Liberman in her 1647/1915 death and son’s 1220/1915 death. Likely reporting or clerical error; do not infer extra marriages or change maiden surnames without independent proof."
+      "השם הכפול מרדכי יוסף מאומת במפורש בתעודה ובמפתח, תואם Geni; גיל 65, הורים, שם האישה ותאריך הפטירה תואמים את המרשם 12 (1903–1931). שם נעוריה של האם בתעודת הפטירה שונה מבלומנשטיין בתעודות הלידה וברשומה 84/1913. שם נעורי רעייתו שונה מליברמן בתעודת פטירתה 1647/1915 ובפטירת הבן 1220/1915. סביר שזו שגיאת דיווח או רישום; אין להסיק נישואין נוספים או לשנות שמות לפני ראיה עצמאית.\n\nהשם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.",
+      "Double name Mordka-Josef is explicit in act and index and agrees with Geni; age 65, parents’ given names, wife’s given name and death date match folio 12 (1903–1931). The mother’s maiden name conflicts with Blumenstein in birth acts and 84/1913. Wife’s maiden name conflicts with Liberman in her 1647/1915 death and son’s 1220/1915 death. Likely reporting or clerical error; do not infer extra marriages or change maiden surnames without independent proof.\n\nDouble name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone."
     ],
     "links": {
       "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921cc&kt=1&plik=0595-0598.jpg",
@@ -12642,7 +12648,8 @@ const RECORDS = [
       "WA-9893-R353",
       "WA-1913-D84",
       "WA-1915-D1647",
-      "WA-1915-D1220"
+      "WA-1915-D1220",
+      "WA-grave-Wagowski-Mordechai"
     ],
     "researchAssessment": {
       "delay": [
@@ -19880,6 +19887,332 @@ const RECORDS = [
       "evidence": [
         "מקור מנהלי בן הזמן מוכיח קיום רשומה נוטריונית על שם דוד יוסף פרל. תוכן הצוואה ומספרה המדויק דורשים אימות מול התיק המקורי.",
         "Contemporary administrative source documents a notarial entry in Dawid Józef Perel's name. The contents and exact number require confirmation against the deed."
+      ]
+    }
+  },
+  {
+    "id": "WA-grave-Perel-Dawid",
+    "title": [
+      "דוד יוסף פרל · מצבה",
+      "Dawid Józef Perel · gravestone"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": null,
+    "event": "1928-11-27",
+    "written": null,
+    "year": "1928",
+    "years": [
+      "1928"
+    ],
+    "people": [
+      {
+        "person": "dp",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Perel"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": "scans/WA-grave-Perel-Dawid.jpg",
+    "source": "Family photograph · Łódź Jewish cemetery · supplied by Aviv Matsa, 26 Dec 2026 · authorized for public publication",
+    "text": [
+      "קריאה ראשונית: ״איש זקן ושבע ימים / עסק בצדקה והלך תמים / והחזיק תלמידי חכמים / היה החסיד וירא ד׳ / ר׳ דוד יוסף ב״ר / [שם נוסף לא ברור] שלמה ז״ל / נפ׳ בן ע״א שנה / י״ד כסלו תרפ״ט״ (קריאת היום מסויגת).",
+      "Preliminary reading: ‘An elderly man, full of days; he engaged in charity and walked uprightly; supported Torah scholars; was pious and God-fearing; R. David Yosef son of R. [additional name unclear] Shlomo of blessed memory; died aged 71; 14 Kislev 5689’ (day reading tentative)."
+    ],
+    "notes": [
+      "שם דוד יוסף ושלמה מחזקים את הזיהוי. י״ד בכסלו תרפ״ט חל ב־27.11.1928, יום הפטירה בתעודה 1826/1928. בתעודה גיל 70 ובמצבה נראה גיל 71; אין ליישב בכוח. שם האב בתעודה חיים שלמה. מועד חקיקת המצבה והצילום לא נמסרו.",
+      "David Yosef and Shlomo strengthen identification. 14 Kislev 5689 corresponds to 27 Nov 1928, the death date in act 1826/1928. Age 70 in the act versus apparent age 71 on the stone; do not force reconciliation. The civil act gives the father's name as Chaim Szlama. Erection and photograph dates unknown."
+    ],
+    "related": [
+      "WA-1928-D1826-Perel"
+    ],
+    "links": {
+      "Hebcal · Hebrew date conversion": "https://www.hebcal.com/converter?h2g=1&hd=14&hm=Kislev&hy=5689"
+    },
+    "transcript": null,
+    "relations": [],
+    "scanCredit": [
+      "צילום: קרובי משפחת אביב מצא · פורסם באישורם",
+      "Photograph: relatives of Aviv Matsa · published with permission"
+    ],
+    "scanCreditUrl": "https://avivmatsa-code.github.io/wagowski-family-archive-public/scans/WA-grave-Perel-Dawid.jpg",
+    "scanCreditLabel": [
+      "צילום מקורי",
+      "Original photograph"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד הצילום והקמת המצבה לא ידועים; התצלום נמסר ב־26.12.2026.",
+        "Photograph and erection dates unknown; supplied 26 Dec 2026."
+      ],
+      "evidence": [
+        "שם דוד יוסף ושלמה מחזקים את הזיהוי. י״ד בכסלו תרפ״ט חל ב־27.11.1928, יום הפטירה בתעודה 1826/1928. בתעודה גיל 70 ובמצבה נראה גיל 71; אין ליישב בכוח. שם האב בתעודה חיים שלמה. מועד חקיקת המצבה והצילום לא נמסרו.",
+        "David Yosef and Shlomo strengthen identification. 14 Kislev 5689 corresponds to 27 Nov 1928, the death date in act 1826/1928. Age 70 in the act versus apparent age 71 on the stone; do not force reconciliation. The civil act gives the father's name as Chaim Szlama. Erection and photograph dates unknown."
+      ]
+    }
+  },
+  {
+    "id": "WA-grave-Wagowski-Mordechai",
+    "title": [
+      "מרדכי יוסף וגובסקי · מצבה",
+      "Mordka Josef Wagowski · gravestone"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": null,
+    "event": "1921-04-21",
+    "written": null,
+    "year": "1921",
+    "years": [
+      "1921"
+    ],
+    "people": [
+      {
+        "person": "mo",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": "scans/WA-grave-Wagowski-Mordechai.jpg",
+    "source": "Family photograph · Łódź Jewish cemetery · supplied by Aviv Matsa, 26 Dec 2026 · authorized for public publication",
+    "text": [
+      "בכותרת המצבה נראה השם מרדכי יוסף וגובסקי. יתר הכיתוב שחוק ואינו מתועתק בשלב זה. עיטור קנקן וקערה לצד ארון ספרים.",
+      "The heading reads Mordechai Yosef Wagowski. Remaining inscription is weathered; no full transcription yet. Jug and basin beside a bookcase."
+    ],
+    "notes": [
+      "השם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.",
+      "Double name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone."
+    ],
+    "related": [
+      "WA-1921-D598",
+      "WA-26-R12",
+      "WA-grave-Wagowski-Pinkus"
+    ],
+    "links": {},
+    "transcript": null,
+    "relations": [],
+    "scanCredit": [
+      "צילום: קרובי משפחת אביב מצא · פורסם באישורם",
+      "Photograph: relatives of Aviv Matsa · published with permission"
+    ],
+    "scanCreditUrl": "https://avivmatsa-code.github.io/wagowski-family-archive-public/scans/WA-grave-Wagowski-Mordechai.jpg",
+    "scanCreditLabel": [
+      "צילום מקורי",
+      "Original photograph"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד הצילום והקמת המצבה לא ידועים; התצלום נמסר ב־26.12.2026.",
+        "Photograph and erection dates unknown; supplied 26 Dec 2026."
+      ],
+      "evidence": [
+        "השם הכפול מצטרף לתעודת פטירה 598/1921 ומרשם 12. תאריך האירוע מוצג לפי התעודה, לא מקריאת המצבה. המצבה נראית סמוכה למצבת פנחס מאיר בתצלום השני. סמל הקנקן והקערה מקובל על מצבות לויים; אינו מוכיח שושלת כשלעצמו.",
+        "Double name corroborates death act 598/1921 and register 12. Displayed event date is from the act, not from reading the stone. The stone appears adjacent to Pinkus Majer in the other photograph. Jug and basin are customary Levite symbols, not proof of lineage alone."
+      ]
+    }
+  },
+  {
+    "id": "WA-grave-Wagowski-Pinkus",
+    "title": [
+      "פנחס מאיר וגובסקי · מצבה",
+      "Pinkus Majer Wagowski · gravestone"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": null,
+    "event": "1898-09-03",
+    "written": null,
+    "year": "1898",
+    "years": [
+      "1898"
+    ],
+    "people": [
+      {
+        "person": "p",
+        "role": "deceased",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": "scans/WA-grave-Wagowski-Pinkus.jpg",
+    "source": "Family photograph · Łódź Jewish cemetery · supplied by Aviv Matsa, 26 Dec 2026 · authorized for public publication",
+    "text": [
+      "הצילום נמסר כמצבת פנחס מאיר וגובסקי. השם פנחס מאיר נראה בחלקו, רוב האותיות שחוקות. קנקן וקערה מופיעים בעיטור.",
+      "Family identifies the photograph as Pinkus Majer's gravestone. The given names are partly visible; lettering is mostly weathered. Jug and basin ornament."
+    ],
+    "notes": [
+      "נראה צמוד למצבת מרדכי יוסף, אחיו. תאריך הפטירה המוצג 3.9.1898 נלקח ממרשם 664, לא מהכיתוב על האבן. נדרש תצלום חד יותר לקריאה עצמאית מלאה.",
+      "Appears next to his brother Mordka Josef’s stone. Displayed death date 3 Sep 1898 comes from register 664, not from the carved inscription. A sharper image is needed for a complete independent reading."
+    ],
+    "related": [
+      "WA-78-R664",
+      "WA-9893-R353",
+      "WA-grave-Wagowski-Mordechai"
+    ],
+    "links": {},
+    "transcript": null,
+    "relations": [],
+    "scanCredit": [
+      "צילום: קרובי משפחת אביב מצא · פורסם באישורם",
+      "Photograph: relatives of Aviv Matsa · published with permission"
+    ],
+    "scanCreditUrl": "https://avivmatsa-code.github.io/wagowski-family-archive-public/scans/WA-grave-Wagowski-Pinkus.jpg",
+    "scanCreditLabel": [
+      "צילום מקורי",
+      "Original photograph"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד הצילום והקמת המצבה לא ידועים; התצלום נמסר ב־26.12.2026.",
+        "Photograph and erection dates unknown; supplied 26 Dec 2026."
+      ],
+      "evidence": [
+        "נראה צמוד למצבת מרדכי יוסף, אחיו. תאריך הפטירה המוצג 3.9.1898 נלקח ממרשם 664, לא מהכיתוב על האבן. נדרש תצלום חד יותר לקריאה עצמאית מלאה.",
+        "Appears next to his brother Mordka Josef’s stone. Displayed death date 3 Sep 1898 comes from register 664, not from the carved inscription. A sharper image is needed for a complete independent reading."
+      ]
+    }
+  },
+  {
+    "id": "WA-grave-Wagowski-Abram",
+    "title": [
+      "אברם הרש וגובסקי · מצבה לפי זיהוי משפחתי",
+      "Abram Hersz Wagowski · gravestone (family identification)"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": null,
+    "event": "1894-08-14",
+    "written": null,
+    "year": "1894",
+    "years": [
+      "1894"
+    ],
+    "people": [
+      {
+        "person": "ah",
+        "role": "deceased",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": "scans/WA-grave-Wagowski-Abram.jpg",
+    "source": "Family photograph · Łódź Jewish cemetery · supplied by Aviv Matsa, 26 Dec 2026 · authorized for public publication",
+    "text": [
+      "צילום נמסר בשם ״קבר אברהם הרץ וגובסקי״. האותיות שחוקות וכהות; אין בשלב זה תעתיק עצמאי אמין.",
+      "Photograph supplied as ‘grave of Abraham Herz Wagowski.’ Dark and worn lettering prevents reliable independent transcription at present."
+    ],
+    "notes": [
+      "ייחוס לפי שם הקובץ וזיהוי המשפחה, לא אימות עצמאי של הכתובת. תאריך הפטירה 14.8.1894 לפי מרשם 353; שם האב במרשם סותר את הייחוס המשפחתי לאייזיק. אין להסיק מן הצילום על ההורות.",
+      "Attribution based on family identification and filename, not independently verified inscription. Death date 14 Aug 1894 from register 353; father’s name there conflicts with family attribution to Eyzyk. Photograph does not resolve parentage."
+    ],
+    "related": [
+      "WA-9893-R353"
+    ],
+    "links": {},
+    "transcript": null,
+    "relations": [],
+    "scanCredit": [
+      "צילום: קרובי משפחת אביב מצא · פורסם באישורם",
+      "Photograph: relatives of Aviv Matsa · published with permission"
+    ],
+    "scanCreditUrl": "https://avivmatsa-code.github.io/wagowski-family-archive-public/scans/WA-grave-Wagowski-Abram.jpg",
+    "scanCreditLabel": [
+      "צילום מקורי",
+      "Original photograph"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד הצילום והקמת המצבה לא ידועים; התצלום נמסר ב־26.12.2026.",
+        "Photograph and erection dates unknown; supplied 26 Dec 2026."
+      ],
+      "evidence": [
+        "ייחוס לפי שם הקובץ וזיהוי המשפחה, לא אימות עצמאי של הכתובת. תאריך הפטירה 14.8.1894 לפי מרשם 353; שם האב במרשם סותר את הייחוס המשפחתי לאייזיק. אין להסיק מן הצילום על ההורות.",
+        "Attribution based on family identification and filename, not independently verified inscription. Death date 14 Aug 1894 from register 353; father’s name there conflicts with family attribution to Eyzyk. Photograph does not resolve parentage."
+      ]
+    }
+  },
+  {
+    "id": "WA-grave-Wagowski-Eyzyk",
+    "title": [
+      "אייזיק וגובסקי · מקום קבר לפי זיהוי משפחתי",
+      "Eyzyk Wagowski · grave location (family identification)"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": null,
+    "event": "1900-06-26",
+    "written": null,
+    "year": "1900",
+    "years": [
+      "1900"
+    ],
+    "people": [
+      {
+        "person": "ey",
+        "role": "deceased",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "scan": "scans/WA-grave-Wagowski-Eyzyk.jpg",
+    "source": "Family photograph · Łódź Jewish cemetery · supplied by Aviv Matsa, 26 Dec 2026 · authorized for public publication",
+    "text": [
+      "צילום נמסר בשם ״קבר אייזיק וגובסקי״. נראה משטח מכוסה אדמה, עלים ושלג ללא כתובת ניתנת לקריאה.",
+      "Photograph supplied as ‘grave of Eyzyk Wagowski.’ Ground/slab covered in soil, leaves and snow; no readable inscription."
+    ],
+    "notes": [
+      "שיוך לפי המשפחה בלבד; אין ראיה עצמאית מן הצילום לשם או למועד. תאריך הפטירה 26.6.1900 נלקח ממרשם 353. אין להציג את הצילום כתעודת פטירה.",
+      "Family attribution only; photograph does not independently establish name or date. Death date 26 Jun 1900 from register 353. Not a death certificate."
+    ],
+    "related": [
+      "WA-9893-R353"
+    ],
+    "links": {},
+    "transcript": null,
+    "relations": [],
+    "scanCredit": [
+      "צילום: קרובי משפחת אביב מצא · פורסם באישורם",
+      "Photograph: relatives of Aviv Matsa · published with permission"
+    ],
+    "scanCreditUrl": "https://avivmatsa-code.github.io/wagowski-family-archive-public/scans/WA-grave-Wagowski-Eyzyk.jpg",
+    "scanCreditLabel": [
+      "צילום מקורי",
+      "Original photograph"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד הצילום והקמת המצבה לא ידועים; התצלום נמסר ב־26.12.2026.",
+        "Photograph and erection dates unknown; supplied 26 Dec 2026."
+      ],
+      "evidence": [
+        "שיוך לפי המשפחה בלבד; אין ראיה עצמאית מן הצילום לשם או למועד. תאריך הפטירה 26.6.1900 נלקח ממרשם 353. אין להציג את הצילום כתעודת פטירה.",
+        "Family attribution only; photograph does not independently establish name or date. Death date 26 Jun 1900 from register 353. Not a death certificate."
       ]
     }
   }
