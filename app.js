@@ -24,7 +24,7 @@ const keyDate=r=>r.event||r.publication?.date||r.written||r.year||'';
 const years=r=>uniq([r.event,r.written,r.publication?.date,...(r.years||[]),...(r.milestones||[]).map(x=>x.date)].filter(Boolean).map(x=>x.slice(0,4)));
 const date=x=>x?'<bdi>'+(x.endsWith('?')?'≈ ':'')+x.replace('?','').split('-').reverse().join('.')+'</bdi>':'—';
 const code=r=>'<bdi class="mono">'+r.id+'</bdi>';
-const nav={records:'תעודות|Records',people:'אנשים|People',tree:'עץ משפחה|Family tree',press:'עיתונות|Press',research:'מחקר ומקורות|Research'};
+const nav={records:'תעודות|Records',people:'אנשים|People',tree:'עץ משפחה|Family tree',map:'מפה וציר זמן|Map & timeline',press:'עיתונות|Press',research:'מחקר ומקורות|Research'};
 const title=r=>t(r.title);
 const btnPrint=()=>'<button class="print">'+t('הדפסה / PDF|Print / PDF')+'</button>';
 const match=(s,q)=>norm(q||'').split(' ').every(w=>norm(s).includes(w));
@@ -42,6 +42,7 @@ function render(){
  else if(route==='person'&&Object.hasOwn(PEOPLE,slug))profile(slug);
  else if(route==='research')research();
  else if(route==='tree')tree();
+ else if(route==='map')renderGeography(slug);
  else {if(!Object.hasOwn(filters,route))route='records';catalog()}
  document.title=$('h1').innerText.replaceAll('\n',' ')+' · '+t('ארכיון משפחתי|Family archive');
  document.querySelectorAll('.print').forEach(b=>b.onclick=()=>window.print());
@@ -193,7 +194,7 @@ const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))
 function profile(k){
  const a=PEOPLE[k],origin=returnOrigins.get('#person/'+k),back=origin?.from||'#people',docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
  const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
- main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="profile-category">'+categoryTag(k)+'</div><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a>'+'</div>'+
+ main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="profile-category">'+categoryTag(k)+'</div><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a><a class="ext" href="#map/'+esc(k)+'">'+t('מפה וציר זמן|Map & timeline')+'</a>'+'</div>'+
  '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div>';
 }
 function tree(){
