@@ -22151,7 +22151,6 @@ const RECORDS = [
     "relations": [],
     "scan": null,
     "signatures": null,
-    "withheld": true,
     "id": "WA-1934-P130-Urysz",
     "title": [
       "אוריש (אושר) צימרמן · נבחר למועצת לשכת בעלי המלאכה בלובלין",
@@ -22216,7 +22215,6 @@ const RECORDS = [
     "relations": [],
     "scan": null,
     "signatures": null,
-    "withheld": true,
     "id": "WA-1940-A-Lublin-Judenrat-Urysz",
     "title": [
       "אוריש צימרמן · פעילות קהילתית בלובלין וחברותו ביודנראט",
@@ -22295,7 +22293,6 @@ const RECORDS = [
     "relations": [],
     "scan": null,
     "signatures": null,
-    "withheld": true,
     "id": "WA-1934-Guild-Uszer",
     "title": [
       "אוריש צימרמן · ראש גילדת החייטים בלובלין בשנת 1934",
@@ -22418,7 +22415,6 @@ const RECORDS = [
     ],
     "scan": null,
     "signatures": null,
-    "withheld": true,
     "researchAssessment": {
       "delay": [
         "תאריך טקס ותאריך רישום אינם נזכרים בתמצית; לא ניתן לחשב את פער הדיווח. התמצית פורסמה ב־2001, כ־129 שנים לאחר הרישום.",
@@ -22448,7 +22444,6 @@ const RECORDS = [
     "relations": [],
     "scan": null,
     "signatures": null,
-    "withheld": true,
     "id": "WA-1919-A-Tobiasch-Bundesarchiv",
     "title": [
       "יעקב טוביאש (מועמד) · תצלום אסירים בנידרשוננפלד",
@@ -22507,7 +22502,6 @@ const RECORDS = [
     "relations": [],
     "scan": null,
     "signatures": null,
-    "withheld": true,
     "id": "WA-1922-A-Tobiasch-Diary",
     "title": [
       "יעקב טוביאש (מועמד) · שחרור ממאסר ביומן אריך מיהזם, ינואר 1922",
