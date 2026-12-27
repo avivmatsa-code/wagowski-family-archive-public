@@ -2110,5 +2110,21 @@ const PEOPLE = {
     ],
     "aliases": "Roży Rojy",
     "geni": null
+  },
+  "ita-raca-skrobek-bankier": {
+    "name": [
+      "איטה רצה בנקר לבית סקרובק",
+      "Itta Raca Bankier née Skrobek"
+    ],
+    "aliases": "Ita Raza Ita Raca Strobek Skrobek Ita Roza",
+    "geni": "https://www.geni.com/people/Ita-Raca-Banker/6000000003034093540"
+  },
+  "israel-bankier-salek": {
+    "name": [
+      "ישראל בנקר",
+      "Israel Banker"
+    ],
+    "aliases": "Israel Bankier ישראל",
+    "geni": null
   }
 };
