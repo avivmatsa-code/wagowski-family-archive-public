@@ -69,7 +69,7 @@ main:has(.geo-shell){width:min(1560px,94%);padding-block:20px 48px}
 .geo-map-actions{position:absolute;inset-block-start:.7rem;inset-inline-start:.7rem;z-index:3;display:grid;gap:4px;box-shadow:var(--geo-shadow);padding:4px;background:var(--white);border-radius:11px}
 .geo-map-actions button{width:39px;height:39px;min-height:0;padding:0;border:0;background:transparent;line-height:1;font-size:1.3rem;border-radius:7px}
 .geo-map-actions button:hover{background:var(--sage)}
-.geo-context{position:absolute;inset-inline-end:.75rem;inset-block-end:.75rem;z-index:5;width:min(310px,52%);max-height:calc(100% - 1.5rem);overflow:auto;background:var(--white);border-radius:13px;box-shadow:var(--geo-shadow);padding:.8rem .85rem}
+.geo-context{position:absolute;inset-inline-end:.75rem;inset-block-start:.75rem;z-index:5;width:min(310px,52%);max-height:calc(100% - 1.5rem);overflow:auto;background:var(--white);border-radius:13px;box-shadow:var(--geo-shadow);padding:.8rem .85rem}
 .geo-context-head{display:flex;align-items:start;justify-content:space-between;gap:.65rem}
 .geo-context-head h2{font-size:1.2rem;font-weight:750;line-height:1.3;margin:0}
 #geo-context-count{font-size:.73rem;color:var(--soft);margin:.14rem 0 .3rem}
@@ -105,7 +105,7 @@ main:has(.geo-shell){width:min(1560px,94%);padding-block:20px 48px}
  .geo-periods{margin:.15rem 0 .45rem}.geo-period-chart button{flex-basis:115px;min-height:42px}
  .geo-map-card{border-radius:12px}.geo-map-stage{height:clamp(390px,61dvh,620px);min-height:0}
  .geo-map-actions{inset-block-start:.45rem;inset-inline-start:.45rem;gap:1px;padding:3px}.geo-map-actions button{width:35px;height:35px}
- .geo-context{inset-inline:6px;inset-block-end:6px;width:auto;max-height:72%;padding:.6rem .7rem;border-radius:13px}
+ .geo-context{inset-inline:6px;inset-block-start:auto;inset-block-end:6px;width:auto;max-height:72%;padding:.6rem .7rem;border-radius:13px}
  .geo-context-head h2{font-size:1.05rem}
  .geo-context-head button{min-width:35px;min-height:32px}
  #geo-context-toggle{display:block;position:absolute;inset-inline-end:2.6rem;inset-block-start:.45rem;min-height:35px;border:0;background:var(--sage);padding:.35rem .5rem;font-size:.72rem}
