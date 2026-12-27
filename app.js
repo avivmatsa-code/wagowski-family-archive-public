@@ -71,10 +71,50 @@ function sequentialReader(r,origin){
  requestAnimationFrame(()=>{const active=list.querySelector('[aria-current]');if(active&&list.clientHeight)list.scrollTop=Math.max(0,active.offsetTop-list.offsetTop-list.clientHeight/2)});
 }
 
+
+/* Keep native selects as the source of truth; enhance them with a keyboard-accessible searchable list. */
+function enhanceSelects(){
+ for(const sel of main.querySelectorAll('select:not([data-search-combo])')){
+  // A place/person/year list benefits from typing even when only a few entries exist.
+  sel.dataset.searchCombo='1';
+  const label=sel.closest('label'),labelText=Array.from(label?.childNodes||[]).filter(n=>n.nodeType===3).map(n=>n.textContent.trim()).join(' ')||sel.id;
+  const wrap=document.createElement('span');wrap.className='search-combo';sel.insertAdjacentElement('afterend',wrap);sel.hidden=true;
+  const field=document.createElement('input');field.type='text';field.autocomplete='off';field.className='combo-input';field.setAttribute('role','combobox');field.setAttribute('aria-label',labelText);field.setAttribute('aria-autocomplete','list');field.setAttribute('aria-expanded','false');field.setAttribute('aria-controls',sel.id+'-options');field.placeholder=t('הקלידו או בחרו מהרשימה…|Type or choose from list…');
+  const toggle=document.createElement('button');toggle.type='button';toggle.className='combo-toggle';toggle.textContent='⌄';toggle.setAttribute('aria-label',t('פתיחת רשימה|Open list')+' '+labelText);toggle.tabIndex=-1;
+  const list=document.createElement('div');list.className='combo-list';list.id=sel.id+'-options';list.setAttribute('role','listbox');list.hidden=true;wrap.append(field,toggle,list);
+  let shown=[],active=-1;
+  const options=()=>Array.from(sel.options).filter(o=>!o.disabled);
+  const display=()=>{field.value=sel.selectedOptions[0]?.textContent||''};
+  const close=()=>{list.hidden=true;field.setAttribute('aria-expanded','false');field.removeAttribute('aria-activedescendant');active=-1;display()};
+  const setActive=i=>{active=i;Array.from(list.querySelectorAll('[role=option]')).forEach((item,n)=>{item.classList.toggle('combo-active',n===active)});const el=list.querySelectorAll('[role=option]')[active];if(el){field.setAttribute('aria-activedescendant',el.id);el.scrollIntoView({block:'nearest'})}else field.removeAttribute('aria-activedescendant')};
+  const commit=o=>{if(!o)return;sel.value=o.value;close();sel.dispatchEvent(new Event('input',{bubbles:true}));sel.dispatchEvent(new Event('change',{bubbles:true}));if(field.isConnected)display()};
+  const refresh=q=>{shown=options().filter(o=>!q||match([o.textContent,o.value,PEOPLE[o.value]?.name?.join(' '),PEOPLE[o.value]?.aliases].filter(Boolean).join(' '),q));list.replaceChildren();active=-1;field.removeAttribute('aria-activedescendant');
+   for(const [i,o] of shown.entries()){const item=document.createElement('div');item.id=list.id+'-'+i;item.setAttribute('role','option');item.setAttribute('aria-selected',String(o.value===sel.value));item.textContent=o.textContent;item.addEventListener('pointerdown',e=>e.preventDefault());item.addEventListener('click',()=>commit(o));list.append(item)}
+   if(!shown.length){const empty=document.createElement('p');empty.textContent=t('אין התאמות|No matches');list.append(empty)}
+  };
+  const open=(q='')=>{list.hidden=false;field.setAttribute('aria-expanded','true');refresh(q)};
+  field.addEventListener('focus',()=>{if(list.hidden){open();field.select()}});
+  field.addEventListener('input',()=>open(field.value));
+  field.addEventListener('keydown',e=>{
+   if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(list.hidden)open();setActive(Math.max(0,Math.min(shown.length-1,active+(e.key==='ArrowDown'?1:-1))))}
+   else if(e.key==='Enter'&&!list.hidden){e.preventDefault();commit(shown[active]||shown[0])}
+   else if(e.key==='Escape'&&!list.hidden){e.preventDefault();e.stopPropagation();close()}
+   else if(e.key==='Tab')close();
+  });
+  toggle.addEventListener('pointerdown',e=>e.preventDefault());
+  toggle.onclick=()=>{if(list.hidden){open();field.focus();field.select()}else close()};
+  wrap.addEventListener('focusout',e=>{if(!wrap.contains(e.relatedTarget))close()});
+  sel.comboSync=()=>{if(list.hidden)display()};display();
+ }
+ main.querySelectorAll('select[data-search-combo]').forEach(sel=>sel.comboSync?.());
+}
+const comboObserver=new MutationObserver(()=>enhanceSelects());
+comboObserver.observe(main,{childList:true,subtree:true});
+
 function render(){
- [route,slug]=location.hash.slice(1).split('/');route=route||'records';main.dataset.route=route;
+ [route,slug]=location.hash.slice(1).split('/');route=route||'people';main.dataset.route=route;
  document.documentElement.lang=lang?'en':'he';document.documentElement.dir=lang?'ltr':'rtl';
- $('header').innerHTML='<div class="bar"><a class="brand" href="#records"><span class="brand-mark" aria-hidden="true">✧</span><span class="brand-names">'+t('וגובסקי · פרל<br>צימרמן · גולדברג|Wagowski · Perel<br>Cymerman · Goldberg')+'</span></a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k===(byId[slug]?.type==='P'?'press':'records'))?'aria-current="page"':'')+' href="#'+(k==='tree'&&route==='person'&&Object.hasOwn(PEOPLE,slug)?'tree/'+esc(slug):k)+'"><span class="nav-icon" aria-hidden="true">'+navIcons[k]+'</span><span>'+t(v)+'</span></a>').join('')+'</nav><div class="header-actions"><button id="open-search" aria-label="'+t('חיפוש בכל הארכיון|Search archive')+'">⌕ <span>'+t('חיפוש|Search')+'</span></button><button id="lang">'+t('English|עברית')+'</button></div></div>';
+ $('header').innerHTML='<div class="bar"><a class="brand" href="#people"><span class="brand-mark" aria-hidden="true">✧</span><span class="brand-names">'+t('וגובסקי · פרל<br>צימרמן · גולדברג|Wagowski · Perel<br>Cymerman · Goldberg')+'</span></a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k===(byId[slug]?.type==='P'?'press':'records'))?'aria-current="page"':'')+' href="#'+(k==='tree'&&route==='person'&&Object.hasOwn(PEOPLE,slug)?'tree/'+esc(slug):k)+'"><span class="nav-icon" aria-hidden="true">'+navIcons[k]+'</span><span>'+t(v)+'</span></a>').join('')+'</nav><div class="header-actions"><button id="open-search" aria-label="'+t('חיפוש בכל הארכיון|Search archive')+'">⌕ <span>'+t('חיפוש|Search')+'</span></button><button id="lang">'+t('English|עברית')+'</button></div></div>';
  $('#open-search').onclick=globalSearch;
  $('#lang').onclick=()=>{lang=1-lang;try{localStorage.setItem('wagLang',lang)}catch{}render()};
  $('footer').innerHTML=''+t('וגובסקי · פרל · צימרמן · גולדברג|Wagowski · Perel · Cymerman · Goldberg')+' &nbsp; '+t('מהדורה ציבורית|Public edition')+' · <a href="#research">'+t('מקורות ושימוש|Sources and use')+'</a>';
@@ -83,7 +123,8 @@ function render(){
  else if(route==='research')research();
  else if(route==='tree')tree();
  else if(route==='map')renderGeography(slug);
- else {if(!Object.hasOwn(filters,route))route='records';catalog()}
+ else {if(!Object.hasOwn(filters,route)){route='people';main.dataset.route=route}catalog()}
+ enhanceSelects();
  document.title=$('h1').innerText.replaceAll('\n',' ')+' · '+t('ארכיון משפחתי|Family archive');
  document.querySelectorAll('.print').forEach(b=>b.onclick=()=>window.print());
 }
@@ -164,7 +205,7 @@ const categoryDescriptions={family:'קרובים ובני זוג שקשרם נת
 
 function catalog(){
  const f=filters[route], people=route==='people',press=route==='press',all=press?RECORDS.filter(a=>a.type==='P'):RECORDS;
- const hero=route==='records', defaultSort=hero?'old':'featured', order=f.sort||defaultSort;if(people&&!Object.hasOwn(categoryLabels,f.category||''))f.category='family';
+ const hero=route==='records'||people, defaultSort=route==='records'?'old':'featured', order=f.sort||defaultSort;if(people&&!Object.hasOwn(categoryLabels,f.category||''))f.category='family';
  main.innerHTML=(hero?'<section class="hero"><div><small>'+t('אוספים משפחתיים  /  פולין ובלגיה|FAMILY COLLECTIONS  /  POLAND & BELGIUM')+'</small><h1>'+t('<span class="hero-label">ארכיון שורשים למשפחות</span>וגובסקי · פרל<br>צימרמן · גולדברג|<span class="hero-label">Family Roots Archive</span>Wagowski · Perel<br>Cymerman · Goldberg')+'</h1><p>'+RECORDS.length+t(' פריטים · | records · ')+categoryCounts.family+t(' בני משפחה · | family members · ')+Object.keys(PEOPLE).length+t(' אנשים מתועדים| people documented')+'</p></div><a href="#tree/p"><span>'+t('לעץ המשפחה|Explore the family tree')+' ↗</span></a></section>':'<h1>'+t(nav[route])+'</h1><p>'+t(press?'מודעות, מדריכי עסקים ועיתונות היסטורית. הכותרות תיאוריות. תאריך הפרסום מופיע לצד שם המקור.|Notices, directories and historical press. Titles are editorial. Publication dates appear beside each source.':'בחרו שם כדי לעיין בציר הזמן ובתעודות.|Select a name to explore the timeline and records.')+'</p>')+
  (people?'':'<div class="filter-bar"><button id="filter-button" type="button">☷ '+t('חיפוש וסינון|Search and filter')+' <span id="filter-active"></span></button><div id="active-filters"></div></div><dialog id="filter-panel" class="utility-dialog filter-drawer"><div class="utility-head"><h2>'+t('חיפוש וסינון|Search and filter')+'</h2><button id="close-filters" type="button" aria-label="'+t('סגירה|Close')+'">×</button></div>')+'<section class="filters"><label>'+t(people?'חיפוש אנשים|People search':'חיפוש חופשי|Search')+'<input type="search" id="q" value="'+esc(f.q||'')+'" placeholder="'+t(people?'שם או כינוי…|Name or alias…':'שם, מקום, מספר תעודה…|Name, place, record number…')+'"></label>'+
  (people?'':select('person',t('אדם|Person'),listNames(uniq(all.flatMap(a=>a.people.map(x=>x.person)))),name,f.person)+select('family',t('משפחה|Family'),uniq(all.flatMap(a=>a.families)),family,f.family)+select('place',t('מקום|Place'),uniq(all.flatMap(a=>a.places)),city,f.place)+select('year',t('שנה|Year'),uniq(all.flatMap(years)).reverse(),x=>x,f.year)+(press?select('journal',t('פרסום|Publication'),uniq(all.map(a=>a.publication.journal)),x=>x,f.journal):select('type',t('סוג|Type'),Object.keys(types),x=>t(types[x]),f.type)))+'</section>'+(people?categoryButtons(f.category):'<div class="drawer-actions"><button id="clear-filters" type="button">'+t('ניקוי מסננים|Clear filters')+'</button><button id="apply-filters" type="button">'+t('הצגת תוצאות|Show results')+'</button></div></dialog>')+
@@ -197,14 +238,15 @@ function catalog(){
  $('#count').textContent=people?(f.q?n+t(' מתוך | of ')+categoryCounts[f.category]:n)+ ' · '+t(categoryLabels[f.category]):n+t(' תוצאות| results');
  $('#results').innerHTML=n?html:'<p>'+t('אין התאמה. נסו כתיב אחר או הסירו מסנן.|No matches. Try another spelling or clear a filter.')+'</p>';
  if(people)fitPeopleDocs();
+ enhanceSelects();
  }
- main.querySelectorAll('input,select').forEach(el=>el.oninput=()=>{f[el.id]=el.value;results()});
+ main.querySelectorAll('input:not(.combo-input),select').forEach(el=>el.oninput=()=>{f[el.id]=el.value;results()});
  if(people)main.querySelectorAll('[data-category]').forEach(b=>b.onclick=()=>{f.category=b.dataset.category;results()});
  else {
  const panel=$('#filter-panel');
  $('#filter-button').onclick=()=>panel.showModal();
  $('#close-filters').onclick=$('#apply-filters').onclick=()=>panel.close();
- $('#clear-filters').onclick=()=>{for(const k of Object.keys(f))if(k!=='sort')delete f[k];panel.querySelectorAll('input,select').forEach(el=>el.value='');results()};
+ $('#clear-filters').onclick=()=>{for(const k of Object.keys(f))if(k!=='sort')delete f[k];panel.querySelectorAll('input:not(.combo-input),select').forEach(el=>el.value='');results()};
  panel.addEventListener('click',e=>{if(e.target===panel)panel.close()});
  }
  $('#reset').onclick=()=>{filters[route]=people?{category:f.category}:{open:f.open};catalog()};results();
@@ -252,28 +294,25 @@ function profile(k){
  main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="profile-category">'+categoryTag(k)+'</div><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a><a class="ext" href="#map/'+esc(k)+'">'+t('מפה וציר זמן|Map & timeline')+'</a>'+'</div>'+relationDossier(k)+
  '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div><section class="dossier-notes"><h2>'+t('הערות מחקר|Research notes')+'</h2>'+docs.filter(d=>d.notes&&t(d.notes)).map(d=>'<details><summary>'+esc(title(d))+'</summary><p>'+esc(t(d.notes))+'</p><a href="#doc/'+esc(d.id)+'">'+t('לתעודה ולהצלבות|Open record and comparisons')+' ↗</a></details>').join('')+'</section>';
 }
+
 function tree(){
- const linked=treeKeys(),focused=!!slug&&Object.hasOwn(PEOPLE,slug),k=focused?slug:linked.includes('p')?'p':linked[0];
- const keys=focused&&!linked.includes(k)?listNames([...linked,k]):linked;
- const node=id=>'<div class="node '+(k===id?'active':'')+'">'+person(id)+(id!==k?'<a class="branch" href="#tree/'+id+'">'+t('לענף|Explore')+' ↗</a>':'<small>'+t('במוקד|In focus')+'</small>')+'</div>';
- const branch=f=>'<section class="unit '+(f.probable?'doubt':'')+'"><div class="evidence">'+(f.probable?t('קשר משוער|Tentative link'):t('תימוכין|Evidence'))+' '+f.sources.map(id=>'<a href="#doc/'+id+'">'+code(byId[id])+'</a>').join(' ')+'</div><div class="couple">'+node(f.pair[0])+(f.pair[1]?'<i></i>'+node(f.pair[1]):'')+'</div>'+(f.children.length?'<div class="down"></div><div class="kids">'+f.children.map(id=>'<div>'+node(id)+'</div>').join('')+'</div>':'')+'</section>';
+ const linked=treeKeys(),focused=!!slug&&Object.hasOwn(PEOPLE,slug),k=focused?slug:linked.includes('p')?'p':linked[0]||Object.keys(PEOPLE)[0];
+ const keys=listNames(uniq([...linked,...(focused?[k]:[]),...(!linked.length?Object.keys(PEOPLE):[])]));
+ const node=(id,rel)=>'<div class="node '+(k===id?'active':'')+'"><span class="node-icon" aria-hidden="true">♙</span><small class="node-role">'+t(rel)+'</small>'+person(id)+(id!==k?'<a class="branch" href="#tree/'+esc(id)+'">'+t('לענף|Explore branch')+' ↗</a>':'<small class="node-focus">'+t('במוקד|In focus')+'</small>')+'</div>';
+ const branch=(f,ancestor)=>'<section class="unit '+(f.probable?'doubt':'')+'"><div class="tree-unit-head"><span class="tree-relation-status">'+(f.probable?t('קשר משוער|Tentative link'):t('קשר מתועד|Documented relationship'))+'</span><details class="tree-sources"><summary>'+t('מקורות|Sources')+' · '+f.sources.length+'</summary><div class="evidence">'+f.sources.filter(id=>byId[id]).map(id=>'<a href="#doc/'+esc(id)+'">'+code(byId[id])+'</a>').join(' ')+'</div></details></div><div class="tree-diagram"><div class="tree-canvas"><div class="couple">'+f.pair.filter(id=>Object.hasOwn(PEOPLE,id)).map(id=>node(id,ancestor?'הורה|Parent':id===k?'אדם במוקד|Focused person':'בן/בת זוג|Partner')).join('<i aria-hidden="true"></i>')+'</div>'+(f.children.length?'<div class="down" aria-hidden="true"></div><div class="kids">'+f.children.filter(id=>Object.hasOwn(PEOPLE,id)).map(id=>'<div>'+node(id,ancestor?(id===k?'אדם במוקד|Focused person':'אח/אחות|Sibling'):'ילד/ה|Child')+'</div>').join('')+'</div>':'')+'</div></div></section>';
  const ancestors=families.filter(f=>f.children.includes(k)),unions=families.filter(f=>f.pair.includes(k));
- main.innerHTML='<h1>'+t('עץ המשפחה|Family tree')+(focused?' · '+esc(name(k)):'')+'</h1>'+(focused?'<div class="line tree-return"><a class="return-link" href="#person/'+esc(k)+'">'+t('חזרה לאדם|Back to person')+'</a><a href="#tree">'+t('עץ המשפחה – מבט כללי|Family tree – overview')+'</a></div>':'')+'<p>'+t('לחיצה על שם פותחת את דף האדם. בחרו ״לענף״ כדי לעבור דור. קו מקווקו מציין זיהוי משוער.|Select a name for records or Explore to change generations. Dashed lines mark tentative identifications.')+'</p>'+
- '<div class="line controls">'+select('focus',t('ענף|Branch'),keys,name,k,false)+'<button id="less" aria-label="−">−</button><button id="actual"></button><button id="more">+</button>'+btnPrint()+'</div><div class="tree">'+
- (ancestors.length?'<h2>'+t('משפחת המוצא|Family of origin')+'</h2>'+ancestors.map(branch).join(''):'')+
- (unions.length?'<h2>'+t('זוגות וילדים|Couples and children')+'</h2>'+unions.map(branch).join(''):'')+
- (!ancestors.length&&!unions.length&&focused?'<section class="unit tree-isolated"><p>'+t('טרם תועד קשר משפחתי לאדם זה. אין להסיק מכך שלא היו קרובים.|No family relationships have been documented for this person yet. This does not mean they had no relatives.')+'</p>'+node(k)+'</section>':'')+'</div>';
+ main.innerHTML='<h1>'+t('עץ המשפחה|Family tree')+'</h1><p class="tree-intro">'+t('בחרו אדם או הקלידו את שמו כדי לעבור בין ענפי המשפחה. לחיצה על שם פותחת את תיק האדם.|Choose a person or type a name to explore family branches. Selecting a name opens their dossier.')+'</p>'+
+ '<div class="tree-toolbar"><div class="line controls">'+select('focus',t('ענף משפחה|Family branch'),keys,name,k,false)+'<div class="tree-zoom"><button id="less" aria-label="'+t('הקטנה|Zoom out')+'">−</button><button id="actual"></button><button id="more" aria-label="'+t('הגדלה|Zoom in')+'">+</button></div>'+btnPrint()+'</div><div class="tree-legend"><span><i></i>'+t('קשר מתועד|Documented')+'</span><span><i class="tentative"></i>'+t('קשר משוער|Tentative')+'</span></div></div>'+
+ (k?'<div class="tree-focus-banner"><span class="tree-emblem" aria-hidden="true">♧</span><div><small>'+t('האדם במוקד|Focused person')+'</small><h2>'+person(k)+'</h2><small>'+esc(PEOPLE[k].name[1-lang])+'</small></div><a class="ext" href="#person/'+esc(k)+'">'+t('לתיק האדם|View dossier')+' ↗</a></div>':'')+
+ '<div class="tree">'+(ancestors.length?'<h2 class="generation-heading">'+t('משפחת המוצא|Family of origin')+'</h2>'+ancestors.map(f=>branch(f,true)).join(''):'')+
+ (unions.length?'<h2 class="generation-heading">'+t('זוגות וילדים|Partners and children')+'</h2>'+unions.map(f=>branch(f,false)).join(''):'')+
+ (!ancestors.length&&!unions.length?'<section class="unit tree-isolated"><p>'+t('טרם תועד קשר משפחתי לאדם זה. אין להסיק מכך שלא היו קרובים.|No family relationships have been documented for this person yet. This does not mean they had no relatives.')+'</p>'+(k?node(k,'אדם במוקד|Focused person'):'')+'</section>':'')+'</div>';
  $('#focus').onchange=e=>location.hash='tree/'+e.target.value;
- const scale=n=>{zoom=Math.max(.55,Math.min(1.8,n));$('#actual').textContent=Math.round(zoom*100)+'%';$('.tree').style.zoom=zoom};
- $('#more').onclick=()=>scale(zoom+.15);$('#less').onclick=()=>scale(zoom-.15);$('#actual').onclick=()=>scale(1);scale(zoom);
- if(focused)requestAnimationFrame(()=>{
-  if(route!=='tree'||slug!==k)return;
-  const box=$('.tree'),active=box?.querySelector('.node.active');
-  if(!active)return;
-  const bounds=box.getBoundingClientRect(),target=active.getBoundingClientRect();
-  if(target.left<bounds.left||target.right>bounds.right)box.scrollLeft+=(target.left+target.width/2-bounds.left-bounds.width/2)/zoom;
- });
+ const scale=n=>{zoom=Math.max(.65,Math.min(1.5,n));$('#actual').textContent=Math.round(zoom*100)+'%';main.querySelectorAll('.tree-canvas').forEach(c=>c.style.zoom=zoom)};
+ $('#more').onclick=()=>scale(zoom+.1);$('#less').onclick=()=>scale(zoom-.1);$('#actual').onclick=()=>scale(1);scale(zoom);
+ requestAnimationFrame(()=>{if(route!=='tree')return;for(const box of main.querySelectorAll('.tree-diagram')){const active=box.querySelector('.node.active');if(!active)continue;const b=box.getBoundingClientRect(),a=active.getBoundingClientRect();if(a.left<b.left||a.right>b.right)box.scrollLeft+=a.left+a.width/2-b.left-b.width/2}});
 }
+
 function research(){
  main.innerHTML='<h1>'+t('מחברת המחקר ומקורות|Research notebook')+'</h1><article><h2>'+t('אופן הקריאה|Reading the collection')+'</h2><p>'+t('התרגומים משמרים את הנוסח שנקרא, כולל סוגריים וספקות. רוב התרגומים לאנגלית נערכו מהעברית. בתאריכים כפולים מוצג בקטלוג התאריך הגרגוריאני. ≈ מציין תיארוך משוער, מקף מציין מידע חסר. כל דף פנקס מרכז עדכונים מתקופות שונות.|Translations preserve uncertain readings and brackets. Most English versions derive from the Hebrew. Catalogue dates use the Gregorian part of dual dates. ≈ indicates an estimate and a dash marks missing information. Registers span multiple updates.')+'</p><p>'+t('הערות המחקר מבוססות על השוואה בין הפריטים. זיהוי משוער בתפקיד אינו קביעה של זהות. קישורי GENI עוזרים בניווט ואינם תחליף למסמך. סינון שנה כולל גם שנים המוזכרות בפנקסים.|Research notes compare sources. A tentative role match does not establish identity. GENI links aid navigation. The year filter also includes selected register years.')+'</p><section class="terms"><h2>'+t('מקורות ושימוש|Sources and use')+'</h2><p>'+t('עשר התעודות המצולמות מלודז׳ הן קטעים מסריקות באדיבות החברה הגנאלוגית הפולנית וארכיון המדינה בלודז׳. הן מוצגות ללימוד ולחקר המשפחה. בכל דף יש ייחוס וקישור לסריקה המלאה. יש לבדוק את תנאי המקור לפני שימוש נוסף.|Ten Łódź records are shown as details from scans provided by the Polish Genealogical Society and the State Archive in Łódź for family research and education. Each record credits and links to the full source. Check the provider’s terms before further use.')+'</p><div class="links">'+ext('https://geneteka.genealodzy.pl/inscription/data/ogenetece.php','PTG · Metryki')+ext('https://www.szukajwarchiwach.gov.pl/ponowne-wykorzystanie','Archiwa Państwowe')+ext('https://articles.familysearch.org/hc/en-us/articles/41672056350235-Do-I-have-a-legal-right-to-use-images-I-find-on-FamilySearch','FamilySearch')+'</div><p>'+t('צילומי מיקרופילם, כרטיסי מפקד ומרשמים שהיתר פרסומם טרם אומת נשמרים באוסף הפרטי. שלושה עמודים מן הספר Stary cmentarz żydowski w Łodzi (1938) מוצגים כאן לאחר אימות סימון נחלת הכלל בקטלוגי הספריות. התרגומים, התמציות וההפניות מוצגים לפי סוג המקור. לרשימת קזרנה דוסין מובא קישור בלבד. תמציות מהעיתונות מבוססות על תקריבים או טקסט מאונדקס, כמסומן בכל פריט.|Microfilm, census and register images whose publication rights have not been verified remain in the private collection. Three pages of Stary cmentarz żydowski w Łodzi (1938) are reproduced following verification of the public-domain designation in library catalogues. Each entry identifies whether it presents a translation, a summary or a reference. The Kazerne Dossin list is linked only. Press summaries distinguish supplied clippings from indexed text.')+'</p></section><h2>'+t('תיקונים והצלבות|Revisions and comparisons')+'</h2>'+
  ['WA-1915-B151','WA-1912-M440','WA-1911-M443','WA-1921-M247','WA-1921-M646','WA-78-R664','WA-9893-R353','WA-1838-B5','WA-1855-B63','WA-1944-T23'].filter(id=>byId[id]).map(id=>'<p><a href="#doc/'+id+'">'+code(byId[id])+'</a> · '+esc(t(byId[id].notes))+'</p>').join('')+
@@ -303,13 +342,13 @@ document.addEventListener('click',e=>{
  }
 });
 window.addEventListener('hashchange',()=>{
- const dest=location.hash||'#records',previous=returnOrigins.get(viewHash());
+ const dest=location.hash||'#people',previous=returnOrigins.get(viewHash());
  const restore=previous?.from===dest?previous:null;
  document.querySelectorAll('dialog[open]').forEach(d=>d.close());
  render();
  if(!restore){scrollTo(0,0);return}
  requestAnimationFrame(()=>{
-  if((location.hash||'#records')!==dest)return;
+  if((location.hash||'#people')!==dest)return;
   const row=rowLinks(restore.href)[Math.max(0,restore.index)];
   scrollTo(0,row?Math.max(0,scrollY+row.getBoundingClientRect().top-restore.offset):restore.y);
  });
