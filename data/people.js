@@ -141,7 +141,7 @@ const PEOPLE = {
       "Ginda Szejndl Zilberszatz"
     ],
     "aliases": "Hinda Ginda Sheindlya Zylberszatz Wagowska שיינדלה הינדל",
-    "geni": null
+    "geni": "https://www.geni.com/people/Hinda-Wagowski/6000000017829274343"
   },
   "c2": {
     "name": [
@@ -149,7 +149,7 @@ const PEOPLE = {
       "Cyrl Wagowska (1851)"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Cyrl-Wagowski/6000000017829135868"
   },
   "wl": {
     "name": [
@@ -157,7 +157,7 @@ const PEOPLE = {
       "Wolf Lajb Wagowski"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Wolf-Lajb-Wagowski/6000000017829911328"
   },
   "lk": {
     "name": [
@@ -173,7 +173,7 @@ const PEOPLE = {
       "Majer Binem Wagowski (1855)"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Majer-Binem-Wagowski/6000000017829033702"
   },
   "p": {
     "name": [
@@ -221,7 +221,7 @@ const PEOPLE = {
       "Aron Wagowski"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Aron-Wagowski/6000000017830233136"
   },
   "ah": {
     "name": [
