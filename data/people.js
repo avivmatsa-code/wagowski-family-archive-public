@@ -1948,8 +1948,8 @@ const PEOPLE = {
       "חיה רבקה פוזנרסון לבית לומנר",
       "Chaja Rifka Posnersohn née Lomner"
     ],
-    "aliases": "Khaia Rivka",
-    "geni": null
+    "aliases": "Khaia Rivka Chaia Rywka Lendner (Geni; unresolved surname)",
+    "geni": "https://www.geni.com/people/Chaia-Rywka-Poznerson/6000000013155397523"
   },
   "poznerson-hersch-reuven": {
     "name": [
