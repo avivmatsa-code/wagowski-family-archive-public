@@ -312,3 +312,89 @@ main[data-route=people] .filters label{font-size:0}main[data-route=people] .filt
 .hero h1 br{display:initial}
 
 :root{--ink:#173f3b;--paper:#f8f5ed;--white:#fffefa;--sage:#e6ece4;--rust:#944523;--soft:#526a62}
+
+
+/* Searchable selection: the original select still owns the selected value and emits native events. */
+select[data-search-combo][hidden]{display:none!important}
+.search-combo{display:block;position:relative;min-width:0;max-width:100%;width:100%;color:var(--ink);font-weight:400}
+.search-combo .combo-input{width:100%;height:43px;margin:4px 0 0;padding-inline-end:46px;cursor:text;text-overflow:ellipsis;font-size:16px;background:var(--white)}
+.combo-toggle{position:absolute;inset-inline-end:1px;top:5px;height:41px;min-height:0;width:41px;padding:0;border:0;border-inline-start:1px solid var(--line);border-radius:0;background:transparent;font-size:23px}
+.combo-list{position:absolute;z-index:35;inset-inline:0;top:calc(100% + 4px);min-width:180px;max-height:min(270px,38dvh);overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:10px;background:var(--white);box-shadow:0 8px 20px #193d3b25;padding:4px;font-size:15px}
+.combo-list[hidden]{display:none!important}
+.combo-list [role=option]{padding:9px 10px;border-radius:6px;cursor:pointer;line-height:1.35}
+.combo-list [role=option]:hover,.combo-list .combo-active{background:var(--sage)}
+.combo-list [aria-selected=true]{font-weight:700;color:var(--rust)}
+.combo-list [aria-selected=true]::after{content:' ✓';float:inline-end;color:var(--rust)}
+.combo-list p{padding:6px 9px;margin:0;color:var(--soft)}
+.line label .search-combo{width:min(240px,65vw)}
+.line label .combo-input{margin:0}.line label .combo-toggle{top:1px}
+.filter-drawer .combo-list,.geo-drawer .combo-list{position:relative;top:auto;margin:4px 0 0;max-height:180px;min-width:0;box-shadow:none}
+.geo-drawer .search-combo{width:100%}
+main[data-route=people] .hero{grid-template-columns:1fr minmax(150px,22%);min-height:0}
+main[data-route=people] .hero>div{padding:16px 24px}
+main[data-route=people] .hero h1,html[lang=en] main[data-route=people] .hero h1{font-size:clamp(24px,2.6vw,34px)}
+main[data-route=people] .hero-label{margin-bottom:4px}
+main[data-route=people] .hero p{margin:6px 0 0}
+main[data-route=people] .hero a{background-size:auto 76%}
+
+/* Relationship diagrams: readable cards, evidence status and connected generations. */
+main[data-route=tree]{max-width:1250px}
+.tree-intro{max-width:72ch;color:var(--soft)}
+.tree-toolbar{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:10px 16px 12px;margin:16px 0}
+.tree-toolbar .controls{margin:0;gap:9px}
+.tree-toolbar .controls label{display:flex;align-items:center;gap:12px;flex:1;margin:0;max-width:640px}
+.tree-toolbar .controls label .search-combo{flex:1;min-width:0;width:auto}
+.tree-toolbar .controls label .combo-list{max-height:280px}
+.tree-zoom{display:flex;gap:3px;align-items:center;margin-inline-start:auto}
+.tree-zoom button{min-width:42px}
+.tree-legend{display:flex;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--soft);margin-top:10px}
+.tree-legend span{display:flex;align-items:center;gap:6px}
+.tree-legend i{width:22px;border-top:2px solid #729588}
+.tree-legend .tentative{border-top:2px dashed var(--rust)}
+.tree-focus-banner{display:flex;align-items:center;gap:14px;padding:16px 20px;background:var(--ink);color:var(--white);border-radius:14px;margin:16px 0;box-shadow:0 6px 18px #12332812}
+.tree-focus-banner small{color:#f5e9ce}.tree-focus-banner h2{margin:1px 0;font-size:22px;line-height:1.25}
+.tree-focus-banner .ext{margin-inline-start:auto;background:transparent;color:var(--white);border-color:#ffffff60;white-space:nowrap}
+.tree-emblem{display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);width:45px;height:45px;flex-shrink:0;border-radius:50%;font-size:28px}
+.tree{overflow:visible;text-align:center}.generation-heading{text-align:start;border-inline-start:4px solid var(--gold);padding-inline-start:10px;margin:22px 0 10px;font-size:20px}
+.tree .unit{min-width:0;--edge:2px solid #729588;border-radius:16px;padding:0;overflow:visible;background:var(--white);box-shadow:0 4px 16px #15362e0a}
+.tree .doubt{--edge:2px dashed var(--rust)}
+.tree-unit-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:10px 14px;background:var(--sage);border-radius:15px 15px 0 0;text-align:start}
+.tree-relation-status{font-size:13px;font-weight:700;line-height:1.8}
+.tree .doubt .tree-unit-head{background:#fcf0dc;color:#765122}
+.tree-sources{font-size:13px;min-width:0;max-width:75%;color:var(--soft);text-align:end}
+.tree-sources summary{cursor:pointer;font-weight:600;white-space:nowrap}
+.tree-sources .evidence{margin:8px 0 0;justify-content:flex-end;font-size:11px;column-gap:8px;row-gap:3px}
+.tree-diagram{overflow-x:auto;padding:22px 18px 26px;overscroll-behavior-inline:contain;scrollbar-color:var(--line) transparent;scrollbar-width:thin}
+.tree-canvas{width:max-content;min-width:100%;margin-inline:auto}
+.tree .node{width:172px;min-height:116px;padding:12px 9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;line-height:1.3;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;background:var(--paper);box-shadow:0 3px 7px #173f3b12}
+.tree .doubt .node{border-style:dashed}
+.tree .node.active{background:var(--ink);color:var(--white);border:2px solid var(--gold);box-shadow:0 5px 12px #13332d26}
+.tree .node.active *{color:var(--white)}
+.tree .node-icon{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--sage);color:var(--ink);font-size:18px}
+.tree .node.active .node-icon{background:#ffffff22;color:#fff}
+.tree .node-role{font-size:11px;line-height:1.1;color:var(--soft)}
+.tree .node a:first-of-type{font-size:16px;font-weight:700;text-decoration:none}
+.tree .node a:first-of-type:hover{text-decoration:underline}
+.tree .node .branch{font-size:12px;text-decoration:none;color:var(--rust);border-radius:6px;padding:4px 8px;background:var(--white);border:1px solid var(--line)}
+.tree .node .node-focus{font-size:12px;color:#f5e9ce}
+.tree .couple{align-items:stretch;gap:0;justify-content:center}
+.tree .couple i{width:42px;align-self:center;border-top:var(--edge)}
+.tree .down{height:24px;border-inline-start:var(--edge)}
+.tree .kids{display:flex;align-items:stretch;flex-wrap:nowrap;justify-content:center;gap:0}
+.tree .kids>div{position:relative;border:0;padding:22px 9px 0;display:flex;align-items:stretch}
+.tree .kids>div::before{content:"";position:absolute;top:0;left:50%;height:22px;border-left:var(--edge)}
+.tree .kids>div::after{content:"";position:absolute;top:0;left:0;right:0;border-top:var(--edge)}
+.tree .kids>div:first-child::after{inset-inline-start:50%}
+.tree .kids>div:last-child::after{inset-inline-end:50%}
+.tree .kids>div:only-child::after{display:none}
+.tree .tree-isolated{padding:22px}
+@media(max-width:760px){
+ main[data-route=people] .hero{grid-template-columns:1fr}
+ main[data-route=people] .hero>div{padding:14px}
+ main[data-route=people] .hero h1,html[lang=en] main[data-route=people] .hero h1{font-size:24px}
+ .line label .search-combo{width:min(230px,62vw)}
+ .tree-toolbar{padding:12px}.tree-toolbar .controls label{flex-basis:100%;width:100%;max-width:none;flex-wrap:wrap;gap:5px}.tree-toolbar .controls label .search-combo{flex-basis:100%}.tree-zoom{margin-inline-start:0}.tree-toolbar .print{margin-inline-start:auto}
+ .tree-focus-banner{padding:12px;gap:8px;flex-wrap:wrap}.tree-focus-banner .ext{margin-inline-start:auto;font-size:13px;padding:7px;min-height:34px}.tree-focus-banner h2{font-size:19px}.tree-emblem{width:35px;height:35px;font-size:21px}
+ .tree-diagram{padding:16px 10px 20px}.tree .node{width:142px;min-height:108px;padding:8px 5px}.tree .node a:first-of-type{font-size:14px}.tree .couple i{width:28px}.tree .kids>div{padding-inline:6px}
+}
+@media print{.search-combo,.tree-toolbar,.tree-focus-banner .ext{display:none!important}.tree-diagram{overflow:visible}.tree .node{box-shadow:none}.tree-canvas{zoom:.9!important}.tree .unit{break-inside:avoid}.tree-focus-banner{color:black;background:white}.tree-focus-banner small{color:#333}.tree .node.active *{color:#111}}
