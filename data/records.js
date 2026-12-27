@@ -9228,7 +9228,8 @@ const RECORDS = [
       "WA-YV-Zajd-4671934-household"
     ],
     "links": {
-      "Metryki – original act 246 (left page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg"
+      "Metryki – original act 246 (left page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
+      "Geni · formal source abstract of death and marriage": "https://www.geni.com/documents/view?doc_id=6000000229080938916"
     },
     "transcript": null,
     "relations": [
@@ -16778,7 +16779,8 @@ const RECORDS = [
     "links": {
       "Metryki · צילום תעודת הפטירה, צד ימין / original death act, right": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1941dh&kt=1&plik=4776-4777.jpg",
       "יד ושם / Yad Vashem · 14886969": "https://collections.yadvashem.org/en/names/14886969",
-      "Geni · verified profile or source": "https://www.geni.com/people/Mosze-Zajd/6000000009347004677"
+      "Geni · verified profile or source": "https://www.geni.com/people/Mosze-Zajd/6000000009347004677",
+      "Geni · formal source abstract of death and marriage": "https://www.geni.com/documents/view?doc_id=6000000229080938916"
     },
     "related": [
       "WA-1921-M246",
