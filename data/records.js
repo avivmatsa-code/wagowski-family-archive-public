@@ -6721,8 +6721,8 @@ const RECORDS = [
       "Page of Testimony submitted by Moshe Zamir on 15 June 1956 for his relative Urisz Cymerman. According to the testimony, born in Garwolin in 1888, child of Kiwa and Chaya Cymerman. Tailor, resident of Lublin, father of six children according to the Page of Testimony."
     ],
     "notes": [
-      "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. דף העד של רעייתו צירלה ואימות דפי העד של שני הבנים, קיבא ושלמה, נוספים למחקר.",
-      "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. Wife Cyrla’s Page of Testimony and two sons' separate memorial entries, Kiwa and Shlomo, add supporting family evidence."
+      "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים. דף העד של רעייתו צירלה ואימות דפי העד של שני הבנים, קיבא ושלמה, נוספים למחקר.\n\n28.12.2026: מחקר Radzik מציין לידה 1.7.1888 בגרבולין; פרסום רשמי 1934 מאמת אדם בשם Uszer Cymerman בגיל ובמקצוע המתאימים בלובלין. אלה ראיות עצמאיות חזקות לזהות, אך לא תעודת לידה. גורלו המדויק לא הוכרע.",
+      "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes. Wife Cyrla’s Page of Testimony and two sons' separate memorial entries, Kiwa and Shlomo, add supporting family evidence.\n\n28 Dec 2026: Radzik gives birth on 1 July 1888 in Garwolin; 1934 official notice identifies Uszer Cymerman with matching age and occupation in Lublin. Strong independent identity corroboration, not a birth certificate. Exact fate unresolved."
     ],
     "links": {
       "Yad Vashem – individual digital record": "https://collections.yadvashem.org/en/names/778396"
@@ -6738,7 +6738,10 @@ const RECORDS = [
       "WA-YV-Cymerman-Frajda",
       "WA-YV-Cymerman-Cyrla",
       "WA-YV-Cymerman-KiwaYoung",
-      "WA-YV-Cymerman-Shlomo"
+      "WA-YV-Cymerman-Shlomo",
+      "WA-1934-P130-Urysz",
+      "WA-1940-A-Lublin-Judenrat-Urysz",
+      "WA-1934-Guild-Uszer"
     ],
     "milestones": [
       {
@@ -12110,15 +12113,16 @@ const RECORDS = [
       "JRI-Poland birth-index entry: Dawid Josek Perel, year 1858, act no. 54. The original birth image has not yet been located."
     ],
     "notes": [
-      "הרישום אותר בבדיקה קודמת של JRI ונבדק מול תעתיק מרשם בית 170. ההורים וקשרי המשפחה מבוססים בשלב זה על המרשם והתעודות הקשורות, לא על קריאה של תעודת הלידה עצמה.",
-      "The entry was found in earlier JRI research and compared to the house 170 register transcription. Parentage and family relationships at present come from the register and related acts, not a reading of the birth certificate itself."
+      "הרישום אותר בבדיקה קודמת של JRI ונבדק מול תעתיק מרשם בית 170. ההורים וקשרי המשפחה מבוססים בשלב זה על המרשם והתעודות הקשורות, לא על קריאה של תעודת הלידה עצמה.\n\n28.12.2026: אותרה יחידת הארכיון של ספר הלידות 1856–1858, אך הגישה לסריקה נחסמה. זהו מיקום הספר בלבד, לא אימות חזותי של תעודה 54.",
+      "The entry was found in earlier JRI research and compared to the house 170 register transcription. Parentage and family relationships at present come from the register and related acts, not a reading of the birth certificate itself.\n\n28 Dec 2026: archive unit for births 1856–1858 located, but scan access blocked. Book-level locator only, not visual verification of act 54."
     ],
     "related": [
       "WA-Kozieglowy-R170-Perel"
     ],
     "links": {
       "JRI-Poland · digital record": "https://jri-poland.org/record?id=a9653f26-4240-4025-acdd-0fbbe4ea773f",
-      "מרשם בית 170 / house 170": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w"
+      "מרשם בית 170 / house 170": "https://www.genealodzy.czestochowa.pl/zasoby/artykuly/spis-ludnoci-miasteczka-koziegowy-z-prze%C5%82omu-xix-i-xx-w",
+      "State Archive · Żarki births 1856–58 (catalogue unit 8/295/0/-/15)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/27142254"
     },
     "signatures": null,
     "transcript": null,
@@ -14126,8 +14130,8 @@ const RECORDS = [
     ],
     "signatures": null,
     "notes": [
-      "מנדל מתאים במדויק יחסית לשם הכפול ולשנת הלידה בתעודה 3/1823 (הפרש גיל מקובל). נישואיו יוצרים קשר נוסף בין בנקר לאורבך, אך אין הוכחה שהוא מתחבר לביילה פרל לבית אורבך. תמלולי 11/1841 ו־1/1842 (אותם הורים ליטמן וחוה? לבית יעקובוביץ׳) מציעים אח ואחות של גיטלה; אין להכריע בין חנה לחוה בלי צילום. ההורים של שייע/מריה והשם Chudych? דורשים התאמה למקור.",
-      "Mendel’s double name and age match 1823 birth act index 3. This establishes a further Bankier–Orbach marriage, not a proven link to Bajla Perel née Orbach. Marriage extracts 11/1841 and 1/1842 name Litman and Chawa? Jakubowicz as parents of Bluma and Dawid Zaynwel Orbach, likely siblings of Gitla; check the Hanna/Chawa discrepancy against the original. Do not harmonize Marya’s uncertain surname."
+      "מנדל מתאים במדויק יחסית לשם הכפול ולשנת הלידה בתעודה 3/1823 (הפרש גיל מקובל). נישואיו יוצרים קשר נוסף בין בנקר לאורבך, אך אין הוכחה שהוא מתחבר לביילה פרל לבית אורבך. תמלולי 11/1841 ו־1/1842 (אותם הורים ליטמן וחוה? לבית יעקובוביץ׳) מציעים אח ואחות של גיטלה; אין להכריע בין חנה לחוה בלי צילום. ההורים של שייע/מריה והשם Chudych? דורשים התאמה למקור.\n\n28.12.2026: תמצית 2/1872 מציעה בן נוסף אברם ליטמן, אך קריאת שם האב Mendel Wulf? מול Wigdor לא הוכרעה. קשר משוער בלבד.",
+      "Mendel’s double name and age match 1823 birth act index 3. This establishes a further Bankier–Orbach marriage, not a proven link to Bajla Perel née Orbach. Marriage extracts 11/1841 and 1/1842 name Litman and Chawa? Jakubowicz as parents of Bluma and Dawid Zaynwel Orbach, likely siblings of Gitla; check the Hanna/Chawa discrepancy against the original. Do not harmonize Marya’s uncertain surname.\n\n28 Dec 2026: abstract 2/1872 suggests another son Abram Litman, but Mendel Wulf? versus Wigdor remains unresolved. Provisional relationship only."
     ],
     "related": [
       "WA-1822-M20-Bankier",
@@ -14135,7 +14139,8 @@ const RECORDS = [
       "WA-1849-M33-Bankier-Fiszauff",
       "WA-1881-M12-Goldberg",
       "WA-1869-M1-Bankier-Krauskopf",
-      "WA-1877-M2-Bankier-Judkowicz"
+      "WA-1877-M2-Bankier-Judkowicz",
+      "WA-1872-M2-Bankier-Gliksman"
     ],
     "links": {
       "JRI SIG journal p65": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-4-No-2_Spring-2000.pdf#page=65",
@@ -19229,7 +19234,8 @@ const RECORDS = [
       "Łódź",
       "Munich",
       "Belgium",
-      "Auschwitz"
+      "Auschwitz",
+      "Israel"
     ],
     "families": [
       "Tobiasz",
@@ -19258,6 +19264,19 @@ const RECORDS = [
           "gostinski-sophie"
         ],
         "probable": false
+      },
+      {
+        "pair": [
+          "ben",
+          "wald"
+        ],
+        "children": [
+          "tobiasz-maria-1887",
+          "tobiasz-jakob-david-1892",
+          "tobiasz-pinkus-paul-1893",
+          "tobiasz-chiel-heinrich-1895"
+        ],
+        "probable": true
       }
     ],
     "id": "WA-1907-M-Gostinski-Munich",
@@ -19298,16 +19317,36 @@ const RECORDS = [
         "person": "gostinski-sophie",
         "role": "child",
         "probable": false
+      },
+      {
+        "person": "tobiasz-maria-1887",
+        "role": "child",
+        "probable": true
+      },
+      {
+        "person": "tobiasz-jakob-david-1892",
+        "role": "child",
+        "probable": true
+      },
+      {
+        "person": "tobiasz-pinkus-paul-1893",
+        "role": "child",
+        "probable": true
+      },
+      {
+        "person": "tobiasz-chiel-heinrich-1895",
+        "role": "child",
+        "probable": true
       }
     ],
     "source": "City of Munich · Gedenkbuch der Münchener Juden, entries 3962 and 3961; biographical archive summaries",
     "text": [
-      "על פי פנקס ההנצחה העירוני של מינכן, אידה איידלה אנה טוביאש ושלמה אליהו גוסטינסקי נישאו בראווה ב־1.6.1907. היא בת בנימין משה ורבקה רחל מלכה לבית ולד. הוא יליד לודז׳ 16/28.8.1880. בנותיהם גרטה (3.4.1908 מינכן) וסופי (17.11.1911 מינכן). בני הזוג היגרו לאיטליה ולבלגיה, ונרצחו בשואה. סופי שרדה ונפטרה בניו יורק ב־1975.",
-      "According to the municipal Munich memorial book, Ida Aidla Anna Tobiasz and Samuel Elias Gostinski married in Rawa on 1 June 1907. She was daughter of Moses Benjamin and Rivka Rachel Malka née Wald. He was born in Łódź 16/28 Aug 1880. Daughters Grete (3 Apr 1908, Munich) and Sophie (17 Nov 1911, Munich). Couple emigrated to Italy and Belgium and were murdered in the Holocaust. Sophie survived and died in New York in 1975."
+      "על פי פנקס ההנצחה העירוני של מינכן, אידה איידלה אנה טוביאש ושלמה אליהו גוסטינסקי נישאו בראווה ב־1.6.1907. היא בת בנימין משה ורבקה רחל מלכה לבית ולד. הוא יליד לודז׳ 16/28.8.1880. בנותיהם גרטה (3.4.1908 מינכן) וסופי (17.11.1911 מינכן). בני הזוג היגרו לאיטליה ולבלגיה, ונרצחו בשואה. סופי שרדה ונפטרה בניו יורק ב־1975.\n\nמדור Geschwister (אחים ואחיות) באותה רשומה עירונית מס׳ 3962 מונה ארבעה אחים שלא הוזנו קודם: מריה, ילידת לודז׳ 24.6.1887 או 7.11.1887 (שני תאריכים במקור), שעלתה לתל אביב ביולי 1935; יעקב דוד, יליד לודז׳ 14.7.1892; פנחס פאול, יליד ראווה 23.3.1893, עלה לארץ ישראל באוגוסט 1936; יחיאל היינריך, יליד ראווה 23.3.1895, עלה לארץ ישראל במועד לא מצוין. המקור מזכיר גם את יצחק ושיינדל בלימה שכבר תועדו.",
+      "According to the municipal Munich memorial book, Ida Aidla Anna Tobiasz and Samuel Elias Gostinski married in Rawa on 1 June 1907. She was daughter of Moses Benjamin and Rivka Rachel Malka née Wald. He was born in Łódź 16/28 Aug 1880. Daughters Grete (3 Apr 1908, Munich) and Sophie (17 Nov 1911, Munich). Couple emigrated to Italy and Belgium and were murdered in the Holocaust. Sophie survived and died in New York in 1975.\n\nThe same municipal entry no.3962 under Geschwister (siblings) identifies four previously unentered siblings: Maria, born Łódź 24 June 1887 or 7 November 1887 (both in source), emigrated to Tel Aviv July 1935; Jakob David, born Łódź 14 July 1892; Pinkus Paul, born Rawa 23 March 1893, emigrated to Palestine August 1936; Chiel Heinrich, born Rawa 23 March 1895, emigrated to Palestine at an unstated date. It also names previously documented Izchak and Scheindl Blima."
     ],
     "notes": [
-      "מקור משני מוסדי, לא תעודת הנישואין. תעודת לידה 82 מאמתת את ההורים ותאריך הלידה; ראווה עדיפה על לודז׳ בכותרת אחת של מינכן. ספר הנישואין לשנת 1907 אינו מופיע בקטלוג, אך תיקי מסמכים נלווים (alegata) קיימים. יום השילוח של הבעל של גרטה נבדל מהשילוח שלה לפי הרשומה המקורית. אירועים נוספים באותו ערב לא אומתו.",
-      "Institutional secondary source, not a marriage act. Birth act 82 confirms parents and birth date; Rawa preferred over Łódź in one Munich heading. 1907 marriage book absent from accessible catalogue, but marriage supplements exist. Transport date of Grete’s husband differs from her own per the deportation register. Other weddings on same evening unverified."
+      "מקור משני מוסדי, לא תעודת הנישואין. תעודת לידה 82 מאמתת את ההורים ותאריך הלידה; ראווה עדיפה על לודז׳ בכותרת אחת של מינכן. ספר הנישואין לשנת 1907 אינו מופיע בקטלוג, אך תיקי מסמכים נלווים (alegata) קיימים. יום השילוח של הבעל של גרטה נבדל מהשילוח שלה לפי הרשומה המקורית. אירועים נוספים באותו ערב לא אומתו.\n\n28.12.2026: הרחבת אותה רשומה עירונית לפי סעיף ההורים והאחים, לא מקור נוסף. הקשרים לארבעת האחים סבירים מאוד אך טרם נמצאו תעודות לידה עצמאיות. מריה: שני תאריכים לא מוכרעים. אין לזהות את יעקב דוד עם העד מהמאה ה־19 או את פנחס עם פנחס גוסטינסקי. יחיאל היינריך עשוי להיות מוסר דפי העד אך הזיהוי לא הוכרע. במפתח ראווה 1893 לא נמצא פנחס; ספר 1895 לא נגיש. תצלום ארכיוני ויומן בני הזמן מחזקים את זיהוי יעקב דוד בהסתייגות.",
+      "Institutional secondary source, not a marriage act. Birth act 82 confirms parents and birth date; Rawa preferred over Łódź in one Munich heading. 1907 marriage book absent from accessible catalogue, but marriage supplements exist. Transport date of Grete’s husband differs from her own per the deportation register. Other weddings on same evening unverified.\n\n28 Dec 2026: expanded the same municipal entry under parents and siblings, not another source. Four siblings are strongly probable pending original birth acts. Maria’s dates remain unresolved. Distinct from the nineteenth-century witness Jakob and Pinkus Gostinski. Chiel Heinrich may have submitted the Pages of Testimony, unverified. The 1893 Rawa birth index did not yield Pinkus; the 1895 book was unavailable. Archival photograph and contemporary diary support Jakob’s identification provisionally."
     ],
     "links": {
       "Munich · Ida": "https://gedenkbuch.muenchen.de/index.php?gid=3962&id=gedenkbuch_link",
@@ -19320,7 +19359,9 @@ const RECORDS = [
       "WA-YV-Tobiasz-Ida360789",
       "WA-1942-T17-Gostinski",
       "WA-1927-M-Tockus-Munich",
-      "WA-YV-Tobiasz-Grete1114770"
+      "WA-YV-Tobiasz-Grete1114770",
+      "WA-1919-A-Tobiasch-Bundesarchiv",
+      "WA-1922-A-Tobiasch-Diary"
     ],
     "researchAssessment": {
       "delay": [
@@ -19328,10 +19369,52 @@ const RECORDS = [
         "Later institutional summary; original civil registration interval unknown."
       ],
       "evidence": [
-        "המקורות העירוניים, תעודת לידה 82 והשילוח מחזקים את הזיהוי; תעודת נישואין או נספחים נדרשים לפרטי הטקס וההורים.",
-        "Municipal records, birth act 82 and transport support identification; marriage act or supplements needed for ceremony and parent details."
+        "המקורות העירוניים, תעודת לידה 82 והשילוח מחזקים את הזיהוי; תעודת נישואין או נספחים נדרשים לפרטי הטקס וההורים.\n\nתעודות 81/82 מחזקות את זהות ההורים ואת שתי הבנות המוכרות, אך אינן ראיה ישירה לארבעת האחים הנוספים. ההורות לאחים הנוספים היא מסקנה ממקור עירוני מאוחר.",
+        "Municipal records, birth act 82 and transport support identification; marriage act or supplements needed for ceremony and parent details.\n\nActs 81/82 confirm the parents and two known daughters, not the four additional siblings directly. Their parentage rests on the later municipal source."
       ]
-    }
+    },
+    "milestones": [
+      {
+        "person": "tobiasz-jakob-david-1892",
+        "date": "1892-07-14",
+        "label": [
+          "לידה לפי ספר הזיכרון במינכן",
+          "Birth per Munich memorial"
+        ]
+      },
+      {
+        "person": "tobiasz-maria-1887",
+        "date": "1935-07",
+        "label": [
+          "עלייה לתל אביב לפי ספר הזיכרון",
+          "Emigration to Tel Aviv per Munich memorial"
+        ]
+      },
+      {
+        "person": "tobiasz-pinkus-paul-1893",
+        "date": "1893-03-23",
+        "label": [
+          "לידה לפי ספר הזיכרון במינכן",
+          "Birth per Munich memorial"
+        ]
+      },
+      {
+        "person": "tobiasz-pinkus-paul-1893",
+        "date": "1936-08",
+        "label": [
+          "עלייה לארץ ישראל לפי ספר הזיכרון",
+          "Emigration to Palestine per Munich memorial"
+        ]
+      },
+      {
+        "person": "tobiasz-chiel-heinrich-1895",
+        "date": "1895-03-23",
+        "label": [
+          "לידה לפי ספר הזיכרון במינכן",
+          "Birth per Munich memorial"
+        ]
+      }
+    ]
   },
   {
     "scan": null,
@@ -22048,6 +22131,421 @@ const RECORDS = [
       "evidence": [
         "מקור משפחתי בלבד בשלב זה. יש להמשיך לחפש תעודת לידה, רישום גטו ומסמכי פליטים. אין לייחס רישומים לאנשים בשם דומה ללא מזהים נוספים.",
         "Family source only at this stage. Seek birth act, ghetto register and displaced-persons documentation; do not assign namesakes without additional identifiers."
+      ]
+    }
+  },
+  {
+    "people": [
+      {
+        "person": "urish-cymerman",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "places": [
+      "Lublin"
+    ],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "withheld": true,
+    "id": "WA-1934-P130-Urysz",
+    "title": [
+      "אוריש (אושר) צימרמן · נבחר למועצת לשכת בעלי המלאכה בלובלין",
+      "Urisz (Uszer) Cymerman · elected to the Lublin Chamber of Crafts council"
+    ],
+    "type": "P",
+    "kind": "press",
+    "number": "130",
+    "event": "1934-06-16",
+    "written": "1934-06-22",
+    "source": "Lubelski Dziennik Wojewódzki, no.15, 22 Jun 1934, item 130, PDF p.1, left column; official notice of the election committee protocol of 16 Jun 1934; original page read 28 Dec 2026",
+    "text": [
+      "הודעת מושל מחוז לובלין על תוצאות הבחירות ללשכת בעלי המלאכה, לפי פרוטוקול ועדת הבחירות מ־16.6.1934, מונה את החייט Uszer Cymerman בן 46, מרחוב גרודזקה 30 בלובלין, כחבר מועצה שנבחר במחוז בחירה I.",
+      "The official notice of election results for the Chamber of Crafts, based on the electoral committee minutes of 16 June 1934, lists tailor Uszer Cymerman, aged 46, at Grodzka 30 in Lublin, as an elected councillor in district I."
+    ],
+    "transcript": "z zawodu krawieckiego — Cymerman Uszer lat 46, Lublin, Grodzka 30",
+    "notes": [
+      "מסמך מנהלי בן הזמן. הכתיב Uszer, הגיל, המקצוע והעיר מתאימים היטב לאוריש שבדף העד 778396 ולמחקרים ההיסטוריים. המחקר של Radzik מציין תאריך לידה 1.7.1888 (במועד הבחירות טרם מלאו לו 46; סטייה קטנה בגיל המדווח) ומינוי ללשכה מ־1936; ההודעה המקורית מעידה על בחירה כבר ב־1934. אי אפשר להסיק אם כיהן ברצף. לצפייה בסריקה הרשמית בקישור.",
+      "Contemporary administrative document. Uszer, age, profession and city closely match Urisz in testimony 778396 and historical studies. Radzik gives 1 July 1888 as DOB (he would have been just under 46 at the election) and a council role from 1936; the original notice evidences election already in 1934. Continuous tenure is not established. See the linked original scan."
+    ],
+    "publication": {
+      "journal": "Lubelski Dziennik Wojewódzki",
+      "issue": "15",
+      "page": "PDF 1 · item 130",
+      "date": "1934-06-22"
+    },
+    "links": {
+      "Jagiellonian Digital Library · original, p.1": "https://jbc.bj.uj.edu.pl/Content/533077/NDIGCZAS027002_81063629.pdf#page=1",
+      "Yad Vashem · testimony 778396": "https://collections.yadvashem.org/en/names/778396"
+    },
+    "related": [
+      "WA-YV-Cymerman-Urisz",
+      "WA-1940-A-Lublin-Judenrat-Urysz",
+      "WA-1934-Guild-Uszer"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "6 ימים מפרוטוקול ועדת הבחירות לפרסום. מועד ההצבעה המדויק ונוכחות אוריש בעת עריכת הפרוטוקול אינם מצוינים.",
+        "Six days from committee minutes to publication. Exact voting date and Urisz’s presence when the minutes were prepared are not stated."
+      ],
+      "evidence": [
+        "מתועד: בחירה של אושר צימרמן החייט. זיהוי משפחתי בעל תמיכה חזקה: שם חריג, גיל, עיר ומקצוע תואמים לדף עד מאוחר ממקור משפחתי עצמאי ולמקורות ההיסטוריים. הפרסום אינו מציין הורים.",
+        "Documented election of tailor Uszer Cymerman. Strongly supported family identification: unusual name, age, city and occupation match an independent later family testimony and historical sources; the notice does not name parents."
+      ]
+    }
+  },
+  {
+    "people": [
+      {
+        "person": "urish-cymerman",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "places": [
+      "Lublin",
+      "Garwolin"
+    ],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "withheld": true,
+    "id": "WA-1940-A-Lublin-Judenrat-Urysz",
+    "title": [
+      "אוריש צימרמן · פעילות קהילתית בלובלין וחברותו ביודנראט",
+      "Urisz Cymerman · community activity in Lublin and Judenrat membership"
+    ],
+    "type": "L",
+    "kind": "book",
+    "number": "47–48 (PDF)",
+    "event": "1940-01-24",
+    "written": "1999",
+    "years": [
+      "1888",
+      "1924",
+      "1934",
+      "1936",
+      "1940",
+      "1942"
+    ],
+    "source": "Tadeusz Radzik, Lubelska dzielnica zamknięta (Lublin: UMCS, 1999), PDF pp.44–48, pp.47–48 biographical paragraph & n.19; cited AP Lublin Rada Żydowska archival materials; read 28 Dec 2026",
+    "text": [
+      "המחקר ההיסטורי מציין שאוריש צימרמן נולד בגרבולין ב־1.7.1888, היה חייט מוסמך ואיש איגוד החייטים בלובלין, ומ־1924 היה פעיל בהנהלת הקהילה היהודית. מועמדותו למועצה היהודית הוגשה בינואר 1940 ואושרה ב־24.1.1940. בתנאי הכיבוש הנאצי הוטל עליו לטפל בענייני כוח אדם, בעלי מלאכה ומחלקת עבודת הכפייה לנשים. החוקרים נסמכים על מסמכי מועצת היהודים מתקופת הכיבוש; אין בכך כשלעצמו תיעוד של מעשה אישי או שיפוט על התנהלותו.",
+      "The historical study gives Urisz Cymerman’s date of birth as 1 July 1888 in Garwolin. A master tailor active in Lublin’s tailors’ guild, he served on the Jewish community board from 1924. His nomination to the Jewish Council was submitted in January 1940 and approved on 24 January. Under Nazi occupation he was assigned personnel, Jewish craftspeople’s affairs and the women's forced-labour department. The research relies on the wartime Council archive; this documents roles, not individual conduct or moral judgment."
+    ],
+    "transcript": "Urysz Cymerman, urodzony 1 lipca 1888 roku w Garwolinie",
+    "notes": [
+      "דף העד 778396 מסר ב־1956 שנת לידה 1888 בגרבולין, מקצוע חייט ומגורים בלובלין, ללא יום לידה. זיהוי חזק מאוד; נדרש תיק המקור כדי לאמת את התאריך המדויק. המחקר מפנה למסמכי המועצה (APL, RŻL), ותיק 35/891/0/1/37 אותר בקטלוג אך הסריקות לא נקראו (גישה חסומה). לפי סקירת הרכב המועצה, ב־31.3.1942 אוריש אינו בין 12 חברי המועצה שנותרו, והחברים שהוצאו ממנה נועדים לגירוש. השערה חזקה בלבד: ייתכן שגורש באפריל 1942; אין רשומת שילוח אישית או תעודת פטירה ואין לקבוע מקום או יום פטירה. רשימת סתיו 1942 של מיידן טטרסקי מוגבלת בהיקפה ואינה מכילה התאמה מדויקת.",
+      "The 1956 testimony 778396 gives 1888, Garwolin, tailor, Lublin, without an exact day. Very strong identification, but the original dossier is required to confirm DOB. The work cites Council records (APL, RŻL); catalogue unit 35/891/0/1/37 located, scans not read (access blocked). In the study’s account of the Council reorganization, Urisz is not among the 12 members remaining on 31 March 1942; removed councillors were marked for deportation. Strong hypothesis only: he may have been deported in April 1942; no individual transport or death record, so no death place or date is assigned. The limited autumn 1942 Majdan Tatarski list does not show an exact match."
+    ],
+    "links": {
+      "Radzik · PDF p.47": "https://biblioteka.teatrnn.pl/Content/8868/Lubelska_dzielnica_zamknieta.pdf#page=47",
+      "University of Lublin library · catalogue": "https://www.bc.umcs.pl/dlibra/publication/661/edition/566",
+      "AP Lublin · unit 35/891/0/1/37 (catalogue)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/283247",
+      "Yad Vashem · testimony": "https://collections.yadvashem.org/en/names/778396",
+      "Majdan Tatarski autumn 1942 · transcription PDF p.13": "https://www.memoire-viretuelle.fr/wp-content/uploads/2012/11/Liste-des-Juifs-de-Lublin-transf%C3%A9r%C3%A9s-au-ghetto-de-Majdan-Tatarski-source-teatrnn.pl_.pdf#page=13"
+    },
+    "related": [
+      "WA-YV-Cymerman-Urisz",
+      "WA-1934-P130-Urysz",
+      "WA-1934-Guild-Uszer"
+    ],
+    "milestones": [
+      {
+        "person": "urish-cymerman",
+        "date": "1888-07-01",
+        "label": [
+          "לידה לפי המחקר ההיסטורי (תיק המקור טרם נבדק)",
+          "Birth date according to historical study (original dossier not yet read)"
+        ]
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "הספר יצא ב־1999, כ־59 שנים אחרי הקמת היודנראט וכ־111 שנים אחרי הלידה. המקור הארכיוני שעליו נסמך המחבר טרם נבדק; מועד הדיווח הראשוני ונוכחות האדם אינם ידועים.",
+        "Published 1999, about 59 years after the Council's formation and 111 years after birth. Underlying archival source not yet read; original reporting date and informant presence unknown."
+      ],
+      "evidence": [
+        "סביר מאוד: הזיהוי מבוסס על שם, שנת ועיר לידה, מקצוע ועיר מגורים מול דף העד. המקור ההיסטורי עצמאי מדף העד אך הוא מחקר משני; אין להציג את התאריך המדויק כתעודת לידה. פרסום רשמי 1934 ומחקר גילדות נוסף מחזקים את התפקידים לפני המלחמה. גורל 1942 עדיין לא הוכרע.",
+        "Very probable identification: name, birth year and town, occupation and residence match the family testimony. This study is independent of that testimony but secondary, not a birth act. The official 1934 notice and guild study support prewar roles. Fate in 1942 unresolved."
+      ]
+    }
+  },
+  {
+    "people": [
+      {
+        "person": "urish-cymerman",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "places": [
+      "Lublin"
+    ],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "withheld": true,
+    "id": "WA-1934-Guild-Uszer",
+    "title": [
+      "אוריש צימרמן · ראש גילדת החייטים בלובלין בשנת 1934",
+      "Uszer Cymerman · head of Lublin tailors’ guild in 1934"
+    ],
+    "type": "L",
+    "kind": "book",
+    "number": "184 / table 3",
+    "event": "1934",
+    "written": "2020",
+    "source": "Piotr Sewruk, Rzemiosło żydowskie w Lublinie i jego instytucje w latach trzydziestych XX wieku, Studia Judaica (2020), p.184, table 3, first row, column 1934; indexed PDF text examined 28 Dec 2026",
+    "text": [
+      "בטבלה 3 של מחקר על מלאכות יהודיות בלובלין בשנות השלושים, בראש גילדת החייטים המקומית (Lubelski Cech Krawców) לשנת 1934 נכתב Uszer Cymerman. הטבלה נבנתה על סמך דוחות לשכת בעלי המלאכה בשנים 1930–1937.",
+      "Table 3 of this study of Jewish crafts in interwar Lublin names Uszer Cymerman as head of the Lublin Tailors’ Guild in 1934. The table is based on the Chamber of Crafts’ annual reports for 1930–1937."
+    ],
+    "transcript": "Lubelski Cech Krawców | Uszer Cymerman (1934)",
+    "notes": [
+      "מחקר משני מבוסס דוחות רשמיים, לא דוחות המקור עצמם. מאשש את מקצועו ואת פעילותו הציבורית מול ההודעה הרשמית ב־1934, אך ייתכן שחלק מהמידע נשען על אותה לשכת בעלי המלאכה, ולכן אין לספור כל פרסום כראיה עצמאית נוספת. אין תאריך כניסה לתפקיד או מידע לגבי הוריו.",
+      "Secondary research based on official reports, not inspection of those original reports. Corroborates his profession and public role alongside the 1934 official notice, but some information may derive from the same Chamber, so do not automatically count each publication as independent. No exact start date or parentage is given."
+    ],
+    "links": {
+      "Studia Judaica · PDF p.16 (printed p.184)": "https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/c729585d-c37a-48bb-bb08-9acf9ce8f478/pobierz#page=16",
+      "Publication DOI": "https://doi.org/10.4467/24500100STJ.20.006.12920"
+    },
+    "related": [
+      "WA-1934-P130-Urysz",
+      "WA-1940-A-Lublin-Judenrat-Urysz",
+      "WA-YV-Cymerman-Urisz"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "המחקר פורסם ב־2020, 86 שנים אחרי שנת 1934. שנת הדוחות שמהם הופקה הטבלה היא 1930–1937; תאריך הרישום המדויק אינו מופיע.",
+        "Published in 2020, 86 years after 1934; the source reports cover 1930–1937 but exact entry date is not given."
+      ],
+      "evidence": [
+        "סביר מאוד שזהו אוריש צימרמן, לאור השם החריג, המקום והמקצוע שתואמים למקור רשמי ולדף עד. מדובר בתמצית מאוחרת, ויש לבדוק את דוח 1934 עצמו.",
+        "Very likely the same person, given the unusual name, place and occupation matching the official notice and testimony. Later historical summary; seek the original 1934 report."
+      ]
+    }
+  },
+  {
+    "id": "WA-1872-M2-Bankier-Gliksman",
+    "title": [
+      "אברם ליטמן בנקר ופייגלה גליקסמן · נישואין 2/1872 (תמצית)",
+      "Abram Litman Bankier and Fajgla Gliksman · marriage 2/1872 (abstract)"
+    ],
+    "type": "M",
+    "kind": "index",
+    "number": "2",
+    "event": "1872",
+    "written": null,
+    "people": [
+      {
+        "person": "abram-litman-bankier-1872",
+        "role": "g",
+        "probable": true
+      },
+      {
+        "person": "fajgla-gliksman-1872",
+        "role": "b",
+        "probable": true
+      },
+      {
+        "person": "mendel-wigdor-bankier",
+        "role": "fGroom",
+        "probable": true
+      },
+      {
+        "person": "gitla-frajda-orbach",
+        "role": "mGroom",
+        "probable": true
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "abram-litman-bankier-1872",
+          "fajgla-gliksman-1872"
+        ],
+        "children": [],
+        "probable": true
+      },
+      {
+        "pair": [
+          "mendel-wigdor-bankier",
+          "gitla-frajda-orbach"
+        ],
+        "children": [
+          "abram-litman-bankier-1872"
+        ],
+        "probable": true
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Orbach",
+      "Gliksman"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG Journal, vol.5 no.2, Spring 2001, printed/PDF p.48, Przedbórz 1872 marriage 2; marriage abstract visually read 28 Dec 2026",
+    "text": [
+      "תמצית התעודה מציינת אברם ליטמן בנקר בן 19, בן מנדל וולף (?) וגיטלה פריידלה לבית אורבוך (ORBUCH), שנישא לפייגלה גליקסמן. גיל הכלה אינו רשום בתמצית; הוריה איצק (מסומן כנפטר) וברנה (?) לבית שוונטארסקה. שני הצדדים מסומנים P (פשדבוז׳).",
+      "The abstract lists Abram Litman Bankier, 19, son of Mendel Wulf (?) and Gitla Frajdla née Orbuch, marrying Fajgla Gliksman. The bride’s age is not given; her parents are Icyk (deceased) and Branna (?) née Swentarska. Both parties are marked P (Przedbórz)."
+    ],
+    "transcript": "Abram Litman 19 | Mendel Wulf? | Gitla Frajdla ORBUCH",
+    "notes": [
+      "השערה חזקה: שם האם הכפול והחריג, שם נעוריה, העיירה ושנת הלידה המשוערת של החתן (סביב 1853) תואמים לזוג מנדל ויגדור וגיטלה פריידלה שנישא ב־1849, וגם לשמות ההורים בנישואי חווה (1869) ופריבה רוחלה (1877). השם ליטמן מתאים לשם סבו המשוער מצד האם. עם זאת בתמצית נכתב Wulf? ולא Wigdor; לא הוכרע אם כתיב נוסף, טעות תמלול או אדם אחר. אין להוסיף קשר ודאי או ליצור פרופיל Geni ללא תעודת המקור. מקור הקטלוג לשנת 1872: 48/334/0/-/1; התעודה עצמה לא נקראה. אירועי נישואין סמוכים באותו ערב לא נבדקו.",
+      "Strong hypothesis: the unusual maternal double name and maiden surname, town and estimated groom’s birth (~1853) fit Mendel Wigdor and Gitla Frajdla married in 1849 and the parental pairs in Chawa's 1869 and Priwa Ruchla’s 1877 marriage abstracts. Litman matches the possible maternal grandfather. However, this abstract reads Wulf? rather than Wigdor, not resolved as an alias, transcription error or a different person. No confirmed parentage or Geni additions without original act. Catalogue unit for 1872: 48/334/0/-/1; original act not read. Other same-evening ceremonies not examined."
+    ],
+    "links": {
+      "JRI-Poland · journal p.48 (marriage summary)": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=48",
+      "State Archive · catalogue of 1872 civil book": "https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/10043280"
+    },
+    "related": [
+      "WA-1849-M39-Bankier-Orbach",
+      "WA-1869-M1-Bankier-Krauskopf",
+      "WA-1877-M2-Bankier-Judkowicz"
+    ],
+    "scan": null,
+    "signatures": null,
+    "withheld": true,
+    "researchAssessment": {
+      "delay": [
+        "תאריך טקס ותאריך רישום אינם נזכרים בתמצית; לא ניתן לחשב את פער הדיווח. התמצית פורסמה ב־2001, כ־129 שנים לאחר הרישום.",
+        "Ceremony and registration dates not stated, so delay cannot be calculated. Abstract was published in 2001, about 129 years later."
+      ],
+      "evidence": [
+        "מקור בדרגת אינדקס/תמצית, לא תעודה מקורית. קריאת השורה תומכת בנישואין ובהורים כפי שנרשמו בתמצית; השיוך להורים הקיימים סביר מאוד אך אינו מאומת. שלוש התמציות פורסמו באותו כתב עת על סמך תעודות שונות, שעצמן לא נקראו.",
+        "Index/abstract, not an original act. Reading supports the marriage and parents as listed; matching the existing parents is very plausible but not verified. Three abstracts are in the same journal from different acts that have not themselves been read."
+      ]
+    }
+  },
+  {
+    "people": [
+      {
+        "person": "tobiasz-jakob-david-1892",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Tobiasz"
+    ],
+    "places": [
+      "Niederschönenfeld",
+      "Munich"
+    ],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "withheld": true,
+    "id": "WA-1919-A-Tobiasch-Bundesarchiv",
+    "title": [
+      "יעקב טוביאש (מועמד) · תצלום אסירים בנידרשוננפלד",
+      "Jakob Tobiasch (probable match) · Niederschönenfeld prisoner photograph"
+    ],
+    "type": "A",
+    "kind": "excerpt",
+    "number": "BildY 1-470-1222",
+    "event": "1919?",
+    "written": null,
+    "source": "Bundesarchiv photograph BildY 1-470-1222, Niederschönenfeld, inhaftierte Anhänger der Bayerischen Räterepublik, circa 1919; caption #23 (standing), collection catalogue examined 28 Dec 2026",
+    "text": [
+      "תצלום קבוצתי מארכיון גרמניה של אסירים פוליטיים שהיו קשורים לרפובליקת המועצות הבווארית בנידרשוננפלד. בכיתוב המקורי המופיע בקטלוג מזוהה העומד מס׳ 23 בשם Jakob Tobiasch, וצוינו לצד שמו שנתיים וחצי. לפי רשימת העורך של יומן מיהזם, זהו אורך עונש המאסר ולא גילו. הקישור לתצלום מוצג ללא העתקת הצילום.",
+      "A German Federal Archives group photograph identifies political prisoners associated with the Bavarian Council Republic at Niederschönenfeld. The original caption transcribed in the catalogue identifies standing person no. 23 as Jakob Tobiasch, with two and a half years beside his name. The Mühsam diary editorial register confirms that this is his sentence length, not age. Follow the source link to see the photograph."
+    ],
+    "transcript": "23. Jakob Tobiasch, 2 1/2 J.",
+    "notes": [
+      "השערה חזקה: ספר הזיכרון במינכן מזכיר יעקב דוד טוביאש (יליד 14.7.1892 לודז׳) שהתגורר במינכן עד 1919 ונידון שוב בשנים 1925 ו־1935; מפתח יומני מיהזם מזהה יעקב טוביאש יליד 1892 שנידון ב־26.6.1919 לשנתיים וחצי. ההתאמה בשם, שנת לידה, מקום, תקופה והליך פוליטי מחזקת את השיוך. התצלום לא מציין הורים, ועדיין לא אותר תיק המכיל גם פרטי הורים. אין לבלבל עם יעקב טוביאש העד בתעודות משנות ה־1830. התצלום נשאר אצל הארכיון.",
+      "Strong hypothesis: Munich's memorial lists Jakob David Tobiasch (born 14 July 1892, Łódź), resident in Munich until 1919, later sentenced in 1925 and 1935; the Mühsam register gives Jakob Tobiasch born 1892 and a two-and-a-half-year sentence on 26 June 1919. Name, birth year, location, period and political proceedings support a close match. The photograph does not name parents; no archive file linking them directly has been examined. Distinct from the 1830s witness Jakob Tobiasz. Image remains at the archive."
+    ],
+    "links": {
+      "Bundesarchiv · photograph & caption, BildY 1-470-1222": "https://www.bild.bundesarchiv.de/dba/de/search/?query=118623230",
+      "Mühsam · register Vol.8 p.24": "https://www.muehsam-tagebuch.de/pdf/Register-Band-8.pdf#page=12",
+      "Munich memorial 3962 · siblings": "https://gedenkbuch.muenchen.de/index.php?id=gedenkbuch_link&gid=3962"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1922-A-Tobiasch-Diary"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "תאריך התצלום סביב 1919; אי אפשר לחשב פער בין הצילום לכתיבת הכיתוב. הכיתוב מצוי בקטלוג ארכיוני של מקור היסטורי.",
+        "Photograph dated circa 1919; exact interval from image to caption not known. Caption transcribed in historical archival catalogue."
+      ],
+      "evidence": [
+        "תצלום היסטורי וכיתוב הם ראיה למי שנזכר בשם; התאמה משפחתית חזקה אך ללא שמות הורים במקור זה. מפתח היומן הוא מקור משני והספר העירוני מקור משני נפרד; אין להסיק זיהוי ודאי על סמך שם בלבד.",
+        "Historic photograph and caption document the named subject; strong family match but parents are not named. Diary register and municipality biographical entry are secondary sources; identity not inferred from name alone."
+      ]
+    }
+  },
+  {
+    "people": [
+      {
+        "person": "tobiasz-jakob-david-1892",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Tobiasz"
+    ],
+    "places": [
+      "Niederschönenfeld",
+      "Munich"
+    ],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "withheld": true,
+    "id": "WA-1922-A-Tobiasch-Diary",
+    "title": [
+      "יעקב טוביאש (מועמד) · שחרור ממאסר ביומן אריך מיהזם, ינואר 1922",
+      "Jakob Tobiasch (probable match) · release mentioned in Erich Mühsam’s diary, Jan 1922"
+    ],
+    "type": "A",
+    "kind": "excerpt",
+    "number": "Booklet XXX, pp.36–37",
+    "event": "1922-01-03",
+    "written": "1922-01-03",
+    "source": "Erich Mühsam, prison diary, 3 Jan 1922, Niederschönenfeld, booklet XXX pp.36–37; manuscript facsimile & transcription inspected 28 Dec 2026; editor register vols.8–9",
+    "text": [
+      "אריך מיהזם כתב ביומנו ביום 3.1.1922 כי טוביאש שוחרר במקביל לאסיר אחר. הוא הוסיף, לפי הידוע לו, כי הוטל מאסר נוסף קצר וגירוש אל גבול בוואריה מפני שטוביאש היה יהודי פולני. אלה דברי היומנאי ולא מסמך גירוש רשמי. מפתח העורכים מזהה את טוביאש כיעקב יליד 1892, גזרן, שנידון ב־26.6.1919 לשנתיים וחצי במאסר המבצר ונכלא בנידרשוננפלד.",
+      "On 3 January 1922 Erich Mühsam wrote that Tobiasch was released at the same time as another prisoner. He added, as far as he knew, that a short additional imprisonment and expulsion toward the Bavarian border had been ordered because Tobiasch was a Polish Jew. This is the diarist’s account, not an official deportation record. The editors’ person register identifies Jakob Tobiasch, born 1892, a cutter, sentenced on 26 June 1919 to two and a half years of fortress imprisonment at Niederschönenfeld."
+    ],
+    "transcript": "Zugleich mit ihm ist Tobiasch entlassen",
+    "notes": [
+      "עדות בת הזמן של כותב היומן שהיה אסיר במקום, אבל לא ידוע אם נכח ברגע השחרור או ראה את צו ההרחקה. שנת הלידה, שם המשפחה ומקום/תקופת הפעילות הפוליטית תואמים לספר הזיכרון במינכן ולכיתוב התצלום הארכיוני. אין ביומן שמות הורים; השיוך לאחיה של אידה נשאר השערה חזקה. אין לקבוע מסלול גירוש, תאריך פטירה, או פרטי ההליך שלא הוכחו.",
+      "Contemporary account by a prisoner at the same location; unknown if he personally witnessed the release or saw an expulsion order. Name, birth year, time and place align with the Munich memorial and archival photograph caption. Parents are not named; match to Ida’s brother remains a strong hypothesis. Do not infer a precise expulsion route, death or unverified court details."
+    ],
+    "links": {
+      "Mühsam · original facsimile viewer 3 Jan 1922": "https://www.muehsam-tagebuch.de/tb/hs.php?id=29&date=1922-01-03",
+      "Manuscript · sheet 19 pp.36–37": "https://www.muehsam-tagebuch.de/hs/tb30/blatt019.jpg",
+      "Mühsam diary · person register": "https://www.muehsam-tagebuch.de/pdf/Register-Band-8.pdf#page=12",
+      "Munich memorial · record 3962": "https://gedenkbuch.muenchen.de/index.php?id=gedenkbuch_link&gid=3962"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1919-A-Tobiasch-Bundesarchiv"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "יומן בן הזמן מתוארך 3.1.1922; השחרור נזכר באותו יום, אך אינו בהכרח יום השחרור המדויק. פרטי העורך פורסמו מאוחר יותר.",
+        "Contemporary diary dated 3 Jan 1922; release mentioned that day but exact release date not necessarily stated. Editorial biographical data are later."
+      ],
+      "evidence": [
+        "יומן אישי ממקור ראשון על סביבת הכלא; דיווח על צו ההרחקה מסויג במפורש. התאמת מפתח היומן ותצלום המקור חזקה. פרטי ההורות נמסרו במקור עירוני מאוחר בלבד; קשר משפחתי משוער.",
+        "Firsthand diary of prison context; the deportation-order account is expressly qualified. Register plus archive photo align strongly. Parentage comes solely from a later municipal source; family link provisional."
       ]
     }
   }
