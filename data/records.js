@@ -8431,6 +8431,16 @@ const RECORDS = [
         "person": "aron-bankier",
         "role": "a",
         "probable": false
+      },
+      {
+        "person": "ita-raca-skrobek-bankier",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "israel-bankier-salek",
+        "role": "child",
+        "probable": false
       }
     ],
     "relations": [
@@ -8445,16 +8455,34 @@ const RECORDS = [
           "aron-bankier"
         ],
         "probable": false
+      },
+      {
+        "pair": [
+          "szyja-salek-bankier",
+          "ita-raca-skrobek-bankier"
+        ],
+        "children": [],
+        "probable": false
+      },
+      {
+        "pair": [
+          "szyja-salek-bankier",
+          "ita-raca-skrobek-bankier"
+        ],
+        "children": [
+          "israel-bankier-salek"
+        ],
+        "probable": true
       }
     ],
     "source": "Original Łódź birth acts 3401A/1920, 2098/1917, 2581/1921 · Geni historical tree · family recollection 25 Dec 2026",
     "text": [
-      "שלוש תעודות לידה מקוריות מזהות את שלושת בניהם של עמנואל בנקר ורחל לבית שומיראי: הרש אברהם (24.6.1914), שייע, המכונה סלק (2.4.1917), ואהרן (29.7.1921), כולם ילידי לודז׳. עץ Geni מציין פטירת שייע בישראל ב־2000. אביב זוכר את סלק כקרוב של משה צמיר ומאשר פרט מזהה נוסף, שאינו מוצג לצורך פרטיות צאצאים חיים.",
-      "Three original birth acts identify the sons of Emanuel Bankier and Rachla née Szumiraj: Hersz Abram (24 Jun 1914), Szyja, known as Salek (2 Apr 1917), and Aron (29 Jul 1921), all born in Łódź. Geni records Szyja's death in Israel in 2000. Aviv recalls Salek as a relative of Moshe Zamir and confirmed an additional identifying detail, omitted to protect living descendants."
+      "שלוש תעודות לידה מקוריות מזהות את שלושת בניהם של עמנואל בנקר ורחל לבית שומיראי: הרש אברהם (24.6.1914), שייע, המכונה סלק (2.4.1917), ואהרן (29.7.1921), כולם ילידי לודז׳. עץ Geni מציין פטירת שייע בישראל ב־2000. אביב זוכר את סלק כקרוב של משה צמיר ומאשר פרט מזהה נוסף, שאינו מוצג לצורך פרטיות צאצאים חיים.\n\n27.12.2026: כרטיס המחנה 4142353 מזהה את סלק כנשוי לאיטה רצה לבית Strobek (בתמלול); רישום גטו 4635621, באותו רחוב ומספר בית, מזהה Itta Raca Skrobek, ילידת 14.3.1905. יש בכך אימות לנישואין, אך מועד הטקס אינו ידוע. איטה קשורה לאושוויץ ברשומה 16339912; אין תיעוד ישיר של מותה. לפי עץ המשפחה נולד להם בן, ישראל בנקר. משפחתו של אביב אינה יודעת אם שרד; אין לסווגו כנספה או כניצול ללא מסמך.",
+      "Three original birth acts identify the sons of Emanuel Bankier and Rachla née Szumiraj: Hersz Abram (24 Jun 1914), Szyja, known as Salek (2 Apr 1917), and Aron (29 Jul 1921), all born in Łódź. Geni records Szyja's death in Israel in 2000. Aviv recalls Salek as a relative of Moshe Zamir and confirmed an additional identifying detail, omitted to protect living descendants.\n\n27 Dec 2026: Camp card 4142353 identifies Salek as married to Ita Raza née Strobek (transcribed); ghetto entry 4635621, same street and house number, identifies Itta Raca Skrobek, born 14 Mar 1905. The marriage is established but its date is unknown. Entry 16339912 connects Ita with Auschwitz; no direct evidence of her death. According to the family tree they had a son, Israel Banker. Aviv's family does not know whether he survived; do not classify him as a victim or survivor without evidence."
     ],
     "notes": [
-      "25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\n27.12.2026, סבב לילה 2: אומתו בתצוגה הדיגיטלית של יד ושם שלוש רשומות מאוחדות (14979737): כרטיס מאוטהאוזן 4142354, שם Abram Bankier, 24.6.1914, שם האם רחל לבית שומיראי, והכתובת Sulzfelderstr. 14, ותמציות הגטו 4450479 ו־4451185 המציינות אותו תאריך לידה וכתובות מצטלבות. כרטיס המחנה מציין גם אושוויץ וגרוס־רוזן, ללא תאריך מוות או שחרור; התווית המוצגת ביד ושם „נרצח ככל הנראה” אינה הוכחה לפטירה. חיזוק חשוב לכיוון חדש: בספר Rosie Whitehouse, The People on the Beach (Hurst, 2020), רשימת נוסעי וג׳ווד כוללת מועמד בשם Avraham Bankier, יליד פולין 1914, עם קשר לגטו לודז׳ ומאוטהאוזן (רשימה משנית, עמוד 243). המחברת מציינת כי נעזרה ברשימת נוסעים שפורסמה בעיתון „לקרוב ולרחוק”. ידיעת JTA מ־28.6.1946 מאשרת את הגעת הספינה והעברת העולים לעתלית, אך אינה נוקבת בשמו. יש כאן השערת הישרדות חזקה, לא קביעה: דרוש אימות עצמאי של הנוסע בתעודת עתלית, רשימת המעפילים או רישום שחרור המחנה, עם שם ותאריך לידה מדויקים. גיליון 2.7.1946 של „לקרוב ולרחוק” אותר בקטלוג הספרייה הלאומית, אך לא נקרא עקב מסך אימות גישה. גם גיליונות 10.7 ו־25.7 מועמדים; טרם נבדקו. אין לקבוע גורל סופי, מקום מגורים מאוחר או תאריך פטירה.",
-      "25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\n27 Dec 2026, night round 2: verified three linked digital Yad Vashem entries (14979737): Mauthausen personal card record 4142354, Abram Bankier, 24 Jun 1914, mother Rachla née Szumiraj, address Sulzfelderstr. 14; ghetto list entries 4450479 and 4451185 matching date and overlapping addresses. Camp record also names Auschwitz and Gross-Rosen, with no release/death date; the Yad Vashem aggregate 'presumably murdered' label is not proof of death. Important research lead: Rosie Whitehouse, The People on the Beach (Hurst, 2020), passenger list includes a candidate Avraham Bankier born Poland 1914 with Łódź ghetto and Mauthausen connection (secondary compilation, p.243). The author reports using a list published in Lakkarov w’Larahok. Contemporary JTA dispatch 28 Jun 1946 confirms arrival of the ship and transfer to Atlit, but does not name this person. This is a strong survival hypothesis, not established fact; an independent passenger list, Atlit card or camp release record with matching full name/date is required. The National Library catalogue identifies Lakkarov issue 2 Jul 1946, but a verification screen prevented reading it. Issues 10 and 25 Jul are also candidates, not yet inspected. Do not establish final fate, later residence or date of death."
+      "25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\n27.12.2026, סבב לילה 2: אומתו בתצוגה הדיגיטלית של יד ושם שלוש רשומות מאוחדות (14979737): כרטיס מאוטהאוזן 4142354, שם Abram Bankier, 24.6.1914, שם האם רחל לבית שומיראי, והכתובת Sulzfelderstr. 14, ותמציות הגטו 4450479 ו־4451185 המציינות אותו תאריך לידה וכתובות מצטלבות. כרטיס המחנה מציין גם אושוויץ וגרוס־רוזן, ללא תאריך מוות או שחרור; התווית המוצגת ביד ושם „נרצח ככל הנראה” אינה הוכחה לפטירה. חיזוק חשוב לכיוון חדש: בספר Rosie Whitehouse, The People on the Beach (Hurst, 2020), רשימת נוסעי וג׳ווד כוללת מועמד בשם Avraham Bankier, יליד פולין 1914, עם קשר לגטו לודז׳ ומאוטהאוזן (רשימה משנית, עמוד 243). המחברת מציינת כי נעזרה ברשימת נוסעים שפורסמה בעיתון „לקרוב ולרחוק”. ידיעת JTA מ־28.6.1946 מאשרת את הגעת הספינה והעברת העולים לעתלית, אך אינה נוקבת בשמו. יש כאן השערת הישרדות חזקה, לא קביעה: דרוש אימות עצמאי של הנוסע בתעודת עתלית, רשימת המעפילים או רישום שחרור המחנה, עם שם ותאריך לידה מדויקים. גיליון 2.7.1946 של „לקרוב ולרחוק” אותר בקטלוג הספרייה הלאומית, אך לא נקרא עקב מסך אימות גישה. גם גיליונות 10.7 ו־25.7 מועמדים; טרם נבדקו. אין לקבוע גורל סופי, מקום מגורים מאוחר או תאריך פטירה.\n\n27.12.2026: כרטיס המחנה 4142353 מזהה את סלק כנשוי לאיטה רצה לבית Strobek (בתמלול); רישום גטו 4635621, באותו רחוב ומספר בית, מזהה Itta Raca Skrobek, ילידת 14.3.1905. יש בכך אימות לנישואין, אך מועד הטקס אינו ידוע. איטה קשורה לאושוויץ ברשומה 16339912; אין תיעוד ישיר של מותה. לפי עץ המשפחה נולד להם בן, ישראל בנקר. משפחתו של אביב אינה יודעת אם שרד; אין לסווגו כנספה או כניצול ללא מסמך.",
+      "25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\n27 Dec 2026, night round 2: verified three linked digital Yad Vashem entries (14979737): Mauthausen personal card record 4142354, Abram Bankier, 24 Jun 1914, mother Rachla née Szumiraj, address Sulzfelderstr. 14; ghetto list entries 4450479 and 4451185 matching date and overlapping addresses. Camp record also names Auschwitz and Gross-Rosen, with no release/death date; the Yad Vashem aggregate 'presumably murdered' label is not proof of death. Important research lead: Rosie Whitehouse, The People on the Beach (Hurst, 2020), passenger list includes a candidate Avraham Bankier born Poland 1914 with Łódź ghetto and Mauthausen connection (secondary compilation, p.243). The author reports using a list published in Lakkarov w’Larahok. Contemporary JTA dispatch 28 Jun 1946 confirms arrival of the ship and transfer to Atlit, but does not name this person. This is a strong survival hypothesis, not established fact; an independent passenger list, Atlit card or camp release record with matching full name/date is required. The National Library catalogue identifies Lakkarov issue 2 Jul 1946, but a verification screen prevented reading it. Issues 10 and 25 Jul are also candidates, not yet inspected. Do not establish final fate, later residence or date of death.\n\n27 Dec 2026: Camp card 4142353 identifies Salek as married to Ita Raza née Strobek (transcribed); ghetto entry 4635621, same street and house number, identifies Itta Raca Skrobek, born 14 Mar 1905. The marriage is established but its date is unknown. Entry 16339912 connects Ita with Auschwitz; no direct evidence of her death. According to the family tree they had a son, Israel Banker. Aviv's family does not know whether he survived; do not classify him as a victim or survivor without evidence."
     ],
     "links": {
       "Geni – Salek": "https://www.geni.com/people/Szyja-Bankier/6000000109833734981",
@@ -8468,7 +8496,12 @@ const RECORDS = [
       "JTA · contemporary arrival report 28 Jun 1946": "https://www.jta.org/archive/800-men-500-women-landed-at-haifa-from-josiah-wedgwood-vessels-captain-disappears",
       "National Library · July 1946 newspaper catalogue": "https://www.nli.org.il/he/newspapers/?a=cl&cl=CL2.1946.07&l=he",
       "Lakkarov w’Larahok · 2 Jul 1946 candidate": "https://www.nli.org.il/en/newspapers/lakkarov/1946/07/02/01/",
-      "Mauthausen Memorial · archive search guidance": "https://www.mauthausen-memorial.org/en/Research/Searching-for-persons"
+      "Mauthausen Memorial · archive search guidance": "https://www.mauthausen-memorial.org/en/Research/Searching-for-persons",
+      "Yad Vashem · Mauthausen personal card 4142353": "https://collections.yadvashem.org/en/names/4142353",
+      "Yad Vashem · combined records 14295540": "https://collections.yadvashem.org/en/names/14295540",
+      "Yad Vashem · Ita Raza individual record 16339912": "https://collections.yadvashem.org/en/names/16339912",
+      "Yad Vashem · ghetto register 4635621": "https://collections.yadvashem.org/en/names/4635621",
+      "Yad Vashem · original archival file O.41/1085": "https://collections.yadvashem.org/en/documents/4432668"
     },
     "related": [
       "WA-1913-M725",
@@ -8476,7 +8509,10 @@ const RECORDS = [
       "WA-1921-B2581-Bankier",
       "WA-1920-B3401A-Bankier",
       "WA-1913-M728",
-      "WA-1917-B2098-Bankier"
+      "WA-1917-B2098-Bankier",
+      "WA-YV-Bankier-Szyja-Camp",
+      "WA-YV-Bankier-Ita-Ghetto",
+      "WA-Bankier-Israel-Family"
     ],
     "researchAssessment": {
       "delay": [
@@ -8484,8 +8520,8 @@ const RECORDS = [
         "Births registered after 2,329, 273 and 64 days respectively. Family recollection reported in 2026."
       ],
       "evidence": [
-        "25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\n27.12.2026, סבב לילה 2: אומתו בתצוגה הדיגיטלית של יד ושם שלוש רשומות מאוחדות (14979737): כרטיס מאוטהאוזן 4142354, שם Abram Bankier, 24.6.1914, שם האם רחל לבית שומיראי, והכתובת Sulzfelderstr. 14, ותמציות הגטו 4450479 ו־4451185 המציינות אותו תאריך לידה וכתובות מצטלבות. כרטיס המחנה מציין גם אושוויץ וגרוס־רוזן, ללא תאריך מוות או שחרור; התווית המוצגת ביד ושם „נרצח ככל הנראה” אינה הוכחה לפטירה. חיזוק חשוב לכיוון חדש: בספר Rosie Whitehouse, The People on the Beach (Hurst, 2020), רשימת נוסעי וג׳ווד כוללת מועמד בשם Avraham Bankier, יליד פולין 1914, עם קשר לגטו לודז׳ ומאוטהאוזן (רשימה משנית, עמוד 243). המחברת מציינת כי נעזרה ברשימת נוסעים שפורסמה בעיתון „לקרוב ולרחוק”. ידיעת JTA מ־28.6.1946 מאשרת את הגעת הספינה והעברת העולים לעתלית, אך אינה נוקבת בשמו. יש כאן השערת הישרדות חזקה, לא קביעה: דרוש אימות עצמאי של הנוסע בתעודת עתלית, רשימת המעפילים או רישום שחרור המחנה, עם שם ותאריך לידה מדויקים. גיליון 2.7.1946 של „לקרוב ולרחוק” אותר בקטלוג הספרייה הלאומית, אך לא נקרא עקב מסך אימות גישה. גם גיליונות 10.7 ו־25.7 מועמדים; טרם נבדקו. אין לקבוע גורל סופי, מקום מגורים מאוחר או תאריך פטירה.",
-        "25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\n27 Dec 2026, night round 2: verified three linked digital Yad Vashem entries (14979737): Mauthausen personal card record 4142354, Abram Bankier, 24 Jun 1914, mother Rachla née Szumiraj, address Sulzfelderstr. 14; ghetto list entries 4450479 and 4451185 matching date and overlapping addresses. Camp record also names Auschwitz and Gross-Rosen, with no release/death date; the Yad Vashem aggregate 'presumably murdered' label is not proof of death. Important research lead: Rosie Whitehouse, The People on the Beach (Hurst, 2020), passenger list includes a candidate Avraham Bankier born Poland 1914 with Łódź ghetto and Mauthausen connection (secondary compilation, p.243). The author reports using a list published in Lakkarov w’Larahok. Contemporary JTA dispatch 28 Jun 1946 confirms arrival of the ship and transfer to Atlit, but does not name this person. This is a strong survival hypothesis, not established fact; an independent passenger list, Atlit card or camp release record with matching full name/date is required. The National Library catalogue identifies Lakkarov issue 2 Jul 1946, but a verification screen prevented reading it. Issues 10 and 25 Jul are also candidates, not yet inspected. Do not establish final fate, later residence or date of death."
+        "25.12.2026: שלוש תעודות לידה מקוריות מאמתות את שלושת בניהם של עמנואל ורחל: הרש אברהם ב־24.6.1914 (נרשם 8.11.1920), שייע ב־2.4.1917 (נרשם 31.12.1917), אהרן ב־29.7.1921 (נרשם 1.10.1921). בתעודת אהרן 2581/1921 חתום כעד מרדכה צימרמן בן 30, סוחר, התאמה חזקה למוטל מתעודת 728/1913. בכך יש ראיה נוספת לקשר בין המשפחות, אך הקשר המדויק של בני הדודים תלוי באימות המקורות של הרש אבא וחנה בנקר.\n\n27.12.2026, סבב לילה 2: אומתו בתצוגה הדיגיטלית של יד ושם שלוש רשומות מאוחדות (14979737): כרטיס מאוטהאוזן 4142354, שם Abram Bankier, 24.6.1914, שם האם רחל לבית שומיראי, והכתובת Sulzfelderstr. 14, ותמציות הגטו 4450479 ו־4451185 המציינות אותו תאריך לידה וכתובות מצטלבות. כרטיס המחנה מציין גם אושוויץ וגרוס־רוזן, ללא תאריך מוות או שחרור; התווית המוצגת ביד ושם „נרצח ככל הנראה” אינה הוכחה לפטירה. חיזוק חשוב לכיוון חדש: בספר Rosie Whitehouse, The People on the Beach (Hurst, 2020), רשימת נוסעי וג׳ווד כוללת מועמד בשם Avraham Bankier, יליד פולין 1914, עם קשר לגטו לודז׳ ומאוטהאוזן (רשימה משנית, עמוד 243). המחברת מציינת כי נעזרה ברשימת נוסעים שפורסמה בעיתון „לקרוב ולרחוק”. ידיעת JTA מ־28.6.1946 מאשרת את הגעת הספינה והעברת העולים לעתלית, אך אינה נוקבת בשמו. יש כאן השערת הישרדות חזקה, לא קביעה: דרוש אימות עצמאי של הנוסע בתעודת עתלית, רשימת המעפילים או רישום שחרור המחנה, עם שם ותאריך לידה מדויקים. גיליון 2.7.1946 של „לקרוב ולרחוק” אותר בקטלוג הספרייה הלאומית, אך לא נקרא עקב מסך אימות גישה. גם גיליונות 10.7 ו־25.7 מועמדים; טרם נבדקו. אין לקבוע גורל סופי, מקום מגורים מאוחר או תאריך פטירה.\n\n27.12.2026: כרטיס המחנה 4142353 מזהה את סלק כנשוי לאיטה רצה לבית Strobek (בתמלול); רישום גטו 4635621, באותו רחוב ומספר בית, מזהה Itta Raca Skrobek, ילידת 14.3.1905. יש בכך אימות לנישואין, אך מועד הטקס אינו ידוע. איטה קשורה לאושוויץ ברשומה 16339912; אין תיעוד ישיר של מותה. לפי עץ המשפחה נולד להם בן, ישראל בנקר. משפחתו של אביב אינה יודעת אם שרד; אין לסווגו כנספה או כניצול ללא מסמך.",
+        "25 Dec 2026: Three original birth acts establish Emanuel and Rachla’s three sons: Hersz Abram 24 Jun 1914 (registered 8 Nov 1920), Szyja 2 Apr 1917 (registered 31 Dec 1917), Aron 29 Jul 1921 (registered 1 Oct 1921). Aron’s act 2581/1921 names witness Mordka Cymerman, merchant aged 30, strongly matching Motek in 728/1913. This is additional evidence of family contact; the exact cousin relationship depends on proving the parentage of Hersz Aba and Hana Bankier.\n\n27 Dec 2026, night round 2: verified three linked digital Yad Vashem entries (14979737): Mauthausen personal card record 4142354, Abram Bankier, 24 Jun 1914, mother Rachla née Szumiraj, address Sulzfelderstr. 14; ghetto list entries 4450479 and 4451185 matching date and overlapping addresses. Camp record also names Auschwitz and Gross-Rosen, with no release/death date; the Yad Vashem aggregate 'presumably murdered' label is not proof of death. Important research lead: Rosie Whitehouse, The People on the Beach (Hurst, 2020), passenger list includes a candidate Avraham Bankier born Poland 1914 with Łódź ghetto and Mauthausen connection (secondary compilation, p.243). The author reports using a list published in Lakkarov w’Larahok. Contemporary JTA dispatch 28 Jun 1946 confirms arrival of the ship and transfer to Atlit, but does not name this person. This is a strong survival hypothesis, not established fact; an independent passenger list, Atlit card or camp release record with matching full name/date is required. The National Library catalogue identifies Lakkarov issue 2 Jul 1946, but a verification screen prevented reading it. Issues 10 and 25 Jul are also candidates, not yet inspected. Do not establish final fate, later residence or date of death.\n\n27 Dec 2026: Camp card 4142353 identifies Salek as married to Ita Raza née Strobek (transcribed); ghetto entry 4635621, same street and house number, identifies Itta Raca Skrobek, born 14 Mar 1905. The marriage is established but its date is unknown. Entry 16339912 connects Ita with Auschwitz; no direct evidence of her death. According to the family tree they had a son, Israel Banker. Aviv's family does not know whether he survived; do not classify him as a victim or survivor without evidence."
       ]
     },
     "places": [
@@ -21779,6 +21815,239 @@ const RECORDS = [
       "evidence": [
         "הודעת מרשם מסחרי בת הזמן, מקור עצמאי מדף העד. ההופעה בשם הכפול ובאותה עיר היא חיזוק אפשרי; חסרה הצלבת כתובת או קרובים. ההודעה אינה מציינת אם בעלת העסק נכחה בעת הרישום.",
         "Contemporary commercial notice independent of the testimony. The double given name and city offer possible corroboration; address or family identifiers are missing. Informant presence is not specified."
+      ]
+    }
+  },
+  {
+    "id": "WA-YV-Bankier-Szyja-Camp",
+    "title": [
+      "שעיה בנקר (סלק) · כרטיסי מחנה ושחרור ונישואין ראשונים",
+      "Szyja (Salek) Bankier · camp and liberation records, first marriage"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "14303620 / 4142353",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "szyja-salek-bankier",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "ita-raca-skrobek-bankier",
+        "role": "v",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj",
+      "Skrobek"
+    ],
+    "places": [
+      "Łódź",
+      "Ebensee",
+      "Mauthausen",
+      "Auschwitz",
+      "Gross-Rosen"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "szyja-salek-bankier",
+          "ita-raca-skrobek-bankier"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · O.41/1085 · Card file with names of inmates from Mauthausen camp, original German document, collection 4432668 · indexed person 4142353; ITS 14303620; wife's derived entry 16339912",
+    "text": [
+      "כרטיס ITS 14303620 מציין יליד 2.4.1917 לודז׳, שוחרר באבנזה שבאוסטריה ושרד. בכרטיס 4142353 מתועדים אושוויץ, גרוס־רוזן ומאוטהאוזן; מצב משפחתי נשוי. שם אשתו בתמלול: Ita Raza, לבית Strobek. כתובת קבע: Siegfriedstr. 44 (מרישינסקה 44). ברשומה המקושרת 16339912 האישה מופיעה בהקשר לאושוויץ, בלי קביעה של גורלה. תאריך הלידה של סלק בכרטיס עשוי להיות בהיפוך יום וחודש, 04/02/1917.",
+      "ITS card 14303620 gives birth 2 Apr 1917 in Łódź and liberation at Ebensee, Austria. Card 4142353 lists Auschwitz, Gross-Rosen and Mauthausen; marital status married, wife Ita Raza née Strobek, permanent address Siegfriedstr. 44 (Marysińska 44). The linked entry 16339912 places his wife in connection with Auschwitz but gives no final fate. The card may transpose Salek's birth day/month (04/02/1917)."
+    ],
+    "notes": [
+      "כרטיס המחנה מציין במפורש מצב משפחתי נשוי ושם אשתו. רישום הגטו העצמאי 4635621 נותן את שם הנעורים Skrobek, תאריך 14.3.1905 וכתובת זהה ברחוב מרישינסקה 44. רישום 16339912 נגזר מכרטיס המחנה ואינו ראיה עצמאית נוספת. לא נקראה תמונת המקור. תעודת לידה 2098/1917 מזהה את סלק ומכריעה לגבי יום/חודש הלידה. אין הוכחה למועד נישואין או לפטירת איטה. צילום הכרטיס לא הועלה בהיעדר אימות הרשאת פרסום; ניתן לצפות ברשומה הדיגיטלית בקישור ולפנות לאביב מצא בנוגע לצפייה בתעודה. תיק O.41/1085 נמצא בידי יד ושם ומסומן כמקור; בתצוגת הרשומה והתיק אין תמונת מסמך זמינה לצפייה או להורדה, ולכן לא הועלתה סריקה.",
+      "The camp card explicitly reports married status and the wife's name. Independent ghetto entry 4635621 gives the maiden name Skrobek, DOB 14 Mar 1905 and the same Marysińska 44 address. Entry 16339912 derives from the camp card and is not independent. Original images have not been read. Birth act 2098/1917 establishes Salek's identity and birth day/month. Neither the wedding date nor Ita's death is proved. The scan is not reproduced because publication permission has not been established. Follow the digital-record link or contact Aviv Matsa regarding access to the document. Yad Vashem holds the original file O.41/1085; neither the personal entry nor the collection catalogue provides a viewable/downloadable document image, so no scan was uploaded."
+    ],
+    "links": {
+      "Yad Vashem · Mauthausen personal card 4142353": "https://collections.yadvashem.org/en/names/4142353",
+      "Yad Vashem · combined records 14295540": "https://collections.yadvashem.org/en/names/14295540",
+      "Yad Vashem · Ita Raza individual record 16339912": "https://collections.yadvashem.org/en/names/16339912",
+      "Yad Vashem · ghetto register 4635621": "https://collections.yadvashem.org/en/names/4635621",
+      "Yad Vashem · original archival file O.41/1085": "https://collections.yadvashem.org/en/documents/4432668"
+    },
+    "related": [
+      "WA-1917-B2098-Bankier",
+      "WA-Bankier-Salek-Family",
+      "WA-YV-Bankier-Ita-Ghetto",
+      "WA-Bankier-Israel-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "תאריך הכנת הכרטיס אינו מופיע בתמלול הדיגיטלי שנבדק. לא אותר תאריך הנישואין ולכן לא ניתן לחשב את פער הדיווח.",
+        "The card's preparation date is not given in the checked digital transcription. The marriage date has not been found, so the reporting interval cannot be calculated."
+      ],
+      "evidence": [
+        "כרטיס המחנה מציין במפורש מצב משפחתי נשוי ושם אשתו. רישום הגטו העצמאי 4635621 נותן את שם הנעורים Skrobek, תאריך 14.3.1905 וכתובת זהה ברחוב מרישינסקה 44. רישום 16339912 נגזר מכרטיס המחנה ואינו ראיה עצמאית נוספת. לא נקראה תמונת המקור. תעודת לידה 2098/1917 מזהה את סלק ומכריעה לגבי יום/חודש הלידה. אין הוכחה למועד נישואין או לפטירת איטה.",
+        "The camp card explicitly reports married status and the wife's name. Independent ghetto entry 4635621 gives the maiden name Skrobek, DOB 14 Mar 1905 and the same Marysińska 44 address. Entry 16339912 derives from the camp card and is not independent. Original images have not been read. Birth act 2098/1917 establishes Salek's identity and birth day/month. Neither the wedding date nor Ita's death is proved."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Ita-Ghetto",
+    "title": [
+      "איטה רצה בנקר לבית סקרובק · מרשם גטו לודז׳",
+      "Itta Raca Bankier née Skrobek · Łódź ghetto register"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4635621",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "ita-raca-skrobek-bankier",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "szyja-salek-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Skrobek"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Łódź ghetto inhabitants list 1940–1944 (1994 index) · individual record 4635621",
+    "text": [
+      "מרשם התושבים של גטו לודז׳ מציין Itta Raca SKROBEK, ילידת 14.3.1905, כתובות Wrzesnienska 4/45 ו־Siegfried Strasse 44 (Marysińska). יד ושם מסווג את הרשומה כ״נרצחה ככל הנראה״, אך אין בתמלול תאריך או מקום פטירה מאומתים.",
+      "The Łódź ghetto register lists Itta Raca SKROBEK, born 14 Mar 1905, at Wrzesnienska 4/45 and Siegfried Strasse 44 (Marysińska). Yad Vashem labels the entry 'presumably murdered'; the transcription provides no verified date or place of death."
+    ],
+    "notes": [
+      "תאריך הלידה תואם ל־Geni, הכתובת זהה לכרטיס המחנה של בעלה 4142353. זהו מקור עצמאי המזוהה עם איטה, והשם Skrobek עדיף בשלב זה על Strobek שבתמלול המחנה. אין להפוך את סיווג מאגר יד ושם להוכחת פטירה. לא אותרה תעודת נישואין או פטירה. לצפייה ברשומה הדיגיטלית בקישור; אפשר לפנות לאביב מצא בנוגע לצפייה בתעודה.",
+      "DOB matches Geni; the address matches her husband's camp card 4142353. This is independent corroboration of Ita's identity, with Skrobek preferred for now over the camp card transcription Strobek. The database's label does not prove death. No marriage or death act found. Follow the digital-record link; contact Aviv Matsa regarding access."
+    ],
+    "links": {
+      "Yad Vashem · ghetto register 4635621": "https://collections.yadvashem.org/en/names/4635621",
+      "Yad Vashem · camp card 4142353": "https://collections.yadvashem.org/en/names/4142353"
+    },
+    "related": [
+      "WA-YV-Bankier-Szyja-Camp",
+      "WA-Bankier-Salek-Family"
+    ],
+    "milestones": [
+      {
+        "person": "ita-raca-skrobek-bankier",
+        "date": "1905-03-14",
+        "label": [
+          "תאריך לידה לפי מרשם הגטו",
+          "Birth date per ghetto register"
+        ]
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מרשם שנאסף בשנים 1940–1944; תמצית פורסמה ב־1994. מועד רישום הפרט אינו ידוע; הלידה קדמה לרישום בכ־35–39 שנים.",
+        "Register compiled in 1940–1944, published as an index in 1994; exact entry date unknown; birth preceded entry by approximately 35–39 years."
+      ],
+      "evidence": [
+        "מרשם עצמאי וכרטיס מחנה תואמים בכתובת ובשם האישה. העץ מחזק את השם והתאריך, אך אינו מסמך ראשוני. אין ראיה ישירה לפטירה.",
+        "Independent ghetto register and camp card match address and wife's name. Family tree corroborates name and date but is not a primary source. No direct proof of death."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-Bankier-Israel-Family",
+    "title": [
+      "ישראל בנקר · עדות משפחתית על הבן מנישואין ראשונים",
+      "Israel Banker · family account of son from first marriage"
+    ],
+    "type": "A",
+    "kind": "summary",
+    "number": "",
+    "event": null,
+    "written": "2026-12-27",
+    "people": [
+      {
+        "person": "israel-bankier-salek",
+        "role": "child",
+        "probable": false
+      },
+      {
+        "person": "szyja-salek-bankier",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "ita-raca-skrobek-bankier",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "szyja-salek-bankier",
+          "ita-raca-skrobek-bankier"
+        ],
+        "children": [
+          "israel-bankier-salek"
+        ],
+        "probable": true
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Skrobek"
+    ],
+    "places": [
+      "Poland"
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Geni family tree (profile created by a family member, 2016) · Aviv Matsa family information, 27 Dec 2026",
+    "text": [
+      "העץ המשפחתי מזהה את ישראל בנקר כבנם של סלק בנקר ואיטה רצה לבית סקרובק. אביב מצא אישר כי גם במחקר המשפחתי לא ידוע אם שרד את השואה. אין תעודת לידה או פטירה, ולא נמסרו תאריך או מקום לידה מאומתים. לא מסיקים שנספה ולא מסיקים ששרד.",
+      "The family tree identifies Israel Banker as the son of Salek Banker and Itta Raca née Skrobek. Aviv Matsa confirmed the family research does not establish whether he survived the Holocaust. No birth or death act or date/place of birth has been verified. Neither survival nor death is inferred."
+    ],
+    "notes": [
+      "קשר ההורות נתמך במקור משפחתי, לא בתעודת לידה עצמאית. כרטיס המחנה מאמת את נישואי ההורים אך אינו מונה ילדים. ב־27.12.2026 אישר אביב מצא לפרסם את שמו של ישראל כדי לסייע באיתור עדות לגורלו. אין לפרסם פרטים אישיים נוספים או לקבוע אם נספה או שרד ללא מקור.",
+      "Parentage is supported by family information, not an independent birth act. The camp card confirms his parents' marriage but does not list children. On 27 Dec 2026 Aviv Matsa authorized publishing Israel's name to help locate evidence of his fate. No additional personal details or determination of death or survival without a source."
+    ],
+    "links": {
+      "Geni · mother": "https://www.geni.com/people/Ita-Raca-Banker/6000000003034093540"
+    },
+    "related": [
+      "WA-Bankier-Salek-Family",
+      "WA-YV-Bankier-Szyja-Camp",
+      "WA-YV-Bankier-Ita-Ghetto"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "לא ידוע מועד לידתו; אין אפשרות לחשב את פער הדיווח.",
+        "Birth date unknown; reporting interval cannot be calculated."
+      ],
+      "evidence": [
+        "מקור משפחתי בלבד בשלב זה. יש להמשיך לחפש תעודת לידה, רישום גטו ומסמכי פליטים. אין לייחס רישומים לאנשים בשם דומה ללא מזהים נוספים.",
+        "Family source only at this stage. Seek birth act, ghetto register and displaced-persons documentation; do not assign namesakes without additional identifiers."
       ]
     }
   }
