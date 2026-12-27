@@ -1189,7 +1189,7 @@ const PEOPLE = {
       "Mojżesz Zajd"
     ],
     "aliases": "Moshe Mojzesz",
-    "geni": null
+    "geni": "https://www.geni.com/people/Mosze-Zajd/6000000009347004677"
   },
   "abram-ber-szumiraj": {
     "name": [
@@ -1837,7 +1837,7 @@ const PEOPLE = {
       "Sara Zajd"
     ],
     "aliases": "Sarah Zeid Zaid",
-    "geni": null
+    "geni": "https://www.geni.com/people/Sura-Zajd/6000000009345861907"
   },
   "zajd-rebeka-hena": {
     "name": [
@@ -1845,7 +1845,7 @@ const PEOPLE = {
       "Rebeka Hena Zajd"
     ],
     "aliases": "Rivka Chana Riwka Hena Zeid Zaid",
-    "geni": null
+    "geni": "https://www.geni.com/people/Rywka-Zajd/6000000009347007487"
   },
   "zajd-estera-lea": {
     "name": [
@@ -1853,7 +1853,7 @@ const PEOPLE = {
       "Estera Lea Zajd"
     ],
     "aliases": "Lea Ester Esther Leah Zeid Zaid",
-    "geni": null
+    "geni": "https://www.geni.com/people/Estera-Zajd/6000000229080317172"
   },
   "szulmajster-lejb-ber": {
     "name": [
@@ -2038,5 +2038,53 @@ const PEOPLE = {
     ],
     "aliases": "Rywka Rivka Blumenstein",
     "geni": "https://www.geni.com/people/Ryfka-Blumsztajn/6000000084324943331"
+  },
+  "chawa-bankier-1869": {
+    "name": [
+      "חווה בנקר",
+      "Chawa Bankier"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "beniamin-hersz-krauskopf": {
+    "name": [
+      "בנימין הרש קראוסקופף (קריאה מסויגת)",
+      "Beniamin Hersz Krauskopf (?)"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "marya-rywa-bankier-1870": {
+    "name": [
+      "מריה רבקה בנקר",
+      "Marya Rywa Bankier"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "haim-josek-wilczkowicz": {
+    "name": [
+      "חיים יוסק וילצ׳קוביץ׳",
+      "Haim Josek Wilczkowicz"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "priwa-ruchla-bankier-1877": {
+    "name": [
+      "פריבה רוחלה בנקר",
+      "Priwa Ruchla Bankier"
+    ],
+    "aliases": "",
+    "geni": null
+  },
+  "aron-jojna-judkowicz": {
+    "name": [
+      "אהרן יונה יודקוביץ׳ (קריאה מסויגת)",
+      "Aron Jojna Judkowicz (?)"
+    ],
+    "aliases": "",
+    "geni": null
   }
 };
