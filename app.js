@@ -97,7 +97,13 @@ function enhanceSelects(){
   field.addEventListener('input',()=>open(field.value));
   field.addEventListener('keydown',e=>{
    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(list.hidden)open();setActive(Math.max(0,Math.min(shown.length-1,active+(e.key==='ArrowDown'?1:-1))))}
-   else if(e.key==='Enter'&&!list.hidden){e.preventDefault();commit(shown[active]||shown[0])}
+   else if(e.key==='Enter'&&!list.hidden){
+    e.preventDefault();const q=norm(field.value);
+    const exact=shown.filter(o=>[o.textContent,...(PEOPLE[o.value]?.name||[])].some(v=>norm(v)===q));
+    const choice=shown[active]||(exact.length===1?exact[0]:shown.length===1?shown[0]:null);
+    if(choice)commit(choice);
+    else if(shown.length&&!list.querySelector('.combo-choose-hint')){const hint=document.createElement('p');hint.className='combo-choose-hint';hint.setAttribute('role','status');hint.textContent=t('בחרו התאמה מהרשימה|Choose a match from the list');list.prepend(hint)}
+   }
    else if(e.key==='Escape'&&!list.hidden){e.preventDefault();e.stopPropagation();close()}
    else if(e.key==='Tab')close();
   });
@@ -282,10 +288,11 @@ function openScan(r){
 
 const families=[];
 for(const a of RECORDS)for(const rel of a.relations||[]){
- let f=families.find(x=>x.pair.join()==rel.pair.join()&&x.probable===rel.probable);
+ const pairKey=[...rel.pair].sort().join('\u001f');
+ let f=families.find(x=>[...x.pair].sort().join('\u001f')===pairKey&&x.probable===rel.probable);
  if(!f){f={pair:rel.pair,children:[],sources:[],probable:rel.probable};families.push(f)}
  f.children.push(...rel.children.filter(k=>!f.children.includes(k)));
- f.sources.push(a.id);
+ if(!f.sources.includes(a.id))f.sources.push(a.id);
 }
 const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))));
 function profile(k){
