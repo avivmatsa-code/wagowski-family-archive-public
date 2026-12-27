@@ -2,7 +2,8 @@
 (() => {
 'use strict';
 const G=window.GEO_DATA;
-const S={person:'',family:'',type:'',from:'',to:'',undated:true,evidence:'all',place:'',zoom:1,center:null,lastSlug:null};
+const S={person:'',family:'',type:'',from:'',to:'',undated:true,evidence:'all',place:'',zoom:1,center:null,lastSlug:null,search:'',searchOpen:false,contextExpanded:false,periodOpen:null};
+let mapResize=null;const qs=id=>document.querySelector('#'+id);
 const periods=[['','כל התקופות|All periods','',''],['19','המאה ה־19|19th century',1800,1899],['pre','ראשית המאה ה־20|Before WWI',1900,1913],['ww1','מלחמת העולם הראשונה|World War I',1914,1918],['inter','בין המלחמות|Interwar',1919,1938],['shoah','השואה|Holocaust',1939,1945],['after','אחרי 1945|After 1945',1946,'']];
 const country={'Israel':'ישראל','Poland':'פולין','Belgium':'בלגיה','Greece':'יוון','Germany':'גרמניה'};
 const pname=k=>lang?k:(G.places[k]?.[2]||country[k]||city(k));
@@ -64,20 +65,20 @@ const byPlace=es=>{
  }).sort((a,b)=>b.n-a.n||a.p.localeCompare(b.p));
 };
 const borderPaths=G.borders.map(poly=>poly.map(r=>r.map(([lon,lat],i)=>(i?'L':'M')+(lon*.69).toFixed(3)+' '+(-lat).toFixed(3)).join(' ')+' Z').join(' ')).join('" /><path d="');
-function fit(groups){
+function fit(groups,aspect=1.8){
  const points=groups.filter(g=>g.point).map(g=>xy(g.point));
- if(!points.length)return {cx:14,cy:-46,w:32,h:21};
+ if(!points.length){const w=Math.max(27,19*aspect);return {cx:14,cy:-46,w,h:w/aspect}}
  const xx=points.map(x=>x[0]),yy=points.map(x=>x[1]);
  const west=Math.min(...xx),east=Math.max(...xx),north=Math.min(...yy),south=Math.max(...yy);
- const w=Math.max((east-west)*1.22,(south-north)*1.22*1.8,3.1);
- return {cx:(east+west)/2,cy:(north+south)/2,w,h:w/1.8}
+ const w=Math.max((east-west)*1.22,(south-north)*1.22*aspect,3.1* Math.min(1,aspect));
+ return {cx:(east+west)/2,cy:(north+south)/2,w,h:w/aspect}
 }
 function paintMap(groups,es){
  const svg=document.querySelector('#geo-map');if(!svg)return;
- const base=fit(groups), w=base.w/S.zoom,h=base.h/S.zoom,c=S.center||[base.cx,base.cy];
+ const width=svg.clientWidth||760,height=svg.clientHeight||420,aspect=width/height; const base=fit(groups,aspect), w=base.w/S.zoom,h=base.h/S.zoom,c=S.center||[base.cx,base.cy];
  const left=c[0]-w/2,top=c[1]-h/2;
  svg.setAttribute('viewBox',[left,top,w,h].join(' '));
- const unit=w/760,radius=18*unit;
+ const unit=w/width,radius=18*unit;
  const selected=S.place&&groups.find(g=>g.p===S.place&&g.point);
  const located=groups.filter(g=>g.point);
  const lines=[];
@@ -98,7 +99,7 @@ function paintMap(groups,es){
   return '<g class="geo-pin '+(isSelected?'chosen ':'')+(cl.groups.some(g=>g.here.size)?'':'context')+'" role="button" tabindex="0" data-pins="'+esc(cl.groups.map(g=>g.p).join('||'))+'" aria-label="'+esc(cl.groups.map(g=>pname(g.p)).join(', ')+' · '+n+' '+t('תעודות|records')+' · '+famN+' '+t('בני משפחה באירוע|family event subjects'))+'"><title>'+esc(cl.groups.map(g=>pname(g.p)+' ('+g.n+' '+t('תעודות|records')+' / '+g.here.size+' '+t('בני משפחה|family')+')').join(', '))+'</title><circle cx="'+cl.x+'" cy="'+cl.y+'" r="'+radius+'"/><text x="'+cl.x+'" y="'+(cl.y-unit*1)+'" font-size="'+unit*11+'" class="geo-pin-num">'+n+'</text><text x="'+cl.x+'" y="'+(cl.y+unit*10)+'" font-size="'+unit*9+'" class="geo-pin-num">'+famN+'</text>'+(mixed?'<text class="geo-pin-label" x="'+(cl.x+radius*1.2)+'" y="'+cl.y+'" font-size="'+unit*10+'" stroke-width="'+unit*2+'">'+cl.groups.length+' '+t('מקומות|places')+'</text>':(isSelected||located.length<6?'<text class="geo-pin-label" x="'+(cl.x+radius*1.2)+'" y="'+cl.y+'" font-size="'+unit*12+'" stroke-width="'+unit*2+'">'+esc(pname(p.p))+'</text>':''))+'</g>'
  }).join('');
  svg.innerHTML='<defs><marker id="geo-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#8d423c"/></marker></defs><g class="geo-borders"><path d="'+borderPaths+'"/></g>'+lines.map(l=>'<line class="geo-transport" x1="'+l.a[0]+'" y1="'+l.a[1]+'" x2="'+l.b[0]+'" y2="'+l.b[1]+'" marker-end="url(#geo-arrow)"/>').join('')+pins;
- const choose=ev=>{const el=ev.currentTarget,ks=el.dataset.pins.split('||');if(ks.length>1){const f=fit(groups.filter(g=>ks.includes(g.p)));S.center=[f.cx,f.cy];S.zoom=Math.min(100,base.w/Math.max(f.w/2,.45));if(S.zoom<1)S.zoom=1;paintMap(groups,es);return}S.place=ks[0];update()};
+ const choose=ev=>{const el=ev.currentTarget,ks=el.dataset.pins.split('||');if(ks.length>1){const f=fit(groups.filter(g=>ks.includes(g.p)),aspect);S.center=[f.cx,f.cy];S.zoom=Math.min(100,base.w/Math.max(f.w/2,.45));if(S.zoom<1)S.zoom=1;paintMap(groups,es);return}S.place=ks[0];S.contextExpanded=false;S.searchOpen=false;update()};
  svg.querySelectorAll('.geo-pin').forEach(el=>{el.onclick=choose;el.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();choose(ev)}}});
  document.querySelector('#geo-fit').onclick=()=>{S.zoom=1;S.center=null;paintMap(groups,es)};
  document.querySelector('#geo-plus').onclick=()=>{S.zoom=Math.min(100,S.zoom*1.6);paintMap(groups,es)};
@@ -108,18 +109,73 @@ function paintMap(groups,es){
  svg.onpointermove=ev=>{if(!start)return;const f=w/svg.getBoundingClientRect().width;S.center=[start[2]-(ev.clientX-start[0])*f,start[3]-(ev.clientY-start[1])*f];moved=true;svg.setAttribute('viewBox',[S.center[0]-w/2,S.center[1]-h/2,w,h].join(' '))};
  svg.onpointerup=()=>{if(moved)paintMap(groups,es);start=null};svg.onpointercancel=()=>{start=null};
 }
+function activeFilters(){
+ const rows=[];
+ if(S.person)rows.push(['person',name(S.person)]);if(S.family)rows.push(['family',family(S.family)]);if(S.type)rows.push(['type',t(types[S.type]||S.type)]);
+ if(S.from||S.to)rows.push(['years',(S.from||'…')+'–'+(S.to||'…')]);if(!S.undated&&!(S.from||S.to))rows.push(['undated',t('עם תאריך בלבד|Dated only')]);
+ if(S.evidence==='direct')rows.push(['evidence',t('מקום אירוע בלבד|Event places only')]);
+ return rows;
+}
+function resetViewport(){S.place='';S.contextExpanded=false;S.zoom=1;S.center=null;S.searchOpen=false}
+function clearFilter(k){if(k==='years'){S.from='';S.to='';S.undated=true}else if(k==='undated'){S.undated=true}else if(k==='evidence'){S.evidence='all'}else S[k]='';resetViewport();sync();update()}
+function selectPlace(p,groups,recenter=false){
+ S.place=p;S.contextExpanded=false;S.searchOpen=false;S.search='';
+ if(recenter&&G.places[p]){S.center=xy(G.places[p]);S.zoom=Math.max(1.1,S.zoom)}
+ sync();update();
+}
+const searchNorm=x=>String(x||'').normalize('NFD').toLocaleLowerCase().replace(/[\u0300-\u036f׳’']/g,'').replace(/ł/g,'l').trim();
+function placeChoices(groups){
+ const q=searchNorm(S.search);
+ return groups.filter(g=>g.p&&(!q||searchNorm([g.p,pname(g.p),G.places[g.p]?.[3]].join(' ')).includes(q)))
+}
+function renderPlaceSearch(groups){
+ const choices=placeChoices(groups),box=qs('geo-place-pop'),input=qs('geo-place-search');
+ if(!box||!input)return;
+ input.value=S.search;
+ box.hidden=!S.searchOpen;
+ input.setAttribute('aria-expanded',String(S.searchOpen));
+ qs('geo-place-browse').setAttribute('aria-expanded',String(S.searchOpen));
+ qs('geo-places').innerHTML=(!S.search?'<button type="button" data-place="" class="'+(!S.place?'chosen':'')+'">'+t('כל המקומות|All places')+'</button>':'')+(choices.length?choices.map(g=>'<button type="button" class="'+(S.place===g.p?'chosen':'')+'" data-place="'+esc(g.p)+'"><span>'+esc(loc(g.p))+'</span><small>'+g.n+' '+t('תעודות|records')+' · '+g.here.size+' '+t('בני משפחה באירוע|family event subjects')+'</small></button>').join(''):'<p class="geo-no-places">'+t('לא נמצאו מקומות|No matching places')+'</p>');
+ qs('geo-places').querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>selectPlace(b.dataset.place,groups,true));
+ input.oninput=ev=>{S.search=ev.target.value;S.searchOpen=true;renderPlaceSearch(groups)};
+ input.onfocus=()=>{if(!S.searchOpen){S.searchOpen=true;renderPlaceSearch(groups)}};
+ input.onkeydown=ev=>{if(ev.key==='Escape'){S.searchOpen=false;renderPlaceSearch(groups)}else if(ev.key==='Enter'){const c=placeChoices(groups);if(c.length){ev.preventDefault();selectPlace(c[0].p,groups,true)}}};
+ qs('geo-place-browse').onclick=()=>{S.searchOpen=!S.searchOpen;renderPlaceSearch(groups)};
+ qs('geo-place-pop-close').onclick=()=>{S.searchOpen=false;renderPlaceSearch(groups)};
+ qs('geo-place-control').onfocusout=ev=>{if(!ev.currentTarget.contains(ev.relatedTarget)){S.searchOpen=false;renderPlaceSearch(groups)}};
+}
+function renderContext(selected){
+ const panel=qs('geo-context');panel.hidden=!selected;
+ if(!selected){qs('geo-source').innerHTML='';qs('geo-context-records').innerHTML='';return}
+ panel.classList.toggle('expanded',S.contextExpanded);
+ qs('geo-context-title').textContent=loc(selected.p);
+ qs('geo-context-count').textContent=selected.n+' '+t('תעודות|records')+' · '+selected.here.size+' '+t('בני משפחה באירוע|family event subjects');
+ qs('geo-context-toggle').setAttribute('aria-expanded',String(S.contextExpanded));
+ qs('geo-context-toggle').textContent=S.contextExpanded?t('צמצום |Hide details'):t('פרטים |Details');
+ const p=selected.point;
+ qs('geo-source').innerHTML=(p?'<bdi>'+esc(p[3])+'</bdi> · '+ext(p[4],t('מקור גיאוגרפי|Geographic reference'))+'<br>':'')+'<small>'+selected.here.size+' '+t('בני משפחה במפורש באירוע; |family members explicitly tied to events; ')+selected.related.size+' '+t('מוזכרים בתעודות (לא בהכרח נכחו).|named in linked records (not necessarily present).')+'</small>';
+ const preview=[...new Map(selected.items.map(e=>[e.r.id,e])).values()].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')).slice(0,3);
+ qs('geo-context-records').innerHTML=preview.map(e=>'<a href="#doc/'+esc(e.r.id)+'"><bdi>'+fmt(e.date)+'</bdi><span>'+esc(t(e.r.title))+'</span></a>').join('');
+ qs('geo-context-toggle').onclick=()=>{S.contextExpanded=!S.contextExpanded;renderContext(selected)};
+ qs('geo-context-close').onclick=()=>{S.place='';S.contextExpanded=false;update()};
+ qs('geo-context-all').onclick=()=>qs('geo-timeline-heading').scrollIntoView({behavior:'smooth',block:'start'});
+}
 function update(){
  const all=build(), es=all.filter(e=>matchEvent(e)), groups=byPlace(es);
  if(S.place&&!groups.some(g=>g.p===S.place))S.place='';
  const selected=S.place&&groups.find(g=>g.p===S.place);
- document.querySelector('#geo-summary').textContent=groups.filter(g=>g.point).length+' '+t('מקומות במפה|mapped places')+' · '+new Set(es.map(e=>e.r.id)).size+' '+t('תעודות|records')+' · '+groups.filter(g=>!g.point).length+' '+t('מקומות ללא נקודה מדויקת|unmapped locations');
- document.querySelector('#geo-period-chart').innerHTML=periods.map(([id,lab,a,b])=>{let n=new Set(all.filter(e=>matchEvent(e,true)&&(!id||(asYear(e.date)&&+asYear(e.date)>=a&&(!b||+asYear(e.date)<=b)))).map(e=>e.r.id)).size;return '<button type="button" data-period="'+id+'" class="'+(String(S.from)===String(a)&&String(S.to)===String(b)?'chosen':'')+'"><strong>'+n+'</strong><span>'+t(lab)+'</span><small>'+a+(b?'–'+b:id?'＋':'')+'</small></button>'}).join('');
- document.querySelectorAll('[data-period]').forEach(b=>b.onclick=()=>{const p=periods.find(x=>x[0]===b.dataset.period);S.from=p[2];S.to=p[3];S.undated=!p[0];S.zoom=1;S.center=null;sync();update()});
- document.querySelector('#geo-places').innerHTML='<button type="button" data-place="" class="'+(!S.place?'chosen':'')+'">'+t('כל המקומות|All places')+'</button>'+groups.filter(g=>g.p).map(g=>'<button type="button" class="'+(S.place===g.p?'chosen':'')+'" data-place="'+esc(g.p)+'"><span>'+esc(loc(g.p))+'</span><small>'+g.n+' '+t('תעודות|records')+' · '+g.here.size+' '+t('בני משפחה באירוע|family event subjects')+'</small></button>').join('');
- document.querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>{S.place=b.dataset.place;update()});
- if(selected?.point){
-  const p=selected.point;document.querySelector('#geo-source').innerHTML='<strong>'+esc(pname(selected.p))+'</strong> <bdi>'+esc(p[3])+'</bdi> · '+ext(p[4],t('מקור למיקום הגיאוגרפי|Geographic reference'))+'<br><small>'+selected.here.size+' '+t('בני משפחה במפורש באירוע; |family members explicitly tied to events; ')+selected.related.size+' '+t('בני משפחה מוזכרים בתעודות (לא בהכרח נכחו).|family members named in linked records (not necessarily present).')+'</small>'
- }else document.querySelector('#geo-source').innerHTML=selected?esc(loc(selected.p)):'';
+ qs('geo-summary').textContent=groups.filter(g=>g.point).length+' '+t('מקומות במפה|mapped places')+' · '+new Set(es.map(e=>e.r.id)).size+' '+t('תעודות|records')+' · '+groups.filter(g=>!g.point).length+' '+t('ללא נקודה מדויקת|without a precise pin');
+ const chips=activeFilters();
+ qs('geo-filter-count').textContent=chips.length?String(chips.length):'';
+ qs('geo-chips').innerHTML=chips.map(([k,l])=>'<button type="button" data-geo-clear="'+k+'" aria-label="'+esc(t('הסר מסנן: |Remove filter: ')+l)+'">'+esc(l)+' <span aria-hidden="true">×</span></button>').join('');
+ qs('geo-chips').hidden=!chips.length;
+ qs('geo-chips').querySelectorAll('[data-geo-clear]').forEach(b=>b.onclick=()=>clearFilter(b.dataset.geoClear));
+ const chosenPeriod=periods.find(([id,lab,a,b])=>String(S.from)===String(a)&&String(S.to)===String(b));
+ qs('geo-period-current').textContent=chosenPeriod?t(chosenPeriod[1]):(S.from||'…')+'–'+(S.to||'…');
+ qs('geo-period-chart').innerHTML=periods.map(([id,lab,a,b])=>{let n=new Set(all.filter(e=>matchEvent(e,true)&&(!id||(asYear(e.date)&&+asYear(e.date)>=a&&(!b||+asYear(e.date)<=b)))).map(e=>e.r.id)).size;return '<button type="button" data-period="'+id+'" aria-pressed="'+(chosenPeriod?.[0]===id)+'" class="'+(chosenPeriod?.[0]===id?'chosen':'')+'"><span>'+t(lab)+'</span><strong>'+n+'</strong><small>'+a+(b?'–'+b:id?'＋':'')+'</small></button>'}).join('');
+ qs('geo-period-chart').querySelectorAll('[data-period]').forEach(b=>b.onclick=()=>{const p=periods.find(x=>x[0]===b.dataset.period);S.from=p[2];S.to=p[3];S.undated=!p[0];resetViewport();sync();update()});
+ renderPlaceSearch(groups);renderContext(selected);
+ qs('geo-timeline-heading').textContent=selected?t('ציר הזמן · |Timeline · ')+pname(selected.p):t('ציר הזמן ותעודות המקור|Timeline & source records');
  let items=es.filter(e=>!S.place||e.p===S.place);
  items.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')||a.r.id.localeCompare(b.r.id)||a.p.localeCompare(b.p));
  // Group record places on same chronological row to avoid implying several events.
@@ -130,17 +186,42 @@ function update(){
  }).join(''):'<p>'+t('אין תעודות המתאימות למסננים.|No records match these filters.')+'</p>';
  paintMap(groups,es);
 }
-function sync(){document.querySelector('#geo-from').value=S.from;document.querySelector('#geo-to').value=S.to;document.querySelector('#geo-undated').checked=S.undated}
+function sync(){
+ for(const k of ['person','family','type','evidence','from','to']){const el=qs('geo-'+k);if(el)el.value=S[k]}
+ qs('geo-undated').checked=S.undated;
+}
 window.renderGeography=function(slug){
- if(slug!==S.lastSlug){S.person=slug&&Object.hasOwn(PEOPLE,slug)?slug:'';S.place='';S.zoom=1;S.center=null;S.lastSlug=slug}
+ if(mapResize){mapResize.disconnect();mapResize=null}
+ if(slug!==S.lastSlug){S.person=slug&&Object.hasOwn(PEOPLE,slug)?slug:'';resetViewport();S.lastSlug=slug}
+ S.searchOpen=false;
+ const mobile=typeof matchMedia==='function'&&matchMedia('(max-width:700px)').matches;
+ if(S.periodOpen===null)S.periodOpen=!mobile;
  const keys=Object.keys(PEOPLE).filter(k=>personCategory[k]==='family'||k===S.person).sort((a,b)=>name(a).localeCompare(name(b)));
  const branches=[...new Set(RECORDS.flatMap(r=>r.families||[]))].sort();
- main.innerHTML='<section class="geo-heading"><h1>'+t('מפת המשפחה וציר הזמן|Family map & timeline')+'</h1><p>'+t('חקירת המקומות והתקופות שבהם נזכרים בני המשפחה. לחצו על עיר להצגת התעודות; לחצו על תקופה לסינון המפה.|Explore the places and periods in family records. Select a city for its records or a period to filter the map.')+'</p></section><section class="geo-filters">'+field('geo-person','אדם|Person',keys,name,S.person)+field('geo-family','ענף משפחתי|Family branch',branches,family,S.family)+field('geo-type','סוג אירוע / תעודה|Event / record type',Object.keys(types),k=>t(types[k]),S.type)+'<label>'+t('משנה|From year')+'<input type="number" min="1500" max="2100" id="geo-from" placeholder="1800"></label><label>'+t('עד שנה|To year')+'<input type="number" min="1500" max="2100" id="geo-to" placeholder="2000"></label><label>'+t('אופן התיעוד|Evidence')+'<select id="geo-evidence"><option value="all">'+t('כולל אזכורים|Include mentions')+'</option><option value="direct" '+(S.evidence==='direct'?'selected':'')+'>'+t('מקום אירוע שצוין בלבד|Event places only')+'</option></select></label><label class="geo-check"><input type="checkbox" id="geo-undated">'+t('כלול ללא תאריך|Include undated')+'</label><button type="button" id="geo-reset">'+t('ניקוי מסננים|Reset filters')+'</button></section><div id="geo-period-chart" class="geo-period-chart" aria-label="'+t('סינון לפי תקופה|Filter by period')+'"></div><p id="geo-summary" aria-live="polite"></p><div class="geo-layout"><section class="geo-map-card"><div class="geo-map-actions"><button id="geo-plus" aria-label="'+t('הגדלה|Zoom in')+'">＋</button><button id="geo-minus" aria-label="'+t('הקטנה|Zoom out')+'">−</button><button id="geo-fit">'+t('כל המפה|Fit map')+'</button></div><svg id="geo-map" role="img" aria-label="'+t('מפה אינטראקטיבית של המקומות בתעודות|Interactive map of record places')+'" xmlns="http://www.w3.org/2000/svg"></svg><div class="geo-legend"><span><i class="solid"></i>'+t('אירועים עם בני משפחה (מספר תעודות / מספר אנשים)|Family event subjects (records / people)')+'</span><span><i class="outline"></i>'+t('אזכור / מקור בלבד|Mention / source only')+'</span><span><i class="route"></i>'+t('שילוח מתועד, לא מסלול מדויק|Recorded transport, not exact route')+'</span></div><small>'+t('הגבולות בני זמננו, להמחשה בלבד; לא גבולות היסטוריים. המקומות מוצגים ברמת יישוב ולא כתובות.|Modern borders for orientation only, not historical borders. Town-level locations, not addresses.')+' '+ext('https://www.naturalearthdata.com/about/terms-of-use/','Natural Earth')+'</small></section><aside class="geo-place-list"><h2>'+t('מקומות|Places')+'</h2><div id="geo-places"></div></aside></div><div id="geo-source" class="geo-source"></div><h2>'+t('ציר הזמן ותעודות המקור|Timeline & source records')+'</h2><p class="geo-method">'+t('התאריכים הם תאריכי אירוע או פרסום, לא תאריך הדיווח. מקום יכול להיות אזכור בלבד, ואינו מוכיח שהאדם היה שם. מקומות שאי אפשר לזהות בוודאות מופיעים ברשימה בלבד. תעודה אחת עשויה לתעד יותר מאירוע אחד. קו תנועה מופיע רק כאשר המקור מציין שילוח במפורש.|Dates are event or publication dates, not registration dates. A place mention does not establish a person was there. Unresolved places are listed without a pin. One record may document multiple events. Movement lines appear only for explicitly recorded transport.')+'</p><section id="results" class="timeline"><div id="geo-timeline"></div></section>';
+ main.innerHTML='<div class="geo-shell"><section class="geo-heading"><h1>'+t('מפת המשפחה וציר הזמן|Family map & timeline')+'</h1><p>'+t('מקומות, תקופות ותעודות המקור במבט אחד.|Places, periods and source records at a glance.')+'</p></section>'+
+ '<div class="geo-toolbar"><div id="geo-place-control" class="geo-place-control"><div class="geo-search-box"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input type="search" id="geo-place-search" autocomplete="off" placeholder="'+t('חיפוש מקום במפה|Find a place on the map')+'" aria-label="'+t('חיפוש מקום|Find a place')+'" aria-expanded="false" aria-controls="geo-place-pop"><button id="geo-place-browse" type="button" aria-label="'+t('רשימת מקומות|Browse places')+'" aria-expanded="false" title="'+t('רשימת מקומות|Browse places')+'">⌄</button></div><div id="geo-place-pop" hidden><div class="geo-pop-heading"><strong>'+t('מקומות בתוצאות|Places in results')+'</strong><button type="button" id="geo-place-pop-close" aria-label="'+t('סגור חיפוש|Close search')+'">×</button></div><div id="geo-places"></div></div></div>'+
+ '<button id="geo-filter-open" class="geo-filter-open" type="button"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg>'+t('מסננים|Filters')+' <span id="geo-filter-count"></span></button><span id="geo-summary" aria-live="polite"></span></div><div id="geo-chips" class="geo-chips" hidden></div>'+
+ '<dialog id="geo-filter-dialog" aria-labelledby="geo-filter-heading"><div class="geo-drawer"><div class="geo-drawer-heading"><h2 id="geo-filter-heading">'+t('סינון המפה|Map filters')+'</h2><button type="button" id="geo-filter-close" aria-label="'+t('סגירה|Close')+'">×</button></div><p>'+t('המסננים משפיעים על המפה, התקופות וציר הזמן.|Filters apply to the map, periods and timeline.')+'</p><section class="geo-filters">'+field('geo-person','אדם|Person',keys,name,S.person)+field('geo-family','ענף משפחתי|Family branch',branches,family,S.family)+field('geo-type','סוג אירוע / תעודה|Event / record type',Object.keys(types),k=>t(types[k]),S.type)+'<div class="geo-year-fields"><label>'+t('משנה|From year')+'<input type="number" min="1500" max="2100" id="geo-from" placeholder="1800"></label><label>'+t('עד שנה|To year')+'<input type="number" min="1500" max="2100" id="geo-to" placeholder="2000"></label></div><label>'+t('אופן התיעוד|Evidence')+'<select id="geo-evidence"><option value="all">'+t('כולל אזכורים|Include mentions')+'</option><option value="direct" '+(S.evidence==='direct'?'selected':'')+'>'+t('מקום אירוע שצוין בלבד|Event places only')+'</option></select></label><label class="geo-check"><input type="checkbox" id="geo-undated">'+t('כלול ללא תאריך|Include undated')+'</label></section><div class="geo-drawer-actions"><button type="button" id="geo-reset">'+t('ניקוי מסננים|Reset filters')+'</button><button type="button" id="geo-apply">'+t('הצגת המפה|Show map')+'</button></div></div></dialog>'+
+ '<details id="geo-periods" class="geo-periods" '+(S.periodOpen?'open':'')+'><summary><span>'+t('תקופה|Period')+'</span><b id="geo-period-current"></b><span class="geo-period-caret" aria-hidden="true">⌄</span></summary><div id="geo-period-chart" class="geo-period-chart" aria-label="'+t('סינון לפי תקופה|Filter by period')+'"></div></details>'+
+ '<div class="geo-map-card"><div class="geo-map-stage"><svg id="geo-map" role="group" aria-label="'+t('מפה אינטראקטיבית של המקומות בתעודות|Interactive map of record places')+'" xmlns="http://www.w3.org/2000/svg"></svg>'+
+ '<div class="geo-map-actions"><button id="geo-plus" type="button" aria-label="'+t('הגדלה|Zoom in')+'">＋</button><button id="geo-minus" type="button" aria-label="'+t('הקטנה|Zoom out')+'">−</button><button id="geo-fit" type="button" title="'+t('כל המפה|Fit map')+'" aria-label="'+t('כל המפה|Fit map')+'">⌖</button></div>'+
+ '<section id="geo-context" class="geo-context" hidden aria-label="'+t('פרטי מקום מסומן|Selected place details')+'"><div class="geo-context-head"><div><h2 id="geo-context-title"></h2><div id="geo-context-count"></div></div><button id="geo-context-close" type="button" aria-label="'+t('סגירת המקום|Clear selected place')+'">×</button></div><button id="geo-context-toggle" type="button" aria-expanded="false" aria-controls="geo-context-body"></button><div id="geo-context-body"><div id="geo-source"></div><div class="timeline geo-context-records" id="geo-context-records"></div><button type="button" id="geo-context-all">'+t('כל התעודות בציר הזמן ↓|All records on timeline ↓')+'</button></div></section></div>'+
+ '<div class="geo-map-caption"><div class="geo-legend"><span><i class="solid"></i>'+t('אירועים עם בני משפחה (תעודות / אנשים)|Family events (records / people)')+'</span><span><i class="outline"></i>'+t('אזכור / מקור בלבד|Mention / source only')+'</span><span><i class="route"></i>'+t('שילוח מתועד, לא מסלול מדויק|Documented transport, not exact route')+'</span></div><small>'+t('גבולות בני זמננו, להמחשה; מיקום ברמת יישוב, לא כתובות.|Modern borders for orientation; town-level locations, not addresses.')+' '+ext('https://www.naturalearthdata.com/about/terms-of-use/','Natural Earth')+'</small></div></div>'+
+ '<div class="geo-timeline-head"><h2 id="geo-timeline-heading">'+t('ציר הזמן ותעודות המקור|Timeline & source records')+'</h2><details class="geo-method"><summary>'+t('איך לקרוא את ציר הזמן|How to read the timeline')+'</summary><p>'+t('התאריכים הם תאריכי אירוע או פרסום, לא תאריך הדיווח. מקום יכול להיות אזכור בלבד, ואינו מוכיח שהאדם היה שם. מקומות שאי אפשר לזהות בוודאות מופיעים ברשימה בלבד. תעודה אחת עשויה לתעד יותר מאירוע אחד. קו תנועה מופיע רק כאשר המקור מציין שילוח במפורש.|Dates are event or publication dates, not registration dates. A place mention does not establish a person was there. Unresolved places are listed without a pin. One record may document multiple events. Movement lines appear only for explicitly recorded transport.')+'</p></details></div><section id="results" class="timeline"><div id="geo-timeline"></div></section></div>';
  sync();
- ['person','family','type','evidence'].forEach(k=>document.querySelector('#geo-'+k).onchange=ev=>{S[k]=ev.target.value;S.place='';S.zoom=1;S.center=null;update()});
- ['from','to'].forEach(k=>document.querySelector('#geo-'+k).onchange=ev=>{S[k]=ev.target.value;S.undated=false;S.zoom=1;S.center=null;sync();update()});
- document.querySelector('#geo-undated').onchange=ev=>{S.undated=ev.target.checked;update()};
- document.querySelector('#geo-reset').onclick=()=>{Object.assign(S,{person:'',family:'',type:'',from:'',to:'',undated:true,evidence:'all',place:'',zoom:1,center:null});renderGeography(slug)};
+ const drawer=qs('geo-filter-dialog');
+ qs('geo-filter-open').onclick=()=>{S.searchOpen=false;qs('geo-place-pop').hidden=true;drawer.showModal()};
+ qs('geo-filter-close').onclick=qs('geo-apply').onclick=()=>drawer.close();
+ drawer.onclick=ev=>{if(ev.target!==drawer)return;const r=drawer.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)drawer.close()};
+ ['person','family','type','evidence'].forEach(k=>qs('geo-'+k).onchange=ev=>{S[k]=ev.target.value;resetViewport();update()});
+ ['from','to'].forEach(k=>qs('geo-'+k).onchange=ev=>{S[k]=ev.target.value;S.undated=false;resetViewport();sync();update()});
+ qs('geo-undated').onchange=ev=>{S.undated=ev.target.checked;update()};
+ qs('geo-reset').onclick=()=>{Object.assign(S,{person:'',family:'',type:'',from:'',to:'',undated:true,evidence:'all',place:'',zoom:1,center:null,contextExpanded:false,search:'',searchOpen:false});sync();update()};
+ qs('geo-periods').ontoggle=ev=>{S.periodOpen=ev.currentTarget.open};
  update();
+ if(typeof ResizeObserver==='function'){
+  const svg=qs('geo-map');mapResize=new ResizeObserver(()=>{if(!svg.isConnected){mapResize?.disconnect();return}const es=build().filter(e=>matchEvent(e));paintMap(byPlace(es),es)});
+  mapResize.observe(svg);
+ }
 };
 })();
