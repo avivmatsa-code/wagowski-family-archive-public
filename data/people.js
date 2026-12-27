@@ -437,7 +437,7 @@ const PEOPLE = {
       "Szlama Poznerson"
     ],
     "aliases": "Shlomo",
-    "geni": null
+    "geni": "https://www.geni.com/people/Szloma-Poznerson/6000000008434105971"
   },
   "sp": {
     "name": [
@@ -1325,7 +1325,7 @@ const PEOPLE = {
       "Dwojra Mariem Poznerson née Ejzenszmidt"
     ],
     "aliases": "Dwora Miriam Posnersohn Poznersohn Ejzenszmidt Eisenschmidt Ajzenszmidt",
-    "geni": null
+    "geni": "https://www.geni.com/people/Dwojra-Mariem-Poznerson/6000000013080319052"
   },
   "poznerson-josef-naftali": {
     "name": [
@@ -1333,7 +1333,7 @@ const PEOPLE = {
       "Josef Naftali Poznerson"
     ],
     "aliases": "Jozef Naftali Posnersohn",
-    "geni": null
+    "geni": "https://www.geni.com/people/Yosef-Naftula-Poznerson/6000000009344305057"
   },
   "dvora-perel-szulmajster": {
     "name": [
@@ -1389,7 +1389,7 @@ const PEOPLE = {
       "Eli Halpern"
     ],
     "aliases": "",
-    "geni": "https://www.geni.com/people/6000000009344545643"
+    "geni": "https://www.geni.com/people/%D7%90%D7%9C%D7%99-%D7%94%D7%9C%D7%A4%D7%A8%D7%9F/6000000009344545643"
   },
   "moshe-halpern": {
     "name": [
@@ -1397,7 +1397,7 @@ const PEOPLE = {
       "Moshe Halpern"
     ],
     "aliases": "",
-    "geni": "https://www.geni.com/people/6000000009344392968"
+    "geni": "https://www.geni.com/people/%D7%9E%D7%A9%D7%94-%D7%94%D7%9C%D7%A4%D7%A8%D7%9F/6000000009344392968"
   },
   "fela-szulmajster-warszawiak": {
     "name": [
@@ -1421,7 +1421,7 @@ const PEOPLE = {
       "Tauba Znamirowski née Szulmajster (strong match)"
     ],
     "aliases": "Szulmeister Tauba Znamirowski Znamirovski",
-    "geni": "https://www.geni.com/people/Tova-Szulmajster/6000000009344452708"
+    "geni": "https://www.geni.com/people/Tauba-Znamirowski/6000000009344452708"
   },
   "zysla-perel-eibenschutz": {
     "name": [
@@ -1941,7 +1941,7 @@ const PEOPLE = {
       "Chaim Mordchai Posnersohn"
     ],
     "aliases": "Khaim Mordekhai Poznerzon",
-    "geni": null
+    "geni": "https://www.geni.com/people/Chaim-Mordka-Poznerson/6000000009344239066"
   },
   "poznerson-chaja-rifka": {
     "name": [
@@ -1989,7 +1989,7 @@ const PEOPLE = {
       "Genendel Traub née Poznerzon"
     ],
     "aliases": "Genendl",
-    "geni": null
+    "geni": "https://www.geni.com/people/Genendla-Taub/6000000009344586429"
   },
   "traub-yehuda": {
     "name": [
@@ -2013,7 +2013,7 @@ const PEOPLE = {
       "Tauba Okno née Poznerzon"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Tola-Okno/6000000009344217139"
   },
   "torner-mojzesz-majer-1924": {
     "name": [
@@ -2085,6 +2085,30 @@ const PEOPLE = {
       "Aron Jojna Judkowicz (?)"
     ],
     "aliases": "",
+    "geni": null
+  },
+  "poznerson-marjem-masza": {
+    "name": [
+      "מרים מאשה פוזנרסון לבית רוזנברג",
+      "Marjem Masza Poznerson née Rozenberg"
+    ],
+    "aliases": "Miriam Mari Marjem Masza Mary Rosenberg Rozenberg Poznersohn",
+    "geni": "https://www.geni.com/people/%D7%9E%D7%A8%D7%99%D7%9D-%D7%A4%D7%95%D7%96%D7%A0%D7%A8%D7%A1%D7%95%D7%9F/6000000009475999224"
+  },
+  "rozenberg-lejba": {
+    "name": [
+      "לייבה רוזנברג",
+      "Lejba Rozenberg"
+    ],
+    "aliases": "Lejb Leib Rosenberg",
+    "geni": null
+  },
+  "rozenberg-roja": {
+    "name": [
+      "רוז׳ה רוזנברג (קריאה מסויגת)",
+      "Róża/Roja Rozenberg (tentative reading)"
+    ],
+    "aliases": "Roży Rojy",
     "geni": null
   }
 };
