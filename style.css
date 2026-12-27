@@ -203,3 +203,18 @@ nav a:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
 
 /* Focused individual in the tree, including people with no recorded relationships. */
 .tree-return{margin-top:-8px}.tree-return>a{margin-inline-end:0!important}.tree-return>a:last-child{margin-inline-start:auto}.tree-isolated{display:grid;justify-items:center;gap:12px}.tree-isolated p{margin:0;max-width:60ch}.tree-isolated .node{max-width:100%}
+
+/* People catalogue: three distinct evidence-based categories. */
+.people-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 7px}
+.people-categories button{display:flex;align-items:center;justify-content:center;gap:8px;line-height:1.35;min-height:44px;white-space:normal;padding:10px 8px;border:1px solid var(--line);border-radius:9px;background:var(--white);color:var(--ink);font-weight:600}
+.people-categories button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.people-categories button:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+.category-count{font-size:.85em;font-weight:500;flex-shrink:0;opacity:.85}
+.category-explanation{font-size:14px;color:var(--soft);margin:6px 0 0;line-height:1.5}
+.person-category{display:inline-block!important;width:fit-content;max-width:100%;margin:9px 0 0;padding:3px 8px;border-radius:999px;font-size:12px!important;line-height:1.4;font-weight:600!important;white-space:normal;overflow-wrap:anywhere}
+.category-family{background:#e6efe7;color:#245634!important;border:1px solid #bfd9c3}
+.category-pending{background:#fff0d4;color:#70480d!important;border:1px solid #e7cb91}
+.category-document{background:#edf0f3;color:#43566a!important;border:1px solid #cdd5df}
+.profile-category{margin:5px 0 16px}
+@media(max-width:700px){.people-categories{gap:5px}.people-categories button{flex-direction:column;gap:3px;font-size:13px;padding:8px 4px;min-height:54px}.category-explanation{font-size:13px}}
+@media print{.people-categories{display:none}.category-explanation{font-size:11px}.person-category{border:1px solid #999;background:transparent;color:black!important}}
