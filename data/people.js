@@ -1349,7 +1349,7 @@ const PEOPLE = {
       "Lotka Szulmajster"
     ],
     "aliases": "Szulmeister",
-    "geni": null
+    "geni": "https://www.geni.com/people/Lotka-Szulmajster/6000000008452979863"
   },
   "moshe-szulmajster-1927": {
     "name": [
@@ -1405,7 +1405,7 @@ const PEOPLE = {
       "Fela Warszawiak née Szulmajster"
     ],
     "aliases": "Fajga Feila Szulmeister",
-    "geni": null
+    "geni": "https://www.geni.com/people/Fela-Szulmajster/6000000009344740272"
   },
   "nahum-warszawiak": {
     "name": [
