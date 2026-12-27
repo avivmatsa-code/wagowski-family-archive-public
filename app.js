@@ -7,7 +7,7 @@ const roles={a:'ברשימה|Listed',child:'ילד/ה|Child',deceased:'נפטר/
 const cities={'Ozorków':'אוזורקוב',Poland:'פולין',Garwolin:'גרבולין',Gniewoszów:'גנייבושוב',Lublin:'לובלין',Israel:'ישראל','Łódź':'לודז׳',Lutomiersk:'לוטומיירסק',Stryków:'סטריקוב',Przedbórz:'פשדבוז׳',Koziegłowy:'קוז׳יגלובי',Tomaszów:'טומשוב','Rudnik Wielki':'רודניק ויילקי','Rawa Mazowiecka':'ראווה מזובייצקה',Żarki:'ז׳ארקי',Poznań:'פוזנן',Ujazd:'אויאזד',Bruxelles:'בריסל',Auschwitz:'אושוויץ',Köln:'קלן',Mogielnica:'מוגיילניצה',Błaszki:'בלאשקי',Bałuty:'באלוטי',Łuków:'לוקוב',Grodziec:'גרודז׳ייץ',Kłodawa:'קלודבה',Piotrków:'פיוטרקוב'};
 const fam={Szumiraj:'שומיראי',Gutman:'גוטמן',Jakubowicz:'יעקובוביץ׳',Bankier:'בנקייר',Liebhaber:'ליבהבר',Cymerman:'צימרמן',Turner:'טורנר',Wagowski:'וגובסקי',Perel:'פרל',Tobiasz:'טוביאש',Poznerson:'פוזנרסון',Auerbach:'אורבך',Wajsman:'וייסמן',Blumenstein:'בלומנשטיין',Izraelewicz:'איזראליביץ׳',Szulmeister:'שולמייסטר',Zilberszatz:'זילברשץ',Hofman:'הופמן',Breuer:'ברויאר',Kantorowicz:'קנטורוביץ׳',Weksler:'וקסלר',Engel:'אנגל',Liberman:'ליברמן',Wołkowicz:'וולקוביץ׳',Frenkel:'פרנקל',Goldberg:'גולדברג',Korek:'קורק',Szpiro:'שפירו'};
 let lang=0,zoom=1,route,slug;
-const filters={records:{},press:{},people:{}};
+const filters={records:{},press:{},people:{category:'family'}};
 const t=s=>Array.isArray(s)?s[lang]:s.split('|')[lang]||s;
 const name=k=>t(PEOPLE[k].name);
 const city=k=>lang?k:cities[k]||k;
@@ -67,18 +67,74 @@ function fitPeopleDocs(){
  }
 }
 window.addEventListener('resize',()=>{if(route==='people')fitPeopleDocs()});
+
+/* Catalogue classification is derived from evidence, not surname spelling.
+   Anchors are family members identified by the researcher; these are IDs,
+   not additional family-tree relationships. A probable path is never promoted
+   to a confirmed path. Direct unambiguous roles in original civil records
+   supplement the structured graph for the catalogue only. */
+const familyAnchors=['j','p','cd','mp','dp','sl','motel-cymerman','frida-goldberg','moshe-cymerman','szyja-salek-bankier','dvora-perel-szulmajster','rt','ft','sofi','avraham','albert'];
+function classifyPeople(people,records){
+ const keys=Object.keys(people),confirmed=new Set(familyAnchors.filter(k=>Object.hasOwn(people,k)));
+ const graph=new Map(keys.map(k=>[k,new Set()])),related=new Set(),roles=new Map(keys.map(k=>[k,new Set()]));
+ const link=(a,b)=>{if(a!==b&&graph.has(a)&&graph.has(b)){graph.get(a).add(b);graph.get(b).add(a)}};
+ for(const record of records){
+  for(const p of record.people||[])if(roles.has(p.person))roles.get(p.person).add(p.role);
+  for(const rel of record.relations||[]){
+   const ids=[...rel.pair,...rel.children].filter(k=>graph.has(k));ids.forEach(k=>related.add(k));
+   if(rel.probable===false)for(let i=1;i<ids.length;i++)link(ids[0],ids[i]);
+  }
+  if(record.kind!=='primary')continue;
+  const byRole=(...r)=>record.people.filter(p=>p.probable===false&&r.includes(p.role)).map(p=>p.person);
+  const only=(...r)=>{const a=byRole(...r);return a.length===1?a[0]:null};
+  const direct=(a,b)=>{
+   if(!a||!b)return;
+   const ambiguous=(record.relations||[]).some(rel=>rel.probable&&[...rel.pair,...rel.children].includes(a)&&[...rel.pair,...rel.children].includes(b));
+   if(!ambiguous)link(a,b);
+  };
+  if(record.type==='B'){
+   const child=only('child','k','son');for(const k of byRole('f','m','motherDeclarant'))direct(child,k);
+  }else if(record.type==='M'){
+   const groom=only('g','groom'),bride=only('b','bride');direct(groom,bride);
+   for(const k of byRole('fGroom','mGroom'))direct(groom,k);
+   for(const k of byRole('fBride','mBride'))direct(bride,k);
+  }else if(record.type==='D'){
+   const subject=only('deceased');for(const k of byRole('f','m','h','v','widower','child','k','son'))direct(subject,k);
+  }
+ }
+ const queue=[...confirmed];
+ for(let i=0;i<queue.length;i++)for(const k of graph.get(queue[i]))if(!confirmed.has(k)){confirmed.add(k);queue.push(k)}
+ return Object.fromEntries(keys.map(k=>{
+  if(confirmed.has(k))return [k,'family'];
+  const r=[...roles.get(k)];
+  // A declarant alone can be a relative. Only witness/official-only roles,
+  // with at least an explicit witness or rabbi role, enter the third list.
+  return [k,!related.has(k)&&r.some(x=>x==='w'||x==='t')&&r.every(x=>['w','t','r'].includes(x))?'document':'pending'];
+ }));
+}
+const personCategory=classifyPeople(PEOPLE,RECORDS);
+const categoryLabels={family:'בני משפחה|Family members',pending:'קשר משפחתי בבדיקה|Family link under review',document:'דמויות בתעודות|People in records'};
+const categoryCounts=Object.fromEntries(Object.keys(categoryLabels).map(c=>[c,Object.values(personCategory).filter(x=>x===c).length]));
+const categoryTag=k=>'<small class="person-category category-'+personCategory[k]+'">'+t(categoryLabels[personCategory[k]])+'</small>';
+function categoryButtons(current){
+ return '<div class="people-categories" role="group" aria-label="'+t('סוג דמות|Person category')+'">'+Object.entries(categoryLabels).map(([k,label])=>'<button type="button" data-category="'+k+'" aria-pressed="'+(k===current)+'">'+t(label)+' <span class="category-count">'+categoryCounts[k]+'</span></button>').join('')+'</div><p class="category-explanation" id="category-explanation"></p>';
+}
+const categoryDescriptions={family:'קרובים ובני זוג שקשרם נתמך במקורות או בזיהוי משפחתי מפורש.|Relatives and spouses linked by evidence or explicit family identification.',pending:'דמויות שקשרן לענף המשפחה עדיין לא אומת. אין להסיק מקריאת שם המשפחה בלבד.|People whose connection to this family remains unverified. A shared surname alone is not proof.',document:'עדים, רבנים ודמויות בתעודות שאין להן קשר משפחתי מתועד בשלב זה.|Witnesses, rabbis and other document participants with no documented family link at present.'};
+
 function catalog(){
  const f=filters[route], people=route==='people',press=route==='press',all=press?RECORDS.filter(a=>a.type==='P'):RECORDS;
- const hero=route==='records', defaultSort=hero?'old':'featured', order=f.sort||defaultSort;
- main.innerHTML=(hero?'<section class="hero"><div><small>'+t('אוספים משפחתיים  /  פולין ובלגיה|FAMILY COLLECTIONS  /  POLAND & BELGIUM')+'</small><h1>'+t('<span class="hero-label">ארכיון שורשים למשפחות</span>וגובסקי · פרל<br>צימרמן · גולדברג|<span class="hero-label">Family Roots Archive</span>Wagowski · Perel<br>Cymerman · Goldberg')+'</h1><p>'+RECORDS.length+t(' פריטים · | records · ')+Object.keys(PEOPLE).length+t(' אנשים| people')+'</p></div><a href="#tree/p"><span>'+t('לעץ המשפחה|Explore the family tree')+' ↗</span></a></section>':'<h1>'+t(nav[route])+'</h1><p>'+t(press?'מודעות, מדריכי עסקים ועיתונות היסטורית. הכותרות תיאוריות. תאריך הפרסום מופיע לצד שם המקור.|Notices, directories and historical press. Titles are editorial. Publication dates appear beside each source.':'בחרו שם כדי לעיין בציר הזמן ובתעודות.|Select a name to explore the timeline and records.')+'</p>')+
+ const hero=route==='records', defaultSort=hero?'old':'featured', order=f.sort||defaultSort;if(people&&!Object.hasOwn(categoryLabels,f.category||''))f.category='family';
+ main.innerHTML=(hero?'<section class="hero"><div><small>'+t('אוספים משפחתיים  /  פולין ובלגיה|FAMILY COLLECTIONS  /  POLAND & BELGIUM')+'</small><h1>'+t('<span class="hero-label">ארכיון שורשים למשפחות</span>וגובסקי · פרל<br>צימרמן · גולדברג|<span class="hero-label">Family Roots Archive</span>Wagowski · Perel<br>Cymerman · Goldberg')+'</h1><p>'+RECORDS.length+t(' פריטים · | records · ')+categoryCounts.family+t(' בני משפחה · | family members · ')+Object.keys(PEOPLE).length+t(' אנשים מתועדים| people documented')+'</p></div><a href="#tree/p"><span>'+t('לעץ המשפחה|Explore the family tree')+' ↗</span></a></section>':'<h1>'+t(nav[route])+'</h1><p>'+t(press?'מודעות, מדריכי עסקים ועיתונות היסטורית. הכותרות תיאוריות. תאריך הפרסום מופיע לצד שם המקור.|Notices, directories and historical press. Titles are editorial. Publication dates appear beside each source.':'בחרו שם כדי לעיין בציר הזמן ובתעודות.|Select a name to explore the timeline and records.')+'</p>')+
  (people?'':'<details class="filter-panel" id="filter-panel" '+(f.open?'open':'')+'><summary><span>'+t('חיפוש וסינון|Search and filters')+'</span><small id="filter-active"></small><span class="filter-toggle" aria-hidden="true"></span></summary>')+'<section class="filters"><label>'+t(people?'חיפוש אנשים|People search':'חיפוש חופשי|Search')+'<input type="search" id="q" value="'+esc(f.q||'')+'" placeholder="'+t(people?'שם או כינוי…|Name or alias…':'שם, מקום, מספר תעודה…|Name, place, record number…')+'"></label>'+
- (people?'':select('person',t('אדם|Person'),listNames(uniq(all.flatMap(a=>a.people.map(x=>x.person)))),name,f.person)+select('family',t('משפחה|Family'),uniq(all.flatMap(a=>a.families)),family,f.family)+select('place',t('מקום|Place'),uniq(all.flatMap(a=>a.places)),city,f.place)+select('year',t('שנה|Year'),uniq(all.flatMap(years)).reverse(),x=>x,f.year)+(press?select('journal',t('פרסום|Publication'),uniq(all.map(a=>a.publication.journal)),x=>x,f.journal):select('type',t('סוג|Type'),Object.keys(types),x=>t(types[x]),f.type)))+'</section>'+(people?'':'</details>')+
- '<div class="line"><h2 id="count" aria-live="polite"></h2><button id="reset">'+t('ניקוי סינון|Reset filters')+'</button>'+(people?'':select('sort',t('מיון|Order'),(hero?['old','new','featured']:['featured','old','new']),x=>t({featured:'נבחרים תחילה|Featured first',old:'מהישן לחדש|Oldest first',new:'מהחדש לישן|Newest first'}[x]),order,false))+'</div><section id="results"></section>';
+ (people?'':select('person',t('אדם|Person'),listNames(uniq(all.flatMap(a=>a.people.map(x=>x.person)))),name,f.person)+select('family',t('משפחה|Family'),uniq(all.flatMap(a=>a.families)),family,f.family)+select('place',t('מקום|Place'),uniq(all.flatMap(a=>a.places)),city,f.place)+select('year',t('שנה|Year'),uniq(all.flatMap(years)).reverse(),x=>x,f.year)+(press?select('journal',t('פרסום|Publication'),uniq(all.map(a=>a.publication.journal)),x=>x,f.journal):select('type',t('סוג|Type'),Object.keys(types),x=>t(types[x]),f.type)))+'</section>'+(people?categoryButtons(f.category):'</details>')+
+ '<div class="line"><h2 id="count" aria-live="polite"></h2><button id="reset">'+t(people?'ניקוי חיפוש|Clear search':'ניקוי סינון|Reset filters')+'</button>'+(people?'':select('sort',t('מיון|Order'),(hero?['old','new','featured']:['featured','old','new']),x=>t({featured:'נבחרים תחילה|Featured first',old:'מהישן לחדש|Oldest first',new:'מהחדש לישן|Newest first'}[x]),order,false))+'</div><section id="results"></section>';
  function results(){
  let html='',n=0;
  if(people){
- const ids=listNames(Object.keys(PEOPLE).filter(k=>match(PEOPLE[k].name.join(' ')+' '+PEOPLE[k].aliases,f.q)));
- n=ids.length;html='<div class="grid">'+ids.map(k=>'<a href="#person/'+k+'"><strong>'+esc(name(k))+'</strong><small>'+esc(PEOPLE[k].name[1-lang])+'</small><small class="person-docs" data-person="'+esc(k)+'"></small><b>'+entries(k).length+'</b></a>').join('')+'</div>'
+ const matching=Object.keys(PEOPLE).filter(k=>match(PEOPLE[k].name.join(' ')+' '+(PEOPLE[k].aliases||''),f.q)),ids=listNames(matching.filter(k=>personCategory[k]===f.category));
+ main.querySelectorAll('[data-category]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.category===f.category));b.querySelector('.category-count').textContent=matching.filter(k=>personCategory[k]===b.dataset.category).length});
+ $('#category-explanation').textContent=t(categoryDescriptions[f.category])+(f.q?' '+t('המספרים בכפתורים מציינים התאמות לחיפוש בכל קטגוריה.|The category buttons show matching results in each category.'): '');
+ n=ids.length;html='<div class="grid">'+ids.map(k=>'<a href="#person/'+k+'"><strong>'+esc(name(k))+'</strong><small>'+esc(PEOPLE[k].name[1-lang])+'</small>'+categoryTag(k)+'<small class="person-docs" data-person="'+esc(k)+'"></small><b>'+entries(k).length+'</b></a>').join('')+'</div>'
  }else{
  const items=all.filter(a=>(!f.person||a.people.some(p=>p.person===f.person))&&(!f.family||a.families.includes(f.family))&&(!f.place||a.places.includes(f.place))&&(!f.year||years(a).includes(f.year))&&(!f.type||a.type===f.type)&&(!f.journal||a.publication.journal===f.journal)&&(!f.q||match([a.id,a.number,a.source,...a.title,...a.places,...a.places.map(c=>cities[c]),...a.families,...a.families.map(c=>fam[c]),...a.text,...years(a),...a.people.flatMap(p=>[...PEOPLE[p.person].name,PEOPLE[p.person].aliases])].join(' '),f.q)));
  n=items.length;
@@ -89,13 +145,14 @@ function catalog(){
  }
  const active=Object.entries(f).filter(([k,v])=>k!=='sort'&&k!=='open'&&v).length;
  if(!people)$('#filter-active').textContent=active?active+t(' מסננים פעילים| active filters'):'';
- $('#count').textContent=n+t(people?' אנשים| people':' תוצאות| results');
+ $('#count').textContent=people?(f.q?n+t(' מתוך | of ')+categoryCounts[f.category]:n)+ ' · '+t(categoryLabels[f.category]):n+t(' תוצאות| results');
  $('#results').innerHTML=n?html:'<p>'+t('אין התאמה. נסו כתיב אחר או הסירו מסנן.|No matches. Try another spelling or clear a filter.')+'</p>';
  if(people)fitPeopleDocs();
  }
  main.querySelectorAll('input,select').forEach(el=>el.oninput=()=>{f[el.id]=el.value;results()});
- if(!people)$('#filter-panel').ontoggle=e=>{f.open=e.target.open};
- $('#reset').onclick=()=>{filters[route]={open:f.open};catalog()};results();
+ if(people)main.querySelectorAll('[data-category]').forEach(b=>b.onclick=()=>{f.category=b.dataset.category;results()});
+ else $('#filter-panel').ontoggle=e=>{f.open=e.target.open};
+ $('#reset').onclick=()=>{filters[route]=people?{category:f.category}:{open:f.open};catalog()};results();
 }
 function row(r,p){
  return '<a class="row" href="#doc/'+r.id+'"><span class="type">'+t(types[r.type])+(r.number?' <bdi>№ '+esc(r.number)+'</bdi>':'')+'</span><div><strong>'+esc(title(r))+'</strong><small>'+(p?esc(role(p))+' · ':'')+esc(r.publication?r.source:r.places.map(city).slice(0,2).join(' · '))+'</small></div><div>'+date(r.publication?.date||keyDate(r))+'<small>'+t(kind[r.kind])+'</small></div><span class="arrow">'+t('←|→')+'</span></a>';
@@ -136,7 +193,7 @@ const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))
 function profile(k){
  const a=PEOPLE[k],origin=returnOrigins.get('#person/'+k),back=origin?.from||'#people',docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
  const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
- main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a>'+'</div>'+
+ main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="profile-category">'+categoryTag(k)+'</div><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a>'+'</div>'+
  '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div>';
 }
 function tree(){
