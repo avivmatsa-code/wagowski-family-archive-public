@@ -18094,8 +18094,8 @@ const RECORDS = [
       "Chaim Mordchai Posnersohn, born Łódź 1888, son of Yosef Naftali and Dvora. Merchant, married Chaja Rifka; murdered in the Łódź ghetto in 1942 according to his son Moshe’s testimony; original image examined."
     ],
     "notes": [
-      "השערה חזקה כי זה אחיו של שלמה (אותו צירוף הורים, אותה עיר ודור). אין לקבוע האם אח מלא או למחצה: דף עד 385866 על הסבתא נותן שם נעורים והורים אחרים מתעודה 3306.\n\n27.12.2026 — פרופיל Geni של חיים מרדכי עודכן לפי דף העד לגבי הפטירה 1942 בגטו, עיסוק ושמות חלופיים; שנת הלידה 1885 בעץ מתנגשת עם 1888 בדף העד, ולא שונתה. פרופיל חיה רבקה עודכן לגבי לידה 1889 במייכוב ופטירה ב־1942 בגטו. מקור טקסט משותף לשני בני הזוג קושר 24 עובדות. שם נעוריה Geni Lendner שונה מ־Lomner בתמלול דף העד ואינו מוכרע.",
-      "Strong hypothesis that he was Szlama’s brother (same parent combination, city and generation). Full or half-brother status unresolved: grandmother’s testimony 385866 differs from civil death act 3306 on maiden name and parents.\n\n27 Dec 2026 — Chaim Mordchai’s Geni profile updated for death in the ghetto in 1942, occupation and aliases; Geni birth year 1885 conflicts with testimony 1888 and was retained. Chaja Rifka’s Geni profile updated with birth in 1889 in Miechów and death in 1942 in the ghetto. A joint text source cites 24 facts on both profiles. Geni maiden surname Lendner differs from Lomner in the testimony transcription and remains unresolved."
+      "השערה חזקה כי זה אחיו של שלמה (אותו צירוף הורים, אותה עיר ודור). אין לקבוע האם אח מלא או למחצה: דף עד 385866 על הסבתא נותן שם נעורים והורים אחרים מתעודה 3306.\n\n27.12.2026 — פרופיל Geni של חיים מרדכי עודכן לפי דף העד לגבי הפטירה 1942 בגטו, עיסוק ושמות חלופיים; שנת הלידה 1885 בעץ מתנגשת עם 1888 בדף העד, ולא שונתה. פרופיל חיה רבקה עודכן לגבי לידה 1889 במייכוב ופטירה ב־1942 בגטו. מקור טקסט משותף לשני בני הזוג קושר 24 עובדות. שם נעוריה Geni Lendner שונה מ־Lomner בתמלול דף העד ואינו מוכרע.\n\n27.12.2026 — מפתחות נישואין 1908, 1909 ו־1910–1915 אותרו; לא אותרה עדיין תעודת הנישואין של בני הזוג. השמות המלאים של שניהם באינדקס מרשם התושבים 6208116. הודעת מרשם מסחרי מ־21.2.1929 על עסק של Chaja Rywka Poznerson היא כיוון מחקר, לא זיהוי ודאי; כתובת סטארי רינק 2 טרם הוצלבה. שני בניהם צבי ראובן ואברהם אליהו נוספו ל־Geni עם דפי עד וקישורים.",
+      "Strong hypothesis that he was Szlama’s brother (same parent combination, city and generation). Full or half-brother status unresolved: grandmother’s testimony 385866 differs from civil death act 3306 on maiden name and parents.\n\n27 Dec 2026 — Chaim Mordchai’s Geni profile updated for death in the ghetto in 1942, occupation and aliases; Geni birth year 1885 conflicts with testimony 1888 and was retained. Chaja Rifka’s Geni profile updated with birth in 1889 in Miechów and death in 1942 in the ghetto. A joint text source cites 24 facts on both profiles. Geni maiden surname Lendner differs from Lomner in the testimony transcription and remains unresolved.\n\n27 Dec 2026 — marriage indexes for 1908, 1909 and 1910–1915 identified; marriage act still unlocated. Both full names appear in permanent-resident register index 6208116. Commercial notice of 21 Feb 1929, business of Chaja Rywka Poznerson, offers a lead but not a proven identification; 2 Stary Rynek address not cross-matched. Two sons Hersch Reuven and Abraham Eliahu added to Geni with cited testimony."
     ],
     "related": [
       "WA-1928-M667",
@@ -18107,11 +18107,17 @@ const RECORDS = [
       "WA-YV-Poznerson-Abraham385865",
       "WA-YV-Poznerson-Jehuda379465",
       "WA-YV-Poznerson-Genendel1104175",
-      "WA-YV-Poznerson-Tauba1280371"
+      "WA-YV-Poznerson-Tauba1280371",
+      "WA-1929-P15970A-Poznerson-Candidate"
     ],
     "links": {
       "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/401304",
-      "Geni · joint text source, 24 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081831193"
+      "Geni · joint text source, 24 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081831193",
+      "Metryki · 1908 marriage index": "https://metryki.genealodzy.pl/id3860-sy1908bb",
+      "Metryki · 1909 marriage index": "https://metryki.genealodzy.pl/id3860-sy1909bb",
+      "Metryki · 1910–1915 marriage index": "https://metryki.genealodzy.pl/index.php?id=3860&op=kt&sy=1910bc",
+      "Łódź archive · register index (1903–1931)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208116?refererPlid=20136",
+      "Official trade notice 1929 · possible match": "https://jbc.bj.uj.edu.pl/Content/430211/PDF/NDIGCZAS019313_67775836.pdf#page=15"
     },
     "researchAssessment": {
       "delay": [
@@ -18229,8 +18235,8 @@ const RECORDS = [
       "Chaja Rifka née Lomner, born Miechów 1889, daughter of Meir and Khana. Married Chaim Mordchai Posnersohn, housewife resident Łódź. Murdered in the ghetto in 1942 according to son Moshe."
     ],
     "notes": [
-      "התאמה הדדית לדף העד של בעלה. שם נעוריה ומקום הלידה מוסיפים כיוון לבדיקת נישואין ולידה; אין לצרף הוריה ללא ראיה נוספת.\n\n27.12.2026 — פרופיל Geni של חיים מרדכי עודכן לפי דף העד לגבי הפטירה 1942 בגטו, עיסוק ושמות חלופיים; שנת הלידה 1885 בעץ מתנגשת עם 1888 בדף העד, ולא שונתה. פרופיל חיה רבקה עודכן לגבי לידה 1889 במייכוב ופטירה ב־1942 בגטו. מקור טקסט משותף לשני בני הזוג קושר 24 עובדות. שם נעוריה Geni Lendner שונה מ־Lomner בתמלול דף העד ואינו מוכרע.",
-      "Reciprocal match to husband’s testimony. Maiden surname and birthplace provide a route to a marriage and birth act; do not attach her parents until corroborated.\n\n27 Dec 2026 — Chaim Mordchai’s Geni profile updated for death in the ghetto in 1942, occupation and aliases; Geni birth year 1885 conflicts with testimony 1888 and was retained. Chaja Rifka’s Geni profile updated with birth in 1889 in Miechów and death in 1942 in the ghetto. A joint text source cites 24 facts on both profiles. Geni maiden surname Lendner differs from Lomner in the testimony transcription and remains unresolved."
+      "התאמה הדדית לדף העד של בעלה. שם נעוריה ומקום הלידה מוסיפים כיוון לבדיקת נישואין ולידה; אין לצרף הוריה ללא ראיה נוספת.\n\n27.12.2026 — פרופיל Geni של חיים מרדכי עודכן לפי דף העד לגבי הפטירה 1942 בגטו, עיסוק ושמות חלופיים; שנת הלידה 1885 בעץ מתנגשת עם 1888 בדף העד, ולא שונתה. פרופיל חיה רבקה עודכן לגבי לידה 1889 במייכוב ופטירה ב־1942 בגטו. מקור טקסט משותף לשני בני הזוג קושר 24 עובדות. שם נעוריה Geni Lendner שונה מ־Lomner בתמלול דף העד ואינו מוכרע.\n\n27.12.2026 — מפתחות נישואין 1908, 1909 ו־1910–1915 אותרו; לא אותרה עדיין תעודת הנישואין של בני הזוג. השמות המלאים של שניהם באינדקס מרשם התושבים 6208116. הודעת מרשם מסחרי מ־21.2.1929 על עסק של Chaja Rywka Poznerson היא כיוון מחקר, לא זיהוי ודאי; כתובת סטארי רינק 2 טרם הוצלבה. שני בניהם צבי ראובן ואברהם אליהו נוספו ל־Geni עם דפי עד וקישורים.",
+      "Reciprocal match to husband’s testimony. Maiden surname and birthplace provide a route to a marriage and birth act; do not attach her parents until corroborated.\n\n27 Dec 2026 — Chaim Mordchai’s Geni profile updated for death in the ghetto in 1942, occupation and aliases; Geni birth year 1885 conflicts with testimony 1888 and was retained. Chaja Rifka’s Geni profile updated with birth in 1889 in Miechów and death in 1942 in the ghetto. A joint text source cites 24 facts on both profiles. Geni maiden surname Lendner differs from Lomner in the testimony transcription and remains unresolved.\n\n27 Dec 2026 — marriage indexes for 1908, 1909 and 1910–1915 identified; marriage act still unlocated. Both full names appear in permanent-resident register index 6208116. Commercial notice of 21 Feb 1929, business of Chaja Rywka Poznerson, offers a lead but not a proven identification; 2 Stary Rynek address not cross-matched. Two sons Hersch Reuven and Abraham Eliahu added to Geni with cited testimony."
     ],
     "related": [
       "WA-1928-M667",
@@ -18239,12 +18245,18 @@ const RECORDS = [
       "WA-YV-Poznerson-Hersch386257",
       "WA-YV-Poznerson-Scheindel379475",
       "WA-YV-Poznerson-Abraham385865",
-      "WA-YV-Poznerson-Jehuda379465"
+      "WA-YV-Poznerson-Jehuda379465",
+      "WA-1929-P15970A-Poznerson-Candidate"
     ],
     "links": {
       "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1988578",
       "Geni · joint text source, 24 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081831193",
-      "Geni · Chaia Rywka profile": "https://www.geni.com/people/Chaia-Rywka-Poznerson/6000000013155397523"
+      "Geni · Chaia Rywka profile": "https://www.geni.com/people/Chaia-Rywka-Poznerson/6000000013155397523",
+      "Metryki · 1908 marriage index": "https://metryki.genealodzy.pl/id3860-sy1908bb",
+      "Metryki · 1909 marriage index": "https://metryki.genealodzy.pl/id3860-sy1909bb",
+      "Metryki · 1910–1915 marriage index": "https://metryki.genealodzy.pl/index.php?id=3860&op=kt&sy=1910bc",
+      "Łódź archive · register index (1903–1931)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208116?refererPlid=20136",
+      "Official trade notice 1929 · possible match": "https://jbc.bj.uj.edu.pl/Content/430211/PDF/NDIGCZAS019313_67775836.pdf#page=15"
     },
     "researchAssessment": {
       "delay": [
@@ -18312,8 +18324,8 @@ const RECORDS = [
       "Hersch Reuven Posnersohn, born Łódź 1911, child of Chaim Mordchai and Chaja Rifka. Married textile worker; lived and died according to testimony in Sosnowiec ghetto. Second testimony 639152 from same brother repeats details. Brother Moshe submitted the testimony."
     ],
     "notes": [
-      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
-      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.\n\n27.12.2026 — נוסף פרופיל Geni חדש לאחר חיפושי כפילות בשלושה איותים ובדיקת הורי הילד; דפי העד שויכו ל־14 עובדות. פנקס אינדקס לידות לודז׳ 1910–1912 אותר אך תעודת הלידה האישית טרם נמצאה.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records.\n\n27 Dec 2026 — new Geni profile created after duplicate searches under three spelling variants and checking the parental union; testimony cited to 14 facts. Łódź birth index 1910–1912 identified but individual birth act not yet located."
     ],
     "related": [
       "WA-1928-M667",
@@ -18324,7 +18336,10 @@ const RECORDS = [
     "links": {
       "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/386257",
       "יד ושם · דף עד נוסף": "https://collections.yadvashem.org/en/names/639152",
-      "רשומה מקובצת": "https://collections.yadvashem.org/en/names/13519967"
+      "רשומה מקובצת": "https://collections.yadvashem.org/en/names/13519967",
+      "Geni · Hersch Reuven": "https://www.geni.com/people/Hersch-Poznerson/6000000229080833490",
+      "Geni · source, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081901287",
+      "Metryki · original birth index 1910–1912": "https://metryki.genealodzy.pl/id3860-sy1910ac"
     },
     "researchAssessment": {
       "delay": [
@@ -18392,8 +18407,8 @@ const RECORDS = [
       "Scheindel Posnersohn, born Łódź 1914, child of Chaim Mordchai and Chaja Rifka. Single student; in USSR during war; reported murdered, death place/day not stated. Brother Moshe submitted the testimony."
     ],
     "notes": [
-      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
-      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.\n\n27.12.2026 — אותר פנקס אינדקס הלידות המקורי לודז׳ 1913–1915; תעודת הלידה עוד לא זוהתה. אין להסיק מהיעדר תוצאה דיגיטלית שאין תעודה.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records.\n\n27 Dec 2026 — original Łódź birth index 1913–1915 identified; birth act not yet located. No inference of absence from missing digital results."
     ],
     "related": [
       "WA-1928-M667",
@@ -18402,7 +18417,8 @@ const RECORDS = [
       "WA-YV-Poznerson-Chaja1988578"
     ],
     "links": {
-      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/379475"
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/379475",
+      "Metryki · original birth index 1913–1915": "https://metryki.genealodzy.pl/id3860-sy1913ad"
     },
     "researchAssessment": {
       "delay": [
@@ -18470,8 +18486,8 @@ const RECORDS = [
       "Abraham Eliahu Posnersohn, born Łódź 1919, child of Chaim Mordchai and Chaja Rifka. Single student; in Łódź ghetto, reported murdered. Exact death date/place unknown. Brother Moshe submitted the testimony."
     ],
     "notes": [
-      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.",
-      "Both parents and informant match parents’ testimony; seek birth and wartime records."
+      "שמות שני ההורים והמוסר תואמים לדפי העד של ההורים; תעודת לידה ורישום מתקופת המלחמה נדרשים.\n\n27.12.2026 — נוסף פרופיל Geni חדש לאחר בדיקת שלושה איותים, וקישור להורים הקיימים. דף העד שויך ל־13 עובדות. לא נקבע יום או מקום פטירה מדויק.",
+      "Both parents and informant match parents’ testimony; seek birth and wartime records.\n\n27 Dec 2026 — new Geni profile created after three duplicate-search spelling variants, linked with existing parents. Testimony cited to 13 facts. Exact death date/place not assigned."
     ],
     "related": [
       "WA-1928-M667",
@@ -18480,7 +18496,9 @@ const RECORDS = [
       "WA-YV-Poznerson-Chaja1988578"
     ],
     "links": {
-      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/385865"
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/385865",
+      "Geni · Abraham Eliahu": "https://www.geni.com/people/Abraham-Poznerson/6000000229081973100",
+      "Geni · source, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229082044997"
     },
     "researchAssessment": {
       "delay": [
@@ -21697,6 +21715,70 @@ const RECORDS = [
       "evidence": [
         "תעודה אזרחית בת הזמן המאשרת את נישואי שלמה הקודמים ואת שם אשתו ומקום פטירתה. המדווחים אינם בני המשפחה ולכן אין לראות בגיל ובפרטי ההורים עדות עצמית. תעודת הנישואין המאוחרת 667/1928 מחזקת את הזיהוי, ותעודת לידה בזגייז׳ נדרשת להכרעת תאריך ומלוא שם האם.",
         "Contemporary civil act confirming his previous marriage and her identity/death location. Informants were not relatives; age and parent details are not firsthand self-report. Later act 667/1928 corroborates identity; Zgierz birth record needed for exact date and mother’s given name."
+      ]
+    }
+  },
+  {
+    "id": "WA-1929-P15970A-Poznerson-Candidate",
+    "title": [
+      "חיה רבקה פוזנרסון · רישום עסק למכירת אביזרי תפירה (מועמדת)",
+      "Chaja Rywka Poznerson · tailoring accessories business registration (candidate)"
+    ],
+    "type": "P",
+    "kind": "ocr",
+    "number": "15970/A",
+    "event": null,
+    "written": "1929-02-21",
+    "year": "1929",
+    "people": [
+      {
+        "person": "poznerson-chaja-rifka",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Poznerson"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Obwieszczenia Publiczne, supplement to the Ministry of Justice official journal, issue 17a, 21 February 1929, p. 15, commercial register Łódź district court entry 15970/A · OCR/indexed text, accessed 27 Dec 2026",
+    "text": [
+      "ברשימת הודעות המרשם המסחרי נמסר כי העסק בשם ״Chaja Rywka Poznerson״ מוכר אביזרים לחייטות ברחוב סטארי רינק (Stary Rynek) 2 בלודז׳. שם בעלת העסק נכתב בקיצור Chaja Rywka Pozner; מענה באותה כתובת.",
+      "The commercial-register notice lists a tailoring-supplies business trading as Chaja Rywka Poznerson at 2 Stary Rynek, Łódź. The proprietor’s name is shortened to Chaja Rywka Pozner, resident at the same address."
+    ],
+    "notes": [
+      "השם הכפול ושם המשפחה (בשם העסק) תואמים לחיה רבקה אשת חיים מרדכי, אך הכתובת טרם אומתה במרשם המשפחתי ואין פרטי בעל, הורים או גיל. ייתכן שמדובר באישה זו שנודעה בדף העד כעקרת בית, אך אין די ראיות לזיהוי ודאי. אין לשנות את עיסוקה ב־Geni על בסיס הודעה זו. מפתח מרשם תושבי הקבע 6208116 בשנים 1903–1931 כולל שמות Chaim Mordka ו־Chaja Rywka באותו כרך (לא בהכרח באותה כתובת). הטקסט המאונדקס אומת; צילום העמוד טרם נקרא חזותית. ניתן לעיין בסריקה בקישור או לפנות לאביב מצא.",
+      "Her double given name and business surname match Chaim Mordchai’s wife; however, this address is not yet confirmed in the family register, and the notice does not name her husband, parents or age. She could be the woman described as a housewife in the Page of Testimony, but identification remains unconfirmed. Do not change her occupation in Geni based on this notice. Permanent-resident register index 6208116 for 1903–1931 includes Chaim Mordka and Chaja Rywka in the same volume, not necessarily the same address. Indexed text verified; page image not visually examined. Use the linked scan or contact Aviv Matsa."
+    ],
+    "links": {
+      "Jagiellonian Digital Library · original journal, p.15": "https://jbc.bj.uj.edu.pl/Content/430211/PDF/NDIGCZAS019313_67775836.pdf#page=15",
+      "Łódź archive · permanent residents register index": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208116?refererPlid=20136",
+      "Yad Vashem · testimony 1988578": "https://collections.yadvashem.org/en/names/1988578"
+    },
+    "publication": {
+      "journal": "Obwieszczenia Publiczne",
+      "issue": "17a",
+      "page": "15",
+      "date": "1929-02-21"
+    },
+    "related": [
+      "WA-YV-Poznerson-Chaja1988578",
+      "WA-YV-Poznerson-Chaim401304"
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "withheld": true,
+    "researchAssessment": {
+      "delay": [
+        "פורסם 21.2.1929; מועד פתיחת העסק/הכניסה למרשם לא מצוין בהודעה.",
+        "Published 21 February 1929; establishment/registration date not specified in this notice."
+      ],
+      "evidence": [
+        "הודעת מרשם מסחרי בת הזמן, מקור עצמאי מדף העד. ההופעה בשם הכפול ובאותה עיר היא חיזוק אפשרי; חסרה הצלבת כתובת או קרובים. ההודעה אינה מציינת אם בעלת העסק נכחה בעת הרישום.",
+        "Contemporary commercial notice independent of the testimony. The double given name and city offer possible corroboration; address or family identifiers are missing. Informant presence is not specified."
       ]
     }
   }
