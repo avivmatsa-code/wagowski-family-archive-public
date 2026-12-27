@@ -112,7 +112,7 @@ const comboObserver=new MutationObserver(()=>enhanceSelects());
 comboObserver.observe(main,{childList:true,subtree:true});
 
 function render(){
- [route,slug]=location.hash.slice(1).split('/');route=route||'people';main.dataset.route=route;
+ [route,slug]=location.hash.slice(1).split('/');route=route||'people';if(!Object.hasOwn(nav,route)&&!(route==='doc'&&Object.hasOwn(byId,slug))&&!(route==='person'&&Object.hasOwn(PEOPLE,slug))){route='people';slug=undefined}main.dataset.route=route;
  document.documentElement.lang=lang?'en':'he';document.documentElement.dir=lang?'ltr':'rtl';
  $('header').innerHTML='<div class="bar"><a class="brand" href="#people"><span class="brand-mark" aria-hidden="true">✧</span><span class="brand-names">'+t('וגובסקי · פרל<br>צימרמן · גולדברג|Wagowski · Perel<br>Cymerman · Goldberg')+'</span></a><nav>'+Object.entries(nav).map(([k,v])=>'<a '+((route===k||route==='person'&&k==='people'||route==='doc'&&k===(byId[slug]?.type==='P'?'press':'records'))?'aria-current="page"':'')+' href="#'+(k==='tree'&&route==='person'&&Object.hasOwn(PEOPLE,slug)?'tree/'+esc(slug):k)+'"><span class="nav-icon" aria-hidden="true">'+navIcons[k]+'</span><span>'+t(v)+'</span></a>').join('')+'</nav><div class="header-actions"><button id="open-search" aria-label="'+t('חיפוש בכל הארכיון|Search archive')+'">⌕ <span>'+t('חיפוש|Search')+'</span></button><button id="lang">'+t('English|עברית')+'</button></div></div>';
  $('#open-search').onclick=globalSearch;
