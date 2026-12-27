@@ -1957,7 +1957,7 @@ const PEOPLE = {
       "Hersch Reuven Posnersohn"
     ],
     "aliases": "Hersh Reuwen",
-    "geni": null
+    "geni": "https://www.geni.com/people/Hersch-Poznerson/6000000229080833490"
   },
   "poznerson-scheindel": {
     "name": [
@@ -1973,7 +1973,7 @@ const PEOPLE = {
       "Abraham Eliahu Posnersohn"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/Abraham-Poznerson/6000000229081973100"
   },
   "poznerson-jehuda-arie-leib": {
     "name": [
