@@ -1,0 +1,30 @@
+/* Responsive geography module, inherits each archive palette. */
+.geo-heading p,.geo-method{color:var(--soft);max-width:85ch}
+.geo-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:.65rem;padding:1rem;background:var(--white);border:1px solid var(--line);border-radius:12px;align-items:end}
+.geo-filters label{display:flex;flex-direction:column;font-size:.83rem;font-weight:bold;gap:.25rem;min-width:0}
+.geo-filters input,.geo-filters select{width:100%;padding:.5rem;border:1px solid var(--line);border-radius:6px;color:var(--ink);background:var(--paper);font:inherit}
+.geo-filters .geo-check{flex-direction:row;align-items:center;align-self:center}.geo-check input{width:auto}
+.geo-filters button,.geo-map-actions button,.geo-place-list button,.geo-period-chart button{color:var(--ink);background:var(--white);border:1px solid var(--line);font:inherit;cursor:pointer;border-radius:7px;padding:.55rem .65rem}
+.geo-period-chart{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.4rem;margin:1rem 0}
+.geo-period-chart button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;min-height:76px;font-size:.78rem;text-align:center;line-height:1.3}
+.geo-period-chart button strong{font-size:1.25rem}
+.geo-period-chart button small{opacity:.8}
+.geo-layout{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(210px,1fr);gap:.75rem;align-items:start}
+.geo-map-card,.geo-place-list{background:var(--white);padding:.65rem;border:1px solid var(--line);border-radius:12px;min-width:0}
+.geo-map-actions{display:flex;gap:.4rem;margin-bottom:.5rem}
+#geo-map{width:100%;aspect-ratio:1.8;display:block;background:#dfeaf0;border:1px solid var(--line);border-radius:6px;touch-action:pan-y;cursor:grab;direction:ltr}
+#geo-map:active{cursor:grabbing}.geo-borders path{fill:#f5f0df;stroke:#9aa49e;stroke-width:1;vector-effect:non-scaling-stroke;fill-rule:evenodd}
+.geo-pin{cursor:pointer;outline:none}.geo-pin circle{fill:var(--ink);stroke:var(--white);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.geo-pin.context circle{fill:white;stroke:var(--rust);stroke-width:2}.geo-pin-num{font-weight:bold;text-anchor:middle;fill:white;pointer-events:none}.geo-pin.context .geo-pin-num{fill:var(--rust)}
+.geo-pin.chosen circle,.geo-pin:focus circle{stroke:var(--rust);stroke-width:4}.geo-pin-label{fill:#27373d;stroke:white;stroke-width:.23;paint-order:stroke;pointer-events:none;font-weight:bold}
+.geo-transport{stroke:#8d423c;stroke-width:2;stroke-dasharray:6 5;vector-effect:non-scaling-stroke;opacity:.8}
+.geo-legend{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:.7rem 0;font-size:.75rem}.geo-legend span{display:flex;align-items:center;gap:.3rem}
+.geo-legend i{width:12px;height:12px;display:inline-block;border-radius:50%;background:var(--ink)}.geo-legend i.outline{border:2px solid var(--rust);background:white}.geo-legend i.route{height:0;width:23px;background:none;border:0;border-bottom:2px dashed #8d423c;border-radius:0}
+.geo-place-list h2{font-size:1.1rem;margin:.1rem 0 .6rem}.geo-place-list #geo-places{max-height:420px;overflow:auto;display:grid;gap:.35rem}
+.geo-place-list button{display:flex;flex-direction:column;align-items:start;text-align:start;gap:.1rem;line-height:1.3;font-weight:bold}
+.geo-place-list button small{font-weight:normal;opacity:.8;font-size:.72rem}
+.geo-place-list button.chosen,.geo-period-chart button.chosen{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.geo-source{padding:.75rem 0}.geo-event{display:grid;grid-template-columns:minmax(105px,135px) minmax(0,1fr);gap:.5rem;border-bottom:1px solid var(--line);padding:.75rem .25rem;align-items:start}
+.geo-date{color:var(--soft);font-size:.82rem;font-weight:bold}.geo-event-type{display:block;color:var(--soft)}.geo-place-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0}.geo-place-tags span{font-size:.75rem;line-height:1.4;border:1px solid var(--line);border-radius:6px;padding:.2rem .35rem;background:var(--paper)}
+.geo-place-tags .direct{border-inline-start:3px solid var(--ink)}.geo-place-tags .context{border-inline-start:3px dotted var(--rust)}
+@media(max-width:710px){.geo-layout{grid-template-columns:1fr}.geo-place-list #geo-places{max-height:240px;grid-template-columns:repeat(2,minmax(0,1fr))}.geo-period-chart{grid-template-columns:repeat(3,minmax(0,1fr))}.geo-event{grid-template-columns:1fr;gap:.2rem}#geo-map{aspect-ratio:1.55}}
