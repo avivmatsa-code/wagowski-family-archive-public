@@ -652,8 +652,8 @@ const RECORDS = [
     ],
     "signatures": "Hersz Żelechowski (?) · Eliasz Berek Horyn · ✒",
     "notes": [
-      "שם האם Zylberszatzów תומך בקריאת זילברשץ. האב לא חתם.",
-      "Zylberszatzów supports the reading Zilberszatz. The father did not sign."
+      "שם האם Zylberszatzów תומך בקריאת זילברשץ. האב לא חתם.\n\n27.12.2026: ב-Geni נמצא הפרופיל הקיים של צירל תחת אותם הורים, ובו תרגום ישן הקובע לידה ב־13.3.1851, בעוד שהשדה המובנה הציג 13.3.1852. תוקנה השנה ל־1851 בלבד; התרגום הנוכחי (23.3.1851) והקריאה הקודמת של היום נשמרו עד אימות הסריקה.",
+      "Zylberszatzów supports the reading Zilberszatz. The father did not sign.\n\n27 Dec 2026: Geni already has Cyrl under the same parents and an older translation recording 13 March 1851, despite structured date 13 March 1852. Corrected the year to 1851 only; kept the two competing days (current translation 23 March 1851) pending direct image comparison."
     ],
     "related": [
       "WA-1852-B110",
@@ -665,7 +665,8 @@ const RECORDS = [
       "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
+      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
     },
     "transcript": null,
     "relations": [
@@ -687,8 +688,8 @@ const RECORDS = [
         "One day after the event."
       ],
       "evidence": [
-        "אברם הציג את בתו למחרת; לידות 110/1852, 38/1855 ו־128/1865 מחזקות את זוג ההורים ושם הנעורים זילברשץ. פטירה 240/1891 משלימה את השם גינדה שיינדל, אך גילה בה אינו תואם. לשנת לידה משוערת עדיף רצף תעודות הילדים על גיל בפטירה; אין תאריך לידה מוכח.",
-        "Abram presented his daughter the next day; births 110/1852, 38/1855 and 128/1865 corroborate the parents and maiden name Zylberszatz. Death 240/1891 adds Ginda Szajndla but its age differs. The earlier child records are preferable for approximate age; no exact birth date is established."
+        "אברם הציג את בתו למחרת; לידות 110/1852, 38/1855 ו־128/1865 מחזקות את זוג ההורים ושם הנעורים זילברשץ. פטירה 240/1891 משלימה את השם גינדה שיינדל, אך גילה בה אינו תואם. לשנת לידה משוערת עדיף רצף תעודות הילדים על גיל בפטירה; אין תאריך לידה מוכח.\n\n27.12.2026: ב-Geni נמצא הפרופיל הקיים של צירל תחת אותם הורים, ובו תרגום ישן הקובע לידה ב־13.3.1851, בעוד שהשדה המובנה הציג 13.3.1852. תוקנה השנה ל־1851 בלבד; התרגום הנוכחי (23.3.1851) והקריאה הקודמת של היום נשמרו עד אימות הסריקה.",
+        "Abram presented his daughter the next day; births 110/1852, 38/1855 and 128/1865 corroborate the parents and maiden name Zylberszatz. Death 240/1891 adds Ginda Szajndla but its age differs. The earlier child records are preferable for approximate age; no exact birth date is established.\n\n27 Dec 2026: Geni already has Cyrl under the same parents and an older translation recording 13 March 1851, despite structured date 13 March 1852. Corrected the year to 1851 only; kept the two competing days (current translation 23 March 1851) pending direct image comparison."
       ]
     }
   },
@@ -745,8 +746,8 @@ const RECORDS = [
     ],
     "signatures": "J. Wolf · L. Bergier · ✒",
     "notes": [
-      "השם ניתן בעת הצגת הילד. האב אינו חתום כאן, אך חתם ב־1855.",
-      "The child was named on presentation. The father did not sign here but signed in 1855."
+      "השם ניתן בעת הצגת הילד. האב אינו חתום כאן, אך חתם ב־1855.\n\n27.12.2026: ב-Geni תחת אותם הורים יש וולף לייב, תאריך לידה 12.11.1852; התרגום הקודם קורא יום אחד לפני הרישום ואילו התרגום באתר קורא יומיים. לא שונה התאריך עד אימות. הערה קיימת בעץ גם מציינת שהקשר לאשתו ולילדיו המאוחרים הוא השערה בלבד; אין להסיק אותם מתעודת הלידה.",
+      "The child was named on presentation. The father did not sign here but signed in 1855.\n\n27 Dec 2026: Geni has Wolf Lajb under the same parents with 12 Nov 1852; older translation gives one day before registration whereas current translation gives two. Date not changed pending verification. An existing Geni note also treats his later wife and children as conjectural; the birth act does not establish them."
     ],
     "related": [
       "WA-1851-B17",
@@ -756,7 +757,8 @@ const RECORDS = [
       "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
+      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
     },
     "transcript": null,
     "relations": [
@@ -778,8 +780,8 @@ const RECORDS = [
         "2 days from event to registration."
       ],
       "evidence": [
-        "האב הציג את הילד כעבור יומיים. 17/1851 ו־38/1855 מחזקות את המשפחה ואת שם נעורי האם; העובדה שהאב חתם רק ב־1855 אינה מעידה על שינוי זהות. אין מקור עצמאי נוסף ליום הלידה עצמו.",
-        "Father presented the child two days later. Acts 17/1851 and 38/1855 corroborate the parental pair and mother’s maiden name; signing only in 1855 does not imply a different father. No independent second source confirms the birth day."
+        "האב הציג את הילד כעבור יומיים. 17/1851 ו־38/1855 מחזקות את המשפחה ואת שם נעורי האם; העובדה שהאב חתם רק ב־1855 אינה מעידה על שינוי זהות. אין מקור עצמאי נוסף ליום הלידה עצמו.\n\n27.12.2026: ב-Geni תחת אותם הורים יש וולף לייב, תאריך לידה 12.11.1852; התרגום הקודם קורא יום אחד לפני הרישום ואילו התרגום באתר קורא יומיים. לא שונה התאריך עד אימות. הערה קיימת בעץ גם מציינת שהקשר לאשתו ולילדיו המאוחרים הוא השערה בלבד; אין להסיק אותם מתעודת הלידה.",
+        "Father presented the child two days later. Acts 17/1851 and 38/1855 corroborate the parental pair and mother’s maiden name; signing only in 1855 does not imply a different father. No independent second source confirms the birth day.\n\n27 Dec 2026: Geni has Wolf Lajb under the same parents with 12 Nov 1852; older translation gives one day before registration whereas current translation gives two. Date not changed pending verification. An existing Geni note also treats his later wife and children as conjectural; the birth act does not establish them."
       ]
     }
   },
@@ -995,8 +997,8 @@ const RECORDS = [
     ],
     "signatures": "Wagowski Abram · ✒",
     "notes": [
-      "אברם חתם בעצמו. אין דרך לקבוע מתי למד לחתום. הילד נולד אחרי פטירת בן יעקב באותו שם.",
-      "Abram signed here. When he learned to do so is unknown. This child was born after the death of Jakub’s namesake son."
+      "אברם חתם בעצמו. אין דרך לקבוע מתי למד לחתום. הילד נולד אחרי פטירת בן יעקב באותו שם.\n\n27.12.2026: פרופיל Geni קיים, 26.4.1855 וההורים תואמים. בתרגום הישן בעץ קריאות שונות של גיל העד וסוג החתימה; נדרשת בדיקה חוזרת של התצלום, בלי לשנות את המסקנה לגבי הלידה.",
+      "Abram signed here. When he learned to do so is unknown. This child was born after the death of Jakub’s namesake son.\n\n27 Dec 2026: Existing Geni profile matches 26 Apr 1855 and parents. Older tree translation differs on witness age and signatures; recheck the image, without altering the birth conclusion."
     ],
     "related": [
       "WA-1851-B17",
@@ -1008,7 +1010,8 @@ const RECORDS = [
       "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
+      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
     },
     "transcript": null,
     "relations": [
@@ -1030,8 +1033,8 @@ const RECORDS = [
         "One day after the event."
       ],
       "evidence": [
-        "האב התייצב וחתם למחרת. לידות 17/1851, 110/1852 ו־128/1865 מחזקות את ההורים. פטירה 12/1853 ודף 200 מבהירים שמאיר בן יעקב הוא אדם אחר, לא הילד הזה.",
-        "The father appeared and signed the next day. Births 17/1851, 110/1852 and 128/1865 corroborate parentage. Death 12/1853 and page 200 distinguish the earlier Maier, son of Jakub."
+        "האב התייצב וחתם למחרת. לידות 17/1851, 110/1852 ו־128/1865 מחזקות את ההורים. פטירה 12/1853 ודף 200 מבהירים שמאיר בן יעקב הוא אדם אחר, לא הילד הזה.\n\n27.12.2026: פרופיל Geni קיים, 26.4.1855 וההורים תואמים. בתרגום הישן בעץ קריאות שונות של גיל העד וסוג החתימה; נדרשת בדיקה חוזרת של התצלום, בלי לשנות את המסקנה לגבי הלידה.",
+        "The father appeared and signed the next day. Births 17/1851, 110/1852 and 128/1865 corroborate parentage. Death 12/1853 and page 200 distinguish the earlier Maier, son of Jakub.\n\n27 Dec 2026: Existing Geni profile matches 26 Apr 1855 and parents. Older tree translation differs on witness age and signatures; recheck the image, without altering the birth conclusion."
       ]
     }
   },
@@ -1523,8 +1526,8 @@ const RECORDS = [
     ],
     "signatures": "Abram Wagowski · M. [?] · J. Rapoport · Pahlen (?)",
     "notes": [
-      "שם הנעורים נקרא כנראה זילברשץ. האיות המדויק מסופק.",
-      "The probable maiden name is Zilberszatz. Exact spelling remains uncertain."
+      "שם הנעורים נקרא כנראה זילברשץ. האיות המדויק מסופק.\n\n27.12.2026: ב-Geni נמצא אהרן עם תאריך משוער 25.6.1865; הוחלף ב־14.6.1865 לפי תאריך הלידה בתרגום הנוכחי. התרגום הקודם בעץ לא הצליח לפענח תאריך לידה והציע גיל אם 33 ותאריך רישום אחר; נרשמו ההבדלים, ללא שינוי קשרי משפחה. יש לבדוק את שעת הרישום: עברית ואנגלית באתר אינן תואמות.",
+      "The probable maiden name is Zilberszatz. Exact spelling remains uncertain.\n\n27 Dec 2026: Existing Geni profile had approximate 25 June 1865, corrected to 14 June 1865 per birth date in current reading. Older tree transcription did not decipher the birth date and gave maternal age 33/different registration date; documented discrepancies without changing relationships. Verify registration time: existing Hebrew and English site readings differ."
     ],
     "related": [
       "WA-1851-B17",
@@ -1534,7 +1537,8 @@ const RECORDS = [
       "FamilySearch · film 809430 (register; access may be limited)": "https://www.familysearch.org/search/film/007955594?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809430": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
+      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
     },
     "transcript": null,
     "relations": [
@@ -1556,8 +1560,8 @@ const RECORDS = [
         "About five days (registration date tentative)."
       ],
       "evidence": [
-        "האב הציג את אהרן סמוך ללידה. 17/1851 ו־38/1855 מחזקות את זהות ההורים ואת זילברשץ; אין מקור נוסף ליום הלידה, והכתיב בתעודה מסופק.",
-        "Father presented Aharon soon after birth. Births 17/1851 and 38/1855 support parentage and Zylberszatz; no separate source confirms the birth day and the spelling here is tentative."
+        "האב הציג את אהרן סמוך ללידה. 17/1851 ו־38/1855 מחזקות את זהות ההורים ואת זילברשץ; אין מקור נוסף ליום הלידה, והכתיב בתעודה מסופק.\n\n27.12.2026: ב-Geni נמצא אהרן עם תאריך משוער 25.6.1865; הוחלף ב־14.6.1865 לפי תאריך הלידה בתרגום הנוכחי. התרגום הקודם בעץ לא הצליח לפענח תאריך לידה והציע גיל אם 33 ותאריך רישום אחר; נרשמו ההבדלים, ללא שינוי קשרי משפחה. יש לבדוק את שעת הרישום: עברית ואנגלית באתר אינן תואמות.",
+        "Father presented Aharon soon after birth. Births 17/1851 and 38/1855 support parentage and Zylberszatz; no separate source confirms the birth day and the spelling here is tentative.\n\n27 Dec 2026: Existing Geni profile had approximate 25 June 1865, corrected to 14 June 1865 per birth date in current reading. Older tree transcription did not decipher the birth date and gave maternal age 33/different registration date; documented discrepancies without changing relationships. Verify registration time: existing Hebrew and English site readings differ."
       ]
     }
   },
@@ -3439,15 +3443,17 @@ const RECORDS = [
     ],
     "signatures": "Eliash Maizel · Moshka Kalinsky · Vigdor Rabinovitz · ✒",
     "notes": [
-      "גיל 66 מרמז על לידה סביב 1827 מול 1832 במרשם. שם האם לא פוענח בתרגום האנגלי.",
-      "Age 66 suggests birth around 1827 versus 1832 in the register. The English translation leaves the mother unnamed."
+      "גיל 66 מרמז על לידה סביב 1827 מול 1832 במרשם. שם האם לא פוענח בתרגום האנגלי.\n\n27.12.2026: עץ Geni מציין פטירה 14.12.1893, שהוא יום הרישום בתרגום הקיים; יום הפטירה בתרגום 12.12.1893. גיל 66 בפטירה מייצג לידה סביב 1827, אך האב דיווח בעצמו על ארבע לידות בגילים המתאימים לשנים 1831–32. המסמך ב־Geni אינו נגיש בהרשאות הצפייה הנוכחיות, ולכן טרם הושלם אימות מחדש של הסריקה. הסתירה נשמרה.",
+      "Age 66 suggests birth around 1827 versus 1832 in the register. The English translation leaves the mother unnamed.\n\n27 Dec 2026: Geni lists death 14 Dec 1893, the registration date in our existing translation; death occurred 12 Dec 1893 according to that translation. Death age 66 corresponds to circa 1827, whereas four personal reports of his children's births give ages consistent with 1831–32. The Geni document is not accessible under the present viewing permissions; the scan has not been reverified. Conflict retained."
     ],
     "related": [
       "WA-9880-R200",
       "WA-1891-D240",
       "WA-1880-MF"
     ],
-    "links": {},
+    "links": {
+      "Geni · Abram profile": "https://www.geni.com/people/Abram-Wagowski/6000000014292984198"
+    },
     "transcript": null,
     "researchAssessment": {
       "delay": [
@@ -3455,8 +3461,8 @@ const RECORDS = [
         "2 days from event to registration."
       ],
       "evidence": [
-        "התוכן מתאר אימות פטירה סמוך לאירוע, אך מה שנמצא בידינו הוא תרגום אנגלי. 240/1891 ו־1880-MF מחזקות את הזוג; דף 200 מציין לידה 1832 מול גיל 66 (בערך 1827). אין להכריע בלי סריקת המקור ותעודת לידה.",
-        "The text reports verified death soon after the event, but the available item is an English translation. Death 240/1891 and marriage 1880-MF corroborate the couple; register 200 gives 1832 versus age 66 (about 1827). Resolve using the original and a birth act."
+        "התוכן מתאר אימות פטירה סמוך לאירוע, אך מה שנמצא בידינו הוא תרגום אנגלי. 240/1891 ו־1880-MF מחזקות את הזוג; דף 200 מציין לידה 1832 מול גיל 66 (בערך 1827). אין להכריע בלי סריקת המקור ותעודת לידה.\n\n27.12.2026: עץ Geni מציין פטירה 14.12.1893, שהוא יום הרישום בתרגום הקיים; יום הפטירה בתרגום 12.12.1893. גיל 66 בפטירה מייצג לידה סביב 1827, אך האב דיווח בעצמו על ארבע לידות בגילים המתאימים לשנים 1831–32. המסמך ב־Geni אינו נגיש בהרשאות הצפייה הנוכחיות, ולכן טרם הושלם אימות מחדש של הסריקה. הסתירה נשמרה.",
+        "The text reports verified death soon after the event, but the available item is an English translation. Death 240/1891 and marriage 1880-MF corroborate the couple; register 200 gives 1832 versus age 66 (about 1827). Resolve using the original and a birth act.\n\n27 Dec 2026: Geni lists death 14 Dec 1893, the registration date in our existing translation; death occurred 12 Dec 1893 according to that translation. Death age 66 corresponds to circa 1827, whereas four personal reports of his children's births give ages consistent with 1831–32. The Geni document is not accessible under the present viewing permissions; the scan has not been reverified. Conflict retained."
       ]
     }
   },
@@ -3503,15 +3509,17 @@ const RECORDS = [
     ],
     "signatures": "✒",
     "notes": [
-      "גיל 66 אינו תואם לגיל בתעודות הילדים. וולף לייב כשם האב הוא הצעת זיהוי משפחתית בלבד.",
-      "Age 66 conflicts with ages in the children’s records. Wolf Lajb as father is a family suggestion only."
+      "גיל 66 אינו תואם לגיל בתעודות הילדים. וולף לייב כשם האב הוא הצעת זיהוי משפחתית בלבד.\n\n27.12.2026: נבדק תעתיק תעודת הפטירה המופיע ב-Geni, הזהה לתרגום שבאוסף. בתעודה נכתב ילידת לודז׳ אך עץ Geni מציין סטריקוב; מקור זה אינו תומך בסטריקוב. גיל 66 בפטירה מרמז 1824/25, ולעומת זאת גיליה בארבע תעודות הלידה של ילדיה מרמזים 1830–35. לא שונו מקום או שנת לידה בעץ עד מציאת תעודת לידה. הוספו קישורים לפרופיל ולתעתיק הציבורי.",
+      "Age 66 conflicts with ages in the children’s records. Wolf Lajb as father is a family suggestion only.\n\n27 Dec 2026: Inspected the public Geni translation of the death act, matching the archive translation. It identifies Łódź as birth town, while Geni lists Stryków; this text does not support Stryków. Death age 66 implies circa 1824/25; four children's birth acts suggest 1830–35. Birthplace and year remain unchanged in Geni until the birth act is located. Linked the profile and public translation."
     ],
     "related": [
       "WA-1851-B17",
       "WA-1893-D1085",
       "WA-1880-MF"
     ],
-    "links": {},
+    "links": {
+      "Geni · existing public translation (not original scan)": "https://www.geni.com/documents/view?doc_id=6000000152792157848"
+    },
     "transcript": null,
     "researchAssessment": {
       "delay": [
@@ -3519,8 +3527,8 @@ const RECORDS = [
         "One day after the event."
       ],
       "evidence": [
-        "תרגום בלבד, אף שהטקסט מציין אימות פטירה למחרת. 1085/1893 ו־1880-MF מחזקות את הזוג, ולידות 17/1851, 110/1852, 38/1855 ו־128/1865 את שם הנעורים. גיל הפטירה סותר את הגילים הקודמים; הם קרובים יותר ללידה אך גם משוערים. צריך מקור לידה.",
-        "Translation only, although the text reports verification the next day. Death 1085/1893 and marriage 1880-MF corroborate the couple; births 17/1851, 110/1852, 38/1855 and 128/1865 support the maiden name. Death age conflicts with earlier ages, which are closer to birth but still estimates. A birth source is needed."
+        "תרגום בלבד, אף שהטקסט מציין אימות פטירה למחרת. 1085/1893 ו־1880-MF מחזקות את הזוג, ולידות 17/1851, 110/1852, 38/1855 ו־128/1865 את שם הנעורים. גיל הפטירה סותר את הגילים הקודמים; הם קרובים יותר ללידה אך גם משוערים. צריך מקור לידה.\n\n27.12.2026: נבדק תעתיק תעודת הפטירה המופיע ב-Geni, הזהה לתרגום שבאוסף. בתעודה נכתב ילידת לודז׳ אך עץ Geni מציין סטריקוב; מקור זה אינו תומך בסטריקוב. גיל 66 בפטירה מרמז 1824/25, ולעומת זאת גיליה בארבע תעודות הלידה של ילדיה מרמזים 1830–35. לא שונו מקום או שנת לידה בעץ עד מציאת תעודת לידה. הוספו קישורים לפרופיל ולתעתיק הציבורי.",
+        "Translation only, although the text reports verification the next day. Death 1085/1893 and marriage 1880-MF corroborate the couple; births 17/1851, 110/1852, 38/1855 and 128/1865 support the maiden name. Death age conflicts with earlier ages, which are closer to birth but still estimates. A birth source is needed.\n\n27 Dec 2026: Inspected the public Geni translation of the death act, matching the archive translation. It identifies Łódź as birth town, while Geni lists Stryków; this text does not support Stryków. Death age 66 implies circa 1824/25; four children's birth acts suggest 1830–35. Birthplace and year remain unchanged in Geni until the birth act is located. Linked the profile and public translation."
       ]
     }
   },
@@ -6607,11 +6615,12 @@ const RECORDS = [
       "Page of Testimony submitted by Moshe Zamir on 15 June 1956 for his relative Zalma Cymerman. According to the testimony, born in Garwolin in 1886, child of Kiwa and Chaya Cymerman. Merchant, resident of Łódź; the Page of Testimony reports two children."
     ],
     "notes": [
-      "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים.",
-      "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes."
+      "צילום דף העד המקורי נבדק; הוא נכתב לאחר המלחמה ואינו תעודת לידה או פטירה אזרחית. הקישור בין בני קיבא מבוסס על אותה עדות משפחתית של משה, ולא על שישה מקורות עצמאיים. אין לקבוע תאריך פטירה לא ידוע או לאחד שמות דומים.\n\n27.12.2026: אינדקס מפקד בנדין (כנראה נובמבר 1939) מונה זלמה צימרמן; זיהוי פתוח בלבד. ראו הרשומה המקושרת.",
+      "The original Page of Testimony was inspected; it was written after the war and is not a civil birth or death act. The siblings’ linkage rests on the same family informant, not six independent sources. Do not infer an unknown death date or merge namesakes.\n\n27 Dec 2026: Będzin census index (probably November 1939) lists Zalma Cymerman; identity unresolved. See linked candidate record."
     ],
     "links": {
-      "Yad Vashem – individual digital record": "https://collections.yadvashem.org/en/names/734565"
+      "Yad Vashem – individual digital record": "https://collections.yadvashem.org/en/names/734565",
+      "JHI · possible Będzin census match (unverified)": "https://www.jhi.pl/storage/file/core_files/2024/2/1/e0a8191eaa2d82d2af6045564305ffdd/Be%CC%A8dzin_212.pdf#page=89"
     },
     "related": [
       "WA-1922-D1253",
@@ -6621,7 +6630,8 @@ const RECORDS = [
       "WA-YV-Cymerman-Berl",
       "WA-YV-Cymerman-Chana",
       "WA-YV-Cymerman-Mosze1898",
-      "WA-YV-Cymerman-Frajda"
+      "WA-YV-Cymerman-Frajda",
+      "WA-1939-R-Bedzin-Zalma-Candidate"
     ],
     "milestones": [
       {
@@ -6639,8 +6649,8 @@ const RECORDS = [
         "Testimony submitted 15 June 1956, about 70 years after reported birth year. Exact death date is unknown, so no death-to-report interval can be calculated."
       ],
       "evidence": [
-        "למשה צמיר הייתה קרבה משפחתית ישירה, אך תאריכי הלידה והאירועים בשואה נמסרו בדיעבד. תעודה 1253 מאמתת את קיומו של קיבא, גיל ומוצא, אך אינה מונה ילדים. דפי העד האחרים מחזקים את עקביות עדותו על ההורים ואינם עדויות בלתי תלויות; תעודות לידה טרם נמצאו.",
-        "Moshe Zamir was a close relative, but birth and Holocaust events were reported retrospectively. Act 1253 anchors Kiwa’s existence, age and origin but does not list children. Other Pages of Testimony show consistent parentage from the same informant, not independent evidence; birth acts are still missing."
+        "למשה צמיר הייתה קרבה משפחתית ישירה, אך תאריכי הלידה והאירועים בשואה נמסרו בדיעבד. תעודה 1253 מאמתת את קיומו של קיבא, גיל ומוצא, אך אינה מונה ילדים. דפי העד האחרים מחזקים את עקביות עדותו על ההורים ואינם עדויות בלתי תלויות; תעודות לידה טרם נמצאו.\n\n27.12.2026: אינדקס מפקד בנדין (כנראה נובמבר 1939) מונה זלמה צימרמן; זיהוי פתוח בלבד. ראו הרשומה המקושרת.",
+        "Moshe Zamir was a close relative, but birth and Holocaust events were reported retrospectively. Act 1253 anchors Kiwa’s existence, age and origin but does not list children. Other Pages of Testimony show consistent parentage from the same informant, not independent evidence; birth acts are still missing.\n\n27 Dec 2026: Będzin census index (probably November 1939) lists Zalma Cymerman; identity unresolved. See linked candidate record."
       ]
     },
     "withheld": true
@@ -21182,6 +21192,67 @@ const RECORDS = [
       "evidence": [
         "העתק מאומת מתעודה 159/1824, שנמצא בתיק הנישואין עצמו, מוכיח שהיילוד בשם יעקב הייזיק באיות Wakowski הוא אייזיק וגובסקי החתן של פייגה. הוא משלים את החלקים המוצללים במקור המקוון (שמה של האם דובריש ושעת הלידה). זו אינה עדות עצמאית שנייה על הלידה, אלא עותק רשמי של אותו רישום. לעומת זאת השימוש בהעתק בהליך נישואין משנת 1847 מחזק את הזיהוי. גיל האב 30 והאם 28 מצביעים על לידה סביב 1794 ו־1796 בהתאמה. תעודת 29/1847 של אברם הרש רושמת את אביו כאייזיק; שימוש בשם הכפול יעקב הייזיק מסביר באופן אפשרי את שם האב יעקב במרשם המאוחר, בלי להוכיח שזה המנגנון למעשה.",
         "Certified extract of act 159/1824, found within the marriage packet, establishes that the baby named Jakob Heyzyk under spelling Wakowski is the groom Eyzyk Wagowski who married Fayga. Completes obscured information in the online original (mother's name Dobrys and birth time). Not a second independent witness account; an official copy of the same registration. Its use in the 1847 marriage procedure nevertheless strengthens identity. Father's age 30 and mother's 28 indicate birth circa 1794 and 1796. Act 29/1847 names Abram Hersz's father Eyzyk; the double name Jakob Heyzyk may explain the later register's father name Jakub, but does not prove that was its actual mechanism."
+      ]
+    }
+  },
+  {
+    "id": "WA-1939-R-Bedzin-Zalma-Candidate",
+    "type": "R",
+    "kind": "index",
+    "number": "212/7, 212/9",
+    "event": "1939-11",
+    "written": null,
+    "year": "1939",
+    "years": [
+      "1939"
+    ],
+    "title": [
+      "זלמה צימרמן · מועמד במפקד בנדין, נובמבר 1939 בקירוב",
+      "Zalma Cymerman · possible match in Będzin census, circa November 1939"
+    ],
+    "people": [
+      {
+        "person": "zalma-cymerman",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "places": [
+      "Będzin"
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "source": "Jewish Historical Institute, Warsaw · fonds 212 · Będzin Jewish representative council · inventory pp. 5, 7–8, 89 · units 212/7 and 212/9 · consulted 27 Dec 2026",
+    "text": [
+      "באינדקס הרשמי של תיקי הייצוג היהודי בבנדין מופיע השם Cymerman Zalma בתיקים 212/7 ו־212/9. המבוא לאינדקס מתאר שני עותקים אלפביתיים של מפקד היהודים בבנדין, שנערך כנראה בנובמבר 1939. הרשומה האישית טרם נקראה.",
+      "The official inventory of the Będzin Jewish representative council lists Cymerman Zalma in units 212/7 and 212/9. The introduction describes two alphabetical copies of the Jewish census taken probably in November 1939. The individual census row has not yet been examined."
+    ],
+    "notes": [
+      "השם הפרטי המדויק והבלתי שכיח הוא כיוון מחקר רלוונטי לבנו של קיבא, יליד גרבולין ב־1886 לפי דף העד. עם זאת דף העד מתאר תושב לודז׳, ובאינדקס אין גיל, כתובת, מקצוע או קרובים; אין עדיין הוכחת זהות או מעבר לבנדין. שני התיקים הם עותקים של אותו מפקד, לא מקורות בלתי תלויים. יש לאתר את שורת המפקד המלאה במאגר JewishGen או בעותק המיקרופילם/סריקה בארכיון, ולהצליב את שנת הלידה ומקום/בני המשפחה. אין לקבוע תאריך מוות או להוסיף קשרים לעץ Geni.",
+      "The exact uncommon forename suggests a relevant lead for Kiwa’s son, born Garwolin in 1886 per the Page of Testimony. However, that testimony describes a Łódź resident, and the inventory gives no age, address, occupation, or relatives; identity or relocation to Będzin is not established. The two files are copies of the same census, not independent evidence. Locate the individual row through JewishGen or the archive microfilm/scan and cross-check birth year, birthplace and household. No death date or relationship should be inferred or added to Geni."
+    ],
+    "links": {
+      "JHI official inventory · p.89": "https://www.jhi.pl/storage/file/core_files/2024/2/1/e0a8191eaa2d82d2af6045564305ffdd/Be%CC%A8dzin_212.pdf#page=89",
+      "JHI official inventory · census dating, p.5": "https://www.jhi.pl/storage/file/core_files/2024/2/1/e0a8191eaa2d82d2af6045564305ffdd/Be%CC%A8dzin_212.pdf#page=5",
+      "JewishGen · 1939 Będzin census catalogue": "https://jewishgen.org/databases/holocaust/0128_Bedzin_census.html"
+    },
+    "related": [
+      "WA-YV-Cymerman-Zalma",
+      "WA-1922-D1253"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "מפקד כנראה בנובמבר 1939; אין תאריך מדויק או פירוט נוכחות המדווח.",
+        "Census probably November 1939; exact date and informant presence are unknown."
+      ],
+      "evidence": [
+        "קטלוג רשמי מאמת את הופעת השם, לא את זהות האדם; המקור המלא דרוש.",
+        "Official inventory verifies the name’s occurrence, not the person’s identity; full census row is needed."
       ]
     }
   }
