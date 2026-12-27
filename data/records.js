@@ -8927,12 +8927,13 @@ const RECORDS = [
       "Przedbórz marriage index 25/1870: Icyk Szwarc and Mirla Bankier. The Bankier spouse’s parents are Szaja and Rywka."
     ],
     "notes": [
-      "שני שמות ההורים והמקום מתאימים להורי חנה בנקר בתעודת 1881/12; זיהוי כאח/אחות של חנה סביר מאוד אך חסר מקור מצולם. עץ Geni של חנה מציג את מירלה במפורש כאחותה.",
-      "Both parental given names and locality match Hana’s parents in 1881/12; likely sibling, pending original. Hana’s public Geni profile explicitly lists Mirla as her sister."
+      "שני שמות ההורים והמקום מתאימים להורי חנה בנקר בתעודת 1881/12; זיהוי כאח/אחות של חנה סביר מאוד אך חסר מקור מצולם. עץ Geni של חנה מציג את מירלה במפורש כאחותה.\n\n27.12.2026: תמלול כתב העת בעמ׳ 47 נקרא חזותית; אמה של מירלה נרשמה במפורש רבקה אברמוביץ׳. מחזק את האפשרות של קרבה לרישומים 99/1850, 34/1864 ו־9/1866. אין להשוות בוודאות לאמה של חנה בנקר ב־12/1881 ללא צילום.",
+      "Both parental given names and locality match Hana’s parents in 1881/12; likely sibling, pending original. Hana’s public Geni profile explicitly lists Mirla as her sister.\n\n27 Dec 2026: Visually checked the published p.47 abstract; Mirla’s mother explicitly named Riwka Abramowicz, strengthening the lead to entries 99/1850, 34/1864 and 9/1866. Do not equate with Hana Bankier’s mother in 12/1881 without original image."
     ],
     "links": {
       "JRI – direct marriage index": "https://jri-poland.org/record?id=14f7abd1-8fc7-485f-95cb-676835a908ae",
-      "Geni – Hana Goldberg": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398"
+      "Geni – Hana Goldberg": "https://www.geni.com/people/Hana-Goldberg/6000000037258602398",
+      "Journal · p.47": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=47"
     },
     "related": [
       "WA-1881-M12-Goldberg",
@@ -8944,8 +8945,8 @@ const RECORDS = [
         "Register year only; exact dates unavailable for a delay calculation."
       ],
       "evidence": [
-        "אינדקס בלבד; עץ Geni עשוי להתבסס על אותם רישומים. יש לבדוק תעודות מקור לפני קביעת קשר ודאי.",
-        "Index only; Geni may derive from these same records. Verify original acts before declaring the relationship proven."
+        "אינדקס בלבד; עץ Geni עשוי להתבסס על אותם רישומים. יש לבדוק תעודות מקור לפני קביעת קשר ודאי.\n\n27.12.2026: תמלול כתב העת בעמ׳ 47 נקרא חזותית; אמה של מירלה נרשמה במפורש רבקה אברמוביץ׳. מחזק את האפשרות של קרבה לרישומים 99/1850, 34/1864 ו־9/1866. אין להשוות בוודאות לאמה של חנה בנקר ב־12/1881 ללא צילום.",
+        "Index only; Geni may derive from these same records. Verify original acts before declaring the relationship proven.\n\n27 Dec 2026: Visually checked the published p.47 abstract; Mirla’s mother explicitly named Riwka Abramowicz, strengthening the lead to entries 99/1850, 34/1864 and 9/1866. Do not equate with Hana Bankier’s mother in 12/1881 without original image."
       ]
     },
     "places": [
@@ -14067,13 +14068,17 @@ const RECORDS = [
       "WA-1822-M20-Bankier",
       "WA-1823-B3-Bankier",
       "WA-1849-M33-Bankier-Fiszauff",
-      "WA-1881-M12-Goldberg"
+      "WA-1881-M12-Goldberg",
+      "WA-1869-M1-Bankier-Krauskopf",
+      "WA-1877-M2-Bankier-Judkowicz"
     ],
     "links": {
       "JRI SIG journal p65": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-4-No-2_Spring-2000.pdf#page=65",
       "State Archive – original register catalog": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096119",
       "Sibling candidates – JRI SIG p45": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=45",
-      "Geni – Mendel Wigdor": "https://www.geni.com/people/Mendel-Wigdor-Bankier/6000000036328774322"
+      "Geni – Mendel Wigdor": "https://www.geni.com/people/Mendel-Wigdor-Bankier/6000000036328774322",
+      "Descendant marriage abstract 1869 #1": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=46",
+      "Descendant marriage abstract 1877 #2": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=53"
     },
     "transcript": null,
     "relations": [
@@ -14182,14 +14187,16 @@ const RECORDS = [
       "WA-1822-M20-Bankier",
       "WA-1823-B3-Bankier",
       "WA-1849-M39-Bankier-Orbach",
-      "WA-1881-M12-Goldberg"
+      "WA-1881-M12-Goldberg",
+      "WA-1870-M19-Bankier-Wilczkowicz"
     ],
     "links": {
       "JRI SIG journal p65": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-4-No-2_Spring-2000.pdf#page=65",
       "State Archive – original register catalog": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096119",
       "Sibling candidate 1840 #10": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=44",
       "Sibling candidate 1846 #21": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=49",
-      "Sibling candidate 1839 #1": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=43"
+      "Sibling candidate 1839 #1": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=43",
+      "Descendant marriage abstract 1870 #19": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=47"
     },
     "transcript": null,
     "relations": [
@@ -14282,8 +14289,8 @@ const RECORDS = [
       "The Przedbórz permanent residence register catalogue, unit 10046736, indexes Bankier Emanuel, Szyja, Frimeta, Rywka and Juchweta at house 179. Unit 10046745 indexes Bankier Emanuel and Fajgla Prywa at house 179. House 175 in unit 10046736 also lists Estera Łaja Goldberg. The catalogue does not expose family relations, ages or update dates."
     ],
     "notes": [
-      "שם עמנואל ואמו פרימט נרשמו בנישואי 725/1913, שם הוא יליד ותושב קבע של פשדבוז׳. התאמה חזקה, לא הוכחה שהרשומות מתייחסות לאותה משפחה. אין לזהות את רבקה או יוכבד אלה עם אנשים מסוימים ללא גיל או יחס משפחתי; Juchweta נרשמה Bankier, לא Goldberg. אין לקבוע קשר על סמך בית בלבד. הצילום המקורי לא התקבל.",
-      "Emanuel and his mother Frimet are named in act 725/1913, where he was born and permanently registered in Przedbórz. Strong match, not absolute proof. Do not identify the indexed Rywka or Juchweta with a specific person without ages/relationships; Juchweta is indexed as Bankier, not Goldberg. A shared house is not proof of kinship. Original image unavailable."
+      "שם עמנואל ואמו פרימט נרשמו בנישואי 725/1913, שם הוא יליד ותושב קבע של פשדבוז׳. התאמה חזקה, לא הוכחה שהרשומות מתייחסות לאותה משפחה. אין לזהות את רבקה או יוכבד אלה עם אנשים מסוימים ללא גיל או יחס משפחתי; Juchweta נרשמה Bankier, לא Goldberg. אין לקבוע קשר על סמך בית בלבד. הצילום המקורי לא התקבל.\n\n27.12.2026: בתגי קטלוג הבית מופיעים גם Gersz Ada Bankier ו-Małka Ruchla Bankier. השם הראשון אולי הרש אבא, אבי עמנואל לפי 725/1913; תג קטלוג אינו הוכחה לשייכות או הורות. דרושה הסריקה.",
+      "Emanuel and his mother Frimet are named in act 725/1913, where he was born and permanently registered in Przedbórz. Strong match, not absolute proof. Do not identify the indexed Rywka or Juchweta with a specific person without ages/relationships; Juchweta is indexed as Bankier, not Goldberg. A shared house is not proof of kinship. Original image unavailable.\n\n27 Dec 2026: Household catalogue tags also include Gersz Ada Bankier and Małka Ruchla Bankier. The former may be Hersz Aba, Emanuel’s father per marriage 725/1913; catalogue tag does not prove identity or parentage. Original scan needed."
     ],
     "researchAssessment": {
       "delay": [
@@ -14291,8 +14298,8 @@ const RECORDS = [
         "Register compilation/update dates are unknown; delay cannot be calculated and this is not a dated census."
       ],
       "evidence": [
-        "אינדקס קטלוגי; מספק כתובת ומיקוד לפנייה לארכיון, לא יחסי משפחה. נישואי 725/1913 ו־12/1881 מאפשרים הצלבה, אך נדרש צילום.",
-        "Catalogue index; useful address and archive-request target, not family relations. Marriage acts 725/1913 and 12/1881 provide comparison; original images needed."
+        "אינדקס קטלוגי; מספק כתובת ומיקוד לפנייה לארכיון, לא יחסי משפחה. נישואי 725/1913 ו־12/1881 מאפשרים הצלבה, אך נדרש צילום.\n\n27.12.2026: בתגי קטלוג הבית מופיעים גם Gersz Ada Bankier ו-Małka Ruchla Bankier. השם הראשון אולי הרש אבא, אבי עמנואל לפי 725/1913; תג קטלוג אינו הוכחה לשייכות או הורות. דרושה הסריקה.",
+        "Catalogue index; useful address and archive-request target, not family relations. Marriage acts 725/1913 and 12/1881 provide comparison; original images needed.\n\n27 Dec 2026: Household catalogue tags also include Gersz Ada Bankier and Małka Ruchla Bankier. The former may be Hersz Aba, Emanuel’s father per marriage 725/1913; catalogue tag does not prove identity or parentage. Original scan needed."
       ]
     }
   },
@@ -16765,12 +16772,13 @@ const RECORDS = [
       "No. 4777, Litzmannstadt (Łódź), 9 July 1941. The tailor Mojzesz Zajd, Jewish, resident of Litzmannstadt ghetto, Dunklegasse 9, died in the ghetto on 16 May 1941 at 4 a.m. Born 9 November 1920 in Litzmannstadt. Father: Abram; mother: Jochweta; neither parent's surname was supplied. The deceased was unmarried. Registered on written notification of the Elder of the Jews in the ghetto. Certification dated 9 July 1941; registrar signatures not securely deciphered. Cause of death unknown (unbekannt)."
     ],
     "notes": [
-      "הצילום המקורי נקרא (עמוד ימני). יום הלידה המדויק 9.11.1920 ושני שמות ההורים זהים להצהרת ההכרה בילד בתעודת הנישואין 246/1921. כתובת Dunklegasse 9 תואמת את כתובת מרשם הגטו של יתר המשפחה; זיהוי ודאי מעשית. דף עד של אחיו יהושע מוסר 15.5.1941, יום אחד מוקדם יותר, ודף עד של בן דודו משה צמיר מוסר מקצוע חייט. תעודת הפטירה היא ראיה ראשונית חזקה יותר לתאריך הרשום, אך נסמכת על הודעה מנהלית מאוחרת; אין לטעון שהמדווח נכח במותו. סיבת המוות אינה ידועה. התעודות הסמוכות 4770–4799 הן בעיקר פטירות 15–16 במאי, נרשמו 9 ביולי; אין כאן רישום ביום האירוע. הצילום מקושר ולא מועתק.",
-      "The original image was visually read (right page). Exact birth date, 9 November 1920, and both given names of his parents agree with the child acknowledgment in marriage act 246/1921. Dunklegasse 9 matches the family ghetto register address; identification is effectively certain. Brother Yehoshua's testimony gives 15 May 1941, one day earlier, and cousin Moshe Tzamir's testimony gives the tailoring occupation. The death act is stronger primary evidence of the recorded date, but rests on a delayed administrative notification; the declarant is not shown to have witnessed the death. Cause unknown. Nearby acts 4770–4799 are mostly deaths on 15–16 May, registered on 9 July; not contemporaneous same-day entries. Scan linked, not reproduced."
+      "הצילום המקורי נקרא (עמוד ימני). יום הלידה המדויק 9.11.1920 ושני שמות ההורים זהים להצהרת ההכרה בילד בתעודת הנישואין 246/1921. כתובת Dunklegasse 9 תואמת את כתובת מרשם הגטו של יתר המשפחה; זיהוי ודאי מעשית. דף עד של אחיו יהושע מוסר 15.5.1941, יום אחד מוקדם יותר, ודף עד של בן דודו משה צמיר מוסר מקצוע חייט. תעודת הפטירה היא ראיה ראשונית חזקה יותר לתאריך הרשום, אך נסמכת על הודעה מנהלית מאוחרת; אין לטעון שהמדווח נכח במותו. סיבת המוות אינה ידועה. התעודות הסמוכות 4770–4799 הן בעיקר פטירות 15–16 במאי, נרשמו 9 ביולי; אין כאן רישום ביום האירוע. הצילום מקושר ולא מועתק.\n\nפרופיל משה עודכן בתאריכי הלידה והפטירה. השחפת הופיעה בעץ קודם לכן; בתעודה סיבת המוות לא ידועה, לכן בעץ הוספה הערה מסייגת.",
+      "The original image was visually read (right page). Exact birth date, 9 November 1920, and both given names of his parents agree with the child acknowledgment in marriage act 246/1921. Dunklegasse 9 matches the family ghetto register address; identification is effectively certain. Brother Yehoshua's testimony gives 15 May 1941, one day earlier, and cousin Moshe Tzamir's testimony gives the tailoring occupation. The death act is stronger primary evidence of the recorded date, but rests on a delayed administrative notification; the declarant is not shown to have witnessed the death. Cause unknown. Nearby acts 4770–4799 are mostly deaths on 15–16 May, registered on 9 July; not contemporaneous same-day entries. Scan linked, not reproduced.\n\nExisting Mosze profile updated with exact birth and death dates. Tuberculosis was already on tree; the act records unknown cause, so added caveat."
     ],
     "links": {
       "Metryki · צילום תעודת הפטירה, צד ימין / original death act, right": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1941dh&kt=1&plik=4776-4777.jpg",
-      "יד ושם / Yad Vashem · 14886969": "https://collections.yadvashem.org/en/names/14886969"
+      "יד ושם / Yad Vashem · 14886969": "https://collections.yadvashem.org/en/names/14886969",
+      "Geni · verified profile or source": "https://www.geni.com/people/Mosze-Zajd/6000000009347004677"
     },
     "related": [
       "WA-1921-M246",
@@ -16786,8 +16794,8 @@ const RECORDS = [
         "54 days: death 16 May 1941, registration 9 July 1941. Administrative notification in writing; precise notification date not given."
       ],
       "evidence": [
-        "הצילום המקורי נקרא (עמוד ימני). יום הלידה המדויק 9.11.1920 ושני שמות ההורים זהים להצהרת ההכרה בילד בתעודת הנישואין 246/1921. כתובת Dunklegasse 9 תואמת את כתובת מרשם הגטו של יתר המשפחה; זיהוי ודאי מעשית. דף עד של אחיו יהושע מוסר 15.5.1941, יום אחד מוקדם יותר, ודף עד של בן דודו משה צמיר מוסר מקצוע חייט. תעודת הפטירה היא ראיה ראשונית חזקה יותר לתאריך הרשום, אך נסמכת על הודעה מנהלית מאוחרת; אין לטעון שהמדווח נכח במותו. סיבת המוות אינה ידועה. התעודות הסמוכות 4770–4799 הן בעיקר פטירות 15–16 במאי, נרשמו 9 ביולי; אין כאן רישום ביום האירוע. הצילום מקושר ולא מועתק.",
-        "The original image was visually read (right page). Exact birth date, 9 November 1920, and both given names of his parents agree with the child acknowledgment in marriage act 246/1921. Dunklegasse 9 matches the family ghetto register address; identification is effectively certain. Brother Yehoshua's testimony gives 15 May 1941, one day earlier, and cousin Moshe Tzamir's testimony gives the tailoring occupation. The death act is stronger primary evidence of the recorded date, but rests on a delayed administrative notification; the declarant is not shown to have witnessed the death. Cause unknown. Nearby acts 4770–4799 are mostly deaths on 15–16 May, registered on 9 July; not contemporaneous same-day entries. Scan linked, not reproduced."
+        "הצילום המקורי נקרא (עמוד ימני). יום הלידה המדויק 9.11.1920 ושני שמות ההורים זהים להצהרת ההכרה בילד בתעודת הנישואין 246/1921. כתובת Dunklegasse 9 תואמת את כתובת מרשם הגטו של יתר המשפחה; זיהוי ודאי מעשית. דף עד של אחיו יהושע מוסר 15.5.1941, יום אחד מוקדם יותר, ודף עד של בן דודו משה צמיר מוסר מקצוע חייט. תעודת הפטירה היא ראיה ראשונית חזקה יותר לתאריך הרשום, אך נסמכת על הודעה מנהלית מאוחרת; אין לטעון שהמדווח נכח במותו. סיבת המוות אינה ידועה. התעודות הסמוכות 4770–4799 הן בעיקר פטירות 15–16 במאי, נרשמו 9 ביולי; אין כאן רישום ביום האירוע. הצילום מקושר ולא מועתק.\n\nפרופיל משה עודכן בתאריכי הלידה והפטירה. השחפת הופיעה בעץ קודם לכן; בתעודה סיבת המוות לא ידועה, לכן בעץ הוספה הערה מסייגת.",
+        "The original image was visually read (right page). Exact birth date, 9 November 1920, and both given names of his parents agree with the child acknowledgment in marriage act 246/1921. Dunklegasse 9 matches the family ghetto register address; identification is effectively certain. Brother Yehoshua's testimony gives 15 May 1941, one day earlier, and cousin Moshe Tzamir's testimony gives the tailoring occupation. The death act is stronger primary evidence of the recorded date, but rests on a delayed administrative notification; the declarant is not shown to have witnessed the death. Cause unknown. Nearby acts 4770–4799 are mostly deaths on 15–16 May, registered on 9 July; not contemporaneous same-day entries. Scan linked, not reproduced.\n\nExisting Mosze profile updated with exact birth and death dates. Tuberculosis was already on tree; the act records unknown cause, so added caveat."
       ]
     },
     "years": [
@@ -16991,12 +16999,13 @@ const RECORDS = [
       "Sara, daughter of Avraham and Yokheved née Goldberg, is recorded aged 9, resident of Łódź and in its ghetto; reported murdered in the Shoah. The same information appears in the child row of the image of page 1986677 for her mother."
     ],
     "notes": [
-      "הדף הדיגיטלי ומקור האם הם אותה עדות משפחתית, לא מקורות עצמאיים. אין שנת לידה או תאריך פטירה מדויקים, ולא אותר רישום גטו מתאים עבורה. אין לגזור שנת לידה מהגיל ללא תאריך הייחוס.",
-      "Digital child entry and mother's form are the same family testimony, not independent sources. Exact birth year and death date unknown; no matching ghetto entry located. Do not infer birth year from age without the reference date."
+      "הדף הדיגיטלי ומקור האם הם אותה עדות משפחתית, לא מקורות עצמאיים. אין שנת לידה או תאריך פטירה מדויקים, ולא אותר רישום גטו מתאים עבורה. אין לגזור שנת לידה מהגיל ללא תאריך הייחוס.\n\nפרופיל שרה הקיים ב-Geni זוהה בשם Sura. תועד מקור ללא תאריכי לידה/פטירה בלתי מבוססים.",
+      "Digital child entry and mother's form are the same family testimony, not independent sources. Exact birth year and death date unknown; no matching ghetto entry located. Do not infer birth year from age without the reference date.\n\nExisting Sura Zajd Geni profile identified; evidence added without inventing birth/death dates."
     ],
     "links": {
       "יד ושם / Yad Vashem · 8646337": "https://collections.yadvashem.org/en/names/8646337",
-      "יד ושם / Yad Vashem · 1986677": "https://collections.yadvashem.org/en/names/1986677"
+      "יד ושם / Yad Vashem · 1986677": "https://collections.yadvashem.org/en/names/1986677",
+      "Geni · verified profile or source": "https://www.geni.com/people/Sura-Zajd/6000000009345861907"
     },
     "related": [
       "WA-1921-M246",
@@ -17024,8 +17033,8 @@ const RECORDS = [
         "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
       ],
       "evidence": [
-        "הדף הדיגיטלי ומקור האם הם אותה עדות משפחתית, לא מקורות עצמאיים. אין שנת לידה או תאריך פטירה מדויקים, ולא אותר רישום גטו מתאים עבורה. אין לגזור שנת לידה מהגיל ללא תאריך הייחוס.",
-        "Digital child entry and mother's form are the same family testimony, not independent sources. Exact birth year and death date unknown; no matching ghetto entry located. Do not infer birth year from age without the reference date."
+        "הדף הדיגיטלי ומקור האם הם אותה עדות משפחתית, לא מקורות עצמאיים. אין שנת לידה או תאריך פטירה מדויקים, ולא אותר רישום גטו מתאים עבורה. אין לגזור שנת לידה מהגיל ללא תאריך הייחוס.\n\nפרופיל שרה הקיים ב-Geni זוהה בשם Sura. תועד מקור ללא תאריכי לידה/פטירה בלתי מבוססים.",
+        "Digital child entry and mother's form are the same family testimony, not independent sources. Exact birth year and death date unknown; no matching ghetto entry located. Do not infer birth year from age without the reference date.\n\nExisting Sura Zajd Geni profile identified; evidence added without inventing birth/death dates."
       ]
     },
     "years": []
@@ -17072,12 +17081,13 @@ const RECORDS = [
       "Her brother Yehoshua Zeid reported in page 328040 that Rebeka Hena was born Łódź in 1925, daughter of Avraham and Yokheved, single pupil, murdered according to his testimony at Auschwitz in 1943. His entry 8900102 gives the same parents and mother's maiden name. Entry 8646336, aged 12, derives from her mother's form. Friend Sonia Shored's page 1826969 gives exact birth date 17 July 1925, mother Jochweta, age 19, death in 1944 in an unspecified camp."
     ],
     "notes": [
-      "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.",
-      "Indexes read, not all original images. Parents, double name and exact 17 July 1925 birth are independently supported by ghetto entry 4671941 and the parental household address. Family identification is very strong. Explicit conflict: 1943 Auschwitz (brother) vs 1944 unspecified camp (friend); age 19 fits 1944 and age 12 on mother's form does not fit that birth year in the 1940–44 ghetto period. Leave death date unresolved pending transport/death source. Multiple indexes may derive from one family testimony."
+      "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.\n\nפרופיל רבקה הקיים עודכן בשם רבקה חנה ובתאריך לידה 17.7.1925 בלודז׳; הסתירה בתאריך הפטירה נשמרה.",
+      "Indexes read, not all original images. Parents, double name and exact 17 July 1925 birth are independently supported by ghetto entry 4671941 and the parental household address. Family identification is very strong. Explicit conflict: 1943 Auschwitz (brother) vs 1944 unspecified camp (friend); age 19 fits 1944 and age 12 on mother's form does not fit that birth year in the 1940–44 ghetto period. Leave death date unresolved pending transport/death source. Multiple indexes may derive from one family testimony.\n\nExisting Rywka Zajd Geni profile updated with Hena and birth 17 July 1925 Łódź; death year conflict remains."
     ],
     "links": {
       "יד ושם / Yad Vashem · 14750422": "https://collections.yadvashem.org/en/names/14750422",
-      "יד ושם / Yad Vashem · 15011354": "https://collections.yadvashem.org/en/names/15011354"
+      "יד ושם / Yad Vashem · 15011354": "https://collections.yadvashem.org/en/names/15011354",
+      "Geni · verified profile or source": "https://www.geni.com/people/Rywka-Zajd/6000000009347007487"
     },
     "related": [
       "WA-1921-M246",
@@ -17106,8 +17116,8 @@ const RECORDS = [
         "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
       ],
       "evidence": [
-        "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.",
-        "Indexes read, not all original images. Parents, double name and exact 17 July 1925 birth are independently supported by ghetto entry 4671941 and the parental household address. Family identification is very strong. Explicit conflict: 1943 Auschwitz (brother) vs 1944 unspecified camp (friend); age 19 fits 1944 and age 12 on mother's form does not fit that birth year in the 1940–44 ghetto period. Leave death date unresolved pending transport/death source. Multiple indexes may derive from one family testimony."
+        "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.\n\nפרופיל רבקה הקיים עודכן בשם רבקה חנה ובתאריך לידה 17.7.1925 בלודז׳; הסתירה בתאריך הפטירה נשמרה.",
+        "Indexes read, not all original images. Parents, double name and exact 17 July 1925 birth are independently supported by ghetto entry 4671941 and the parental household address. Family identification is very strong. Explicit conflict: 1943 Auschwitz (brother) vs 1944 unspecified camp (friend); age 19 fits 1944 and age 12 on mother's form does not fit that birth year in the 1940–44 ghetto period. Leave death date unresolved pending transport/death source. Multiple indexes may derive from one family testimony.\n\nExisting Rywka Zajd Geni profile updated with Hena and birth 17 July 1925 Łódź; death year conflict remains."
       ]
     },
     "years": [
@@ -17158,12 +17168,13 @@ const RECORDS = [
       "Brother Yehoshua's page 318022 lists Estera Lea Zajd, born Łódź in 1928, daughter of Avraham and Yokheved, single pupil, murdered at Auschwitz in 1944. His entry 8900103 gives the name Lea, age 16 and mother's maiden name Goldberg. Family friend Khaim Kuznitzki's page 1211721 records birth 4 November 1928, mother Jochweta, age 16 and death in 1944."
     ],
     "notes": [
-      "תמלולים דיגיטליים, לא צילומים. שנת הלידה והשם הכפול תואמים את רשומת הגטו 4671928, ובה גם תאריך 4.11.1928 וכתובת זהה להורים. עדות האח והידיד מחזקות זו את זו לגבי 1944, אך אושוויץ נמסר רק בידי האח. אין יום פטירה או תעודת שילוח מקורית.",
-      "Digital transcriptions, not original images. Birth year and double name agree with ghetto entry 4671928, which also gives 4 November 1928 and the same parental address. Brother and friend independently support 1944, while Auschwitz is reported by the brother alone. No exact death date or original transport act."
+      "תמלולים דיגיטליים, לא צילומים. שנת הלידה והשם הכפול תואמים את רשומת הגטו 4671928, ובה גם תאריך 4.11.1928 וכתובת זהה להורים. עדות האח והידיד מחזקות זו את זו לגבי 1944, אך אושוויץ נמסר רק בידי האח. אין יום פטירה או תעודת שילוח מקורית.\n\n27.12.2026: נוצר פרופיל Geni לאסתר לאה, אחרי חיפוש כפילויות ובדיקת הורים. לידה 4.11.1928, פטירה בשואה בשנת 1944 ללא יום או מקום ודאיים. 14 ציטוטי עובדות שויכו למקור.",
+      "Digital transcriptions, not original images. Birth year and double name agree with ghetto entry 4671928, which also gives 4 November 1928 and the same parental address. Brother and friend independently support 1944, while Auschwitz is reported by the brother alone. No exact death date or original transport act.\n\n27 Dec 2026: New Geni profile created after duplicate and parent checks. Birth 4 Nov 1928, death in Holocaust in 1944, exact date/place unknown. Fourteen citations added to source abstract."
     ],
     "links": {
       "יד ושם / Yad Vashem · 14935698": "https://collections.yadvashem.org/en/names/14935698",
-      "יד ושם / Yad Vashem · 1211721": "https://collections.yadvashem.org/en/names/1211721"
+      "יד ושם / Yad Vashem · 1211721": "https://collections.yadvashem.org/en/names/1211721",
+      "Geni · verified profile or source": "https://www.geni.com/documents/view?doc_id=6000000229080303168"
     },
     "related": [
       "WA-1921-M246",
@@ -17191,8 +17202,8 @@ const RECORDS = [
         "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
       ],
       "evidence": [
-        "תמלולים דיגיטליים, לא צילומים. שנת הלידה והשם הכפול תואמים את רשומת הגטו 4671928, ובה גם תאריך 4.11.1928 וכתובת זהה להורים. עדות האח והידיד מחזקות זו את זו לגבי 1944, אך אושוויץ נמסר רק בידי האח. אין יום פטירה או תעודת שילוח מקורית.",
-        "Digital transcriptions, not original images. Birth year and double name agree with ghetto entry 4671928, which also gives 4 November 1928 and the same parental address. Brother and friend independently support 1944, while Auschwitz is reported by the brother alone. No exact death date or original transport act."
+        "תמלולים דיגיטליים, לא צילומים. שנת הלידה והשם הכפול תואמים את רשומת הגטו 4671928, ובה גם תאריך 4.11.1928 וכתובת זהה להורים. עדות האח והידיד מחזקות זו את זו לגבי 1944, אך אושוויץ נמסר רק בידי האח. אין יום פטירה או תעודת שילוח מקורית.\n\n27.12.2026: נוצר פרופיל Geni לאסתר לאה, אחרי חיפוש כפילויות ובדיקת הורים. לידה 4.11.1928, פטירה בשואה בשנת 1944 ללא יום או מקום ודאיים. 14 ציטוטי עובדות שויכו למקור.",
+        "Digital transcriptions, not original images. Birth year and double name agree with ghetto entry 4671928, which also gives 4 November 1928 and the same parental address. Brother and friend independently support 1944, while Auschwitz is reported by the brother alone. No exact death date or original transport act.\n\n27 Dec 2026: New Geni profile created after duplicate and parent checks. Birth 4 Nov 1928, death in Holocaust in 1944, exact date/place unknown. Fourteen citations added to source abstract."
       ]
     },
     "years": [
@@ -17252,14 +17263,15 @@ const RECORDS = [
       "Four records for Abram Zajd (born 22 July 1895), Jochweta (1890), Rebeka Hena (17 July 1925) and Estera Lea (4 November 1928) give exactly the same two addresses: Nord Strasse 21 (Północna street) and in the ghetto Dunkle Gasse (Ciemna) 9, flat 2. Death act 4777 for Mojżesz Zajd gives ghetto address Dunklegasse 9."
     ],
     "notes": [
-      "המרשם הוא אינדקס שפורסם ב־1994, המבוסס על מרשם מתמשך של הגטו 1940–1944, לא מפקד ביום יחיד. התאמת שתי כתובות, גיל ושם לדפי העד ולתעודת 246/1921 מוכיחה זיהוי חזק מאוד. גיל יוכבד (1890) מתאים לנישואיה יותר מדפי עד 1892/1897. הרשומות אינן מוסרות תאריך פטירה לאברהם או לילדות; סטטוס משוער במאגר אינו ראיה למועד/מקום מוות. הכתובת המדויקת היא כיוון זיהוי לכרטיסי המקור.",
-      "An index published in 1994 from the cumulative ghetto register 1940–1944, not a single-day census. Matching two addresses, names and ages to the testimonies and 246/1921 marriage provides very strong identification. Juchweta's 1890 birth year fits her marriage better than testimony 1892/1897. The entries give no death dates for Abram or the girls; a database presumptive status does not prove date/place of death. Exact addresses are leads to the original cards."
+      "המרשם הוא אינדקס שפורסם ב־1994, המבוסס על מרשם מתמשך של הגטו 1940–1944, לא מפקד ביום יחיד. התאמת שתי כתובות, גיל ושם לדפי העד ולתעודת 246/1921 מוכיחה זיהוי חזק מאוד. גיל יוכבד (1890) מתאים לנישואיה יותר מדפי עד 1892/1897. הרשומות אינן מוסרות תאריך פטירה לאברהם או לילדות; סטטוס משוער במאגר אינו ראיה למועד/מקום מוות. הכתובת המדויקת היא כיוון זיהוי לכרטיסי המקור.\n\nאברהם זייד עודכן בלידה 22.7.1895 לפי המרשם, מקום הרוביישוב לפי הנישואין, ללא קביעת גורלו.",
+      "An index published in 1994 from the cumulative ghetto register 1940–1944, not a single-day census. Matching two addresses, names and ages to the testimonies and 246/1921 marriage provides very strong identification. Juchweta's 1890 birth year fits her marriage better than testimony 1892/1897. The entries give no death dates for Abram or the girls; a database presumptive status does not prove date/place of death. Exact addresses are leads to the original cards.\n\nAbram Zajd birth date 22 July 1895 per register and birthplace Hrubieszów per marriage entered; no fate asserted."
     ],
     "links": {
       "יד ושם / Yad Vashem · 4671914": "https://collections.yadvashem.org/en/names/4671914",
       "יד ושם / Yad Vashem · 4671934": "https://collections.yadvashem.org/en/names/4671934",
       "יד ושם / Yad Vashem · 4671928": "https://collections.yadvashem.org/en/names/4671928",
-      "יד ושם / Yad Vashem · 15011354": "https://collections.yadvashem.org/en/names/15011354"
+      "יד ושם / Yad Vashem · 15011354": "https://collections.yadvashem.org/en/names/15011354",
+      "Geni · verified profile or source": "https://www.geni.com/people/Abram-Zajd/6000000009347622331"
     },
     "related": [
       "WA-1921-M246",
@@ -17278,8 +17290,8 @@ const RECORDS = [
         "Register 1940–1944; index published 1994. Exact original individual entry dates unknown."
       ],
       "evidence": [
-        "המרשם הוא אינדקס שפורסם ב־1994, המבוסס על מרשם מתמשך של הגטו 1940–1944, לא מפקד ביום יחיד. התאמת שתי כתובות, גיל ושם לדפי העד ולתעודת 246/1921 מוכיחה זיהוי חזק מאוד. גיל יוכבד (1890) מתאים לנישואיה יותר מדפי עד 1892/1897. הרשומות אינן מוסרות תאריך פטירה לאברהם או לילדות; סטטוס משוער במאגר אינו ראיה למועד/מקום מוות. הכתובת המדויקת היא כיוון זיהוי לכרטיסי המקור.",
-        "An index published in 1994 from the cumulative ghetto register 1940–1944, not a single-day census. Matching two addresses, names and ages to the testimonies and 246/1921 marriage provides very strong identification. Juchweta's 1890 birth year fits her marriage better than testimony 1892/1897. The entries give no death dates for Abram or the girls; a database presumptive status does not prove date/place of death. Exact addresses are leads to the original cards."
+        "המרשם הוא אינדקס שפורסם ב־1994, המבוסס על מרשם מתמשך של הגטו 1940–1944, לא מפקד ביום יחיד. התאמת שתי כתובות, גיל ושם לדפי העד ולתעודת 246/1921 מוכיחה זיהוי חזק מאוד. גיל יוכבד (1890) מתאים לנישואיה יותר מדפי עד 1892/1897. הרשומות אינן מוסרות תאריך פטירה לאברהם או לילדות; סטטוס משוער במאגר אינו ראיה למועד/מקום מוות. הכתובת המדויקת היא כיוון זיהוי לכרטיסי המקור.\n\nאברהם זייד עודכן בלידה 22.7.1895 לפי המרשם, מקום הרוביישוב לפי הנישואין, ללא קביעת גורלו.",
+        "An index published in 1994 from the cumulative ghetto register 1940–1944, not a single-day census. Matching two addresses, names and ages to the testimonies and 246/1921 marriage provides very strong identification. Juchweta's 1890 birth year fits her marriage better than testimony 1892/1897. The entries give no death dates for Abram or the girls; a database presumptive status does not prove date/place of death. Exact addresses are leads to the original cards.\n\nAbram Zajd birth date 22 July 1895 per register and birthplace Hrubieszów per marriage entered; no fate asserted."
       ]
     },
     "years": [
@@ -21253,6 +21265,285 @@ const RECORDS = [
       "evidence": [
         "קטלוג רשמי מאמת את הופעת השם, לא את זהות האדם; המקור המלא דרוש.",
         "Official inventory verifies the name’s occurrence, not the person’s identity; full census row is needed."
+      ]
+    }
+  },
+  {
+    "id": "WA-1869-M1-Bankier-Krauskopf",
+    "type": "M",
+    "kind": "index",
+    "number": "1",
+    "event": "1869",
+    "written": null,
+    "year": "1869",
+    "years": [
+      "1869"
+    ],
+    "title": [
+      "חווה בנקר ובנימין הרש קראוסקופף · תמלול נישואין",
+      "Chawa Bankier and Beniamin Hersz Krauskopf · published marriage abstract"
+    ],
+    "people": [
+      {
+        "person": "beniamin-hersz-krauskopf",
+        "role": "g",
+        "probable": true
+      },
+      {
+        "person": "chawa-bankier-1869",
+        "role": "b",
+        "probable": true
+      },
+      {
+        "person": "mendel-wigdor-bankier",
+        "role": "fBride",
+        "probable": true
+      },
+      {
+        "person": "gitla-frajda-orbach",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Bankier"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG Journal vol. 5 no.2 (Spring 2001), Dolores Lee Ring, Przedbórz marriage extracts, p. 46",
+    "text": [
+      "תמצית תעודה 1/1869 מצביעה על נישואי חווה בת מנדל ויגדור וגיטלה פייגלה לבית אורבך עם בנימין הרש (קריאה מסויגת) קראוסקופף. שני בני הזוג בני 18. זיהוי ההורים עם הזוג שנישא ב־1849 נראה חזק.",
+      "Published abstract of act 1/1869 identifies Chawa, daughter of Mendel Wigdor and Gitla Fajgla née Orbach, marrying Beniamin Hersz (tentative) Krauskopf. Both were 18. The parent names strongly suggest the couple married in 1849."
+    ],
+    "notes": [
+      "תמצית מחקר מתוך תקציר שפורסם בכתב העת, לא העתק התמלול ולא מסמך מקורי. התאמת שמות ההורים, המקום והשנים מחזקת את ההשערה; יש לבדוק את הספר המקורי לפני קביעה סופית. אין להוסיף ל-Geni על בסיס זה בלבד. תאריך ונוכחות לא ידועים.",
+      "Research summary of a published abstract, not a copy of the transcription or original image. The matching parent names, location and chronology support the lead; verify original register before treating it as conclusive. Do not add to Geni on this alone. Exact date and informant presence unknown."
+    ],
+    "links": {
+      "Published journal": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=46",
+      "State Archive · Przedbórz registers": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/79119?_Zespol_delta=100&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false"
+    },
+    "related": [
+      "WA-1849-M39-Bankier-Orbach"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "beniamin-hersz-krauskopf",
+          "chawa-bankier-1869"
+        ],
+        "children": [],
+        "probable": true
+      },
+      {
+        "pair": [
+          "mendel-wigdor-bankier",
+          "gitla-frajda-orbach"
+        ],
+        "children": [
+          "chawa-bankier-1869"
+        ],
+        "probable": true
+      }
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "לא ידוע; תמלול מאוחר בלבד.",
+        "Unknown; later published abstract only."
+      ],
+      "evidence": [
+        "מקור נגזר; התאמת שמות ההורים משמעותית. טרם נקראה סריקת מקור.",
+        "Derivative source; matching parent names are significant. No original scan examined."
+      ]
+    }
+  },
+  {
+    "id": "WA-1870-M19-Bankier-Wilczkowicz",
+    "type": "M",
+    "kind": "index",
+    "number": "19",
+    "event": "1870",
+    "written": null,
+    "year": "1870",
+    "years": [
+      "1870"
+    ],
+    "title": [
+      "מריה רבקה בנקר וחיים יוסק וילצ׳קוביץ׳ · תמלול נישואין",
+      "Marya Rywa Bankier and Haim Josek Wilczkowicz · published marriage abstract"
+    ],
+    "people": [
+      {
+        "person": "haim-josek-wilczkowicz",
+        "role": "g",
+        "probable": true
+      },
+      {
+        "person": "marya-rywa-bankier-1870",
+        "role": "b",
+        "probable": true
+      },
+      {
+        "person": "mosiek-bankier-1849",
+        "role": "fBride",
+        "probable": true
+      },
+      {
+        "person": "fraydla-rezyla-fiszauff",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Bankier"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG Journal vol. 5 no.2 (Spring 2001), Dolores Lee Ring, Przedbórz marriage extracts, p. 47",
+    "text": [
+      "תמצית תעודה 19/1870 מצביעה על נישואי מריה רבקה בת משה ופריידלה רייזלה לבית פישאוף, בת 19, עם חיים יוסק וילצ׳קוביץ׳ בן 18. הכלה קשורה לפשדבוז׳/וידומה, החתן לטורוביצה. שמות ההורים תואמים לזוג שנישא ב־1849.",
+      "Published abstract of act 19/1870 identifies Marya Rywa, 19, daughter of Mosiek and Frajdla Rajzla née Fiszauf, marrying Haim Josek Wilczkowicz, 18. Bride associated with Przedbórz/Widoma, groom with Turowice. Parent names match the couple married in 1849."
+    ],
+    "notes": [
+      "תמצית מחקר מתוך תקציר שפורסם בכתב העת, לא העתק התמלול ולא מסמך מקורי. התאמת שמות ההורים, המקום והשנים מחזקת את ההשערה; יש לבדוק את הספר המקורי לפני קביעה סופית. אין להוסיף ל-Geni על בסיס זה בלבד. תאריך ונוכחות לא ידועים.",
+      "Research summary of a published abstract, not a copy of the transcription or original image. The matching parent names, location and chronology support the lead; verify original register before treating it as conclusive. Do not add to Geni on this alone. Exact date and informant presence unknown."
+    ],
+    "links": {
+      "Published journal": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=47",
+      "State Archive · Przedbórz registers": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/79119?_Zespol_delta=100&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false"
+    },
+    "related": [
+      "WA-1849-M33-Bankier-Fiszauff"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "haim-josek-wilczkowicz",
+          "marya-rywa-bankier-1870"
+        ],
+        "children": [],
+        "probable": true
+      },
+      {
+        "pair": [
+          "mosiek-bankier-1849",
+          "fraydla-rezyla-fiszauff"
+        ],
+        "children": [
+          "marya-rywa-bankier-1870"
+        ],
+        "probable": true
+      }
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "לא ידוע; תמלול מאוחר בלבד.",
+        "Unknown; later published abstract only."
+      ],
+      "evidence": [
+        "מקור נגזר; התאמת שמות ההורים משמעותית. טרם נקראה סריקת מקור.",
+        "Derivative source; matching parent names are significant. No original scan examined."
+      ]
+    }
+  },
+  {
+    "id": "WA-1877-M2-Bankier-Judkowicz",
+    "type": "M",
+    "kind": "index",
+    "number": "2",
+    "event": "1877",
+    "written": null,
+    "year": "1877",
+    "years": [
+      "1877"
+    ],
+    "title": [
+      "פריבה רוחלה בנקר ואהרן יונה יודקוביץ׳ · תמלול נישואין",
+      "Priwa Ruchla Bankier and Aron Jojna Judkowicz · published marriage abstract"
+    ],
+    "people": [
+      {
+        "person": "aron-jojna-judkowicz",
+        "role": "g",
+        "probable": true
+      },
+      {
+        "person": "priwa-ruchla-bankier-1877",
+        "role": "b",
+        "probable": true
+      },
+      {
+        "person": "mendel-wigdor-bankier",
+        "role": "fBride",
+        "probable": true
+      },
+      {
+        "person": "gitla-frajda-orbach",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Bankier"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG Journal vol. 5 no.2 (Spring 2001), Dolores Lee Ring, Przedbórz marriage extracts, p. 53",
+    "text": [
+      "תמצית תעודה 2/1877 מצביעה על נישואי פריבה רוחלה בת מנדל ויגדור וגיטלה [פייגלה] בת ליטמן, בת 21, עם אהרן יונה יודקוביץ׳ (קריאה מסויגת), בן 18. ליטמן מתאים לאבי גיטלה בתעודה 39/1849.",
+      "Published abstract of act 2/1877 identifies Priwa Ruchla, 21, daughter of Mendel Wigdor and Gitla [Fajgla] daughter of Litman, marrying Aron Jojna Judkowicz (tentative), 18. Litman matches Gitla’s father in act 39/1849."
+    ],
+    "notes": [
+      "תמצית מחקר מתוך תקציר שפורסם בכתב העת, לא העתק התמלול ולא מסמך מקורי. התאמת שמות ההורים, המקום והשנים מחזקת את ההשערה; יש לבדוק את הספר המקורי לפני קביעה סופית. אין להוסיף ל-Geni על בסיס זה בלבד. תאריך ונוכחות לא ידועים.",
+      "Research summary of a published abstract, not a copy of the transcription or original image. The matching parent names, location and chronology support the lead; verify original register before treating it as conclusive. Do not add to Geni on this alone. Exact date and informant presence unknown."
+    ],
+    "links": {
+      "Published journal": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=53",
+      "State Archive · Przedbórz registers": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/79119?_Zespol_delta=100&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false"
+    },
+    "related": [
+      "WA-1849-M39-Bankier-Orbach"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "aron-jojna-judkowicz",
+          "priwa-ruchla-bankier-1877"
+        ],
+        "children": [],
+        "probable": true
+      },
+      {
+        "pair": [
+          "mendel-wigdor-bankier",
+          "gitla-frajda-orbach"
+        ],
+        "children": [
+          "priwa-ruchla-bankier-1877"
+        ],
+        "probable": true
+      }
+    ],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "לא ידוע; תמלול מאוחר בלבד.",
+        "Unknown; later published abstract only."
+      ],
+      "evidence": [
+        "מקור נגזר; התאמת שמות ההורים משמעותית. טרם נקראה סריקת מקור.",
+        "Derivative source; matching parent names are significant. No original scan examined."
       ]
     }
   }
