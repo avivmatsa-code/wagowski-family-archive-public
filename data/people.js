@@ -916,7 +916,7 @@ const PEOPLE = {
       "אוריש צימרמן",
       "Urisz Cymerman"
     ],
-    "aliases": "",
+    "aliases": "Urysz Uszer Cymerman אושר צימרמן",
     "geni": null
   },
   "berl-cymerman": {
@@ -2125,6 +2125,54 @@ const PEOPLE = {
       "Israel Banker"
     ],
     "aliases": "Israel Bankier ישראל",
+    "geni": null
+  },
+  "abram-litman-bankier-1872": {
+    "name": [
+      "אברם ליטמן בנקר",
+      "Abram Litman Bankier"
+    ],
+    "aliases": "Abram Litman Banker",
+    "geni": null
+  },
+  "fajgla-gliksman-1872": {
+    "name": [
+      "פייגלה גליקסמן",
+      "Fajgla Gliksman"
+    ],
+    "aliases": "Fajgla Glicksman",
+    "geni": null
+  },
+  "tobiasz-maria-1887": {
+    "name": [
+      "מריה טוביאש",
+      "Maria Tobiasch"
+    ],
+    "aliases": "Maria Tobiasz Tobiash",
+    "geni": null
+  },
+  "tobiasz-jakob-david-1892": {
+    "name": [
+      "יעקב דוד טוביאש (יליד 1892)",
+      "Jakob David Tobiasch (b. 1892)"
+    ],
+    "aliases": "Jakob Tobiasch Tobiasz Tobiash Yakov David",
+    "geni": null
+  },
+  "tobiasz-pinkus-paul-1893": {
+    "name": [
+      "פנחס פאול טוביאש",
+      "Pinkus Paul Tobiasch"
+    ],
+    "aliases": "Pinkus Paul Tobiasz Tobiash Pinchas Paul",
+    "geni": null
+  },
+  "tobiasz-chiel-heinrich-1895": {
+    "name": [
+      "יחיאל היינריך טוביאש",
+      "Chiel Heinrich Tobiasch"
+    ],
+    "aliases": "Chiel Heinrich Tobiasz Tobiash Yechiel",
     "geni": null
   }
 };
