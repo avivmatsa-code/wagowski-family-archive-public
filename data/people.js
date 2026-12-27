@@ -1373,7 +1373,7 @@ const PEOPLE = {
       "Sura Małka (Mala) Halpern née Szulmajster"
     ],
     "aliases": "Sura Malka Szulmeister",
-    "geni": "https://www.geni.com/people/Mala-Halpern/6000000009344411760"
+    "geni": "https://www.geni.com/people/Sura-Halpern/6000000009344411760"
   },
   "henoch-halpern": {
     "name": [
@@ -1381,7 +1381,7 @@ const PEOPLE = {
       "Herszon Enoch Halpern"
     ],
     "aliases": "Heniek Henoch Hersz Henoch Gerszon Chanoch",
-    "geni": null
+    "geni": "https://www.geni.com/people/Heniek-Halpern/6000000009344545636"
   },
   "eli-halpern": {
     "name": [
@@ -1389,7 +1389,7 @@ const PEOPLE = {
       "Eli Halpern"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/6000000009344545643"
   },
   "moshe-halpern": {
     "name": [
@@ -1397,7 +1397,7 @@ const PEOPLE = {
       "Moshe Halpern"
     ],
     "aliases": "",
-    "geni": null
+    "geni": "https://www.geni.com/people/6000000009344392968"
   },
   "fela-szulmajster-warszawiak": {
     "name": [
@@ -1405,7 +1405,7 @@ const PEOPLE = {
       "Fela Warszawiak née Szulmajster"
     ],
     "aliases": "Fajga Feila Szulmeister",
-    "geni": "https://www.geni.com/people/Fela-Szulmajster/6000000009344740272"
+    "geni": "https://www.geni.com/people/Fela-Warszawiak/6000000009344740272"
   },
   "nahum-warszawiak": {
     "name": [
@@ -1413,7 +1413,7 @@ const PEOPLE = {
       "Nachum Warszawiak"
     ],
     "aliases": "Nahum Warszawiak",
-    "geni": null
+    "geni": "https://www.geni.com/people/Nachum-Warszawiak/6000000229080325714"
   },
   "tova-szulmajster": {
     "name": [
