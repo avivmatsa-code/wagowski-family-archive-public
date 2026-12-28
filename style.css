@@ -398,3 +398,22 @@ main[data-route=tree]{max-width:1250px}
  .tree-diagram{padding:16px 10px 20px}.tree .node{width:142px;min-height:108px;padding:8px 5px}.tree .node a:first-of-type{font-size:14px}.tree .couple i{width:28px}.tree .kids>div{padding-inline:6px}
 }
 @media print{.search-combo,.tree-toolbar,.tree-focus-banner .ext{display:none!important}.tree-diagram{overflow:visible}.tree .node{box-shadow:none}.tree-canvas{zoom:.9!important}.tree .unit{break-inside:avoid}.tree-focus-banner{color:black;background:white}.tree-focus-banner small{color:#333}.tree .node.active *{color:#111}}
+
+/* Person dossier: four semantic relationship sections, compact evidence. */
+.dossier-rel{min-width:0;padding:12px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+.dossier-rel h3{display:flex;align-items:center;gap:8px;margin:0 0 5px}
+.relation-count{font-size:.72em;font-weight:600;color:var(--soft);white-space:nowrap}
+.relation-list{list-style:none;padding:0;margin:0}
+.relation-line{padding:7px 0}
+.relation-name{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.relation-hint,.relation-empty{margin:3px 0 8px;font-size:.86em;line-height:1.45;color:var(--soft)}
+.relation-evidence{margin:3px 0 0;font-size:.78em;line-height:1.6;overflow-wrap:anywhere}
+.relation-evidence summary{cursor:pointer;color:var(--ink)}
+.relation-tentative{margin-top:4px}
+.translation.register-translation p{white-space:pre-line;margin:0 0 1em;line-height:inherit;overflow-wrap:anywhere}
+.translation.register-translation p:last-child{margin-bottom:0}
+@media (max-width:600px){.dossier-rel{padding:10px}.dossier-grid{gap:9px}}
+@media print{.dossier-rel{break-inside:avoid}.relation-evidence>summary{display:none}.relation-evidence:not([open])>*:not(summary){display:block}}
+
+.notes>p,.research-assessment>p,.dossier-notes details>p{white-space:pre-line;margin-block:0 1em;line-height:1.65;overflow-wrap:anywhere}
+.notes .identical-evidence{font-size:.88em;color:var(--soft);font-style:italic}
