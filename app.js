@@ -54,10 +54,82 @@ function globalSearch(){
  };
  input.oninput=results;results();box.showModal();input.focus();input.select();box.addEventListener('click',e=>{if(e.target===box)box.close()});
 }
+/* Keep relationships separate in a person's dossier, with evidence at the
+   individual link level. Siblings are inferred only via a shared parent
+   already represented by a structured relationship (including half-siblings
+   where the other parent is different or unknown). No new graph edges. */
+function dossierRelations(k,records=RECORDS,people=PEOPLE){
+ const groups={parents:new Map(),siblings:new Map(),partners:new Map(),children:new Map()};
+ const valid=id=>id!==k&&Object.hasOwn(people,id);
+ const links=records.flatMap(r=>(r.relations||[]).map(rel=>({id:r.id,pair:rel.pair,children:rel.children,probable:!!rel.probable})));
+ const put=(group,id,probable,ids)=>{
+  if(!valid(id))return;
+  let entry=groups[group].get(id);
+  if(!entry){entry={id,documented:new Set(),tentative:new Set()};groups[group].set(id,entry)}
+  const bucket=probable?entry.tentative:entry.documented;
+  ids.forEach(source=>bucket.add(source));
+ };
+ const origins=links.filter(rel=>rel.children.includes(k));
+ for(const rel of origins){
+  rel.pair.forEach(parent=>put('parents',parent,rel.probable,[rel.id]));
+  for(const other of links){
+   if(!rel.pair.some(parent=>Object.hasOwn(people,parent)&&other.pair.includes(parent)))continue;
+   other.children.forEach(sibling=>put('siblings',sibling,rel.probable||other.probable,[rel.id,other.id]));
+  }
+ }
+ for(const rel of links.filter(rel=>rel.pair.includes(k))){
+  rel.pair.forEach(partner=>put('partners',partner,rel.probable,[rel.id]));
+  rel.children.forEach(child=>put('children',child,rel.probable,[rel.id]));
+ }
+ return groups;
+}
 function relationDossier(k){
- const groups=[['הורים ואחים|Parents and siblings',families.filter(f=>f.children.includes(k))],['בני זוג וילדים|Partners and children',families.filter(f=>f.pair.includes(k))]];
- const renderGroup=([label,rels])=>rels.length?'<section class="dossier-rel"><h3>'+t(label)+'</h3>'+rels.map(f=>'<div class="relation-line">'+(f.probable?'<small class="person-category category-pending">'+t('קשר משוער|Tentative link')+'</small>':'')+'<div>'+f.pair.concat(f.children).filter(id=>id!==k&&Object.hasOwn(PEOPLE,id)).map(id=>person(id)).join(' · ')+'</div><small>'+t('מקורות:|Sources:')+' '+f.sources.filter(id=>byId[id]).map(id=>'<a href="#doc/'+esc(id)+'">'+esc(id)+'</a>').join(' · ')+'</small></div>').join('')+'</section>':'';
- return '<div class="dossier"><h2>'+t('קשרים משפחתיים|Family relationships')+'</h2>'+ (groups.some(x=>x[1].length)?'<div class="dossier-grid">'+groups.map(renderGroup).join('')+'</div>':'<p>'+t('טרם תועדו קשרים משפחתיים בעץ.|No family relationships recorded in the tree yet.')+'</p>')+'</div>';
+ const groups=dossierRelations(k);
+ const sourceLinks=ids=>Array.from(ids).filter(id=>byId[id]).map(id=>'<a href="#doc/'+esc(id)+'">'+esc(id)+'</a>').join(' · ');
+ const groupSpecs=[
+  ['parents','הורים|Parents',''],
+  ['siblings','אחים ואחיות|Siblings','לפי הורים משותפים בעץ, גם במשפחות עם הורה משותף אחד.|Based on shared parents in the tree, including one shared parent.'],
+  ['partners','בני ובנות זוג / הורות משותפת|Partners / co-parents','הורות משותפת אינה בהכרח עדות לנישואין.|Shared parentage does not necessarily establish marriage.'],
+  ['children','ילדים|Children','']
+ ];
+ const renderEntry=entry=>{
+  const confirmed=sourceLinks(entry.documented),tentative=sourceLinks(entry.tentative);
+  const total=new Set([...entry.documented,...entry.tentative]).size;
+  return '<li class="relation-line"><div class="relation-name">'+person(entry.id)+
+   (!entry.documented.size?'<small class="person-category category-pending">'+t('קשר משוער|Tentative link')+'</small>':'')+'</div>'+
+   (total?'<details class="relation-evidence"><summary>'+t('מקורות|Sources')+' · '+total+'</summary>'+
+    (confirmed?'<div>'+confirmed+'</div>':'')+
+    (tentative?'<div class="relation-tentative">'+t('מקורות לקשר משוער:|Tentative evidence:')+' '+tentative+'</div>':'')+'</details>':'')+'</li>';
+ };
+ const renderGroup=([key,label,hint])=>{
+  const group=groups[key],ids=listNames([...group.keys()]);
+  return '<section class="dossier-rel"><h3>'+t(label)+' <small class="relation-count">'+ids.length+'</small></h3>'+
+   (hint&&ids.length?'<p class="relation-hint">'+t(hint)+'</p>':'')+
+   (ids.length?'<ul class="relation-list">'+ids.map(id=>renderEntry(group.get(id))).join('')+'</ul>':'<p class="relation-empty">'+t('טרם תועדו בעץ.|Not yet recorded in the tree.')+'</p>')+'</section>';
+ };
+ return '<div class="dossier"><h2>'+t('קשרים משפחתיים|Family relationships')+'</h2><div class="dossier-grid">'+groupSpecs.map(renderGroup).join('')+'</div></div>';
+}
+function registerTranslation(r){
+ const raw=String(t(r.text)??'');
+ // Paragraph boundaries must come from the supplied translation: no invented
+ // separators, summaries, or changes to names and family associations.
+ return raw.split(/\r?\n(?:[ \t]*\r?\n)+/).map(paragraph=>'<p>'+esc(paragraph)+'</p>').join('');
+}
+function noteParagraphs(value){
+ return String(value??'').split(/\r?\n(?:[ \t]*\r?\n)+/);
+}
+function renderNoteParagraphs(value){
+ return noteParagraphs(value).map(p=>'<p>'+esc(p)+'</p>').join('');
+}
+function renderEvidenceParagraphs(evidence,notes){
+ const noteSet=new Set(noteParagraphs(notes).filter(p=>p.trim()));
+ let repeated=false;
+ return noteParagraphs(evidence).map(p=>{
+  if(!noteSet.has(p))return '<p>'+esc(p)+'</p>';
+  if(repeated)return '';
+  repeated=true;
+  return '<p class="identical-evidence">'+t('הפרטים הזהים מופיעים בהערת המחקר שלעיל|Identical details appear in the research notes above')+'</p>';
+ }).join('');
 }
 function sequentialReader(r,origin){
  if(!origin?.order?.includes(r.id))return;
@@ -268,8 +340,8 @@ function documentPage(r){
  '<div class="compare '+(r.scan?'':'noimg')+'">'+(r.scan?'<aside><div class="line"><b>'+t(r.kind==='book'?'צילום הספר|Book scan':'צילום המקור|Source scan')+'</b><button id="expand">'+t('הגדלה ⤢|Enlarge ⤢')+'</button></div><button class="sheet" aria-label="'+t('הגדלת צילום|Enlarge scan')+'"><img src="'+r.scan+'" alt="'+esc(title(r))+'"></button><small class="credit">'+(r.scanCredit?esc(t(r.scanCredit))+'<br>'+ext(r.scanCreditUrl,t(r.scanCreditLabel)):'<bdi>Archiwum Państwowe w Łodzi · Polskie Towarzystwo Genealogiczne</bdi><br>'+ext(r.links.Metryki,'Metryki · '+r.source)+' · '+t('קטע מן הסריקה|Scan detail'))+'</small></aside>':'')+
  '<article><h2>'+t(({testimony:'עדות המשפחה|Family testimony',pressSummary:'סיכום ההודעה|Notice summary',secondary:'תמצית מחקרית|Secondary study summary',summary:'סיכום הממצא|Record summary',index:'פרטי ההפניה|Index details',ocr:'סיכום לפי טקסט מאונדקס|Summary from indexed text',book:'תמצית היסטורית|Historical summary',press:'תרגום הקטע הרלוונטי|Relevant excerpt',excerpt:'תקציר נבחר|Selected summary'})[r.kind]||'תרגום לעברית|English translation')+'</h2>'+
  (!r.scan?'<p class="hint">'+t(r.kind==='secondary'?'אין כאן צילום מקור. ראו את המקור המקושר והערכת הראיה.|No scan displayed. See linked source and evidence assessment.':r.kind==='ocr'?'לפי טקסט מאונדקס. לא אומתה כאן תמונת העמוד המלאה.|Based on indexed text. Full page image has not been verified here.':r.withheld?'צילום אינו מוצג כאן. ראו קישורי המקור; ניתן לפנות גם לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.|No scan is displayed here. See source links; contact Aviv Matsa to enquire about viewing subject to source rights.':'הפריט מוצג ללא צילום. ראו את פרטי המקור בהמשך.|No image is reproduced. See source details below.')+'</p>':'')+
- '<div class="translation">'+esc(t(r.text))+'</div></article></div>'+
- '<section class="notes"><h2>'+t('הערת מחקר והצלבה|Research and comparison')+'</h2><p>'+esc(t(r.notes))+'</p>'+(r.researchAssessment?'<div class="research-assessment"><h3>'+t('פער הזמן עד לדיווח|Time to reporting')+'</h3><p>'+esc(t(r.researchAssessment.delay))+'</p><h3>'+t('הצלבת ראיות ומשקל המקורות|Corroboration and evidentiary weight')+'</h3><p>'+esc(t(r.researchAssessment.evidence))+'</p></div>':'')+'</section>'+
+ '<div class="translation'+(['R','C'].includes(r.type)?' register-translation':'')+'">'+(['R','C'].includes(r.type)?registerTranslation(r):esc(t(r.text)))+'</div></article></div>'+
+ '<section class="notes"><h2>'+t('הערת מחקר והצלבה|Research and comparison')+'</h2>'+renderNoteParagraphs(t(r.notes))+(r.researchAssessment?'<div class="research-assessment"><h3>'+t('פער הזמן עד לדיווח|Time to reporting')+'</h3>'+renderNoteParagraphs(t(r.researchAssessment.delay))+'<h3>'+t('הצלבת ראיות ומשקל המקורות|Corroboration and evidentiary weight')+'</h3>'+renderEvidenceParagraphs(t(r.researchAssessment.evidence),t(r.notes))+'</div>':'')+'</section>'+
  '<div class="meta"><section><h2>'+t('אנשים ותפקידים|People and roles')+'</h2>'+r.people.map(p=>'<div class="pair">'+person(p.person)+'<small>'+role(p)+'</small></div>').join('')+(r.people.length?'':t('ללא זיהוי אישי|No individual identified'))+'</section><section><h2>'+t('מקורות וחתימות|Sources and signatures')+'</h2><div class="links">'+Object.entries(r.links).map(([n,url])=>ext(url,n)).join('')+'</div><p>'+t('חתימות או שמות מודפסים|Signatures or printed credits')+'<br><bdi>'+esc(r.signatures||'—').replace('✒',t('פקיד הרישום או הרשות|Registrar or authority'))+'</bdi></p>'+
  '<small>'+t(r.transcript?'תמלול חלקי|Partial transcription':'אין תמלול זמין בשפת המקור|No source-language transcript available')+'</small>'+(r.transcript?'<p dir="auto">'+esc(r.transcript)+'</p>':'')+'</section></div>'+
  '<h2>'+t('לקריאה משווה|Compare records')+'</h2>'+r.related.map(k=>row(byId[k])).join('');
@@ -299,7 +371,7 @@ function profile(k){
  const a=PEOPLE[k],origin=returnOrigins.get('#person/'+k),back=origin?.from||'#people',docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
  const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
  main.innerHTML='<div class="line"><a class="return-link" href="'+esc(back)+'">'+t('מפתח האנשים|People index')+'</a>'+btnPrint()+'</div><h1>'+esc(name(k))+'</h1><p><bdi>'+esc(a.name[1-lang])+'</bdi></p><div class="profile-category">'+categoryTag(k)+'</div><div class="links">'+(a.geni?ext(a.geni,'GENI'):'')+'<a class="ext" href="#tree/'+esc(k)+'">'+t('מיקום בעץ|View in tree')+'</a><a class="ext" href="#map/'+esc(k)+'">'+t('מפה וציר זמן|Map & timeline')+'</a>'+'</div>'+relationDossier(k)+
- '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div><section class="dossier-notes"><h2>'+t('הערות מחקר|Research notes')+'</h2>'+docs.filter(d=>d.notes&&t(d.notes)).map(d=>'<details><summary>'+esc(title(d))+'</summary><p>'+esc(t(d.notes))+'</p><a href="#doc/'+esc(d.id)+'">'+t('לתעודה ולהצלבות|Open record and comparisons')+' ↗</a></details>').join('')+'</section>';
+ '<h2>'+t('ציר זמן ותעודות|Timeline and records')+' · '+docs.length+'</h2><small>'+t('לפי תאריך אירוע, פרסום או רישום. פנקסים מתמשכים בסוף.|Ordered by event, publication or entry date. Ongoing registers appear last.')+'</small><div class="timeline">'+timeline.map(x=>x.html).join('')+'</div><section class="dossier-notes"><h2>'+t('הערות מחקר|Research notes')+'</h2>'+docs.filter(d=>d.notes&&t(d.notes)).map(d=>'<details><summary>'+esc(title(d))+'</summary>'+renderNoteParagraphs(t(d.notes))+'<a href="#doc/'+esc(d.id)+'">'+t('לתעודה ולהצלבות|Open record and comparisons')+' ↗</a></details>').join('')+'</section>';
 }
 
 function tree(){
