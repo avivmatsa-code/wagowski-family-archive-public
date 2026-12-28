@@ -307,7 +307,8 @@ const RECORDS = [
         "האב הציג את הילדה למחרת לידתה; למרות היום המטושטש, זהו מקור קרוב לאירוע. דף 200 ופטירה 28/1837 מחזקים את הזיהוי; גיל הפטירה אינו מתאים בדיוק, ולכן שנת 1830 מתעודת הלידה עדיפה.",
         "Father presented the child the day after birth. Though the calendar date is illegible, the source is near the event. Register 200 and death 28/1837 corroborate identity; the death age differs slightly, so the birth act takes priority for the year."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1837-D27",
@@ -376,7 +377,8 @@ const RECORDS = [
         "האב דיווח על פטירת בתו והפקיד אימת אותה; עדיפות לזיהוי ולפטירה לעומת הערת המרשם. דף 200 מחזק את שם הודס ומוסיף תאריך לידה משותף למאיר בינם; תאומות אפשרית בלבד. 28/1837 מתעדת אחות אחרת.",
         "The father reported his daughter’s death and the registrar verified it; stronger for the death than the register annotation. Page 200 confirms Udes and adds a birth date shared with Maier Binem; twinship remains possible only. Act 28/1837 concerns another sister."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1837-D28",
@@ -445,7 +447,8 @@ const RECORDS = [
         "יעקב האב דיווח למחרת והפקיד אימת את הפטירה. לידה 22/1830 ודף 200 מחזקים את הזהות; שנת הלידה בתעודת הלידה עדיפה על גיל שמונה שנרשם בפטירה. 27/1837 מתעדת את הודס בנפרד.",
         "Father Jakub reported the next day and the registrar verified the death. Birth 22/1830 and page 200 support identity; the birth record takes precedence over the reported death age of eight. Act 27/1837 concerns Udes separately."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1838-B5",
@@ -543,8 +546,8 @@ const RECORDS = [
     ],
     "type": "D",
     "number": "6",
-    "event": "1839-03-24",
-    "written": "1839-03-25?",
+    "event": "1839",
+    "written": "1839",
     "people": [
       {
         "person": "cy",
@@ -573,13 +576,13 @@ const RECORDS = [
     "source": "LDS809427-1839D6",
     "kind": "primary",
     "text": [
-      "נערך בעיר לודז׳ ביום [נראה עשרים וחמישה] בחודש מרץ בשנת אלף שמונה מאות שלושים ותשע, בשעה עשר בבוקר. התייצב בן הדת היהודית יעקב וגובסקי, חייט בן ארבעים שנה, תושב המקום, בנוכחות בני הדת היהודית יעקב טוביאש, [אופה או אורג, לא פוענח בוודאות] בן שלושים ושלוש שנה, ולייבק הנריקובסקי, אופה בן חמישים ושבע שנה, תושבי לודז׳. הוא הצהיר כי ביום עשרים וארבעה בחודש ובשנה הנוכחיים, בשעה שתיים אחרי הצהריים, נפטרה כאן בלודז׳ אמו, בת הדת היהודית צירל וגובסקה, אלמנה, שהותירה אחריה שלושה ילדים, בת שבעים שנה [קריאת הגיל משוערת]. לאחר שנוכחנו בפטירתה, מסמך זה הוקרא למצהיר ולעדים ונחתם על ידינו ועל ידי עד אחד; האחרים אינם יודעים לכתוב.",
-      "Drawn up in Łódź on [apparently 25] March 1839 at 10 a.m. Jakub Wagowski, Jewish tailor, 40, local resident, appeared with the Jews Jakob Tobiasz [baker or weaver, uncertain], 33, and Lewek Henrykowski, baker, 57, of Łódź. He stated that on the twenty-fourth of this month and year at 2 p.m. his mother, the Jewish woman Cyrl Wagowska, a widow leaving three children, aged 70 [tentative], died here in Łódź. Having confirmed her death, we read this act to the declarants and signed it with one witness. The others cannot write."
+      "נערך בעיר לודז׳ ביום [נראה עשרים וחמישה] בחודש [מרץ או אפריל, קריאה לא ודאית] בשנת אלף שמונה מאות שלושים ותשע, בשעה עשר בבוקר. התייצב בן הדת היהודית יעקב וגובסקי, חייט בן ארבעים שנה, תושב המקום, בנוכחות בני הדת היהודית יעקב טוביאש, [אופה או אורג, לא פוענח בוודאות] בן שלושים ושלוש שנה, ולייבק הנריקובסקי, אופה בן חמישים ושבע שנה, תושבי לודז׳. הוא הצהיר כי ביום עשרים וארבעה בחודש ובשנה הנוכחיים, בשעה שתיים אחרי הצהריים, נפטרה כאן בלודז׳ אמו, בת הדת היהודית צירל וגובסקה, אלמנה, שהותירה אחריה שלושה ילדים, בת שבעים שנה [קריאת הגיל משוערת]. לאחר שנוכחנו בפטירתה, מסמך זה הוקרא למצהיר ולעדים ונחתם על ידינו ועל ידי עד אחד; האחרים אינם יודעים לכתוב.",
+      "Drawn up in Łódź on [apparently 25] [March or April, month uncertain] 1839 at 10 a.m. Jakub Wagowski, Jewish tailor, 40, local resident, appeared with the Jews Jakob Tobiasz [baker or weaver, uncertain], 33, and Lewek Henrykowski, baker, 57, of Łódź. He stated that on the twenty-fourth of this month and year at 2 p.m. his mother, the Jewish woman Cyrl Wagowska, a widow leaving three children, aged 70 [tentative], died here in Łódź. Having confirmed her death, we read this act to the declarants and signed it with one witness. The others cannot write."
     ],
     "signatures": "Jakób Tobiasz · ✒",
     "notes": [
-      "״Matka Jego״ קושר את צירל ישירות ליעקב. שני ילדיה האחרים ובעלה המנוח אינם נקובים בשמותיהם. סתירה חדשה: נישואי 1819 מציינים במפורש ששני הורי יעקב כבר אינם בחיים; כאן יעקב עצמו זיהה את צירלה כאמו ודיווח על מותה. הסתירה פתוחה, ואין לשנות את תאריך הפטירה או להסיק שהייתה אם נוספת.",
-      "“Matka Jego” identifies Cyrl as Jakub’s mother. Neither the other two children nor her late husband are named here. New conflict: the 1819 marriage explicitly says both parents of Jakub were deceased; here Jakub himself identifies Cyrla as his mother and reports her death. The contradiction remains open; do not amend the death date or infer another mother."
+      "״Matka Jego״ קושר את צירל ישירות ליעקב. שני ילדיה האחרים ובעלה המנוח אינם נקובים בשמותיהם. סתירה חדשה: נישואי 1819 מציינים במפורש ששני הורי יעקב כבר אינם בחיים; כאן יעקב עצמו זיהה את צירלה כאמו ודיווח על מותה. הסתירה פתוחה, ואין לשנות את תאריך הפטירה או להסיק שהייתה אם נוספת.\n\n28.12.2026 — קריאה חוזרת לא הכריעה 24 במרץ מול 24 באפריל (אם יוליאני, 6 במאי). תעודת נישואין1819 מציינת ששני הורי החתן כבר אינם בחיים; כאן ״אמו״. הסתירה טרם הוכרעה, אין לקבוע יום פטירה או שנת לידה מדויקת ליעקב.",
+      "“Matka Jego” identifies Cyrl as Jakub’s mother. Neither the other two children nor her late husband are named here. New conflict: the 1819 marriage explicitly says both parents of Jakub were deceased; here Jakub himself identifies Cyrla as his mother and reports her death. The contradiction remains open; do not amend the death date or infer another mother.\n\n28 Dec 2026 — Rereading leaves24 March versus24 April (if Julian,6 May). 1819 marriage says both groom's parents deceased; this act says 'his mother'. Unresolved; precise death date or Jakub's birth year not established."
     ],
     "related": [
       "WA-9893-R353",
@@ -597,14 +600,15 @@ const RECORDS = [
     "withheld": true,
     "researchAssessment": {
       "delay": [
-        "כנראה יום אחד; יום הרישום משוער.",
-        "Likely one day; registration day tentative."
+        "יום24 לפטירה ויום25 לרישום לפי הקריאה, כ־20 שעות; החודש לא הוכרע (מרץ או אפריל).",
+        "Death on day24 and registration day25 as read, c20 hours; month unresolved (March or April)."
       ],
       "evidence": [
         "יעקב עצמו זיהה את המנוחה כאמו. זו עדות ישירה וחזקה יותר ממסורת מאוחרת ליחסי אם–בן; דף 353 מחזק את שם צירל ומוסיף את שם האב זלק. המסמך אינו נותן את שמות שני הילדים האחרים או הבעל המנוח. יעקב עצמו נוכח ודיווח על אמו, ולכן ההורות חזקה; גילו 40 היה מצביע על לידה סביב 1798–1799, בניגוד ל־1786 בדף 200 (כרך 1836–1841). שני המקורות נוצרו עשרות שנים לאחר לידתו ולכן גם נוכחותו אינה הופכת גיל מעוגל לשנת לידה מוכחת. סתירה חדשה: נישואי 1819 מציינים במפורש ששני הורי יעקב כבר אינם בחיים; כאן יעקב עצמו זיהה את צירלה כאמו ודיווח על מותה. הסתירה פתוחה, ואין לשנות את תאריך הפטירה או להסיק שהייתה אם נוספת.",
         "Jakub himself identified the deceased as his mother. This is firsthand evidence stronger than later tradition for the relationship; page 353 corroborates Cyrl and adds father Zelka. Neither the other two children nor the deceased husband is named here. Jakub himself attended and reported his mother, strengthening the relationship; age 40 implies birth about 1798–1799, contradicting 1786 on page 200 (volume 1836–1841). Both sources were created decades after his birth; his presence does not turn a rounded age into a proven birth year. New conflict: the 1819 marriage explicitly says both parents of Jakub were deceased; here Jakub himself identifies Cyrla as his mother and reports her death. The contradiction remains open; do not amend the death date or infer another mother."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1851-B17",
@@ -667,8 +671,7 @@ const RECORDS = [
       "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
-      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
     },
     "transcript": null,
     "relations": [
@@ -759,8 +762,7 @@ const RECORDS = [
       "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
-      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
     },
     "transcript": null,
     "relations": [
@@ -863,7 +865,8 @@ const RECORDS = [
         "הפטירה אומתה באותו יום לפי נוסח הרישום. דף 200 נותן ילד בן יעקב ודובריש משנת 1835, תואם לגיל 18. לידה 38/1855 מתייחסת לילד אחר, בן אברם, ואין סתירה בשם הזהה.",
         "Death was verified the same day according to the text. Register 200 lists a son of Jakub and Dobrys born in 1835, consistent with age 18. Birth 38/1855 concerns a different child, son of Abram; the matching name is not a contradiction."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1854-M10",
@@ -1012,8 +1015,7 @@ const RECORDS = [
       "FamilySearch · film 809428 (register; access may be limited)": "https://www.familysearch.org/search/film/007955592?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809428": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
-      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
     },
     "transcript": null,
     "relations": [
@@ -1229,7 +1231,8 @@ const RECORDS = [
         "שני מצהירים ורישום אימות הפטירה סמוך לאירוע; המקור חזק לפטירה ולבעל. דף 200 מחזק את הילדים ומוסיף את פטירת הודס וחנה קודם לכן; 10/1854 ו־5/1838 תומכות באופן חלקי בזיהוי רבקה. גיל המוות משוער, לא תעודת לידה. גיל דובריש 66 ב־1858 מתיישב עם לידה בקירוב 1791–1792 לעומת 1795 בדף 200, שתקופת הכיסוי 1836–1841 החלה כ־41 שנה אחרי השנה המיוחסת. אין כאן תאריך לידה מדויק או עדותה האישית בפטירה; יש לשמור את הפער.\n\n25.12.2026: תעודות 74/1822, 61/1824 ו־159/1824 מתעדות לידה משוערת של ראצה ב־5 ביוני 1822, פטירת זליג בן שלוש ב־8.4.1824, ולידת אייזיק בשם הכפול יעקב הייזיק ב־24.10.1824. מקור 61 מציין במפורש שזליג היה בן יעקב ודובריש.",
         "Two declarants and recorded verification close to the event make this strong for death and spouse. Page 200 corroborates children and the earlier deaths of Udes and Hana; 10/1854 and 5/1838 partly support Rywka’s identity. Death age is approximate, not a birth record. Dobrys’s age 66 in 1858 suggests about 1791–1792 versus 1795 in page 200, whose 1836–1841 volume began about 41 years after her indicated birth. No exact birth date or personal testimony at death is available; preserve the discrepancy.\n\n25 Dec 2026: Acts 74/1822, 61/1824 and 159/1824 record Race’s probable birth 5 June 1822, death of three-year-old Zelek 8 April 1824, and Eyzyk’s birth under the double name Jakob Heyzyk 24 October 1824. Act 61 expressly identifies Zelek as Jakub and Dobrys’s son."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1860-B78",
@@ -1311,7 +1314,8 @@ const RECORDS = [
         "האב הציג את בנם למחרת. דפים 353 ו־3 חוזרים על התאריך וההורים, ולכן חיזוק משמעותי. 63/1855 ו־391/1862 מחזקות את הזוג אך הגילים אינם עקביים; יש להעדיף תעודות לידה אם יימצאו לגיל ההורים.",
         "Father presented the child the next day. Pages 353 and 3 repeat date and parents, strong corroboration. Births 63/1855 and 391/1862 confirm the couple but disagree on ages; parental birth records would take priority."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1862-B391",
@@ -1539,8 +1543,7 @@ const RECORDS = [
       "FamilySearch · film 809430 (register; access may be limited)": "https://www.familysearch.org/search/film/007955594?cat=248378",
       "FamilySearch · catalogue 248378 · microfilm 809430": "https://www.familysearch.org/search/catalog/248378",
       "Szukaj w Archiwach · Łódź Jewish civil registers, 39/1568/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/73975",
-      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/",
-      "Geni · source abstract, four siblings": "https://www.geni.com/documents/view?doc_id=6000000229080302965"
+      "JRI-Poland · search index by name, year and act": "https://jri-poland.org/search/"
     },
     "transcript": null,
     "relations": [
@@ -1734,7 +1737,8 @@ const RECORDS = [
         "שני שמשי בית כנסת דיווחו למחרת והפקיד אימת את הפטירה. 386/1864 תואמת בשם ובהורים, ולכן תאריך הלידה המפורש בה עדיף על גיל שש המעוגל כאן. אין ראיה לסיבת המוות.",
         "Two synagogue attendants reported the next day and the registrar verified the death. Birth 386/1864 matches name and parents, so its explicit birth date takes priority over the rounded age six here. Cause of death is not established."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-9880-R200",
@@ -2977,7 +2981,8 @@ const RECORDS = [
         "כרטיס מנהלי מאוחר מאשש את האלמנות ואת שתי הבנות: 207/1915, 151/1915 ו־152/1915. תאריך פלה תואם בדיוק; אצל שרה לאה רק 1914 מפורשת. ייתכן שהכרטיס נשען על התעודות ולכן אינו אימות עצמאי ודאי. 440/1912 ו־667/1928 ודף 664 סותרים את תאריך ומקום לידת חנה דינה; עדיפות לנישואין שבהם נכחה ולשורה המתוקנת, בכפוף לאיתור תעודת לידה. אם הכרטיס הוכן סביב 1916, שנת לידת חנה דינה הרשומה בו (1890) נמסרה כ־26 שנה לאחר מכן, או הועתקה; אין ראיה מי מסר אותה. פלה ושרה לאה היו אז בערך בנות ארבע ושנתיים, ולכן נתוניהן קרובים יותר לאירוע, אך ייתכן שנלקחו מתעודות 151–152 שנרשמו בפברואר 1915. אין לראות בכרטיס מקור עצמאי אוטומטית.",
         "A later administrative card corroborates widowhood and both daughters: 207/1915, 151/1915 and 152/1915. Fela’s date matches exactly; only 1914 is explicit for Sara Lea. The card may derive from the acts, so independence is uncertain. Marriages 440/1912 and 667/1928 and page 664 conflict with Chana Dina’s birth details; prefer the first marriage she attended and corrected row pending birth record. If prepared circa 1916, Chana Dina’s recorded 1890 birth was reported about 26 years later or copied; the informant is unknown. Fela and Sara Lea were roughly four and two, so their information is closer to birth but may derive from acts 151–152 registered in February 1915. Do not automatically treat the card as independent."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-lodz-C333",
@@ -3060,7 +3065,8 @@ const RECORDS = [
         "22/1878 ו־247/1921 תומכות בזיהוי דוד יוסק לפי מקום מוצא, גיל ואב; 646/1921 מוסיפה את ברוך. כרטיס זה אינו מוכיח שהילדה שרה לאיה היא אשת יונאס טורנר: GENI נותן שנת 1903 לעומת 1900 בכרטיס. אין להעדיף אינדקס משפחתי או לכפות התאמה בלי תעודה. אם הכרטיס נערך סביב 1916, שנת לידתו של דוד יוסק (1858) קדמה לו בכ־58 שנה, ושנת 1900 של שרה לאיה בכ־16 שנה. אין ראיה שהנתונים נמסרו אישית או הועתקו. תעודת הלידה והנישואין עדיפות לפרטי יוסק; לגבי שרה לאיה חסרה תעודת לידה שתקשור אותה למשפחת טורנר.\n\n25.12.2026: נישואי 887/1919 מזהים שרה לאה בת דוד וביילה, ילידת קוז׳יגלובי בת 21. כרטיס זה (סביב 1916, ילידת 1900 בלודז׳) אינו תואם לגמרי; אין לאחד עד ראיה נוספת.",
         "Marriage acts 22/1878 and 247/1921 support Dawid Josek’s identification by origin, age and father; 646/1921 adds Baruch. The card does not prove the girl Sara Laja married Jonas Turner: GENI gives 1903 versus 1900 here. Do not prefer a family tree or force the match without a record. If compiled circa 1916, Dawid Josek’s recorded 1858 birth predates it by about 58 years, and Sara Laja’s 1900 by about 16. Whether directly reported or copied is unknown. Original birth and marriage acts take precedence for Josek; Sara Laja’s birth act is missing for establishing the Turner identification.\n\n25 Dec 2026: Marriage 887/1919 identifies Sura Laja daughter of Dawid and Bajla, born Koziegłowy aged 21. The circa-1916 card (1900 Łódź) conflicts; do not merge pending more evidence."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1878-M22",
@@ -3263,7 +3269,8 @@ const RECORDS = [
         "25.12.2026: תעודה 61/1824 מוכיחה שזליג בן השלוש היה בנם של יעקב ודובריש וגובסקי. הפטירה ב־8 באפריל, הרישום ב־9 באפריל, היום המופיע גם בספר. הוא אינו אביו של יעקב.",
         "25 Dec 2026: Act 61/1824 proves that three-year-old Zelek was the son of Jakub and Dobrys Wagowski. Death 8 April, recorded 9 April, the date also appearing in the book. He was not Jakub’s father."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-book-L207",
@@ -3333,7 +3340,8 @@ const RECORDS = [
         "עמ׳ 208 ממשיך את אותה הערה, אינו ראיה עצמאית. דף 200 מחזק את מקצוע החייט ובעלות הבית; פנקס הקהילות מוסיף הנהגה ב־1843. כיוון שהספר כותב 'ככל הנראה', אין להפוך את הזיהוי לוודאי או להעדיף אותו על מרשם מקורי.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
         "Page 208 continues the same note and is not independent. Register 200 supports tailoring and house ownership; Pinkas adds the 1843 leadership. The book says 'probably', so the identification must remain qualified and not override original registers.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-book-L208",
@@ -3400,7 +3408,8 @@ const RECORDS = [
         "המשך עמ׳ 207 ותלות במקור פרידמן. דף 200 מחזק את ההקשר של חייט ובעל בית. אין מידע חדש עצמאי על הורות או תאריך לידה; אין לקשור משפחת אנגל מן הסמיכות.\n\n25.12.2026: בתעודות 61/1824 ו־159/1824 יעקב החייט עצמו מופיע כבן 29 באפריל ובן 30 באוקטובר, שני דיווחים בני הזמן שתומכים בלידה סביב 1794–1795, מול 1786 במרשם המאוחר; תעודת 63/1855 מציינת חייט בשם יעקב בן 62, המתיישב עם טווח זה. שנת הלידה המדויקת נשארת לא מוכרעת.",
         "Continuation of page 207, dependent on Friedman. Register 200 corroborates tailoring and house ownership. No independent new evidence on parentage or birth date; adjacent Engel material does not establish kinship.\n\n25 Dec 2026: Original acts 61/1824 and 159/1824 record Jakub the tailor himself as aged 29 in April and 30 in October, supporting birth circa 1794–95 rather than 1786 in the later register. Act 63/1855 names a tailor Jakub aged 62, consistent with that range. Exact year remains unresolved."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1893-D1085",
@@ -3471,7 +3480,8 @@ const RECORDS = [
         "התוכן מתאר אימות פטירה סמוך לאירוע, אך מה שנמצא בידינו הוא תרגום אנגלי. 240/1891 ו־1880-MF מחזקות את הזוג; דף 200 מציין לידה 1832 מול גיל 66 (בערך 1827). אין להכריע בלי סריקת המקור ותעודת לידה.\n\n27.12.2026: עץ Geni מציין פטירה 14.12.1893, שהוא יום הרישום בתרגום הקיים; יום הפטירה בתרגום 12.12.1893. גיל 66 בפטירה מייצג לידה סביב 1827, אך האב דיווח בעצמו על ארבע לידות בגילים המתאימים לשנים 1831–32. המסמך ב־Geni אינו נגיש בהרשאות הצפייה הנוכחיות, ולכן טרם הושלם אימות מחדש של הסריקה. הסתירה נשמרה.",
         "The text reports verified death soon after the event, but the available item is an English translation. Death 240/1891 and marriage 1880-MF corroborate the couple; register 200 gives 1832 versus age 66 (about 1827). Resolve using the original and a birth act.\n\n27 Dec 2026: Geni lists death 14 Dec 1893, the registration date in our existing translation; death occurred 12 Dec 1893 according to that translation. Death age 66 corresponds to circa 1827, whereas four personal reports of his children's births give ages consistent with 1831–32. The Geni document is not accessible under the present viewing permissions; the scan has not been reverified. Conflict retained."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1891-D240",
@@ -3516,17 +3526,15 @@ const RECORDS = [
     ],
     "signatures": "✒",
     "notes": [
-      "גיל 66 אינו תואם לגיל בתעודות הילדים. וולף לייב כשם האב הוא הצעת זיהוי משפחתית בלבד.\n\n27.12.2026: נבדק תעתיק תעודת הפטירה המופיע ב-Geni, הזהה לתרגום שבאוסף. בתעודה נכתב ילידת לודז׳ אך עץ Geni מציין סטריקוב; מקור זה אינו תומך בסטריקוב. גיל 66 בפטירה מרמז 1824/25, ולעומת זאת גיליה בארבע תעודות הלידה של ילדיה מרמזים 1830–35. לא שונו מקום או שנת לידה בעץ עד מציאת תעודת לידה. הוספו קישורים לפרופיל ולתעתיק הציבורי.",
-      "Age 66 conflicts with ages in the children’s records. Wolf Lajb as father is a family suggestion only.\n\n27 Dec 2026: Inspected the public Geni translation of the death act, matching the archive translation. It identifies Łódź as birth town, while Geni lists Stryków; this text does not support Stryków. Death age 66 implies circa 1824/25; four children's birth acts suggest 1830–35. Birthplace and year remain unchanged in Geni until the birth act is located. Linked the profile and public translation."
+      "גיל 66 אינו תואם לגיל בתעודות הילדים. וולף לייב כשם האב הוא הצעת זיהוי משפחתית בלבד.\n\n27.12.2026: נבדק תעתיק תעודת הפטירה המופיע ב-Geni, הזהה לתרגום שבאוסף. בתעודה נכתב ילידת לודז׳ אך עץ Geni מציין סטריקוב; מקור זה אינו תומך בסטריקוב. גיל 66 בפטירה מרמז 1824/25, ולעומת זאת גיליה בארבע תעודות הלידה של ילדיה מרמזים 1830–35. לא שונו מקום או שנת לידה בעץ עד מציאת תעודת לידה. הוספו קישורים לפרופיל ולתעתיק הציבורי.\n\n28.12.2026 — צילום או מסמך שמקורו במדיה משפחתית אינו מוצג לציבור; ניתן לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות.",
+      "Age 66 conflicts with ages in the children’s records. Wolf Lajb as father is a family suggestion only.\n\n27 Dec 2026: Inspected the public Geni translation of the death act, matching the archive translation. It identifies Łódź as birth town, while Geni lists Stryków; this text does not support Stryków. Death age 66 implies circa 1824/25; four children's birth acts suggest 1830–35. Birthplace and year remain unchanged in Geni until the birth act is located. Linked the profile and public translation.\n\n28 Dec 2026 — Family-media source not publicly exposed here; contact Aviv Matsa to enquire about access, subject to rights."
     ],
     "related": [
       "WA-1851-B17",
       "WA-1893-D1085",
       "WA-1880-MF"
     ],
-    "links": {
-      "Geni · existing public translation (not original scan)": "https://www.geni.com/documents/view?doc_id=6000000152792157848"
-    },
+    "links": {},
     "transcript": null,
     "researchAssessment": {
       "delay": [
@@ -3537,7 +3545,8 @@ const RECORDS = [
         "תרגום בלבד, אף שהטקסט מציין אימות פטירה למחרת. 1085/1893 ו־1880-MF מחזקות את הזוג, ולידות 17/1851, 110/1852, 38/1855 ו־128/1865 את שם הנעורים. גיל הפטירה סותר את הגילים הקודמים; הם קרובים יותר ללידה אך גם משוערים. צריך מקור לידה.\n\n27.12.2026: נבדק תעתיק תעודת הפטירה המופיע ב-Geni, הזהה לתרגום שבאוסף. בתעודה נכתב ילידת לודז׳ אך עץ Geni מציין סטריקוב; מקור זה אינו תומך בסטריקוב. גיל 66 בפטירה מרמז 1824/25, ולעומת זאת גיליה בארבע תעודות הלידה של ילדיה מרמזים 1830–35. לא שונו מקום או שנת לידה בעץ עד מציאת תעודת לידה. הוספו קישורים לפרופיל ולתעתיק הציבורי.",
         "Translation only, although the text reports verification the next day. Death 1085/1893 and marriage 1880-MF corroborate the couple; births 17/1851, 110/1852, 38/1855 and 128/1865 support the maiden name. Death age conflicts with earlier ages, which are closer to birth but still estimates. A birth source is needed.\n\n27 Dec 2026: Inspected the public Geni translation of the death act, matching the archive translation. It identifies Łódź as birth town, while Geni lists Stryków; this text does not support Stryków. Death age 66 implies circa 1824/25; four children's birth acts suggest 1830–35. Birthplace and year remain unchanged in Geni until the birth act is located. Linked the profile and public translation."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1880-MF",
@@ -3594,8 +3603,8 @@ const RECORDS = [
     ],
     "signatures": "F. Koch · M. Blachmann · Mayzel · M[?]",
     "notes": [
-      "מספר התעודה חסר. שמות האם, הורי החתן ותאריכי ההכרזות מסופקים בתרגום.",
-      "Act number missing. The translation leaves doubts over the mother, groom’s parents and banns."
+      "מספר התעודה חסר. שמות האם, הורי החתן ותאריכי ההכרזות מסופקים בתרגום.\n\n28.12.2026 — צילום או מסמך שמקורו במדיה משפחתית אינו מוצג לציבור; ניתן לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות.",
+      "Act number missing. The translation leaves doubts over the mother, groom’s parents and banns.\n\n28 Dec 2026 — Family-media source not publicly exposed here; contact Aviv Matsa to enquire about access, subject to rights."
     ],
     "related": [
       "WA-1893-D1085",
@@ -3706,7 +3715,8 @@ const RECORDS = [
         "רשימת שילוח מנהלית מוסיפה פרטי פיילה ורגינה טוביאש; 443/1911 מספקת הקשר משפחתי אך הרשימה אינה מוכיחה הורות. השם פוזנרסון מתיישב עם 667/1928, אך 1895 סותר את 1886 בדף 664 ונישואי 440, ואת 1890 בכרטיס מפקד 224 (סביב 1916, תיארוך משוער). אין להעדיף גיל ברשימה מנהלית על מסמכים מוקדמים או לזהות את האישה בוודאות; פיילה טוביאש אינה פלה פרל.\n\n27.12.2026 — חיזוק עצמאי ליעד רוונסבריק: מאמרה המחקרי של יהודית בובר אגסי (עמ׳ 112) מתאר שילוח ישיר מלודז׳ לרוונסבריק ב־22.10.1944. ביוגרפיה של אתר ההנצחה הרשמי בברלין על בלונה וייצמן מאשרת שילוח מלודז׳ למחנה באותו היום. אתר ההנצחה השוודי Eternal Echoes מציג גם חומר רשימתי מאותו תאריך בתיעוד טוביה ראווט. המקורות מחזקים את זיהוי היעד בקטלוג יד ושם, אך עדיין לא הושוו מספר הרשימה והעמוד בפועל. אין להסיק מהם גורל אישי לחנה, רגינה או פלה.",
         "Administrative transport list adds details on Feila and Regina Tobiasz; marriage 443/1911 provides family context but does not prove parentage. Posnersohn fits 667/1928, but 1895 conflicts with 1886 on page 664 and marriage 440, and 1890 on census card 224 (circa 1916, estimated). Do not prefer late administrative birth data over earlier records or treat identity as certain; Feila Tobiasz is distinct from Fela Perel.\n\n27 Dec 2026 — independent corroboration of Ravensbrück as destination: Judith Buber Agassi's research article (p.112) describes a direct Łódź–Ravensbrück transport on 22 Oct 1944. The Berlin Holocaust Memorial biography of Bluna Weitzmann also documents deportation from Łódź to that camp on the same day. The Swedish memorial project Eternal Echoes presents list material from that date in Tobias Rawet's documentation. These sources strengthen Yad Vashem's destination attribution, but list number and page have not been matched directly. They establish no individual fate for Hanna, Regina or Fela."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1912-M440",
@@ -3835,7 +3845,16 @@ const RECORDS = [
         "מקוריות גבוהה: תעודות 438–439 נרשמו ב־11.6.1912, ו־440–443 ב־12.6.1912, בפנקס הרציף. הרב שערך את הטקס דיווח למחרת; שני בני הזוג חתמו ואב החתן הסכים בנוכחותו. 207/1915 מחזקת זוגיות, הורים, גיל וסטטוס; 151–152 ו־667/1928 מוסיפות ילדים ונישואין שניים. לגבי מקום לידתו של משה, קוז׳יגלובי כאן עדיפה על לודז׳ בפטירה שבה הוא לא יכול היה להעיד. לגבי חנה דינה, לוטומיירסק כאן וב־667 ודף 664 עדיפים על כרטיס מפקד 224 (סביב 1916, תיארוך משוער), עד איתור תעודת לידה. ברוך ב־646/1921 חולק אותם הורים.\n\nהקשר היסטורי (25.12.2026, בדיקת 436–445): לפחות חמש חופות נערכו ב־11.6.1912 בשעה 18:00, כולל חופה זו וארבע נוספות בתעודות 441, 442, 443 ו־445; עם אותו רב ואותם עדים. כולן נרשמו למחרת, 12.6. תעודה 444 נרשמה גם ב־12.6 אך החופה שלה נערכה ב־7.6. אין ראיה לקרבה בין הזוגות או לטקס משותף.\n\n25.12.2026: 887/1919 מאמתת ששרה לאה טורנר אחות מלאה של משה.",
         "High authenticity: acts 438–439 were registered on 11 June and 440–443 on 12 June 1912 in sequence. The officiating rabbi reported the next day; both spouses signed and the groom’s father consented. Death 207/1915 confirms marriage, parents, age and status; births 151–152 and marriage 667/1928 add children and remarriage. Prefer Koziegłowy here over Łódź in the death act, where Moshe could not speak. For Chana Dina prefer Lutomiersk here, in 667 and page 664 over census card 224 (circa 1916, estimated) pending her birth act. Baruch in 646/1921 shares his parents.\n\nHistorical context (25 Dec 2026, review of acts 436–445): at least five weddings were recorded for 11 June 1912 at 6 p.m., including this one and four others in acts 441, 442, 443 and 445, with the same rabbi and witnesses. All were registered the next day, 12 June. Act 444 was also registered on 12 June, but its wedding took place on 7 June. No evidence of kinship among those couples or of a joint ceremony.\n\n25 Dec 2026: 887/1919 establishes Sara Laja Torner as Moshe's full sister."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=440-441.jpg&sy=1912ba",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1928-M667",
@@ -3967,7 +3986,16 @@ const RECORDS = [
         "רישום מאוחר של טקס 1926; תאריך ההסכם 1416 מצוין במסמך אך המקור הנוטריוני טרם אומת. 440/1912, 207/1915 ודף 664 מחזקים את זהות חנה דינה ואלמנותה. 341/1926 עדיין נוקבת בשם פרל, אך זה לפני הרישום האזרחי ואינו סותר טקס דתי. לוטומיירסק תואמת לנישואיה הראשונים וסותרת כרטיס מפקד 224 (סביב 1916, תיארוך משוער). עדיפות ל־440 שבה חתמה בעצמה; 667 מוסיפה מידע ואינה עדות עצמאית לתאריך הלידה.\n\nהקשר היסטורי (25.12.2026): תעודות סמוכות בפנקס 1928 אינן בהכרח מתייחסות לחופות בערב 14.4.1926. נדרשת בדיקה ייעודית של ספרי נישואין מ־1926 לפי תאריך הטקס; טרם אומתה חופה נוספת באותו הערב.\n\nדפי עד של משה פוזנרסון מזהים את אביו חיים מרדכי ואת דודותיו גננדל וטובה כבני יוסף נפתלי ודבורה, אותם שמות הרשומים בנישואי שלמה. זהו חיזוק משמעותי לענף אחים, לא הוכחה שהם אחים מלאים. בדף העד 385866 על הסבתא ניתנים הורים ושם נעורים אחרים מתעודה 3306; נדרשות לידה ונישואין. אין להחליף את המידע המקורי או למזג נשים.\n\n27.12.2026 — נמצאה תעודת הפטירה המקורית 288/1925 של אשתו הראשונה, מרים מאשה לבית רוזנברג. נפטרה 4.3.1925 בלילה בלודז׳ בת 39, ילידת זגייז׳, בת לייבה ורוז׳ה (קריאה מסויגת); הותירה אלמן שלמה פוזנרסון. זוהי ראיה בלתי תלויה לאלמנותו לפני טקס 14.4.1926.",
         "Late registration of the 1926 ceremony; agreement 1416 is cited but its original is not verified. Marriage 440/1912, death 207/1915 and page 664 establish Chana Dina’s identity and widowhood. Notice 341/1926 still uses Perel, before civil registration, not a contradiction of the religious ceremony. Lutomiersk agrees with her first marriage and conflicts with census card 224 (circa 1916, estimated). Prefer act 440, which she signed; 667 adds information but is not independent birth evidence.\n\nHistorical context (25 Dec 2026): acts adjacent in the 1928 register do not necessarily concern weddings on the evening of 14 April 1926. A date-specific review of the 1926 marriage registers remains necessary; other weddings that evening have not yet been verified.\n\nMoshe Posnersohn’s testimony identifies father Chaim Mordchai and aunts Genendel and Tauba as children of Yosef Naftali and Dvora, same names in Szlama’s marriage. Strong sibling-branch hypothesis, not proof of full siblings. Grandmother’s form 385866 names different parents and maiden surname than original act 3306. Civil birth/marriage records needed; do not replace primary details or merge women.\n\n27 Dec 2026 — located original death act 288/1925 of his first wife Marjem Masza née Rozenberg: died 4 March 1925 at night in Łódź, aged 39, born Zgierz, daughter of Lejba and Róża/Roja (tentative reading), left widower Szlama Poznerson. Independent record confirms widowhood before his 14 April 1926 marriage."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=666-667.jpg&sy=1928bb",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1915-B151",
@@ -4072,7 +4100,16 @@ const RECORDS = [
         "מקוריות גבוהה מאוד: תעודות 146–160 ברצף נרשמו ב־14.2.1915; הרישומים הסמוכים 10, 11, 12 ו־15, 16, 18 בפברואר 1915 מאמתים את מקומה. האם הציגה את הילדה וחתמה; 152 נרשמה איתה באותה שעה, ו־207 מעידה על פטירת האב 16 ימים לפני הרישום. כרטיס מפקד 224 (סביב 1916, תיארוך משוער) מחזק את שנת 1914 בלבד (ייתכן שהועתק). העדות האישית המאוחרת 15.7.1915 נשמרת אך אינה מתיישבת עם הצגת הילדה בפברואר; 16.7.1914 עדיף כתאריך מתועד, יום אחד נותר אפשרי לטעות. אין הוכחה לכוונת דיווח שגוי.",
         "Very high authenticity: acts 146–160 were registered on 14 February 1915; surrounding dates 10, 11, 12 and 15, 16, 18 February place it in sequence. Mother presented the child and signed; act 152 was registered in the same session and 207 confirms father’s death 16 days before registration. Census card 224 (circa 1916, estimated) supports only 1914 (possibly copied). Later personal testimony of 15 July 1915 is preserved but incompatible with presentation in February. Prefer 16 July 1914 as documented, with a possible one-day error. There is no evidence of intentional misreporting."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1915-D207",
@@ -4160,7 +4197,17 @@ const RECORDS = [
         "מקוריות גבוהה: תעודות 203–214 באותו פנקס נושאות 31.1.1915 וחתימות דומות. הרב ושני עדים דיווחו לאחר יומיים והרשם מציין אימות פטירה. 440/1912 מחזקת את זהות משה: גיל 20 מול 23, אותו עד אברהם הבר בן 62 מול 65, אותם הורים ואישה. 151–152 ו־667/1928 מחזקות את האלמנות. מקום הלידה לודז׳ סותר את קוז׳יגלובי ב־440; שם עדיף לדיווח על מקום הלידה משום שמשה נכח וחתם. אין תיעוד סיבת המוות.",
         "High authenticity: acts 203–214 in the same register bear 31 January 1915 and similar signatures. Rabbi and two witnesses reported two days later; the registrar records verification. Marriage 440/1912 confirms identity: age 20 vs 23, witness Abram Heber 62 vs 65, same parents and wife. Births 151–152 and marriage 667/1928 confirm widowhood. Łódź birthplace conflicts with Koziegłowy in 440; prefer the marriage for birthplace because Moshe attended and signed. Cause of death not recorded."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0207-0210.jpg&sy=1915ca",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ],
+    "relations": []
   },
   {
     "id": "WA-1915-B152",
@@ -4261,7 +4308,16 @@ const RECORDS = [
         "מקוריות גבוהה מאוד, באותה ישיבה כמו 151, עם האם החתומה והעדים המשותפים. גם ברישומים סמוכים נרשמו אחים יחד שנים לאחר לידתם. כרטיס מפקד 224 (סביב 1916, תיארוך משוער) חוזר על 16.12.1912, ייתכן מתוך התעודה. 440/1912 ו־207/1915 מחזקות את ההורים ואת האלמנות. האם היא מקור ראשון אף שהדיווח מאוחר, ולכן עדיף על מסורת מאוחרת; אין לזהות את פלה עם פיילה טוביאש ברשימה 111.",
         "Very high authenticity, same session as 151 with mother signing and the same witnesses. Nearby records also register siblings together years after birth. Census card 224 (circa 1916, estimated) repeats 16 December 1912, possibly copied. Marriage 440/1912 and death 207/1915 corroborate parents and widowhood. The mother is a firsthand source despite delay, so preferable to later tradition; Fela is not Feila Tobiasz on list 111."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=0151-0154.jpg&sy=1915aa",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1925-M539",
@@ -4350,7 +4406,16 @@ const RECORDS = [
         "תעודת מקור שדווחה כעבור שמונה ימים. החתן והכלה חתומים, והעד יצחק אייזיק טוביאש חתם. התאמת שמו המלא לאיש שנשא את לאה (443/1911) היא חזקה אך מסויגת. שמות ההורים מתאימים לפנקס 664–665.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 534–543): לפחות שלוש חופות נערכו בערב 7.7.1925, שתיים נוספות על נישואי הלנה ויוסף. תעודה 543 מציינת 20:00, 541 מציינת 21:00 ו־539 מציינת 23:00. לא הוכח קשר משפחתי לזוגות הנוספים; אין להסיק שמדובר בטקס משותף. עד החופה יצחק אייזיק טוביאש, כנראה גיסה של הלנה (443/1911), חתם I Tobiasz.",
         "Original act registered eight days after wedding; both spouses and witness Icek Ajzyk Tobiasz signed. His full name strongly matches Laja's husband in 443/1911, cautiously identified. Parents match pages 664–665.\n\nHistorical context (25 Dec 2026, review of acts 534–543): at least three weddings occurred on 7 July 1925, two besides Helena and Józef’s. Act 543 states 8 p.m., 541 states 9 p.m. and 539 states 11 p.m. Kinship with the other couples and a joint ceremony are not established. The witness Icek Ajzyk Tobiasz, likely Helena’s brother-in-law (443/1911), signed I Tobiasz."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=538-539.jpg&sy=1925ba",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1913-D84",
@@ -4552,7 +4617,16 @@ const RECORDS = [
         "הרב שערך את הטקס דיווח למחרת והמשתתפים חתמו. דף 664 מאשר את הבעל ומוסיף העברה לראווה ב־1925, לא את מועד החתונה. לוטומיירסק בתעודה עדיפה על לודז׳ במרשם לגבי הכלה שנכחה. 151–152 מציינות עד טוביאש עם אותם ראשי תיבות אך גיל 29 מול 23 ב־1911; זיהוי סביר, לא מוכח. רשימת 111 אינה מוכיחה שרגינה ופיילה הן בנותיהם.\n\nהקשר היסטורי (25.12.2026, בדיקת תעודות 438–447): לפחות שש חופות נערכו בערב 29.5.1911, חמש מהן נוספות על חופת לאה ויצחק אייזיק. תעודות 438, 439, 440 ו־441 מציינות 18:00; 442 ו־443 מציינות 19:00. כולן נרשמו למחרת, עם הרב גבריאל סגל והעדים אברהם הבר ויעקב מאיר טייך. בתעודה 440 נזכרת אם החתן המנוחה סורה לאה לבית פרל; קשר למשפחה טרם הוכח. 539/1925 מזכירה עד בשם יצחק אייזיק טוביאש, כנראה אותו אדם. שעות ועדים זהים הם הקשר היסטורי, לא ראיה לחגיגה משותפת או לקרבה.\n\nהמפתח הנוטריוני (3638) מאשש את קיום הרישום הנפרד, אך אינו מוסיף פרטי לידה או הורים.\n\nנמצאו תעודות לידה מקוריות 81 ו־82/1884 בראווה של אחיות החתן שיינדל בלימה (לידה 16.3.1882) ואידס איידלה (15.11.1884). האב בנימין משה ורבקה לבית ולד מופיעים בשתיהן; זהו אימות בלתי תלוי להורים. שתי הלידות הוצהרו יחד ב־20.12.1884.",
         "Officiating rabbi reported next day and participants signed. Page 664 corroborates husband and adds the 1925 move to Rawa, not the wedding date. Prefer Lutomiersk in the act over Łódź in the register for the attending bride. Births 151–152 name a witness with matching Tobiasz initials, but age 29 versus 23 in 1911; plausible, not proven. List 111 does not prove Regina and Feila are their daughters.\n\nHistorical context (25 Dec 2026, review of acts 438–447): at least six weddings took place on 29 May 1911, five besides Laja and Icek Ajzyk’s. Acts 438, 439, 440 and 441 state 6 p.m.; 442 and 443 state 7 p.m. All were registered the next day with Rabbi Gavriil Segal and witnesses Abram Heber and Jakov Majer Tajch. Act 440 names the groom’s late mother Sura Laja née Perel; her relationship is unproven. Act 539/1925 names witness Icek Ajzyk Tobiasz, likely the same man. Identical hours and witnesses supply historical context, not proof of a joint celebration or kinship.\n\nThe notarial index (3638) corroborates a separate deed entry but adds no birth or parental data.\n\nOriginal Rawa birth acts 81 and 82/1884 for groom’s sisters Scheindel Blima (16 Mar 1882) and Idess Aidla (15 Nov 1884) name Benjamin Moszek and Rywka née Wald in both. Independent confirmation of parents; births registered together 20 Dec 1884."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1926-P230",
@@ -4625,7 +4699,8 @@ const RECORDS = [
         "26.12.2026: אותר מפתח חוזה השותפות 423/1921, המזכיר את אותו דוד יוסף פרל ואברהם איצק שולמייסטר, ובנוסף חנה פרל (אפשר שזו חנה דינה). הוא מוכיח קשר עסקי כבר ב־1921, ולא רק ב־1926. תוכן החוזה המלא טרם אותר.\n\nהודעת פירוק עוסקת בפעולה משפטית קודמת, לא בעסק שנסגר בהכרח. 231 מתעדת שותפות חדשה ו־341 ו־67/1927 מחזקות את ההמשכיות לפי שמות וסחורה. הכתובת כאן מסופקת; אין להעדיף OCR על הנוטריון או מרשם המסחר המקורי.",
         "26 Dec 2026: partnership deed index 423/1921 names the same Dawid Józef Perel and Abram Icek Szulmeister as well as Chana Perel (possibly Chana Dina). It documents their business connection by 1921, not only in 1926. The complete deed has not been located.\n\nThe notice reports a previous legal dissolution, not necessarily business closure. Act 231 reports a new partnership; notices 341 and 67/1927 support continuity by names and merchandise. Address here is uncertain; prefer notarial or commercial-register originals over OCR."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1926-P231",
@@ -4665,8 +4740,8 @@ const RECORDS = [
     ],
     "signatures": null,
     "notes": [
-      "26.12.2026: אותר מפתח חוזה השותפות 423/1921, המזכיר את אותו דוד יוסף פרל ואברהם איצק שולמייסטר, ובנוסף חנה פרל (אפשר שזו חנה דינה). הוא מוכיח קשר עסקי כבר ב־1921, ולא רק ב־1926. תוכן החוזה המלא טרם אותר.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nהשם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.\n\nעדכון 25.12.2026: השערה חזקה: דפי העד של דבורה שולמייסטר לבית פרל ובעלה אברהם מחברים את השמות למשפחת דוד יוסק. סביר שאברהם איצק השותף העסקי היה חתנו של דוד יוסק, אך יש לאמת זאת בתעודת נישואין או במסמך עם שמו המלא והזוגיות. כתובת פולנוצנה 5 היא כתובת העסק, לא בהכרח כתובת מגוריהם המאוחרת.\n\nעדכון 19:40: המשפחה אישרה שהשותף אברהם איצק שולמייסטר היה חתנו של דוד יוסק, בעלה של דבורה פרל. החיזוק המשפחתי מצטרף לדפי העד; תעודת נישואין מקורית עדיין חסרה.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: רשימת הגטו 15779973 נותנת תאריך פטירה 16.7.1942. תעודת לידה 392/1882 מזהה מועמד חזק לאברהם איצק, יליד 24.11.1882 בטומשוב, בן לייב בר ומלכה ציוויה לבית פרידלנד (קריאה מסויגת).\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\nרישום מסחרי נוסף 12003/A ב־Obwieszczenia Publiczne 42a, עמוד 10, מציין אברהם איצק שולמייסטר, מסחר במטפחות ובממחטות, עסק מאז 1927 ב־Nowomiejska 3 ומגורים ב־Północna 5, הכתובת הרשומה גם אצל דוד יוסק. ראיה לקשר הדוק, לא לייחוס ביולוגי. תאריך הפרסום המדויק טרם אומת.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n26.12.2026, סבב 3: נמצאו שלושה כיווני חיפוש חדשים באותה כתובת מסחרית, פולנוצנה 5: מודעת Republika מ־1924 לגיוס תופרות מטעם G. Szulmajster i Rasz; מודעת Ilustrowana Republika מס׳ 209 בשנת 1932 על אובדן חמישה שטרות של חברת האחים שולמייסטר; הודעה רשמית מס׳ 72a, 1933, רישום 20241/A על סגירת עסק של טוביה שולמייסטר בפולנוצנה 5. ב־12.7.1939 הודעת Głos Poranny מציינת את טוביה וטייבל/ישראל שולמייסטר ב־Nowomiejska 26 בהקשר מכירת מיטלטלין לתשלום חובות. השמות, הכתובת והעיסוק בטקסטיל הם כיוון חיפוש, לא ראיה שאחד מהם אח או בן של אברהם איצק. נשארו בהערות ולא הוספנו אנשים לעץ. פרסום רשמי 1922 על דרכון גרמני שאבד לאברם שולמייסטר הוא מועמד נוסף, אך חסר שם כפול או כתובת.",
-      "26 Dec 2026: partnership deed index 423/1921 names the same Dawid Józef Perel and Abram Icek Szulmeister as well as Chana Perel (possibly Chana Dina). It documents their business connection by 1921, not only in 1926. The complete deed has not been located.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nFull name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text.\n\nUpdate 25 Dec 2026: Strong hypothesis: the Pages of Testimony of Dwora Szulmajster née Perel and husband Abraham connect the names to Dawid Josek's family. The business partner Abram Icek was likely Dawid Josek's son-in-law, pending a marriage act or another document with full name and spouse. 5 Północna is the business address, not necessarily their later residence.\n\nUpdate 19:40: the family confirmed that business partner Abram Icek Szulmeister was Dawid Josek’s son-in-law, Dwora Perel’s husband. Family corroboration joins the Pages of Testimony; the original marriage act is still missing.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Ghetto list 15779973 gives death 16 July 1942. Birth act 392/1882 identifies a strong candidate: Abram Icek, born 24 Nov 1882 Tomaszów, son of Lejb Ber and Malka Cywia née Frydland (tentative).\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\nAdditional trade notice 12003/A in Obwieszczenia Publiczne 42a, page 10, lists Abram Icek Szulmajster, scarves and handkerchiefs, business since 1927 at Nowomiejska 3 and residence at Północna 5, also recorded for Dawid Josek. Evidence of close affiliation, not biological descent. Exact publication date remains unverified.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n26 Dec 2026, round 3: three new leads at the same business address, 5 Północna: a 1924 Republika advertisement seeking seamstresses for G. Szulmajster i Rasz; 1932 Ilustrowana Republika issue 209 notice of five lost bills of exchange for the Szulmajster brothers' firm; 1933 official notice 72a, entry 20241/A, terminating Towie Szulmajster’s firm at 5 Północna. On 12 Jul 1939 Głos Poranny named Tovia and Tajwel alias Israel Szulmajster at 26 Nowomiejska in a notice of sale of movable property for debts. Surnames, address and textile trade are research leads, not proof of relationship to Abram Icek. No individuals added to the tree. An additional 1922 official notice for Abram Szulmajster’s lost German passport lacks a double name or address."
+      "26.12.2026: אותר מפתח חוזה השותפות 423/1921, המזכיר את אותו דוד יוסף פרל ואברהם איצק שולמייסטר, ובנוסף חנה פרל (אפשר שזו חנה דינה). הוא מוכיח קשר עסקי כבר ב־1921, ולא רק ב־1926. תוכן החוזה המלא טרם אותר.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nהשם המלא והכתובת מחזקים את הזיהוי. חנה דינה אינה נמנית עם השותפים הרשומים. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.\n\nעדכון 25.12.2026: השערה חזקה: דפי העד של דבורה שולמייסטר לבית פרל ובעלה אברהם מחברים את השמות למשפחת דוד יוסק. סביר שאברהם איצק השותף העסקי היה חתנו של דוד יוסק, אך יש לאמת זאת בתעודת נישואין או במסמך עם שמו המלא והזוגיות. כתובת פולנוצנה 5 היא כתובת העסק, לא בהכרח כתובת מגוריהם המאוחרת.\n\nעדכון 19:40: המשפחה אישרה שהשותף אברהם איצק שולמייסטר היה חתנו של דוד יוסק, בעלה של דבורה פרל. החיזוק המשפחתי מצטרף לדפי העד; תעודת נישואין מקורית עדיין חסרה.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: רשימת הגטו 15779973 נותנת תאריך פטירה 16.7.1942. תעודת לידה 392/1882 מזהה מועמד חזק לאברהם איצק, יליד 24.11.1882 בטומשוב, בן לייב בר ומלכה ציוויה לבית פרידלנד (קריאה מסויגת).\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\nרישום מסחרי נוסף 12003/A ב־Obwieszczenia Publiczne 42a, עמוד 10, מציין אברהם איצק שולמייסטר, מסחר במטפחות ובממחטות, עסק מאז 1927 ב־Nowomiejska 3 ומגורים ב־Północna 5, הכתובת הרשומה גם אצל דוד יוסק. ראיה לקשר הדוק, לא לייחוס ביולוגי. תאריך הפרסום המדויק טרם אומת.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n26.12.2026, סבב 3: נמצאו שלושה כיווני חיפוש חדשים באותה כתובת מסחרית, פולנוצנה 5: מודעת Republika מ־1924 לגיוס תופרות מטעם G. Szulmajster i Rasz; מודעת Ilustrowana Republika מס׳ 209 בשנת 1932 על אובדן חמישה שטרות של חברת האחים שולמייסטר; הודעה רשמית מס׳ 72a, 1933, רישום 20241/A על סגירת עסק של טוביה שולמייסטר בפולנוצנה 5. ב־12.7.1939 הודעת Głos Poranny מציינת את טוביה וטייבל/ישראל שולמייסטר ב־Nowomiejska 26 בהקשר מכירת מיטלטלין לתשלום חובות. השמות, הכתובת והעיסוק בטקסטיל הם כיוון חיפוש, לא ראיה שאחד מהם אח או בן של אברהם איצק. נשארו בהערות ולא הוספנו אנשים לעץ. פרסום רשמי 1922 על דרכון גרמני שאבד לאברם שולמייסטר הוא מועמד נוסף, אך חסר שם כפול או כתובת.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026: partnership deed index 423/1921 names the same Dawid Józef Perel and Abram Icek Szulmeister as well as Chana Perel (possibly Chana Dina). It documents their business connection by 1921, not only in 1926. The complete deed has not been located.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nFull name and address strongly support the match. Chana Dina is not listed among the partners. Compared using the supplied clipping and indexed text.\n\nUpdate 25 Dec 2026: Strong hypothesis: the Pages of Testimony of Dwora Szulmajster née Perel and husband Abraham connect the names to Dawid Josek's family. The business partner Abram Icek was likely Dawid Josek's son-in-law, pending a marriage act or another document with full name and spouse. 5 Północna is the business address, not necessarily their later residence.\n\nUpdate 19:40: the family confirmed that business partner Abram Icek Szulmeister was Dawid Josek’s son-in-law, Dwora Perel’s husband. Family corroboration joins the Pages of Testimony; the original marriage act is still missing.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Ghetto list 15779973 gives death 16 July 1942. Birth act 392/1882 identifies a strong candidate: Abram Icek, born 24 Nov 1882 Tomaszów, son of Lejb Ber and Malka Cywia née Frydland (tentative).\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\nAdditional trade notice 12003/A in Obwieszczenia Publiczne 42a, page 10, lists Abram Icek Szulmajster, scarves and handkerchiefs, business since 1927 at Nowomiejska 3 and residence at Północna 5, also recorded for Dawid Josek. Evidence of close affiliation, not biological descent. Exact publication date remains unverified.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n26 Dec 2026, round 3: three new leads at the same business address, 5 Północna: a 1924 Republika advertisement seeking seamstresses for G. Szulmajster i Rasz; 1932 Ilustrowana Republika issue 209 notice of five lost bills of exchange for the Szulmajster brothers' firm; 1933 official notice 72a, entry 20241/A, terminating Towie Szulmajster’s firm at 5 Północna. On 12 Jul 1939 Głos Poranny named Tovia and Tajwel alias Israel Szulmajster at 26 Nowomiejska in a notice of sale of movable property for debts. Surnames, address and textile trade are research leads, not proof of relationship to Abram Icek. No individuals added to the tree. An additional 1922 official notice for Abram Szulmajster’s lost German passport lacks a double name or address.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -4717,7 +4792,8 @@ const RECORDS = [
         "26.12.2026: אותר מפתח חוזה השותפות 423/1921, המזכיר את אותו דוד יוסף פרל ואברהם איצק שולמייסטר, ובנוסף חנה פרל (אפשר שזו חנה דינה). הוא מוכיח קשר עסקי כבר ב־1921, ולא רק ב־1926. תוכן החוזה המלא טרם אותר.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nהודעה רשמית שמוסיפה את שמות השותפים והכתובת, לעומת ראשי תיבות בלבד במודעות. 230 מוסיפה פירוק קודם; 341 ו־67/1927 מאששות שם וענף, וכרטיסי מפקד 224 ו־333 (סביב 1916, תיארוך משוער) נותנים הקשר. אין הוכחה שחנה דינה הייתה שותפה או שדוד הוא בהכרח האב; מסמכי רישום עסקי עדיפים לכך.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n26.12.2026, סבב 3: נמצאו שלושה כיווני חיפוש חדשים באותה כתובת מסחרית, פולנוצנה 5: מודעת Republika מ־1924 לגיוס תופרות מטעם G. Szulmajster i Rasz; מודעת Ilustrowana Republika מס׳ 209 בשנת 1932 על אובדן חמישה שטרות של חברת האחים שולמייסטר; הודעה רשמית מס׳ 72a, 1933, רישום 20241/A על סגירת עסק של טוביה שולמייסטר בפולנוצנה 5. ב־12.7.1939 הודעת Głos Poranny מציינת את טוביה וטייבל/ישראל שולמייסטר ב־Nowomiejska 26 בהקשר מכירת מיטלטלין לתשלום חובות. השמות, הכתובת והעיסוק בטקסטיל הם כיוון חיפוש, לא ראיה שאחד מהם אח או בן של אברהם איצק. נשארו בהערות ולא הוספנו אנשים לעץ. פרסום רשמי 1922 על דרכון גרמני שאבד לאברם שולמייסטר הוא מועמד נוסף, אך חסר שם כפול או כתובת.",
         "26 Dec 2026: partnership deed index 423/1921 names the same Dawid Józef Perel and Abram Icek Szulmeister as well as Chana Perel (possibly Chana Dina). It documents their business connection by 1921, not only in 1926. The complete deed has not been located.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nOfficial notice adds named partners and address, unlike initials in advertisements. Notice 230 adds a prior dissolution; 341 and 67/1927 support name and trade, census cards 224 and 333 (circa 1916, estimated) give context. Neither Chana Dina’s partnership nor Dawid’s identity as the father is proven; original business filings take priority.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n26 Dec 2026, round 3: three new leads at the same business address, 5 Północna: a 1924 Republika advertisement seeking seamstresses for G. Szulmajster i Rasz; 1932 Ilustrowana Republika issue 209 notice of five lost bills of exchange for the Szulmajster brothers' firm; 1933 official notice 72a, entry 20241/A, terminating Towie Szulmajster’s firm at 5 Północna. On 12 Jul 1939 Głos Poranny named Tovia and Tajwel alias Israel Szulmajster at 26 Nowomiejska in a notice of sale of movable property for debts. Surnames, address and textile trade are research leads, not proof of relationship to Abram Icek. No individuals added to the tree. An additional 1922 official notice for Abram Szulmajster’s lost German passport lacks a double name or address."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1926-P341",
@@ -4797,7 +4873,8 @@ const RECORDS = [
         "כרטיס מפקד 224 (סביב 1916, תיארוך משוער) מחזק את השם והכתובת; 231 מתעדת את העסק ו־667 את הנישואין הדתיים לפני הרישום האזרחי. השימוש בשם פרל אינו סתירה לטקס 1926. הודעת מכירה מתוכננת אינה הוכחת ביצוע; אין להשתמש בה כעדות ישירה לחובות האישיים.",
         "Census card 224 (circa 1916, estimated) corroborates name and address; notice 231 supports the business and 667 dates a religious wedding before civil registration. Use of Perel does not contradict the 1926 ceremony. A planned auction notice does not prove execution or personal indebtedness."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1927-P67",
@@ -4869,7 +4946,8 @@ const RECORDS = [
         "231, 341 ו־230 מחזקות שותפות, כתובת וסחורה; זו הודעה לפני מכירה, לא תיעוד מכירה שהתקיימה. לנושא בעלות או חוב יש להעדיף מרשם עסקי/תיק מס מקורי.",
         "Notices 231, 341 and 230 corroborate partnership, address and trade; this is advance notice, not proof the sale took place. Prefer original business registry/tax files for ownership or debt."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1935-A147",
@@ -4934,7 +5012,8 @@ const RECORDS = [
         "דף 665 ורשימת XXIII/1944 מחזקים במדויק את תאריך לידתו של וולף. הדוח הרשמי משקף בקשת אזרחות, לא החלטה, ומוסיף מגורים מ־1919 ומקצוע. הערה בדף 665 על רכישת אזרחות ב־1930 אינה מוכרעת מול בקשה ב־1935; נדרש תיק האזרחות.",
         "Page 665 and transport XXIII/1944 corroborate Wolf’s exact birth date. The official report concerns an application, not a decision, adding residence from 1919 and occupation. The 1930 citizenship annotation versus 1935 application remains unresolved; seek the naturalization file."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1944-T23",
@@ -5057,7 +5136,8 @@ const RECORDS = [
         "תעודות העסק 230–231 ו־341/1926 מחזקות השם פרל ושולמייסטר אך לא את זהות המסבים בראשי תיבות. המקור המאונדקס הוא הודעת אזהרה, לא הוכחת חובות הפרטים. לשטר ולמסבים עדיף מסמך השטר המקורי.",
         "Notices 230–231 and 341/1926 support the business name but not identification of endorsers by initials. Indexed warning is not proof of individual debt. The original bill takes priority."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-002",
@@ -5129,7 +5209,8 @@ const RECORDS = [
         "הכתובת והשמות תואמים ל־231/1926 ולמדריך 003; מדריך מסחרי יכול להיות מועתק או מיושן. הודעת רישום 231 עם שמות מלאים עדיפה לזיהוי בעלים.",
         "Address and names match notice 231/1926 and directory 003; a directory may be copied or out of date. Registration notice 231 with full names is preferable for ownership identification."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-003",
@@ -5200,7 +5281,8 @@ const RECORDS = [
         "מדריך 002 וההודעות 230–231 תומכים בשם ובכתובת; הודעת הרישום המפורטת 231 עדיפה על ראשי התיבות לקביעת השותפים. אין קשר משפחתי מוכח מעצם העסק.",
         "Directory 002 and notices 230–231 support trade name and address; detailed notice 231 outranks abbreviated initials for identifying partners. Business ties alone do not prove kinship."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-004",
@@ -5271,7 +5353,8 @@ const RECORDS = [
         "230–231 ו־341/1926, 67/1927 מחזקים את העסק והכתובת. הודעה מתוכננת אינה אישור שבוצעה מכירה; לקריאת ראשי תיבות ותאריך עדיף צילום המקור על OCR.",
         "Notices 230–231, 341/1926 and 67/1927 corroborate the business and address. Advance notice does not establish a completed auction; the scan takes priority over OCR for initials and date."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-005",
@@ -5326,7 +5409,8 @@ const RECORDS = [
         "הודעה 006 מזכירה עסק וגובסקי בכתובת אחרת, ודף 3 מכיל בני משפחה אפשריים. אין ראיה שהעסקים או הבעלים זהים. הודעת מכירה אינה ראיה לביצוע; דרוש רישום עסקי בשם מלא.",
         "Notice 006 mentions a business at a different address and page 3 lists possible relatives. No proof the owners or firms were identical. Auction notice is not proof of sale; seek a full-name business filing."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-006",
@@ -5460,7 +5544,8 @@ const RECORDS = [
         "008 מוסיפה סגירת הליך לאחר הסדר; 009 ו־010 מחזקות המשך עסק בכתובת/עיר, ו־010 מוסיפה שם בעלים מלא. אין לקבוע פשיטת רגל מהדחייה; לרישום בעלות עדיפה 010 על כותרת מודעה.",
         "Notice 008 adds closure after settlement; 009 and 010 support business continuity and 010 adds full owner name. A postponement is not bankruptcy; registration notice 010 outranks advertisements for ownership."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-008",
@@ -5516,7 +5601,8 @@ const RECORDS = [
         "007 מספקת את ההליך הקודם; 009 ו־010 מחזקות המשך הפעילות, אך שם עסק ועיר בלבד אינם הוכחת אדם זהה. יש להעדיף החלטת בית המשפט עצמה על הודעה מקוצרת או OCR.",
         "Notice 007 gives the earlier proceeding; 009 and 010 support business continuity, but name and city alone do not prove identical owner. Prefer the court decision over an abbreviated notice or OCR."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-009",
@@ -5574,7 +5660,8 @@ const RECORDS = [
         "007–008 ו־010 מספקות הקשר משפטי ועסקי; מודעה מסחרית היא מקור חלש לתאריכים ולבעלות, והטענות על מחיר הן פרסומיות. 010 עדיפה לשם הבעלים.",
         "Notices 007–008 and 010 give legal and business context; advertising is weak evidence for dates and ownership and price claims are promotional. Notice 010 is preferable for ownership."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-010",
@@ -5637,7 +5724,8 @@ const RECORDS = [
         "007–009 מחזקות את שם העסק, העיר והכתובת; דף 3 נותן שם משפחתי נדיר תואם אך אין כאן הורים. הודעת הרישום עדיפה על מודעות לשם הבעלים, לא מוכיחה זהות גנאלוגית.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
         "Notices 007–009 support trade name, city and address; page 3 gives a matching rare family name but no parents in this notice. Registration outranks advertising for ownership, not proof of genealogical identity.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-011",
@@ -5698,7 +5786,8 @@ const RECORDS = [
         "דף 665 נותן צלל בן פנחס, ו־012 תומכת בשם הנדיר וברחוב. אין הורים בהודעה ומספרי הבתים 163, 19, 162 שונים. ההודעה הרשמית עדיפה לכתובת המפעל, אך לא מוכיחה כתובת מגורים או זהות.",
         "Page 665 records Calel son of Pinkus; notice 012 supports the unusual name and street. No parents here and street numbers 163, 19, 162 differ. Official registration is preferable for factory address, not residential address or identity."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-press-012",
@@ -5758,7 +5847,8 @@ const RECORDS = [
         "011 נותנת מפעל באותו רחוב ודף 665 שם נדיר; מספר הבית שונה. אין להעתיק את כתובת התורם ככתובת מפעל או לזהות אותו ללא מסמך נוסף. הודעת תרומה אינה ראיה להורות.",
         "Notice 011 gives a factory on the same street and page 665 the rare name, but house numbers differ. Donor address should not replace factory address or prove identity without another record. Donation notice does not establish parentage."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1874-M16",
@@ -5829,7 +5919,8 @@ const RECORDS = [
         "תמצית אינדקס בלבד, לא סריקה; 63/1855 ודפים 353, 664 תומכים בהורים ובזוג. שם נעורי סורה קופפרמינץ עשוי להבהיר את קריאת קופרשמיטץ במרשם; אין לקבוע העדפה סופית עד עיון במקור ובנוכחים.",
         "Index abstract only, not a scan. Birth 63/1855 and pages 353, 664 support parentage and the couple. Sura’s maiden name Kupferminc may clarify the register’s Kuperschmitz reading; no definitive preference before seeing the original and attendees."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1894-M421",
@@ -5885,7 +5976,8 @@ const RECORDS = [
         "אינדקס JRI המאשר מועמד מתאים לנישואין שניים; דף 664 מזהה הינדה אחרי ארלה, ודף 665 ותעודה 539/1925 מחזקים את שם נעוריה. סריקה חסרה; תאריך מדויק, נוכחות ופרטי הטקס אינם מאומתים.",
         "JRI index supports a candidate second marriage; page 664 identifies Hinda after Erlya and page 665 and marriage 539/1925 corroborate her maiden name. Scan missing; exact date, presence and ceremony details unverified."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1898-D980",
@@ -5943,7 +6035,8 @@ const RECORDS = [
         "אינדקס JRI ותאריך בדף 664 תומכים בפטירת פנחס בשנת 1898. לידת וולף בדף 665 תוארכה ל־13.9.1898, עשרה ימים לאחר התאריך במרשם. עדיפות לתעודת פטירה מקורית אם תימצא; האינדקס אינו מוכיח כשלעצמו יום, גיל או סיבה.",
         "JRI index and page 664 support Pinkus’s death in 1898. Wolf’s birth on page 665 is 13 September, ten days after the register death date. Prefer original death act if found; index alone does not establish day, age or cause."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1921-M247",
@@ -5954,12 +6047,12 @@ const RECORDS = [
       "Dawid Josek Perel · Bajla Hofman"
     ],
     "text": [
-      "נערך בעיר לודז׳ ביום 22 במרץ 1921 בשעה אחת אחר הצהריים. התייצבו העדים אברהם סניור, בן 41, וישראל לנדאו, בן 51, שניהם סוחרים המתגוררים בלודז׳, והצהירו בפנינו כי בלודז׳, ביום 18 במרץ של השנה הנוכחית בשעה שבע בערב, כרתו ברית נישואין דתית: דוד יוסק פרל, סוחר, בן 62, יליד ז׳ארקי, מתגורר בלודז׳, בן דת משה, תושב קבע של היישוב קוז׳יגלובי שבמחוז בנדז׳ין, אלמן של ביילה לבית אוירבך, שנפטרה בטומשוב בשנת 1915, בנם של שלמה ופייגלה, בני הזוג פרל; וביילה ברויאר, בת 64, ילידת מוגיילניצה, מתגוררת בלודז׳, בת דת משה, תושבת קבע של העיר טומשוב ראבסקי, אלמנתו של משה ברויאר שנפטר בטומשוב בשנת 1883, בתם של אברהם יעקב ושרה לאה, בני הזוג הופמן. לנישואין אלה קדמו שלוש הכרזות בבית הכנסת המקומי ב־22 וב־29 בינואר וב־5 בפברואר של השנה הנוכחית. חבר הרבנות המקומית יוסף לייבוש רוזנברג ערך את החופה. בני הזוג חתמו על הסכם טרום־נישואין ב־17 במרץ של השנה הנוכחית, במספר 422 בפנקס הנוטריוני אצל נוטריון מקומי ולדיסלב יז׳בסקי. האישה אינה יודעת קרוא וכתוב. המסמך הוקרא, אושר ונחתם.",
-      "This took place in the city of Łódź on 22 March 1921 at one o’clock in the afternoon. Witnesses Abram Senior, aged 41, and Izrael Landau, aged 51, both merchants residing in Łódź, appeared and declared that in Łódź, on 18 March of the current year, at seven o’clock in the evening, the following entered into a religious marriage: Dawid Josek Perel, a merchant, aged 62, born in Żarki, residing in Łódź, of the Mosaic faith, permanent resident of the settlement of Koziegłowy, Będzin county, widower of Bajla née Auerbach, who died in Tomaszów in 1915, son of Szlama and Fajgla, spouses Perel, and Bajla Breuer, aged 64, born in Mogielnica, residing in Łódź, of the Mosaic faith, permanent resident of the town of Tomaszów Rawski, widow of Moszek Breuer, who died in Tomaszów in 1883, daughter of Abram Jakub and Sura Laja, spouses Hofman. The marriage was preceded by three announcements at the local synagogue on 22 and 29 January and 5 February of the current year. The religious marriage was performed by a member of the local rabbinate, Josel Lajbus Rozenberg. The newlyweds entered into a prenuptial agreement on 17 March of the current year, under number 422 of the notarial register with the local notary Władysław Jeżewski. The wife is illiterate. Read aloud, accepted and signed."
+      "נערך בעיר לודז׳ ביום 22 במרץ 1921 בשעה אחת אחר הצהריים. התייצבו העדים אברהם סניור, בן 41, וישראל לנדאו, בן 51, שניהם סוחרים המתגוררים בלודז׳, והצהירו בפנינו כי בלודז׳, ביום 18 במרץ של השנה הנוכחית בשעה שבע בערב, כרתו ברית נישואין דתית: דוד יוסק פרל, סוחר, בן 62, יליד ז׳ארקי, מתגורר בלודז׳, בן דת משה, תושב קבע של היישוב קוז׳יגלובי שבמחוז בנדז׳ין, אלמן של ביילה לבית אוירבך, שנפטרה בטומשוב בשנת 1915, בנם של שלמה ופייגלה, בני הזוג פרל; וביילה ברנר, בת 64, ילידת מוגיילניצה, מתגוררת בלודז׳, בת דת משה, תושבת קבע של העיר טומשוב ראבסקי, אלמנתו של משה ברנר שנפטר בטומשוב בשנת 1883, בתם של אברהם יעקב ושרה לאה, בני הזוג הופמן. לנישואין אלה קדמו שלוש הכרזות בבית הכנסת המקומי ב־22 וב־29 בינואר וב־5 בפברואר של השנה הנוכחית. חבר הרבנות המקומית יוסף לייבוש רוזנברג ערך את החופה. בני הזוג חתמו על הסכם טרום־נישואין ב־17 במרץ של השנה הנוכחית, במספר 422 בפנקס הנוטריוני אצל נוטריון מקומי ולדיסלב יז׳בסקי. האישה אינה יודעת קרוא וכתוב. המסמך הוקרא, אושר ונחתם.",
+      "This took place in the city of Łódź on 22 March 1921 at one o’clock in the afternoon. Witnesses Abram Senior, aged 41, and Izrael Landau, aged 51, both merchants residing in Łódź, appeared and declared that in Łódź, on 18 March of the current year, at seven o’clock in the evening, the following entered into a religious marriage: Dawid Josek Perel, a merchant, aged 62, born in Żarki, residing in Łódź, of the Mosaic faith, permanent resident of the settlement of Koziegłowy, Będzin county, widower of Bajla née Auerbach, who died in Tomaszów in 1915, son of Szlama and Fajgla, spouses Perel, and Bajla Brener, aged 64, born in Mogielnica, residing in Łódź, of the Mosaic faith, permanent resident of the town of Tomaszów Rawski, widow of Moszek Brener, who died in Tomaszów in 1883, daughter of Abram Jakub and Sura Laja, spouses Hofman. The marriage was preceded by three announcements at the local synagogue on 22 and 29 January and 5 February of the current year. The religious marriage was performed by a member of the local rabbinate, Josel Lajbus Rozenberg. The newlyweds entered into a prenuptial agreement on 17 March of the current year, under number 422 of the notarial register with the local notary Władysław Jeżewski. The wife is illiterate. Read aloud, accepted and signed."
     ],
     "notes": [
-      "26.12.2026: מפתח הנוטריון יז׳בסקי, סריקות 004 ו־028, מאמת את פעולה 422 בשמות דוד יוסף פרל וביילה ברנר, כתיב ברור Brener. יחידה 59 היא מפתח, לא ההסכם המלא. בנוסף פרסום רשמי מ־9.9.1926 (Monitor Polski מס׳ 206 עמ׳ 4) קובע כי Tomaszów Rawski הוא שמה הקודם של Tomaszów Mazowiecki; לכן מקום רישום קבע של ביילה תואם את העיר שבה נולדה דבורה. זה מחזק את הזיהוי עם האלמנה בתעודה 46/1885. מסמך 423, שותפות, נרשם מיד אחרי 422; צוואה נרשמה בהמשך השנה.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nשתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.\n\nעדכון 25.12.2026: דף העד 1020699 מציין את ביילה אשת דוד יוסף ומותה מרעב בגטו לודז׳, אך שנת 1865 ומקום בז׳ז׳יני סותרים את גיל 64 ומוגיילניצה בתעודה זו. עדיפות לתעודת הנישואין שנערכה בנוכחותה. רשומת גטו 15776979 (ילידת 1856, פטירה 16.4.1942) היא מועמדת חזקה לפי שם, גיל וזיכרון משפחתי בלבד; אין לאשר תאריך זה עד זיהוי נוסף.\n\n25.12.2026: תעודה 887/1919 מאמתת את ביילה אורבך כאם הבת שרה לאה. אין הוכחה שהאם חיה ב־1919.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\n26.12.2026, סבב 4: נבדקה תעודת פטירה 208/1915 מטומשוב מתוך האינדקס SkZ-2. ב־24.10.1915 בשעה 10:00 דיווחו לייבוש בונגארט וולף הרטמן (שמות בקריאה מסויגת), אנשי בית הכנסת, כי ב־23.10.1915 בשעה 14:00 נפטרה בעיר האלמנה ביילה אורבך, בת 79, ילידת אויאזד, בת אברם וחאטה (קריאה מסויגת), לבית רובין. למרות השם, העיירה ושנת הפטירה התואמים לכאורה לנישואין 247/1921, זו כנראה אישה אחרת: ביילה פריידלה של דוד יוסק בת 27 בנישואיה ב־1878, ילידת 1851 בטומשוב לפי מרשמי תושבים ובתם של אברהם וצארנה לבית דנקר. דוד יוסק היה בחיים ב־1915 (היא לא הייתה אמורה להירשם כאלמנה). פער של כ־15 שנים בגיל, שם ההורים, מקום הלידה והמצב המשפחתי שוללים זיהוי על סמך שם בלבד. דיווח הפטירה נערך 20 שעות לאחר המוות; אין דיווח מבן משפחה. הערת סוף הכרך (SkZ-3) מציינת כי הדופליקט הוכן ב־1916 לפי הוראת נשיאות המשטרה הקיסרית הגרמנית בלודז׳ מ־20.9.1916. אין לזהות את התעודה כפטירת אשת דוד יוסק ואין לעדכן תאריך פטירה מדויק בעץ. הסריקה זמינה בקישור.\n\n27.12.2026, סבב לילה 3: קטלוג ארכיון המדינה בפיוטרקוב מאשר שטומשוב ראבסקי הוא השם הקודם של טומשוב מזובייצקי, וכן מתאר עותק נוסף של רישומי פטירה ונישואין לשנת 1915 (תיק 48/340/0/-/55, ללא סריקות באתר). כדאי לברר בתיק זה ובנספחים האפשריים לתעודת נישואין 247/1921 בלודז׳ (אוסף 39/1568/0), אם נשמר העתק של תעודת הפטירה של ביילה אורבך. אין עדיין ראיה שהנספח הספציפי שרד. ברשימת המצבות ששרדו בטומשוב מזובייצקי לא נמצא זיהוי של ביילה פרל/אורבך; הרשימה אינה כוללת את כל הקבורות, ואין להסיק מכך שלא נקברה שם. לא נשלחה פנייה לארכיון. תאריך הפטירה המדויק עדיין לא ידוע.",
-      "26 Dec 2026: Jeżewski's index, scans 004 and 028, confirms act 422 naming Dawid Józef Perel and Bajla Brener, clearly spelled Brener. Unit 59 is the index, not the deed. Official notice in Monitor Polski no. 206 p. 4, 9 Sep 1926, confirms Tomaszów Rawski was the former name of Tomaszów Mazowiecki; Bajla's permanent registration matches Dwojra's birth city. This strengthens her identification with the widow in act 46/1885. Partnership entry 423 immediately follows 422; a will was indexed later in the year.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nTwo distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Page of Testimony 1020699 identifies Bajla, wife of David Yosef, and her death from starvation in the Łódź ghetto; birth 1865 in Brzeziny conflicts with age 64 and Mogielnica here. Prefer the marriage act recorded in her presence. Ghetto record 15776979 (born 1856, death 16 Apr 1942) is a strong candidate by name, age and family memory only; do not establish the date without further corroboration.\n\n25 Dec 2026: Act 887/1919 establishes Bajla Orbach as mother of daughter Sara Laja; does not show mother was alive in 1919.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\n26 Dec 2026, round 4: original civil-record image for death act 208/1915 in Tomaszów was located from index SkZ-2. On 24 Oct 1915 at 10 a.m. Lejbus Bongart and Wolf Hartman (tentative readings), synagogue officials, reported that on 23 Oct at 2 p.m. the widow Bajla Orbach died in town, aged 79, born in Ujazd, daughter of Abram and Chata (tentative), Rubin. Despite the apparent name, town and year match with marriage act 247/1921, this is likely another woman: Dawid Josek’s Bajla Frajdla was 27 at the 1878 marriage, born 1851 in Tomaszów according to resident registers, daughter of Abram and Czarna née Denker. Dawid Josek was alive in 1915, so she would not be a widow. Approximate 15-year age discrepancy, parents, birthplace and marital status preclude identification solely by name. Death reported 20 hours later; no relative reported. The closing statement (SkZ-3) notes that the duplicate was prepared in 1916 according to the German Imperial Police Presidency in Łódź order of 20 Sep 1916. Do not identify the act as the death of Dawid Josek’s wife or change her tree death date. Consult the linked scan.\n\n27 Dec 2026, night round 3: the Piotrków State Archive catalogue confirms Tomaszów Rawski is the former name of Tomaszów Mazowiecki, and identifies another duplicate death/marriage register for 1915 (file 48/340/0/-/55, no online scans). Request research in this file and possible marriage annexes to Łódź act 247/1921 (fonds 39/1568/0) for a death extract of Bajla Orbach; the survival of this particular annex is not established. The survey of surviving Tomaszów Mazowiecki tombstones yielded no identified Bajla Perel/Orbach. The survey is incomplete; absence does not show she was not buried there. No archive enquiry sent. Exact death date remains unknown."
+      "26.12.2026: מפתח הנוטריון יז׳בסקי, סריקות 004 ו־028, מאמת את פעולה 422 בשמות דוד יוסף פרל וביילה ברנר, כתיב ברור Brener. יחידה 59 היא מפתח, לא ההסכם המלא. בנוסף פרסום רשמי מ־9.9.1926 (Monitor Polski מס׳ 206 עמ׳ 4) קובע כי Tomaszów Rawski הוא שמה הקודם של Tomaszów Mazowiecki; לכן מקום רישום קבע של ביילה תואם את העיר שבה נולדה דבורה. זה מחזק את הזיהוי עם האלמנה בתעודה 46/1885. מסמך 423, שותפות, נרשם מיד אחרי 422; צוואה נרשמה בהמשך השנה.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nשתי נשים שונות בשם ביילה. פטירת אורבך נמסרת כאן בעקיפין. הסכם 422 שייך ליחידה 59. שם אם דוד, פייגלה, שונה מקריאת פריידלה ב־1878. הממצא מסביר את שם הופמן ברישום הפטירה 1826/1928.\n\n25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.\n\nעדכון 25.12.2026: דף העד 1020699 מציין את ביילה אשת דוד יוסף ומותה מרעב בגטו לודז׳, אך שנת 1865 ומקום בז׳ז׳יני סותרים את גיל 64 ומוגיילניצה בתעודה זו. עדיפות לתעודת הנישואין שנערכה בנוכחותה. רשומת גטו 15776979 (ילידת 1856, פטירה 16.4.1942) היא מועמדת חזקה לפי שם, גיל וזיכרון משפחתי בלבד; אין לאשר תאריך זה עד זיהוי נוסף.\n\n25.12.2026: תעודה 887/1919 מאמתת את ביילה אורבך כאם הבת שרה לאה. אין הוכחה שהאם חיה ב־1919.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\n26.12.2026, סבב 4: נבדקה תעודת פטירה 208/1915 מטומשוב מתוך האינדקס SkZ-2. ב־24.10.1915 בשעה 10:00 דיווחו לייבוש בונגארט וולף הרטמן (שמות בקריאה מסויגת), אנשי בית הכנסת, כי ב־23.10.1915 בשעה 14:00 נפטרה בעיר האלמנה ביילה אורבך, בת 79, ילידת אויאזד, בת אברם וחאטה (קריאה מסויגת), לבית רובין. למרות השם, העיירה ושנת הפטירה התואמים לכאורה לנישואין 247/1921, זו כנראה אישה אחרת: ביילה פריידלה של דוד יוסק בת 27 בנישואיה ב־1878, ילידת 1851 בטומשוב לפי מרשמי תושבים ובתם של אברהם וצארנה לבית דנקר. דוד יוסק היה בחיים ב־1915 (היא לא הייתה אמורה להירשם כאלמנה). פער של כ־15 שנים בגיל, שם ההורים, מקום הלידה והמצב המשפחתי שוללים זיהוי על סמך שם בלבד. דיווח הפטירה נערך 20 שעות לאחר המוות; אין דיווח מבן משפחה. הערת סוף הכרך (SkZ-3) מציינת כי הדופליקט הוכן ב־1916 לפי הוראת נשיאות המשטרה הקיסרית הגרמנית בלודז׳ מ־20.9.1916. אין לזהות את התעודה כפטירת אשת דוד יוסק ואין לעדכן תאריך פטירה מדויק בעץ. הסריקה זמינה בקישור.\n\n27.12.2026, סבב לילה 3: קטלוג ארכיון המדינה בפיוטרקוב מאשר שטומשוב ראבסקי הוא השם הקודם של טומשוב מזובייצקי, וכן מתאר עותק נוסף של רישומי פטירה ונישואין לשנת 1915 (תיק 48/340/0/-/55, ללא סריקות באתר). כדאי לברר בתיק זה ובנספחים האפשריים לתעודת נישואין 247/1921 בלודז׳ (אוסף 39/1568/0), אם נשמר העתק של תעודת הפטירה של ביילה אורבך. אין עדיין ראיה שהנספח הספציפי שרד. ברשימת המצבות ששרדו בטומשוב מזובייצקי לא נמצא זיהוי של ביילה פרל/אורבך; הרשימה אינה כוללת את כל הקבורות, ואין להסיק מכך שלא נקברה שם. לא נשלחה פנייה לארכיון. תאריך הפטירה המדויק עדיין לא ידוע.\n\n28.12.2026 — קריאה עצמאית של הסריקה: Bajla Brener, wdowa po Moszku Brenerze. הקריאה הקודמת Breuer בתעודה זו תוקנה לברנר; בתעודת פטירה1942 נרשם כתיב Breuer לפי הקריאה. שם הנעורים הופמן, הכלה אינה יודעת לכתוב, החתן חתם. בצירוף תעודות הלידה 319/1882 ו46/1885 זיהוי משפחתה הקודמת חזק מאוד; לא הוכח אימוץ.",
+      "26 Dec 2026: Jeżewski's index, scans 004 and 028, confirms act 422 naming Dawid Józef Perel and Bajla Brener, clearly spelled Brener. Unit 59 is the index, not the deed. Official notice in Monitor Polski no. 206 p. 4, 9 Sep 1926, confirms Tomaszów Rawski was the former name of Tomaszów Mazowiecki; Bajla's permanent registration matches Dwojra's birth city. This strengthens her identification with the widow in act 46/1885. Partnership entry 423 immediately follows 422; a will was indexed later in the year.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nTwo distinct women named Bajla. Auerbach’s death is reported indirectly here. Agreement 422 belongs to unit 59. Dawid’s mother reads Fajgla versus Frejdla in 1878. This explains Hofman in death entry 1826/1928.\n\n25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Page of Testimony 1020699 identifies Bajla, wife of David Yosef, and her death from starvation in the Łódź ghetto; birth 1865 in Brzeziny conflicts with age 64 and Mogielnica here. Prefer the marriage act recorded in her presence. Ghetto record 15776979 (born 1856, death 16 Apr 1942) is a strong candidate by name, age and family memory only; do not establish the date without further corroboration.\n\n25 Dec 2026: Act 887/1919 establishes Bajla Orbach as mother of daughter Sara Laja; does not show mother was alive in 1919.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\n26 Dec 2026, round 4: original civil-record image for death act 208/1915 in Tomaszów was located from index SkZ-2. On 24 Oct 1915 at 10 a.m. Lejbus Bongart and Wolf Hartman (tentative readings), synagogue officials, reported that on 23 Oct at 2 p.m. the widow Bajla Orbach died in town, aged 79, born in Ujazd, daughter of Abram and Chata (tentative), Rubin. Despite the apparent name, town and year match with marriage act 247/1921, this is likely another woman: Dawid Josek’s Bajla Frajdla was 27 at the 1878 marriage, born 1851 in Tomaszów according to resident registers, daughter of Abram and Czarna née Denker. Dawid Josek was alive in 1915, so she would not be a widow. Approximate 15-year age discrepancy, parents, birthplace and marital status preclude identification solely by name. Death reported 20 hours later; no relative reported. The closing statement (SkZ-3) notes that the duplicate was prepared in 1916 according to the German Imperial Police Presidency in Łódź order of 20 Sep 1916. Do not identify the act as the death of Dawid Josek’s wife or change her tree death date. Consult the linked scan.\n\n27 Dec 2026, night round 3: the Piotrków State Archive catalogue confirms Tomaszów Rawski is the former name of Tomaszów Mazowiecki, and identifies another duplicate death/marriage register for 1915 (file 48/340/0/-/55, no online scans). Request research in this file and possible marriage annexes to Łódź act 247/1921 (fonds 39/1568/0) for a death extract of Bajla Orbach; the survival of this particular annex is not established. The survey of surviving Tomaszów Mazowiecki tombstones yielded no identified Bajla Perel/Orbach. The survey is incomplete; absence does not show she was not buried there. No archive enquiry sent. Exact death date remains unknown.\n\n28 Dec 2026 — Independent original rereading: Bajla Brener, widow of Moszek Brener. Prior Breuer reading in this act corrected to Brener; separate1942 death act reportedly records Breuer. Maiden Hofman, bride illiterate, groom signed; B319/1882 and B46/1885 strongly corroborate prior marriage/stepfamily, not adoption."
     ],
     "source": "Łódź · 1921 · 247",
     "people": [
@@ -6110,7 +6203,16 @@ const RECORDS = [
         "26.12.2026: מפתח הנוטריון יז׳בסקי, סריקות 004 ו־028, מאמת את פעולה 422 בשמות דוד יוסף פרל וביילה ברנר, כתיב ברור Brener. יחידה 59 היא מפתח, לא ההסכם המלא. בנוסף פרסום רשמי מ־9.9.1926 (Monitor Polski מס׳ 206 עמ׳ 4) קובע כי Tomaszów Rawski הוא שמה הקודם של Tomaszów Mazowiecki; לכן מקום רישום קבע של ביילה תואם את העיר שבה נולדה דבורה. זה מחזק את הזיהוי עם האלמנה בתעודה 46/1885. מסמך 423, שותפות, נרשם מיד אחרי 422; צוואה נרשמה בהמשך השנה.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nהדיווח ארבעה ימים לאחר הטקס; שני עדים, רב והסכם 422 נזכרים. 22/1878 מחזקת את האישה הראשונה; 440/1912 ו־646/1921 מאמתות את אורבך כאמם של הילדים. שתי נשים בשם ביילה מסבירות את הופמן ברישום הפטירה. מותה של אורבך ב־1915 נמסר בדיעבד שש שנים לאחר מכן; דרושה תעודת פטירה ישירה. שם אם דוד כאן פייגלה מול הקריאה פריידלה ב־1878, שם נכחו הוריו; עדיפות אינה מוחלטת עד תעודת לידה. 25.12.2026: דף 246 הסמוך מתעד את אחות פרידה גולדברג, יוכבד, נישואין 21.3.1921, רישום 22.3 בשעה 13:00 במקביל לתעודה זו. החופות עצמן נבדלות בשלושה ימים.\n\n25.12.2026: תעודה 887/1919 מאמתת את ביילה אורבך כאם הבת שרה לאה. אין הוכחה שהאם חיה ב־1919.\n\n26.12.2026, סבב 4: נבדקה תעודת פטירה 208/1915 מטומשוב מתוך האינדקס SkZ-2. ב־24.10.1915 בשעה 10:00 דיווחו לייבוש בונגארט וולף הרטמן (שמות בקריאה מסויגת), אנשי בית הכנסת, כי ב־23.10.1915 בשעה 14:00 נפטרה בעיר האלמנה ביילה אורבך, בת 79, ילידת אויאזד, בת אברם וחאטה (קריאה מסויגת), לבית רובין. למרות השם, העיירה ושנת הפטירה התואמים לכאורה לנישואין 247/1921, זו כנראה אישה אחרת: ביילה פריידלה של דוד יוסק בת 27 בנישואיה ב־1878, ילידת 1851 בטומשוב לפי מרשמי תושבים ובתם של אברהם וצארנה לבית דנקר. דוד יוסק היה בחיים ב־1915 (היא לא הייתה אמורה להירשם כאלמנה). פער של כ־15 שנים בגיל, שם ההורים, מקום הלידה והמצב המשפחתי שוללים זיהוי על סמך שם בלבד. דיווח הפטירה נערך 20 שעות לאחר המוות; אין דיווח מבן משפחה. הערת סוף הכרך (SkZ-3) מציינת כי הדופליקט הוכן ב־1916 לפי הוראת נשיאות המשטרה הקיסרית הגרמנית בלודז׳ מ־20.9.1916. אין לזהות את התעודה כפטירת אשת דוד יוסק ואין לעדכן תאריך פטירה מדויק בעץ. הסריקה זמינה בקישור.\n\n27.12.2026, סבב לילה 3: קטלוג ארכיון המדינה בפיוטרקוב מאשר שטומשוב ראבסקי הוא השם הקודם של טומשוב מזובייצקי, וכן מתאר עותק נוסף של רישומי פטירה ונישואין לשנת 1915 (תיק 48/340/0/-/55, ללא סריקות באתר). כדאי לברר בתיק זה ובנספחים האפשריים לתעודת נישואין 247/1921 בלודז׳ (אוסף 39/1568/0), אם נשמר העתק של תעודת הפטירה של ביילה אורבך. אין עדיין ראיה שהנספח הספציפי שרד. ברשימת המצבות ששרדו בטומשוב מזובייצקי לא נמצא זיהוי של ביילה פרל/אורבך; הרשימה אינה כוללת את כל הקבורות, ואין להסיק מכך שלא נקברה שם. לא נשלחה פנייה לארכיון. תאריך הפטירה המדויק עדיין לא ידוע.",
         "26 Dec 2026: Jeżewski's index, scans 004 and 028, confirms act 422 naming Dawid Józef Perel and Bajla Brener, clearly spelled Brener. Unit 59 is the index, not the deed. Official notice in Monitor Polski no. 206 p. 4, 9 Sep 1926, confirms Tomaszów Rawski was the former name of Tomaszów Mazowiecki; Bajla's permanent registration matches Dwojra's birth city. This strengthens her identification with the widow in act 46/1885. Partnership entry 423 immediately follows 422; a will was indexed later in the year.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nReported four days after the wedding with two witnesses, rabbi and agreement 422 cited. Marriage 22/1878 establishes the first wife; 440/1912 and 646/1921 identify Orbach as mother of the children. Two Bajlas explain Hofman in the death entry. First wife’s 1915 death is retrospective by six years; seek direct death act. Dawid’s mother here Fajgla versus Frajdla in 1878 when his parents attended; preference remains provisional pending birth act. 25 Dec 2026: adjacent act 246 records Frida Goldberg’s sister Juchweta, married 21 March 1921 and registered 22 March at 1 p.m. alongside this act. The ceremonies were three days apart.\n\n25 Dec 2026: Act 887/1919 establishes Bajla Orbach as mother of daughter Sara Laja; does not show mother was alive in 1919.\n\n26 Dec 2026, round 4: original civil-record image for death act 208/1915 in Tomaszów was located from index SkZ-2. On 24 Oct 1915 at 10 a.m. Lejbus Bongart and Wolf Hartman (tentative readings), synagogue officials, reported that on 23 Oct at 2 p.m. the widow Bajla Orbach died in town, aged 79, born in Ujazd, daughter of Abram and Chata (tentative), Rubin. Despite the apparent name, town and year match with marriage act 247/1921, this is likely another woman: Dawid Josek’s Bajla Frajdla was 27 at the 1878 marriage, born 1851 in Tomaszów according to resident registers, daughter of Abram and Czarna née Denker. Dawid Josek was alive in 1915, so she would not be a widow. Approximate 15-year age discrepancy, parents, birthplace and marital status preclude identification solely by name. Death reported 20 hours later; no relative reported. The closing statement (SkZ-3) notes that the duplicate was prepared in 1916 according to the German Imperial Police Presidency in Łódź order of 20 Sep 1916. Do not identify the act as the death of Dawid Josek’s wife or change her tree death date. Consult the linked scan.\n\n27 Dec 2026, night round 3: the Piotrków State Archive catalogue confirms Tomaszów Rawski is the former name of Tomaszów Mazowiecki, and identifies another duplicate death/marriage register for 1915 (file 48/340/0/-/55, no online scans). Request research in this file and possible marriage annexes to Łódź act 247/1921 (fonds 39/1568/0) for a death extract of Bajla Orbach; the survival of this particular annex is not established. The survey of surviving Tomaszów Mazowiecki tombstones yielded no identified Bajla Perel/Orbach. The survey is incomplete; absence does not show she was not buried there. No archive enquiry sent. Exact death date remains unknown."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-1921-M646",
@@ -6125,8 +6227,8 @@ const RECORDS = [
       "Executed in Łódź on 18 July 1921 at one in the afternoon. Witnesses Lajzer Literman, teacher aged 66, and Jakub Mendlik [tentative], intermediary/broker aged 36, both residing in Łódź, appeared and declared that in Łódź on 11 July of the current year at seven in the evening entered into a religious marriage: Boruch Perl, bachelor, shoemaker aged 34, born in Koziegłowy, residing in Łódź, Mosaic faith, permanent resident of the commune of Koziegłowy, Będzin county, son of Dawid Josek and Bajla née Orbach, spouses Perel, and unmarried Rywka Kantorowicz, aged 26, born in Tomaszów, residing in Łódź, Mosaic faith, permanent resident of Tomaszów Rawski, daughter of [father unclear, possibly Luken/Suken] and Chaja Zelda née Orbach, spouses Kantorowicz. Three banns in local synagogue 21 and 28 May and 4 June. Rabbi board member Josel Lajbus Rozenberg officiated. No prenuptial agreement. Read aloud, accepted and signed."
     ],
     "notes": [
-      "26.12.2026, 15:40 — בעקבות אישור המשפחה ותעודות הנישואין המקוריות, תוקן ב־GENI הקשר של ברוך: הוא בן דוד יוסק וביילה לבית אורבך, ואח מלא של משה ושרה לאה טורנר. שם הנעורים בפרופיל האם תוקן מברנר לאורבך. דבורה שולמייסטר עדיין משויכת בטעות לאותו זוג ב־GENI; באתר המחקר היא משויכת בנפרד לברנר ולהופמן.\n\nההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.\n\nעדכון 25.12.2026: לפי זיכרון משפחתי ייתכן שגם ברוך פרל נספה בשואה. במאגר יד ושם נבדקו וריאנטים של שמו ללא זיהוי חד-משמעי. אין לקבוע מועד או מקום פטירה. רשומת רבקה פרל משנת 1890 בלודז׳ (13560840) מתייחסת לאשת עזריאל ולא לבעל ברוך.\n\nבדיקת Geni חוזרת: ברוך מופיע כאח למחצה של דבורה ואחיה, ואמו מוצגת ללא שם (??? Perel), בניגוד לתעודה 646 המציינת את דוד יוסק וביילה לבית אורבך כהוריו, כמו אצל משה. לרישום המקורי יש עדיפות; לא נמצאו תאריך או מקום פטירה ב־Geni.\n\n25.12.2026: 887/1919 מאמתת ששרה לאה טורנר אחות מלאה של ברוך.",
-      "26 Dec 2026, 15:40 — following family confirmation and the original marriage acts, Boruch's Geni relationship was corrected: he is a son of Dawid Josek and Bajla née Orbach and full brother of Mosze and Sura Laja Torner. The mother's Geni maiden name was corrected from Berner to Orbach. Dwojra Szulmajster is still incorrectly linked to this couple in Geni; the research archive separately links her to Brener and Hofman.\n\nActs 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Family memory suggests Boruch Perel may also have perished in the Holocaust. Variants were searched in Yad Vashem with no conclusive identity. No death date or place is established. Rywka Perel born 1890 in Łódź (13560840) is identified as Azriel’s wife, not Boruch’s.\n\nRepeat Geni review: Boruch is shown as a half-brother of Dwora and her siblings; his mother is unnamed (??? Perel), contrary to act 646 naming Dawid Josek and Bajla née Orbach as his parents, as with Moshe. The original takes priority. Geni gives no specific death date or place.\n\n25 Dec 2026: 887/1919 establishes Sara Laja Torner as Boruch's full sister."
+      "26.12.2026, 15:40 — בעקבות אישור המשפחה ותעודות הנישואין המקוריות, תוקן ב־GENI הקשר של ברוך: הוא בן דוד יוסק וביילה לבית אורבך, ואח מלא של משה ושרה לאה טורנר. שם הנעורים בפרופיל האם תוקן מברנר לאורבך. דבורה שולמייסטר עדיין משויכת בטעות לאותו זוג ב־GENI; באתר המחקר היא משויכת בנפרד לברנר ולהופמן.\n\nההורים בתעודות 646 ו־440 תומכים באחאות מלאה של ברוך ומשה יעקב, בשונה מרישום אח למחצה ב־GENI. השם אורבך אצל שתי האימהות אינו מוכיח קרבה.\n\n25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.\n\nעדכון 25.12.2026: לפי זיכרון משפחתי ייתכן שגם ברוך פרל נספה בשואה. במאגר יד ושם נבדקו וריאנטים של שמו ללא זיהוי חד-משמעי. אין לקבוע מועד או מקום פטירה. רשומת רבקה פרל משנת 1890 בלודז׳ (13560840) מתייחסת לאשת עזריאל ולא לבעל ברוך.\n\nבדיקת Geni חוזרת: ברוך מופיע כאח למחצה של דבורה ואחיה, ואמו מוצגת ללא שם (??? Perel), בניגוד לתעודה 646 המציינת את דוד יוסק וביילה לבית אורבך כהוריו, כמו אצל משה. לרישום המקורי יש עדיפות; לא נמצאו תאריך או מקום פטירה ב־Geni.\n\n25.12.2026: 887/1919 מאמתת ששרה לאה טורנר אחות מלאה של ברוך.\n\n28.12.2026 — רישום מקורי: בן דוד יוסק וביילה לבית אורבך; בן34, יליד קוז׳יגלובי, סנדלר, חתן רבקה קנטורוביץ׳. הטקס11.7.1921 והדיווח18.7.1921 (7 ימים); בני הזוג והעדים חתמו. לא לקבוע תאריך לידה מדויק. העריכה בפרופיל ברוך ב־Geni נשמרה ואומתה ב־28.12.2026 (טווח לידה1886–87, מקום לידה, מקצוע והערת נישואין/מקור; לא נוצר פרופיל רעיה).",
+      "26 Dec 2026, 15:40 — following family confirmation and the original marriage acts, Boruch's Geni relationship was corrected: he is a son of Dawid Josek and Bajla née Orbach and full brother of Mosze and Sura Laja Torner. The mother's Geni maiden name was corrected from Berner to Orbach. Dwojra Szulmajster is still incorrectly linked to this couple in Geni; the research archive separately links her to Brener and Hofman.\n\nActs 646 and 440 support full brotherhood of Boruch and Moshe Jakub, differing from a half-sibling listing on GENI. The mothers’ shared surname does not establish kinship.\n\n25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart.\n\nUpdate 25 Dec 2026: Family memory suggests Boruch Perel may also have perished in the Holocaust. Variants were searched in Yad Vashem with no conclusive identity. No death date or place is established. Rywka Perel born 1890 in Łódź (13560840) is identified as Azriel’s wife, not Boruch’s.\n\nRepeat Geni review: Boruch is shown as a half-brother of Dwora and her siblings; his mother is unnamed (??? Perel), contrary to act 646 naming Dawid Josek and Bajla née Orbach as his parents, as with Moshe. The original takes priority. Geni gives no specific death date or place.\n\n25 Dec 2026: 887/1919 establishes Sara Laja Torner as Boruch's full sister.\n\n28 Dec 2026 — Original record: son of Dawid Josek and Bajla née Orbach, age34, born Koziegłowy, shoemaker, married Rywka Kantorowicz. Ceremony11 Jul1921 and registration18 Jul1921 (7 days); spouses/witnesses signed. No exact birth date. Baruch's Geni profile correction saved and verified28 Dec2026 (approximate birth range1886–87, place, occupation, marriage/source note; no new spouse profile)."
     ],
     "source": "Łódź · 1921 · 646",
     "people": [
@@ -6220,7 +6322,16 @@ const RECORDS = [
         "26.12.2026, 15:40 — בעקבות אישור המשפחה ותעודות הנישואין המקוריות, תוקן ב־GENI הקשר של ברוך: הוא בן דוד יוסק וביילה לבית אורבך, ואח מלא של משה ושרה לאה טורנר. שם הנעורים בפרופיל האם תוקן מברנר לאורבך. דבורה שולמייסטר עדיין משויכת בטעות לאותו זוג ב־GENI; באתר המחקר היא משויכת בנפרד לברנר ולהופמן.\n\nשני עדים, חופה שבוע קודם, ומסמך חתום. 440/1912 ו־22/1878 מחזקים את אותם הורים; לכן אחאות מלאה של משה וברוך עדיפה על GENI שמסמן אח למחצה. 247/1921 מבהירה שהופמן היא אשתו השנייה. שתי אימהות בשם אורבך אינן מוכיחות קרבה; יש לאתר תעודת לידה של רבקה. 25.12.2026: תעודה 645 הסמוכה מתעדת את אברהם בער שומיראי, אח של רחל בנקר, חופה 8.7, רישום 18.7 בשעה 13:00 כמו תעודה זו; החופות שונות בשלושה ימים.\n\n25.12.2026: 887/1919 מאמתת ששרה לאה טורנר אחות מלאה של ברוך.",
         "26 Dec 2026, 15:40 — following family confirmation and the original marriage acts, Boruch's Geni relationship was corrected: he is a son of Dawid Josek and Bajla née Orbach and full brother of Mosze and Sura Laja Torner. The mother's Geni maiden name was corrected from Berner to Orbach. Dwojra Szulmajster is still incorrectly linked to this couple in Geni; the research archive separately links her to Brener and Hofman.\n\nTwo witnesses, ceremony a week earlier and signed act. Marriage 440/1912 and 22/1878 corroborate the same parents; full brotherhood of Moshe and Baruch is better supported than GENI’s half-brother entry. Act 247/1921 clarifies Hofman as the second wife. Shared Orbach maiden name does not prove kinship; seek Rywka’s birth act. 25 Dec 2026: adjacent 645 records Abram Ber Szumraj, brother of Rachla Bankier, married 8 July and registered 18 July at 1 p.m. like this act; their ceremonies were three days apart.\n\n25 Dec 2026: 887/1919 establishes Sara Laja Torner as Boruch's full sister."
       ]
-    }
+    },
+    "scanCredit": [
+      "ארכיון המדינה / Polskie Towarzystwo Genealogiczne · מקור מקושר",
+      "State Archive / Polskie Towarzystwo Genealogiczne · linked source"
+    ],
+    "scanCreditUrl": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=646-647.jpg",
+    "scanCreditLabel": [
+      "קישור לסריקה/פנקס",
+      "Scan/register source"
+    ]
   },
   {
     "id": "WA-Perel-Turner-Family",
@@ -6276,8 +6387,8 @@ const RECORDS = [
       "Family testimony on 25 Dec 2026 corroborates the Geni and Genealogie Online couple. Original act 887/1919 establishes the marriage in Łódź on 19 Oct 1919."
     ],
     "notes": [
-      "הנישואין נתמכים בעדות משפחתית ובעץ משני, לא בתעודת נישואין מקורית. אמה של שרה לאה (ביילה פריידלה אורבך) מסומנת כמשוערת עד לאיתור תעודה. שנת 1903 מופיעה ב־GENI; בכרטיס מפקד 333 (סביב 1916, תיארוך משוער) רשומה שרה לאיה פ׳ ילידת 6.3.1900, זהותה לא אומתה. אין לאחד את השתיים או את שרה לאה בת משה (תעודה 151). תאריכי חייו והורי יונאס טרם אומתו.\n\nעדכון 25.12.2026: דפי עד מ־15.6.1956 מאשרים את הזוגיות, את שנת הלידה 1903 לפי העד ואת שלמה יליד 1922 כבנם. העדות מוסיפה כי לזוג שני ילדים, השני טרם זוהה בשמו. שרה לאה, יונאס ושלמה נספו בשואה; מקום ויום פטירתם אינם ידועים.\n\nהעץ ב־Geni נבדק ביום 25.12 קודם לאיתור דפי העד: ששת ילדיו של דוד יוסק (משה, ברוך, דבורה שולמייסטר, זיסלה אייבנשוץ, מרדקה/מוטל ושרה לאה טורנר). דפי העד החדשים מחזקים פרטים קיימים בעץ ואינם בהכרח דמויות חדשות למחקר המשפחה. ניסיון בדיקה חוזר נחסם זמנית ב־CAPTCHA; קישורים לפרופילים יתווספו לאחר עיון.\n\nבדיקת Geni 19:43 הצליחה לאחר הזדהות; פרופילים ציבוריים של שרה לאה ויונאס מגבילים פירוט הילדים. לא נמצאה אסמכתה לילד השני.\n\n25.12.2026: תעודה 887/1919 מאמתת את הנישואין ואת אמה ביילה לבית אורבך, מקום לידה קוז׳יגלובי וגיל 21. שמואל יצחק וחיה לבית מאיירצ׳יק הם הורי יונאס.\n\n26.12.2026, סבב 6: אותרה תעודת לידה מקורית של בן נוסף לזוג, המאמתת ששני הבנים היו נפרדים. דף עד שהוגש לאחר השואה בידי אחיו של יעקב שלמה מחזק את ההשערה שהבן השני שרד. זהות המוסר ופטירתו עדיין בבירור. פרטי הבן והתעודה נשמרים בחלק הפרטי עד לאימות, מטעמי פרטיות; ניתן לפנות לאביב מצא.\n\n26.12.2026 בשעה 23:32: אביב מצא אישר מעדות אישית שהוא הכיר את מאיר טורנר, המכונה ״מוניק טורנר״, בנם של שרה לאה ויונאס, שחי בישראל ונפטר בשנת 2005. העדות מחזקת מאוד את הזיהוי עם משה מאיר שבתעודת הלידה ומאיר, מוסר דף העד. היא מחזקת גם את המועמד לרישום הקבורה בירקון ב־4.4.2005, אך היום ומיקום הקבר אינם מאומתים באופן עצמאי. אין לפרסם פרטים על בני משפחה חיים.",
-      "The marriage is supported by family testimony and a secondary tree, not an original marriage act. Bajla Frajdla Auerbach is marked as the tentative mother pending a record. GENI gives 1903; census card 333 (circa 1916, estimated) lists Sara Laja P., born 6 March 1900, whose identity remains unconfirmed. Do not merge these entries or Moshe’s daughter (act 151). Jonas’s life dates and parents remain unverified.\n\nUpdate 25 Dec 2026: Pages of Testimony dated 15 Jun 1956 confirm the marriage, birth year 1903 per the informant, and their son Shlomo born 1922. The couple reportedly had two children; the second is not yet identified. Sara Laja, Jonas and Shlomo perished in the Holocaust; their exact places and dates of death are unknown.\n\nGeni was reviewed on 25 Dec before the newly located testimony forms: Dawid Josek’s six children (Moshe, Boruch, Dwora Szulmajster, Zysla Eibenschutz, Mordka/Motel and Sara Laja Torner). The testimony forms independently support details already in the tree and are not necessarily new people. The repeat check is temporarily blocked by CAPTCHA; profile links will be added after verification.\n\nGeni review at 19:43 succeeded after verification; the public profiles for Sara Laja and Jonas restrict child detail. The second child remains unidentified.\n\n25 Dec 2026: 887/1919 establishes the marriage, mother Bajla née Orbach, birthplace Koziegłowy and age 21. Szmul Icek and Chaja née Majerczyk were Jonas’s parents.\n\n26 Dec 2026, round 6: an original birth act establishes another son of this couple, distinct from the first. A postwar Page of Testimony submitted by Jakub Szlama’s brother supports the hypothesis that the second son survived. The submitter’s identity and death remain under investigation. Child and record details are kept in the private archive pending verification; contact Aviv Matsa.\n\n26 Dec 2026 at 23:32: Aviv Matsa personally confirmed that he knew Meir Torner, known as 'Monik Torner', son of Sara Laja and Jonas, who lived in Israel and died in 2005. This strongly corroborates the identification with Mojżesz Majer in the birth act and Meir, the Page of Testimony submitter. It also strengthens the candidate burial record at Yarkon on 4 Apr 2005, but the exact day and grave have not been independently established. Details of living relatives are not published."
+      "תעודה887/1919 מאמתת את נישואי שרה לאה פרל ויונאס טורנר, הוריה דוד יוסק וביילה אורבך, גיל21 ומקום לידה קוז׳יגלובי; הורי יונאס שמואל יצחק וחיה לבית מאיירצ׳יק. אין לזהות את שרה לאה זו עם שרה לאה בת משה (תעודה151). מסמכים2712/1921 ו־973/1924 מצביעים על ילדים במשפחה; משה מאיר נולד23.3.1924 ונרשם31.3, האב נוכח. עדות המשפחה מאשרת את משה מאיר (מוניק) שחי בישראל ונפטר בשנת2005; תאריך יום הפטירה לא אומת. דפי העד מ־1956 מחזקים את הזיהוי ואת גורל בני הזוג ושלמה; אין להפוך את כל הטענות בעץ לראיות עצמאיות. פרטיהם של חיים אינם מפורסמים.",
+      "Marriage887/1919 establishes the couple, Sara Laja's parents Dawid Josek and Bajla Orbach, age21 and Koziegłowy birthplace; Jonas's parents Szmul Icek and Chaja née Majerczyk. Do not conflate this Sara with Moshe's daughter (act151). Records2712/1921 and973/1924 indicate children; Moshe Meir born23 Mar1924 and registered31 Mar with father present. Family testimony confirms Moshe Meir (Monik) lived in Israel and died2005, exact day unverified. The1956 testimony supports family identification and fate of couple and Shlomo, not all tree claims as independent evidence. Living relatives' details not published."
     ],
     "signatures": null,
     "transcript": null,
@@ -6326,8 +6437,8 @@ const RECORDS = [
         "Family testimony about 107 years after the wedding established by 887/1919."
       ],
       "evidence": [
-        "העדות והעץ אוששו בתעודה מקורית 887/1919. גיל ומקום לידה סותרים את המקורות המאוחרים; עדיפות לתעודה בנוכחות הכלה.\n\n26.12.2026, סבב 6: אותרה תעודת לידה מקורית של בן נוסף לזוג, המאמתת ששני הבנים היו נפרדים. דף עד שהוגש לאחר השואה בידי אחיו של יעקב שלמה מחזק את ההשערה שהבן השני שרד. זהות המוסר ופטירתו עדיין בבירור. פרטי הבן והתעודה נשמרים בחלק הפרטי עד לאימות, מטעמי פרטיות; ניתן לפנות לאביב מצא.\n\n26.12.2026 בשעה 23:32: אביב מצא אישר מעדות אישית שהוא הכיר את מאיר טורנר, המכונה ״מוניק טורנר״, בנם של שרה לאה ויונאס, שחי בישראל ונפטר בשנת 2005. העדות מחזקת מאוד את הזיהוי עם משה מאיר שבתעודת הלידה ומאיר, מוסר דף העד. היא מחזקת גם את המועמד לרישום הקבורה בירקון ב־4.4.2005, אך היום ומיקום הקבר אינם מאומתים באופן עצמאי. אין לפרסם פרטים על בני משפחה חיים.",
-        "Family testimony and tree corroborated by original 887/1919. Age and birthplace conflict with later sources; prefer original made in bride’s presence.\n\n26 Dec 2026, round 6: an original birth act establishes another son of this couple, distinct from the first. A postwar Page of Testimony submitted by Jakub Szlama’s brother supports the hypothesis that the second son survived. The submitter’s identity and death remain under investigation. Child and record details are kept in the private archive pending verification; contact Aviv Matsa.\n\n26 Dec 2026 at 23:32: Aviv Matsa personally confirmed that he knew Meir Torner, known as 'Monik Torner', son of Sara Laja and Jonas, who lived in Israel and died in 2005. This strongly corroborates the identification with Mojżesz Majer in the birth act and Meir, the Page of Testimony submitter. It also strengthens the candidate burial record at Yarkon on 4 Apr 2005, but the exact day and grave have not been independently established. Details of living relatives are not published."
+        "תעודה887/1919 מאמתת את נישואי שרה לאה פרל ויונאס טורנר, הוריה דוד יוסק וביילה אורבך, גיל21 ומקום לידה קוז׳יגלובי; הורי יונאס שמואל יצחק וחיה לבית מאיירצ׳יק. אין לזהות את שרה לאה זו עם שרה לאה בת משה (תעודה151). מסמכים2712/1921 ו־973/1924 מצביעים על ילדים במשפחה; משה מאיר נולד23.3.1924 ונרשם31.3, האב נוכח. עדות המשפחה מאשרת את משה מאיר (מוניק) שחי בישראל ונפטר בשנת2005; תאריך יום הפטירה לא אומת. דפי העד מ־1956 מחזקים את הזיהוי ואת גורל בני הזוג ושלמה; אין להפוך את כל הטענות בעץ לראיות עצמאיות. פרטיהם של חיים אינם מפורסמים.",
+        "Marriage887/1919 establishes the couple, Sara Laja's parents Dawid Josek and Bajla Orbach, age21 and Koziegłowy birthplace; Jonas's parents Szmul Icek and Chaja née Majerczyk. Do not conflate this Sara with Moshe's daughter (act151). Records2712/1921 and973/1924 indicate children; Moshe Meir born23 Mar1924 and registered31 Mar with father present. Family testimony confirms Moshe Meir (Monik) lived in Israel and died2005, exact day unverified. The1956 testimony supports family identification and fate of couple and Shlomo, not all tree claims as independent evidence. Living relatives' details not published."
       ]
     }
   },
@@ -6380,8 +6491,8 @@ const RECORDS = [
       "Family testimony dated 25 December 2026 identifies Sara Lea Perel, daughter of Moshe Perel and Chana Dina Wagowska, as the wife of Moshe Cymerman from Łódź, son of Motel Cymerman and Frida née Goldberg; they married in Israel. GENI identifies the couple as Sara Lea Zamir (Perel) and Moshe Zamir (Cymerman), with Moshe’s lifespan 1914–1959. Exact marriage date and place remain unknown."
     ],
     "notes": [
-      "עץ GENI הוא מקור משני; שמות הורי משה באים מעדות המשפחה, לא מתעודה מקורית. נבדק מפתח לידות לודז׳ 1913–1915, דפים SkU-149–151 באות Ц, ללא התאמה מוכחת בשנים 1914–1915. שני מועמדים מ־1913, תעודות 485 ו־646, אינם מתאימים בשמות ההורים. אין להסיק קרבה בין משפחות צימרמן או גולדברג על סמך שם בלבד. יש להמשיך לחפש רישומים מאוחרים, רישום משק בית ותעודת נישואין. עדכון: דפי העד של מוטל ופרידה שנמסרו בידי בנם ב־15.6.1956 ורשומות הגטו מחזקים את זיהוי ההורים באופן מהותי; תעודות לידה ונישואין עדיין חסרות. נישואי ההורים בלודז׳ 28.9.1913 אומתו בתעודה 728, אך מועד נישואי משה ושרה לאה בישראל עדיין חסר.",
-      "GENI is secondary; Moshe’s parents’ names come from family testimony, not an original act. Łódź 1913–1915 birth index pages SkU-149–151 (Ц) were inspected; no confirmed match in 1914–1915. Two 1913 candidates, acts 485 and 646, have different parents. Do not infer kinship from the common surnames Cymerman or Goldberg alone. Search late registrations, household records and a marriage act next. Update: the parents' 15 June 1956 Pages of Testimony submitted by their son, plus the ghetto lists, substantially corroborate their identities; original birth and marriage acts remain missing. The parents' marriage in Łódź on 28 September 1913 is verified by act 728; Moshe and Sara Lea's Israeli marriage date is still unknown."
+      "עץ GENI הוא מקור משני; שמות הורי משה באים מעדות המשפחה, לא מתעודה מקורית. נבדק מפתח לידות לודז׳ 1913–1915, דפים SkU-149–151 באות Ц, ללא התאמה מוכחת בשנים 1914–1915. שני מועמדים מ־1913, תעודות 485 ו־646, אינם מתאימים בשמות ההורים. אין להסיק קרבה בין משפחות צימרמן או גולדברג על סמך שם בלבד. יש להמשיך לחפש רישומים מאוחרים, רישום משק בית ותעודת נישואין. עדכון: דפי העד של מוטל ופרידה שנמסרו בידי בנם ב־15.6.1956 ורשומות הגטו מחזקים את זיהוי ההורים באופן מהותי; תעודות לידה ונישואין עדיין חסרות. נישואי ההורים בלודז׳ 28.9.1913 אומתו בתעודה 728, אך מועד נישואי משה ושרה לאה בישראל עדיין חסר.\n\n28.12.2026 — M728/1913 מוכיחה את נישואי מוטל ופרידה והוריהם, אך לידת משה צמיר ונישואיו טרם אותרו. לכן זיקת משה מבוססת על עדות/עץ עם חיזוק עקיף.",
+      "GENI is secondary; Moshe’s parents’ names come from family testimony, not an original act. Łódź 1913–1915 birth index pages SkU-149–151 (Ц) were inspected; no confirmed match in 1914–1915. Two 1913 candidates, acts 485 and 646, have different parents. Do not infer kinship from the common surnames Cymerman or Goldberg alone. Search late registrations, household records and a marriage act next. Update: the parents' 15 June 1956 Pages of Testimony submitted by their son, plus the ghetto lists, substantially corroborate their identities; original birth and marriage acts remain missing. The parents' marriage in Łódź on 28 September 1913 is verified by act 728; Moshe and Sara Lea's Israeli marriage date is still unknown.\n\n28 Dec 2026 — M728/1913 documents marriage of Motel and Frajda and their parents; Moshe Zamir's own birth/marriage acts missing, so his link relies on testimony/tree and indirect corroboration."
     ],
     "signatures": null,
     "transcript": null,
@@ -9287,8 +9398,7 @@ const RECORDS = [
       "WA-YV-Zajd-4671934-household"
     ],
     "links": {
-      "Metryki – original act 246 (left page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg",
-      "Geni · formal source abstract of death and marriage": "https://www.geni.com/documents/view?doc_id=6000000229080938916"
+      "Metryki – original act 246 (left page)": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ba&kt=1&plik=246-247.jpg"
     },
     "transcript": null,
     "relations": [
@@ -10083,8 +10193,8 @@ const RECORDS = [
       "Summary of the entry on Szlama Poznerson, p. 167: it gives his birth as 4 March 1890. Before the war he lived at 65 Jaracza Street and in the ghetto at 25/16 Dworska Street with his wife Chana Bina (1886–1944?) and mother Dwojra Mariem (1860–1942). He was a co-manager of the ghetto carpentry workshop from 14 May 1941, first at 94 Zgierska Street and from 1 April 1943 at 24/26 Ciesielska Street. The entry cites the original ghetto records."
     ],
     "notes": [
-      "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.\n\nבדיקת מלאי 25.12.2026: אותר פנקס פטירות הגטו 1942–1944 כיעד להשלמת תאריך הפטירה של דבורה מרים ב־1942; טרם נמצאה רשומה אישית חדשה.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.\n\n26.12.2026 — פריטי יד ושם 4610799, 4610811 ו־4610798 מתעדים שלושתם באותן כתובות: Moltke 65, Dworska 25/16. שלמה נרשם יליד 22.3.1889, חנה בינה 2.2.1886; לא מצוין מועד פטירה שלהם. הסיווג המשוער אינו מוכיח פטירה.\n\n27.12.2026 — במרשם תושבים קבועים לודז׳ 1903–1931, בתי 225–228, יחידה 39/221/0/3.2.3/10049, אותר תג יוסף נפתלי פוזנרסון לצד דבורה מרים, חיים מרדכי וחיה רבקה. תגי קטלוג אינם הוכחת משק בית אחד או הורות; יש לקרוא את הדף עצמו. בפרופיל שלמה נמצאו כבר הוריו ואחיו בעץ Geni.",
-      "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate.\n\nAudit 25 Dec 2026: The 1942–1944 ghetto death ledger was located as a source to resolve Dwojra Mariem’s 1942 death date; no personal entry found yet.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records.\n\n26 Dec 2026 — Yad Vashem records 4610799, 4610811 and 4610798 give identical addresses: Moltke 65 and Dworska 25/16. Szloma born 22 Mar 1889, Chana Bina 2 Feb 1886; neither gives a death date. Presumed fate is not proof of death.\n\n27 Dec 2026 — permanent residents register Łódź 1903–1931, houses 225–228, unit 39/221/0/3.2.3/10049, includes catalogue tags Josef Naftali, Dwojra Mariem, Chaim Mordka and Chaja Rywka Poznerson. Tags do not prove a shared household or parentage; the original register page remains to be read. Existing Geni profile of Szlama already has the parents and siblings."
+      "25.12.2026: זיכרון המשפחה שלפיו אמו של שלמה נפטרה בגטו סביב 1942 תואם לערך זה. תעודת נישואין 667/1928 מציינת את הוריו יוסף נפתלי ודבורה מרים. השם הכפול וזהות הבן והעיר מחזקים מאוד את ההתאמה. שם חנה בינה לעומת חנה דינה וגיל שלמה 42 ב־1928 (לידה משוערת 1885–1886) לעומת 1890 במקור זה דורשים בירור; אין להכריע בתאריך לידה או פטירה ללא מסמך מקורי. שני אינדקסים של מרשם תושבים קבועים בלודז׳ כוללים את שמה של דבורה מרים, אך אינם מספקים כאן יום פטירה או שם נעורים. הערך המעובד אינו תעודת פטירה.\n\nבדיקת מלאי 25.12.2026: אותר פנקס פטירות הגטו 1942–1944 כיעד להשלמת תאריך הפטירה של דבורה מרים ב־1942; בהמשך אותרה תעודה 3306/1942 (ראו להלן).\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; תעודת הפטירה של דבורה אותרה בהמשך (3306/1942); גורל הורי טוביאש עדיין דורש אימות.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.\n\n26.12.2026 — פריטי יד ושם 4610799, 4610811 ו־4610798 מתעדים שלושתם באותן כתובות: Moltke 65, Dworska 25/16. שלמה נרשם יליד 22.3.1889, חנה בינה 2.2.1886; לא מצוין מועד פטירה שלהם. הסיווג המשוער אינו מוכיח פטירה.\n\n27.12.2026 — במרשם תושבים קבועים לודז׳ 1903–1931, בתי 225–228, יחידה 39/221/0/3.2.3/10049, אותר תג יוסף נפתלי פוזנרסון לצד דבורה מרים, חיים מרדכי וחיה רבקה. תגי קטלוג אינם הוכחת משק בית אחד או הורות; יש לקרוא את הדף עצמו. בפרופיל שלמה נמצאו כבר הוריו ואחיו בעץ Geni.\n\n28.12.2026 — הערת הביניים על חוסר תעודת פטירה הוחלפה: תעודה3306/1942 נמצאה ונקראה. היא עדיפה לפרטי תאריך וסיבה.",
+      "25 Dec 2026: the family memory that Szlama's mother died in the ghetto around 1942 agrees with this entry. Marriage act 667/1928 identifies his parents as Josef Naftali and Dwora Miriam. The double name, son's identity and city strongly support the match. Chana Bina versus Chana Dina and Szlama's age 42 in 1928 (estimated birth 1885–1886) versus 1890 here require reconciliation. Do not settle birth/death dates without original records. Two Łódź permanent-resident-register indexes contain Dwojra Mariem's name but do not give a death day or maiden name here. This edited entry is not a death certificate.\n\nAudit 25 Dec 2026: The 1942–1944 ghetto death ledger was located as a source to resolve Dwojra Mariem’s 1942 death date; no personal entry found yet.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records.\n\n26 Dec 2026 — Yad Vashem records 4610799, 4610811 and 4610798 give identical addresses: Moltke 65 and Dworska 25/16. Szloma born 22 Mar 1889, Chana Bina 2 Feb 1886; neither gives a death date. Presumed fate is not proof of death.\n\n27 Dec 2026 — permanent residents register Łódź 1903–1931, houses 225–228, unit 39/221/0/3.2.3/10049, includes catalogue tags Josef Naftali, Dwojra Mariem, Chaim Mordka and Chaja Rywka Poznerson. Tags do not prove a shared household or parentage; the original register page remains to be read. Existing Geni profile of Szlama already has the parents and siblings.\n\n28 Dec 2026 — Earlier missing-death-record note is superseded by original3306/1942, now read and preferred for date/cause."
     ],
     "related": [
       "WA-1928-M667",
@@ -10157,8 +10267,8 @@ const RECORDS = [
       "The digital list records Bajla Perel born in 1856, addresses Rybna 16 apartment 3 and Gnieźnieńska 17, and death date 16 April 1942. The precise place of death is not specified. No parents, maiden surname or spouse appear in this record."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\nבדיקת מלאי 25.12.2026: התאריך 16.4.1942 נופל בפער הכיסוי של רשימות פטירות בתי החולים בין 9.3 ל־21.6.1942. לכן היעדר תוצאה במאגר זה לא יפריך את ההשערה. יש לבדוק את פנקס פטירות הגטו ואת תיק תעודות פטירה פברואר–מאי 1942.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\nAudit 25 Dec 2026: 16 April 1942 falls within the hospital-death register coverage gap between 9 March and 21 June 1942. A negative result there would not disprove the hypothesis. Check the death ledger and February–May 1942 death-act file.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: **השערה חזקה**: זו ביילה פרל לבית הופמן, לשעבר ברויר, אשתו השנייה ואלמנתו של דוד יוסק. בתעודת נישואיהם 247/1921 הייתה בת 64 (לידה סביב 1856/57), וגילה ושמה לאחר נישואיה תואמים לרישום. גם זיכרון משפחתי מציין שנפטרה בגטו סביב 1942. התעודה אינה מספקת זיהוי חד-משמעי: חסרים שם נעורים, הורים, פרטי הבעל או כתובת משותפת מאומתת. אין לבלבל עמה את אשתו הראשונה של דוד יוסק, ביילה לבית אורבך, שנפטרה ב־1915. יש לאתר את כרטיס הגטו או תעודת הפטירה המקורית. דף העד 1020699 על ביילה פרל אשת דוד יוסף מחזק את הגורל בגטו אך נותן שנת לידה 1865 ומקום לידה בז׳ז׳יני וכתובת קודמת אחרת; אין לאחד אוטומטית את הרשומות.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\nבדיקת מלאי 25.12.2026: התאריך 16.4.1942 נופל בפער הכיסוי של רשימות פטירות בתי החולים בין 9.3 ל־21.6.1942. לכן היעדר תוצאה במאגר זה לא יפריך את ההשערה. יש לבדוק את פנקס פטירות הגטו ואת תיק תעודות פטירה פברואר–מאי 1942.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: **strong hypothesis**: this is Bajla Perel née Hofman, formerly Breuer, Dawid Josek's second wife and widow. Marriage act 247/1921 gives age 64 (birth about 1856/57), consistent with the indexed birth year and married name. Family memory also places her death in the ghetto around 1942. Identifiers are incomplete: no maiden surname, parents, husband or corroborated shared address. She must not be confused with Dawid Josek's first wife, Bajla née Auerbach, who died in 1915. Seek the original ghetto card or death record. Page of Testimony 1020699 for Bajla Perl, wife of David Yosef, supports her fate in the ghetto but gives 1865, Brzeziny and a different prewar address; do not merge automatically.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\nAudit 25 Dec 2026: 16 April 1942 falls within the hospital-death register coverage gap between 9 March and 21 June 1942. A negative result there would not disprove the hypothesis. Check the death ledger and February–May 1942 death-act file.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -10237,8 +10347,8 @@ const RECORDS = [
       "Visually examined Page of Testimony: Bajla Perl, wife of David Yosef, born 1865 in Brzeziny, prewar address 17 Piłsudskiego Street, Łódź. It reports death from starvation in the Łódź ghetto. The submitter described the relationship as 'my wife's grandmother', apparently Moshe Zamir, husband of Sara Lea Perel; the submission date appears to be 15 June 1956. The number of children appears to be five, a tentative reading."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: זיהוי חזק מאוד כאשתו השנייה של דוד יוסק פרל, משום שהאישה הראשונה נפטרה ב־1915 לפי תעודת 247/1921. עדות זו, שנמסרה ככל הנראה בידי משה צמיר, מחזקת את זיכרון המשפחה אך שנת ומקום הלידה סותרים תעודת נישואין 247/1921 (בת 64, מוגיילניצה). רשומת תושבת הגטו 15776979 מספקת מועמדת בילידת 1856 עם תאריך פטירה 16.4.1942, אך טרם זוהתה בוודאות. דף העד נבדק חזותית; הסתירות מופיעות בכתב היד עצמו, לא רק בתעתיק הדיגיטלי. מס׳ הילדים אינו ראיה להורות הביולוגית של אשתו השנייה, שכן ייתכן שמדובר בילדיו של דוד יוסק מנישואיו הראשונים. באותה כתובת פילסודסקייגו 17 מתועדים גם בני המשפחה דבורה ואברהם שולמייסטר, לוטקה ושלמה טורנר, בדפי עד שנמסרו ב־1956. התאמה זו מחזקת את זיהוי ביילה כאשתו השנייה של דוד יוסק; אינה מאמתת את רשומת הגטו 15776979.\n\nעדכון משפחתי 25.12.2026, 19:40: לפי זיכרון המשפחה, ביילה התגוררה באותה כתובת גם בגטו. דפי העד מציינים פילסודסקייגו 17 ככתובת מגורים לפני המלחמה; יש לבדוק את הכתובת הרשומה בגטו ואת המעברים בכרטיס המקורי ולא להסיק שזו אותה כתובת אוטומטית.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: very strong identification as Dawid Josek Perel's second wife because his first wife died in 1915 according to act 247/1921. The testimony, likely submitted by Moshe Zamir, supports family memory, but birth year and birthplace conflict with his marriage act (age 64, Mogielnica). Ghetto record 15776979 gives a candidate born 1856 with death on 16 Apr 1942, not yet conclusively identified. The original form was visually examined; the contradictions are present in the handwriting, not just the digital index. The child count cannot establish her biological parentage because it may include the children of Dawid Josek's first marriage. The same Piłsudskiego 17 address appears in 1956 testimonies for Dwora and Abraham Szulmajster, Lotka and Shlomo Turner. This further supports the widow's identification but does not verify the separate ghetto record 15776979.\n\nFamily update, 25 Dec 2026, 19:40: family memory places Bajla at the family's shared address in the ghetto too. The testimony forms list 17 Piłsudskiego as a prewar address; check the actual ghetto address and moves in the original registration card rather than automatically equating the addresses.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -10318,8 +10428,8 @@ const RECORDS = [
       "According to the digital Page of Testimony, Dwora Szulmajster was born in Łódź in 1882, daughter of David Yosef and Bajla, married to Abraham. She died in the Łódź ghetto aged 60, implying approximately 1942. Moshe Zamir identified her as his aunt. The form records five children and prewar address 17 Piłsudskiego. Her son Moshe, born 1927, is named in the children section; Yad Vashem created separate digital record 8894988 from this same Page of Testimony. He is listed as killed in the Holocaust without specific death date or place."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nזיהוי חזק מאוד כאחותו של משה יעקב פרל וכבת דוד יוסק וביילה פריידלה, שהיו נשואים מ־1878. אברהם בעלה הוא בסבירות גבוהה אברהם איצק שולמייסטר, שותף דוד יוסק בעסק בפולנוצנה 5 לפי העיתונות מ־1926; נדרשת תעודת נישואין או מקור אחר המחבר את השם הכפול לשם בעלה. גיל המוות אינו תאריך מדויק. כתובת פילסודסקייגו 17 מופיעה גם בדפי העד על ביילה פרל, אברהם שולמייסטר, לוטקה ושלמה טורנר; התאמה המחזקת את זיהוי המשפחה. אין להוסיף את שלושת הילדים האחרים שלא זוהו בשמותיהם. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.\n\nעדכון 19:45: עץ Geni מונה את חמשת ילדיהם: מלה, לוטקה, משה, פלה וטובה. דפי עד על מלה ופלה וילדי מלה מחזקים את רוב הקשרים; טובה מופיעה רק בעץ, ללא נתון על גורלה בשואה. תעודת נישואין 680/1932 של מלה וחנוך היא התאמה חזקה אך נוקבת בשם נעורי האם ברנר, הסותר את פרל; אין להכריע בלי מקור נוסף.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n27.12.2026 — הושלמו ב-Geni שיוכי דפי העד למשה וללוטקה; שניהם נספו בשואה לפי העדות. ללוטקה נוספה עיר לידה לודז׳. מחלוקת על מקום מותה (ורשה מול גטו לודז׳) נותרה פתוחה.\n\n28.12.2026 — ההורות הנקובה בדף העד אינה הורות ביולוגית מוכחת: תעודות 319/1882, 46/1885, 247/1921 ו־3198/1942 תומכות באב משה ברנר ואם ביילה לבית הופמן; זיקה משפחתית דרך נישואיה לדוד יוסק, לא אימוץ מוכח.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nVery strong identification as Moshe Jakub Perel's sister and daughter of Dawid Josek and Bajla Frajdla, married in 1878. Her husband Abraham is a strong candidate for Abram Icek Szulmeister, Dawid Josek's business partner at 5 Północna per the 1926 notices; a marriage act or another source connecting his full name is still needed. Age at death is not an exact date. The Piłsudskiego 17 address also appears on the testimonies for Bajla Perl, Abraham Szulmajster, Lotka and Shlomo Turner, strengthening the family identification. Do not identify the three unnamed children without further evidence. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record.\n\nUpdate 19:45: Geni lists their five children: Mala, Lotka, Moshe, Fela and Tova. Pages of Testimony for Mala and Fela and Mala’s children corroborate most relations; Tova appears in the tree alone with no evidence of Holocaust fate. Marriage act 680/1932 is a strong match for Mala and Henoch but states Brener as her mother's maiden surname, conflicting with Perel; seek additional sources.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n27 Dec 2026 — Geni citations added for Mosze and Lotka; both reported murdered in the Holocaust. Lotka’s Łódź birthplace filled; her death location conflict (Warsaw vs Łódź ghetto) remains unresolved.\n\n28 Dec 2026 — Testimony parentage is not proof of biological descent. Acts 319/1882, 46/1885, 247/1921 and 3198/1942 support father Moszek Brener and mother Bajla née Hofman; stepfamily relationship through her marriage to Dawid Josek, not proven adoption."
+      "דף העד מ־1956 משקף מסורת משפחתית שלפיה דבורה הייתה דודתו של משה צמיר. תעודת 46/1885 בטומשוב מזהה את דבורה כבת משה ברנר וביילה לבית הופמן, שהופיעה בעצמה. B319/1882 מתאים בסבירות גבוהה לאותה ילדה, אך התאריכים המדויקים המופיעים בשני המסמכים סותרים. תעודת נישואין247/1921 מזהה את ביילה כאלמנת משה ברנר וכאשתו השנייה של דוד יוסק. לכן הראיה התיעודית מעדיפה זיהוי של דבורה כבת ביילה מנישואיה הראשונים, לא כבת ביולוגית של דוד יוסק. הכתובות והזיכרון המשפחתי מתאימים לקשר החורג; אין ראיה לאימוץ. דף העד והעץ המשפחתי נובעים בחלקם מאותה מסורת, לא ראיות עצמאיות. תעודת פטירה3198/1942 מחזקת את שם הנעורים Brener. תאריך פטירה וגורל בני המשפחה נבדקים בנפרד.",
+      "The 1956 testimony reflects the family tradition that Dvora was Moshe Zamir's aunt. Birth act46/1885 identifies Dvora as the daughter of Moszek Brener and Bajla née Hofman, who appeared personally. B319/1882 very probably pertains to the same girl, with conflicting exact birth dates. Marriage247/1921 identifies Bajla as Moszek Brener's widow and Dawid Josek's second wife. Documentary evidence therefore favors identifying Dvora as Bajla's child of her first marriage, not Dawid Josek's biological daughter. Shared addresses and family recollection fit the stepfamily relationship; formal adoption unproven. Testimony and family tree partly derive from the same tradition, not independent evidence. Death act3198/1942 corroborates maiden name Brener. Family outcomes are assessed separately."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -10359,9 +10469,7 @@ const RECORDS = [
     "links": {
       "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/800743",
       "יד ושם · רשומת הבן מאותו דף / son, same testimony": "https://collections.yadvashem.org/en/names/8894988",
-      "Geni – Dvora Szulmajster": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233",
-      "Geni · formal source abstract, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080841231",
-      "Geni · joint source Mosze and Lotka, 19 citations": "https://www.geni.com/documents/view?doc_id=6000000229080335479"
+      "Geni – Dvora Szulmajster": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233"
     },
     "researchAssessment": {
       "delay": [
@@ -10369,8 +10477,8 @@ const RECORDS = [
         "The Page of Testimony was submitted on 15 June 1956. Where a death is dated 1942, the testimony followed about 14 years later; without a death date the reporting delay cannot be calculated."
       ],
       "evidence": [
-        "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nהנתונים בדף העד הם עדות משפחתית מאוחרת. דפי העד הנוספים מספקים חיזוק לעקביות הקשרים אך נמסרו בידי אותו אדם; אינם מקורות עצמאיים. יש לחפש תעודות מקוריות וגטו לפי השמות והכתובות, ולבחון סתירות.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n27.12.2026 — הושלמו ב-Geni שיוכי דפי העד למשה וללוטקה; שניהם נספו בשואה לפי העדות. ללוטקה נוספה עיר לידה לודז׳. מחלוקת על מקום מותה (ורשה מול גטו לודז׳) נותרה פתוחה.",
-        "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nThe details are retrospective family testimony. Other testimony forms show consistent relationships but came from the same informant, not independent evidence. Seek original civil and ghetto records by names and addresses, and reconcile conflicts.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n27 Dec 2026 — Geni citations added for Mosze and Lotka; both reported murdered in the Holocaust. Lotka’s Łódź birthplace filled; her death location conflict (Warsaw vs Łódź ghetto) remains unresolved."
+        "דף העד מ־1956 משקף מסורת משפחתית שלפיה דבורה הייתה דודתו של משה צמיר. תעודת 46/1885 בטומשוב מזהה את דבורה כבת משה ברנר וביילה לבית הופמן, שהופיעה בעצמה. B319/1882 מתאים בסבירות גבוהה לאותה ילדה, אך התאריכים המדויקים המופיעים בשני המסמכים סותרים. תעודת נישואין247/1921 מזהה את ביילה כאלמנת משה ברנר וכאשתו השנייה של דוד יוסק. לכן הראיה התיעודית מעדיפה זיהוי של דבורה כבת ביילה מנישואיה הראשונים, לא כבת ביולוגית של דוד יוסק. הכתובות והזיכרון המשפחתי מתאימים לקשר החורג; אין ראיה לאימוץ. דף העד והעץ המשפחתי נובעים בחלקם מאותה מסורת, לא ראיות עצמאיות. תעודת פטירה3198/1942 מחזקת את שם הנעורים Brener. תאריך פטירה וגורל בני המשפחה נבדקים בנפרד.",
+        "The 1956 testimony reflects the family tradition that Dvora was Moshe Zamir's aunt. Birth act46/1885 identifies Dvora as the daughter of Moszek Brener and Bajla née Hofman, who appeared personally. B319/1882 very probably pertains to the same girl, with conflicting exact birth dates. Marriage247/1921 identifies Bajla as Moszek Brener's widow and Dawid Josek's second wife. Documentary evidence therefore favors identifying Dvora as Bajla's child of her first marriage, not Dawid Josek's biological daughter. Shared addresses and family recollection fit the stepfamily relationship; formal adoption unproven. Testimony and family tree partly derive from the same tradition, not independent evidence. Death act3198/1942 corroborates maiden name Brener. Family outcomes are assessed separately."
       ]
     },
     "withheld": true
@@ -10420,8 +10528,8 @@ const RECORDS = [
       "The digital Page of Testimony identifies Abraham Szulmajster, born 1882, a merchant who died in the Łódź ghetto in 1942. Prewar residence 17 Piłsudskiego, and according to the form five children. The submitter wrote 'my wife's uncle'."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nדף העד על דבורה מציין את בעלה אברהם, ודפי העד על לוטקה ומשה מציינים הורים אברהם ודבורה. השם, המקצוע, העיר והשותפות עם דוד יוסק מחזקים את ההשערה שהוא אברהם איצק שולמייסטר; קשר זה אינו מוכח בתעודה ראשונית, ואין להסיק יום פטירה מדויק. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: רשימת הגטו 15779973 נותנת תאריך פטירה 16.7.1942. תעודת לידה 392/1882 מזהה מועמד חזק לאברהם איצק, יליד 24.11.1882 בטומשוב, בן לייב בר ומלכה ציוויה לבית פרידלנד (קריאה מסויגת).\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nDwora's testimony names Abraham as her husband; Lotka and Moshe's testimony records name their parents as Abraham and Dwora. Name, profession, city and business partnership with Dawid Josek support the hypothesis that he was Abram Icek Szulmeister; a primary record is still needed. No exact death day is given. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Ghetto list 15779973 gives death 16 July 1942. Birth act 392/1882 identifies a strong candidate: Abram Icek, born 24 Nov 1882 Tomaszów, son of Lejb Ber and Malka Cywia née Frydland (tentative).\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nדף העד על דבורה מציין את בעלה אברהם, ודפי העד על לוטקה ומשה מציינים הורים אברהם ודבורה. השם, המקצוע, העיר והשותפות עם דוד יוסק מחזקים את ההשערה שהוא אברהם איצק שולמייסטר; קשר זה אינו מוכח בתעודה ראשונית, ואין להסיק יום פטירה מדויק. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: רשימת הגטו 15779973 נותנת תאריך פטירה 16.7.1942. תעודת לידה 392/1882 מזהה מועמד חזק לאברהם איצק, יליד 24.11.1882 בטומשוב, בן לייב בר ומלכה ציוויה לבית פרידלנד (קריאה מסויגת).\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nDwora's testimony names Abraham as her husband; Lotka and Moshe's testimony records name their parents as Abraham and Dwora. Name, profession, city and business partnership with Dawid Josek support the hypothesis that he was Abram Icek Szulmeister; a primary record is still needed. No exact death day is given. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Ghetto list 15779973 gives death 16 July 1942. Birth act 392/1882 identifies a strong candidate: Abram Icek, born 24 Nov 1882 Tomaszów, son of Lejb Ber and Malka Cywia née Frydland (tentative).\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -10515,8 +10623,8 @@ const RECORDS = [
       "Digital Page of Testimony: Lotka Szulmajster, born in Łódź in 1925, daughter of Abraham and Dwora, unmarried. Her wartime location and place of murder are reported as Warsaw; no date recorded. Prewar residence 17 Piłsudskiego in Łódź. The submitter described her as 'my wife Sara Lea's cousin'."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nדפי העד על הוריה ועל אחיה משה מחזקים את הזיהוי, אך הם מאותו מוסר. אין לקבוע תאריך או נסיבות מוות פרטניות מעבר למה שנרשם. זיהוי האב עם אברהם איצק מסויג. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: פרופיל לוטקה נמצא בעץ הקיים. דף העד מציין ורשה כמקום הירצחה, ואילו Geni מציין גטו לודז׳. הסתירה תועדה בפרופיל; לא שונה מקום הפטירה ללא מקור נוסף.\n\n27.12.2026 — הושלמו ב-Geni שיוכי דפי העד למשה וללוטקה; שניהם נספו בשואה לפי העדות. ללוטקה נוספה עיר לידה לודז׳. מחלוקת על מקום מותה (ורשה מול גטו לודז׳) נותרה פתוחה.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nPages of Testimony for her parents and brother Moshe corroborate identification, but share an informant. Do not assign an unrecorded death date or circumstances. The father's identification with Abraham Icek remains tentative. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: located Lotka’s existing Geni profile. Her Page of Testimony states Warsaw as place of murder, while Geni states Łódź ghetto. Conflict documented on profile; death place remains unchanged pending another source.\n\n27 Dec 2026 — Geni citations added for Mosze and Lotka; both reported murdered in the Holocaust. Lotka’s Łódź birthplace filled; her death location conflict (Warsaw vs Łódź ghetto) remains unresolved."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nדפי העד על הוריה ועל אחיה משה מחזקים את הזיהוי, אך הם מאותו מוסר. אין לקבוע תאריך או נסיבות מוות פרטניות מעבר למה שנרשם. זיהוי האב עם אברהם איצק מסויג. דף העד המקורי נבדק חזותית.\n\nעדכון משפחתי 25.12.2026, 19:40: המשפחה מאשרת במפורש שאברהם בעלה של דבורה הוא אברהם איצק שולמייסטר, שותפו העסקי של דוד יוסק פרל. ההשערה הקודמת קיבלה אישור משפחתי; עדיין יש לחפש תעודת נישואין מקורית. אין לראות באישור תעודה אזרחית.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: פרופיל לוטקה נמצא בעץ הקיים. דף העד מציין ורשה כמקום הירצחה, ואילו Geni מציין גטו לודז׳. הסתירה תועדה בפרופיל; לא שונה מקום הפטירה ללא מקור נוסף.\n\n27.12.2026 — הושלמו ב-Geni שיוכי דפי העד למשה וללוטקה; שניהם נספו בשואה לפי העדות. ללוטקה נוספה עיר לידה לודז׳. מחלוקת על מקום מותה (ורשה מול גטו לודז׳) נותרה פתוחה.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nPages of Testimony for her parents and brother Moshe corroborate identification, but share an informant. Do not assign an unrecorded death date or circumstances. The father's identification with Abraham Icek remains tentative. The original form was visually examined.\n\nFamily update, 25 Dec 2026, 19:40: the family explicitly confirms that Dwora’s husband Abraham was Abram Icek Szulmeister, Dawid Josek Perel’s business partner. The previous hypothesis has family confirmation; seek the original marriage act. This is family testimony, not a civil record.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: located Lotka’s existing Geni profile. Her Page of Testimony states Warsaw as place of murder, while Geni states Łódź ghetto. Conflict documented on profile; death place remains unchanged pending another source.\n\n27 Dec 2026 — Geni citations added for Mosze and Lotka; both reported murdered in the Holocaust. Lotka’s Łódź birthplace filled; her death location conflict (Warsaw vs Łódź ghetto) remains unresolved.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -10542,8 +10650,7 @@ const RECORDS = [
     "source": "יד ושם · דף עד / Yad Vashem Page of Testimony 471832 · 15.6.1956; original form visually examined",
     "links": {
       "יד ושם · דף העד הדיגיטלי / individual record": "https://collections.yadvashem.org/en/names/471832",
-      "Geni · existing Lotka profile": "https://www.geni.com/people/Lotka-Szulmajster/6000000008452979863",
-      "Geni · joint source Mosze and Lotka, 19 citations": "https://www.geni.com/documents/view?doc_id=6000000229080335479"
+      "Geni · existing Lotka profile": "https://www.geni.com/people/Lotka-Szulmajster/6000000008452979863"
     },
     "researchAssessment": {
       "delay": [
@@ -10932,8 +11039,8 @@ const RECORDS = [
       "Mala Halpern was born in Łódź in 1909, daughter of Abraham and Dwora Szulmajster, wife of Henoch. According to the Page of Testimony, she perished in Warsaw; no death date is given."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n27.12.2026 — תעודת לידה 968/1912 ומרשם הגטו 15770229 נותנים שנת לידה 1911, בעוד דף העד המשפחתי מציין 1909. שם ופרטי ההורים ותעודת נישואין 680/1932 תומכים בזיהוי שרה מלכה עם מלה. ב-Geni תוקנו השם, שנת הלידה ומקום הלידה בלודז׳; נישואיה לחנוך עודכנו ל־6.5.1932 בלודז׳ (רישום כעבור 68 ימים). תאריך לידה מדויק טרם הוכרע. גיל החתן בתעודת הנישואין מרמז על יליד 1902–1903 מול 1908 בדף העד; לא שונה תאריך לידתו ולא נוספו הוריו בעץ. קיימים בעץ שני הילדים אלי ומשה; אין לזהות את משה בן ה־4 בדף העד עם משה אליהו בן 10 ברשומה אחרת ללא ראיה נוספת.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n27 Dec 2026 — birth act 968/1912 and ghetto register 15770229 indicate 1911, unlike the family Page of Testimony's 1909. Names and parents in marriage act 680/1932 connect Sura Małka with Mala. In Geni, corrected given name, birth year and Łódź birthplace; marriage to Henoch recorded as 6 May 1932 Łódź (registration 68 days later). Exact birth day remains unresolved. Groom age implies birth 1902–1903 vs 1908 in testimony, so his birth date and parents have not been changed. Existing Geni children Eli and Moshe were located; the boy aged four and Moshe Eliahu aged ten in another testimony should not be conflated."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: דף העד תואם לפרופיל Geni של מלה; תעודת נישואין 680/1932 באינדקס Geneteka היא מועמדת חזקה אך מציינת את שם נעורי האם Brener, וזהו פרט סותר הטעון בדיקה של הצילום. התעודה 680/1932 נבדקה חזותית ואכן שם נעורי האם נכתב Brener. הזיהוי עם מלה וחנוך חזק לפי שמותיהם, שם האב הכפול אברהם איצק ושם האם דבורה; אך תאריכי הלידה אינם זהים, ולכן הקישור נותר מסויג עד בירור.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n27.12.2026 — תעודת לידה 968/1912 ומרשם הגטו 15770229 נותנים שנת לידה 1911, בעוד דף העד המשפחתי מציין 1909. שם ופרטי ההורים ותעודת נישואין 680/1932 תומכים בזיהוי שרה מלכה עם מלה. ב-Geni תוקנו השם, שנת הלידה ומקום הלידה בלודז׳; נישואיה לחנוך עודכנו ל־6.5.1932 בלודז׳ (רישום כעבור 68 ימים). תאריך לידה מדויק טרם הוכרע. גיל החתן בתעודת הנישואין מרמז על יליד 1902–1903 מול 1908 בדף העד; לא שונה תאריך לידתו ולא נוספו הוריו בעץ. קיימים בעץ שני הילדים אלי ומשה; אין לזהות את משה בן ה־4 בדף העד עם משה אליהו בן 10 ברשומה אחרת ללא ראיה נוספת.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: The testimony agrees with Mala’s Geni profile; marriage act 680/1932 in Geneteka is a strong candidate but indexes the mother’s maiden surname as Brener, a contradiction that requires reading the scan. Act 680/1932 was visually examined and the mother's maiden surname is indeed Brener. The identification of Mala and Henoch is strong from names, father Abram Icek and mother Dwora, but birth years differ; the link remains tentative pending reconciliation.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n27 Dec 2026 — birth act 968/1912 and ghetto register 15770229 indicate 1911, unlike the family Page of Testimony's 1909. Names and parents in marriage act 680/1932 connect Sura Małka with Mala. In Geni, corrected given name, birth year and Łódź birthplace; marriage to Henoch recorded as 6 May 1932 Łódź (registration 68 days later). Exact birth day remains unresolved. Groom age implies birth 1902–1903 vs 1908 in testimony, so his birth date and parents have not been changed. Existing Geni children Eli and Moshe were located; the boy aged four and Moshe Eliahu aged ten in another testimony should not be conflated.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -10960,8 +11067,7 @@ const RECORDS = [
       "Geni – Mala Halpern": "https://www.geni.com/people/Mala-Halpern/6000000009344411760",
       "Geneteka · נישואין 680/1932, מועמד / possible index match": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld",
       "Skanoteka · תעודה מועמדת / possible act 680": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
-      "מאגר גטו ורשה / Warsaw ghetto database": "https://www.getto.pl/en",
-      "Geni · source abstract, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080323505"
+      "מאגר גטו ורשה / Warsaw ghetto database": "https://www.getto.pl/en"
     },
     "signatures": null,
     "transcript": null,
@@ -11048,8 +11154,7 @@ const RECORDS = [
       "WA-YV-8789450"
     ],
     "links": {
-      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647049",
-      "Geni · source abstract, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080323505"
+      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/647049"
     },
     "signatures": null,
     "transcript": null,
@@ -11135,8 +11240,7 @@ const RECORDS = [
       "WA-YV-Halpern-Moshe8794340"
     ],
     "links": {
-      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794339",
-      "Geni · formal source Eli & Moshe, 16 citations": "https://www.geni.com/documents/view?doc_id=6000000229080841678"
+      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794339"
     },
     "signatures": null,
     "transcript": null,
@@ -11227,8 +11331,7 @@ const RECORDS = [
       "WA-YV-8789450"
     ],
     "links": {
-      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794340",
-      "Geni · formal source Eli & Moshe, 16 citations": "https://www.geni.com/documents/view?doc_id=6000000229080841678"
+      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/8794340"
     },
     "signatures": null,
     "transcript": null,
@@ -11321,8 +11424,8 @@ const RECORDS = [
       "Fela Warszawiak née Szulmajster, born Łódź 1912, daughter of Abraham and Dwora, wife of Nahum. She was in Warsaw during the war and perished in the Holocaust; exact place and death date not specified."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: דף העד תואם לפרופיל של פלה כאחת מחמשת ילדיהם ב־Geni. אין להסיק את מקום פטירתה ממקום שהייתה במלחמה.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n27.12.2026 — לאחר בדיקת ארבע גרסאות איות בחיפוש Geni לא אותר פרופיל מתאים לנחום. נוצר פרופיל היסטורי חדש לנחום ורשביאק (יליד ורשה 1910, סוחר, נספה בשואה), על סמך שני דפי העד, וקושר לבת הזוג פלה בפרופיל הקיים. לפלה הושלמו שם נישואין ורשביאק, ילידת לודז׳ 1912 וגורלה בשואה. אין תאריך נישואין או פטירה מדויק במקורות. דפי העד הם עדות משפחתית מאוחרת ולא תעודה אזרחית.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: The testimony agrees with Fela being one of their five children in Geni. Do not infer her place of death from her wartime location.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n27 Dec 2026 — four Geni spelling-variant searches did not locate a matching existing Nachum profile. Created a new historical profile for Nachum Warszawiak (born Warsaw 1910, merchant, Holocaust victim), supported by both Pages of Testimony, and linked him as spouse of Fela’s existing profile. Updated her married surname Warszawiak, birth year/place 1912 Łódź and Holocaust fate. No precise marriage or death date appears. Pages of Testimony are retrospective family evidence, not civil acts."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: דף העד תואם לפרופיל של פלה כאחת מחמשת ילדיהם ב־Geni. אין להסיק את מקום פטירתה ממקום שהייתה במלחמה.\n\nבדיקת מלאי 25.12.2026: בדיקה ראשונית במאגר גטו ורשה ובחיפוש ממוקד בקטלוגים לא העלתה רשומה אישית מאומתת נוספת או רשומת שילוח. היעדר זיהוי אינו ראיה להיעדר תיעוד.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n27.12.2026 — לאחר בדיקת ארבע גרסאות איות בחיפוש Geni לא אותר פרופיל מתאים לנחום. נוצר פרופיל היסטורי חדש לנחום ורשביאק (יליד ורשה 1910, סוחר, נספה בשואה), על סמך שני דפי העד, וקושר לבת הזוג פלה בפרופיל הקיים. לפלה הושלמו שם נישואין ורשביאק, ילידת לודז׳ 1912 וגורלה בשואה. אין תאריך נישואין או פטירה מדויק במקורות. דפי העד הם עדות משפחתית מאוחרת ולא תעודה אזרחית.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: The testimony agrees with Fela being one of their five children in Geni. Do not infer her place of death from her wartime location.\n\nAudit 25 Dec 2026: Initial Warsaw ghetto database and targeted catalog searching did not yield another verified individual entry or deportation list. No match is not evidence that documentation does not exist.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n27 Dec 2026 — four Geni spelling-variant searches did not locate a matching existing Nachum profile. Created a new historical profile for Nachum Warszawiak (born Warsaw 1910, merchant, Holocaust victim), supported by both Pages of Testimony, and linked him as spouse of Fela’s existing profile. Updated her married surname Warszawiak, birth year/place 1912 Łódź and Holocaust fate. No precise marriage or death date appears. Pages of Testimony are retrospective family evidence, not civil acts.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -11334,8 +11437,7 @@ const RECORDS = [
     "links": {
       "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878433",
       "מאגר גטו ורשה / Warsaw ghetto database": "https://www.getto.pl/en",
-      "Geni · existing Fela profile": "https://www.geni.com/people/Fela-Szulmajster/6000000009344740272",
-      "Geni · joint source abstract, 18 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080304416"
+      "Geni · existing Fela profile": "https://www.geni.com/people/Fela-Szulmajster/6000000009344740272"
     },
     "signatures": null,
     "transcript": null,
@@ -11415,8 +11517,7 @@ const RECORDS = [
       "WA-YV-Warszawiak-Fela878433"
     ],
     "links": {
-      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878206",
-      "Geni · joint source abstract, 18 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080304416"
+      "יד ושם · הרשומה האישית / individual Page of Testimony": "https://collections.yadvashem.org/en/names/878206"
     },
     "signatures": null,
     "transcript": null,
@@ -11502,8 +11603,8 @@ const RECORDS = [
       "Summary of act no. 680: civil registration in Łódź on 13 July 1932 at 1 p.m.; religious ceremony occurred on 6 May 1932 at 11 p.m. Groom Herszon Enoch Halpern, bachelor, merchant, aged 29, born Kalisz, resident in Łódź and registered in Lublin, son of Moszek Elja and Ester née Ader. Bride Sura Małka Szulmajster, maiden aged 21, born and living in Łódź, permanently registered in Tomaszów Mazowiecki, daughter of Abram Icek and Dwojra née Brener (as written). The couple declared that their child Mojżesz Eljasz, born to them in Łódź on 10 May 1931, was recognized as their son under article 291; no prenuptial agreement. Witnesses included Izaak Majer Ejbenszyc and Szmul Menachem Oskota (tentative reading).\n\nThree banns were announced in the local synagogue on 5, 12 and 19 March 1932. The religious marriage was performed by a member of the local rabbinate [name not fully deciphered]. Witness Szmul Menachem Oskota was a commercial employee, and Izaak Majer Ejbenszyc a knitwear worker, both of Łódź. Under article 291 of the Polish civil code, the spouses declared that they secured their child’s property and personal rights as a child born in wedlock. The document was read, accepted and signed."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום באתר הוא תקריב עם קרדיט הארכיון, והקישור מפנה לדף המלא. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026 — תעודת לידה 968/1912 ומרשם הגטו 15770229 נותנים שנת לידה 1911, בעוד דף העד המשפחתי מציין 1909. שם ופרטי ההורים ותעודת נישואין 680/1932 תומכים בזיהוי שרה מלכה עם מלה. ב-Geni תוקנו השם, שנת הלידה ומקום הלידה בלודז׳; נישואיה לחנוך עודכנו ל־6.5.1932 בלודז׳ (רישום כעבור 68 ימים). תאריך לידה מדויק טרם הוכרע. גיל החתן בתעודת הנישואין מרמז על יליד 1902–1903 מול 1908 בדף העד; לא שונה תאריך לידתו ולא נוספו הוריו בעץ. קיימים בעץ שני הילדים אלי ומשה; אין לזהות את משה בן ה־4 בדף העד עם משה אליהו בן 10 ברשומה אחרת ללא ראיה נוספת.\n\nלאיתור לידת החתן בקאליש: הארכיון הממלכתי מפרסם רשימת חומרים סרוקים הכוללת 11/693/0/101 (1902), 102 ו־103 (1903). אלה סדרות ויעדי חיפוש, ולא תעודת לידתו עצמה.\n\nסבב 8: ארבע היחידות לשנים 1902–1903 ו־1908 זוהו, אך התצוגה ב־Szukaj w Archiwach החזירה Portlet temporarily unavailable. האוסף 693 אינו מופיע כרגע בארכיון הענן החלופי. אין להסיק שהתעודה איננה קיימת.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The displayed scan is cropped with archive credit; the link leads to the full spread. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026 — birth act 968/1912 and ghetto register 15770229 indicate 1911, unlike the family Page of Testimony's 1909. Names and parents in marriage act 680/1932 connect Sura Małka with Mala. In Geni, corrected given name, birth year and Łódź birthplace; marriage to Henoch recorded as 6 May 1932 Łódź (registration 68 days later). Exact birth day remains unresolved. Groom age implies birth 1902–1903 vs 1908 in testimony, so his birth date and parents have not been changed. Existing Geni children Eli and Moshe were located; the boy aged four and Moshe Eliahu aged ten in another testimony should not be conflated.\n\nFor the groom's Kalisz birth search, the State Archives digitized holdings list identifies units 11/693/0/101 (1902), 102 and 103 (1903). These are register targets, not his own birth act.\n\nRound 8: identified four register units for 1902–1903 and 1908; Szukaj w Archiwach displayed Portlet temporarily unavailable. Collection 693 is not currently listed in the alternative cloud holdings. This does not establish the absence of the act."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: התעודה נבדקה חזותית; הזיהוי עם מלה הלפרן וחנוך מדפי העד סביר מאוד בשל השמות, אברהם איצק, האם דבורה ואב החתן משה. עם זאת, שם נעורי האם ברנר סותר את פרל; גיל החתן מרמז על 1902–1903 במקום 1908 והכלה 1910–1911 במקום 1909. יש לחפש תעודת לידה של הכלה או תעודת נישואין של הוריה. בן בשם משה אליהו נולד ב־1931, אך משה הלפרן בדף העד נספה בגיל 4, נתון שאינו מתיישב עם הלידה הזאת. עד שיתברר אם זו טעות גיל או ילד אחר, לא מאחדים את שני הרישומים. עד הנישואין איצק מאיר אייבנשיץ עשוי להיות קשור לזיסלה פרל, אך הקשר טרם הוכח. לא נבדקו חופות סמוכות באותו ערב.\n\nבדיקת מלאי 25.12.2026: הבהרת המחקר: דבורה נולד/ה ב־1882 לפי דף העד, לאחר נישואי דוד יוסק לביילה אורבך ב־1878 ולפני נישואיו לביילה הופמן ב־1921. אמה של דבורה היא ככל הנראה ביילה אורבך. שם Brener בתעודה מתייחס לדבורה עצמה כשם נעורים, לא לאישה שלישית של דוד יוסק. בדוח קודם מ־22.12 נזכר ש־Geni הציג את ביילה האם בשם Berner; הדבר עשוי להסביר את הסתירה אולם אינו מוכיח נישואים קודמים של דבורה.\n\nבבדיקת הסריקה מחדש: השם Brenerów נקרא גם בתצלום שהורד; אינו שגיאת OCR. התצלום באתר הוא תקריב עם קרדיט הארכיון, והקישור מפנה לדף המלא. תעודה 681 בעמוד הסמוך נרשמה גם היא ב־13.7.1932 אך הטקס המצוין בה נערך ב־21.6.1932, ולכן אינה עדות לחופה נוספת ב־6.5.\n\n26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026 — תעודת לידה 968/1912 ומרשם הגטו 15770229 נותנים שנת לידה 1911, בעוד דף העד המשפחתי מציין 1909. שם ופרטי ההורים ותעודת נישואין 680/1932 תומכים בזיהוי שרה מלכה עם מלה. ב-Geni תוקנו השם, שנת הלידה ומקום הלידה בלודז׳; נישואיה לחנוך עודכנו ל־6.5.1932 בלודז׳ (רישום כעבור 68 ימים). תאריך לידה מדויק טרם הוכרע. גיל החתן בתעודת הנישואין מרמז על יליד 1902–1903 מול 1908 בדף העד; לא שונה תאריך לידתו ולא נוספו הוריו בעץ. קיימים בעץ שני הילדים אלי ומשה; אין לזהות את משה בן ה־4 בדף העד עם משה אליהו בן 10 ברשומה אחרת ללא ראיה נוספת.\n\nלאיתור לידת החתן בקאליש: הארכיון הממלכתי מפרסם רשימת חומרים סרוקים הכוללת 11/693/0/101 (1902), 102 ו־103 (1903). אלה סדרות ויעדי חיפוש, ולא תעודת לידתו עצמה.\n\nסבב 8: ארבע היחידות לשנים 1902–1903 ו־1908 זוהו, אך התצוגה ב־Szukaj w Archiwach החזירה Portlet temporarily unavailable. האוסף 693 אינו מופיע כרגע בארכיון הענן החלופי. אין להסיק שהתעודה איננה קיימת.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: original visually examined. The identification with Mala and Henoch of the Pages of Testimony is strong through their names, father Abram Icek, mother Dwora, and groom's father Moshe. However, the bride's mother's surname Brener conflicts with Perel; groom's age implies 1902–1903 rather than 1908, bride 1910–1911 rather than 1909. Seek her birth act or her parents' marriage act. The son Mojżesz Eljasz born in 1931 conflicts with Moshe Halpern's testimony age four at Holocaust death. Until a reporting error or different child is established, keep the two entries separate. Witness Izaak Majer Ejbenszyc may be related to Zysla Perel, but kinship is unproven. Other ceremonies that evening have not been checked.\n\nAudit 25 Dec 2026: Research clarification: Dwora was born in 1882 according to her testimony, after Dawid Josek's 1878 marriage to Bajla Auerbach and before his marriage to Bajla Hofman in 1921. Dwora’s mother was most likely Bajla Auerbach. The Brener surname in this act is attributed to Dwora herself as maiden name, not to a third wife of Dawid Josek. The earlier 22 Dec research report noted Geni listed mother Bajla as Berner; this may explain the conflict but does not prove earlier marriage for Dwora.\n\nOn rereading the downloaded scan: Brenerów is legible in the original, rather than an OCR error. The displayed scan is cropped with archive credit; the link leads to the full spread. Adjacent act 681 was also registered on 13 July 1932 but reports a wedding on 21 June 1932, not evidence of another ceremony on 6 May.\n\n26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026 — birth act 968/1912 and ghetto register 15770229 indicate 1911, unlike the family Page of Testimony's 1909. Names and parents in marriage act 680/1932 connect Sura Małka with Mala. In Geni, corrected given name, birth year and Łódź birthplace; marriage to Henoch recorded as 6 May 1932 Łódź (registration 68 days later). Exact birth day remains unresolved. Groom age implies birth 1902–1903 vs 1908 in testimony, so his birth date and parents have not been changed. Existing Geni children Eli and Moshe were located; the boy aged four and Moshe Eliahu aged ten in another testimony should not be conflated.\n\nFor the groom's Kalisz birth search, the State Archives digitized holdings list identifies units 11/693/0/101 (1902), 102 and 103 (1903). These are register targets, not his own birth act.\n\nRound 8: identified four register units for 1902–1903 and 1908; Szukaj w Archiwach displayed Portlet temporarily unavailable. Collection 693 is not currently listed in the alternative cloud holdings. This does not establish the absence of the act.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -11526,7 +11627,6 @@ const RECORDS = [
     "links": {
       "תעודת המקור · Skanoteka": "https://skanoteka.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=680-681.jpg&sy=1932bc",
       "Geneteka · אינדקס / marriage index": "https://geneteka.genealodzy.pl/index.php?bdm=S&exac=&from_date=&lang=eng&op=gt&rid=S&search_lastname=SZULMAJSTER&search_lastname2=&to_date=&w=05ld",
-      "Geni · source abstract, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080323505",
       "Kalisz State Archives · Jewish civil registers 11/693/0": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/95436",
       "Kalisz official digitized holdings 1902–1903": "https://zasobap.kalisz.pl/wp-content/uploads/2024/05/Wykaz_zgitalizowanych_akt_APK_chmura_aktualizacja_2024-05.pdf#page=15",
       "Kalisz birth/marriage/death register 1903 vol.1": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950501",
@@ -11647,8 +11747,8 @@ const RECORDS = [
       "Dawid Yosek Perel’s Geni profile lists six children: Moshe, Boruch, Dwora Szulmajster, Zysla Eibenschutz, Mordka (Motel), and Sura Laja Torner. Zysla is listed as deceased, married and mother of four; her daughter Dvora Eibenschutz is marked deceased without dates. Mordka is marked deceased and married; no life dates are shown in the public profile. Their Holocaust fate has not been verified here."
     ],
     "notes": [
-      "26.12.2026, 15:40 — בעקבות אישור המשפחה ותעודות הנישואין המקוריות, תוקן ב־GENI הקשר של ברוך: הוא בן דוד יוסק וביילה לבית אורבך, ואח מלא של משה ושרה לאה טורנר. שם הנעורים בפרופיל האם תוקן מברנר לאורבך. דבורה שולמייסטר עדיין משויכת בטעות לאותו זוג ב־GENI; באתר המחקר היא משויכת בנפרד לברנר ולהופמן.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: העץ הוא מקור משפחתי משני. תעודת נישואין 646/1921 מוכיחה שלברוך ולמשה אותם הורים, בניגוד לסיווג כאחים למחצה בעץ. דפי העד על דבורה ושרה לאה מאשרים שם האב ושם האם ביילה ומוסיפים מסמכים בלתי תלויים בעץ (לא בהכרח זה בזה, משום שמסר אותם אותו עד). שמות האמהות של זיסלה ומרדקה טרם אומתו. אין להוסיף קרובים שעשויים להיות חיים או להסיק נספות בשואה מסימון deceased בלבד.\n\n25.12.2026: תעודה 887/1919 מאמתת ששרה לאה בת דוד וביילה אורבך, ילידת קוז׳יגלובי בת 21 (כ־1897–98), ולא לודז׳ 1903 לפי דף העד. הורי יונאס, שמואל יצחק וחיה לבית מאיירצ׳יק, נרשמו במקור.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.",
-      "26 Dec 2026, 15:40 — following family confirmation and the original marriage acts, Boruch's Geni relationship was corrected: he is a son of Dawid Josek and Bajla née Orbach and full brother of Mosze and Sura Laja Torner. The mother's Geni maiden name was corrected from Berner to Orbach. Dwojra Szulmajster is still incorrectly linked to this couple in Geni; the research archive separately links her to Brener and Hofman.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: a family tree is a secondary source. Marriage act 646/1921 establishes that Boruch and Moshe had the same parents, contrary to the half-sibling classification in Geni. Pages of Testimony for Dwora and Sara Laja confirm their father and mother Bajla and add documentation independent of the tree (not necessarily of one another because they share an informant). Zysla's and Mordka's mother has not been established. Do not add potentially living relatives or infer Holocaust death from 'deceased' alone.\n\n25 Dec 2026: Act 887/1919 establishes Sara Laja as daughter of Dawid and Bajla Orbach, born Koziegłowy aged 21 (c. 1897–98), rather than Łódź 1903 as in testimony. Jonas’s parents Szmul Icek and Chaja née Majerczyk are named in the original.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents."
+      "26.12.2026, 15:40 — בעקבות אישור המשפחה ותעודות הנישואין המקוריות, תוקן ב־GENI הקשר של ברוך: הוא בן דוד יוסק וביילה לבית אורבך, ואח מלא של משה ושרה לאה טורנר. שם הנעורים בפרופיל האם תוקן מברנר לאורבך. דבורה שולמייסטר עדיין משויכת בטעות לאותו זוג ב־GENI; באתר המחקר היא משויכת בנפרד לברנר ולהופמן.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: העץ הוא מקור משפחתי משני. תעודת נישואין 646/1921 מוכיחה שלברוך ולמשה אותם הורים, בניגוד לסיווג כאחים למחצה בעץ. דפי העד על דבורה ושרה לאה מאשרים שם האב ושם האם ביילה ומוסיפים מסמכים בלתי תלויים בעץ (לא בהכרח זה בזה, משום שמסר אותם אותו עד). שמות האמהות של זיסלה ומרדקה טרם אומתו. אין להוסיף קרובים שעשויים להיות חיים או להסיק נספות בשואה מסימון deceased בלבד.\n\n25.12.2026: תעודה 887/1919 מאמתת ששרה לאה בת דוד וביילה אורבך, ילידת קוז׳יגלובי בת 21 (כ־1897–98), ולא לודז׳ 1903 לפי דף העד. הורי יונאס, שמואל יצחק וחיה לבית מאיירצ׳יק, נרשמו במקור.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026, 15:40 — following family confirmation and the original marriage acts, Boruch's Geni relationship was corrected: he is a son of Dawid Josek and Bajla née Orbach and full brother of Mosze and Sura Laja Torner. The mother's Geni maiden name was corrected from Berner to Orbach. Dwojra Szulmajster is still incorrectly linked to this couple in Geni; the research archive separately links her to Brener and Hofman.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: a family tree is a secondary source. Marriage act 646/1921 establishes that Boruch and Moshe had the same parents, contrary to the half-sibling classification in Geni. Pages of Testimony for Dwora and Sara Laja confirm their father and mother Bajla and add documentation independent of the tree (not necessarily of one another because they share an informant). Zysla's and Mordka's mother has not been established. Do not add potentially living relatives or infer Holocaust death from 'deceased' alone.\n\n25 Dec 2026: Act 887/1919 establishes Sara Laja as daughter of Dawid and Bajla Orbach, born Koziegłowy aged 21 (c. 1897–98), rather than Łódź 1903 as in testimony. Jonas’s parents Szmul Icek and Chaja née Majerczyk are named in the original.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -11672,7 +11772,6 @@ const RECORDS = [
       "Geni · Dwora": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233",
       "Geni · Zysla": "https://www.geni.com/people/Zysla-Eibenschutz/6000000009344668983",
       "Geni · Mordka": "https://www.geni.com/people/Mordka-Motel-Perel/6000000009344641634",
-      "Geni · Sura Laja birth event": "https://www.geni.com/profile/6000000009344498717/events/6000000009344498719",
       "Geni · Dvora Eibenschutz": "https://www.geni.com/people/%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%90%D7%99%D7%99%D7%91%D7%99%D7%A5/6000000009344755481"
     },
     "signatures": null,
@@ -11771,8 +11870,8 @@ const RECORDS = [
       "Geni lists Mala (1909), Lotka (1925), Moshe (1927), Fela and Tova as Dwora Szulmajster’s children. Pages of Testimony identify Abraham and Dwora as the parents of four of them; Dwora’s form records five children. Tova is marked deceased without dates or Holocaust fate."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: ארבעת הילדים מזוהים בסבירות גבוהה באמצעות דפי עד והעץ; טובה היא כיוון מחקר המבוסס על העץ בלבד, ואין ראיה שנספתה בשואה. קיימת התאמה במספר הילדים; עדיין יש לאתר תעודות לידה ונישואין. אין לראות בעץ תיעוד ראשוני.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: four of the children are strongly identified through Pages of Testimony and the tree; Tova remains a tree-only research lead, with no evidence she perished in the Holocaust. The child count agrees; seek birth and marriage records. The tree is not a primary source.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: ארבעת הילדים מזוהים בסבירות גבוהה באמצעות דפי עד והעץ; טובה היא כיוון מחקר המבוסס על העץ בלבד, ואין ראיה שנספתה בשואה. קיימת התאמה במספר הילדים; עדיין יש לאתר תעודות לידה ונישואין. אין לראות בעץ תיעוד ראשוני.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\n\n26.12.2026: דף עד 1498953 מזהה בסבירות גבוהה את טובה, הילדה החמישית בעץ, בשם טובה זמיירובסקי לבית שולמייסטר, ילידת 1914; נספתה בוורשה לפי העדות.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: four of the children are strongly identified through Pages of Testimony and the tree; Tova remains a tree-only research lead, with no evidence she perished in the Holocaust. The child count agrees; seek birth and marriage records. The tree is not a primary source.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\n\n26 Dec 2026: Page of Testimony 1498953 strongly identifies the fifth child, Tauba Znamirowski née Szulmajster, born 1914, reportedly murdered in Warsaw.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -11791,9 +11890,7 @@ const RECORDS = [
     "links": {
       "Geni · Dwora": "https://www.geni.com/people/Dvora-Szulmajster/6000000008453400233",
       "Geni · Mala": "https://www.geni.com/people/Mala-Halpern/6000000009344411760",
-      "Geni · Lotka birth": "https://www.geni.com/profile/6000000008452979863/events/6000000008452979864",
       "Geni · Mosze": "https://www.geni.com/people/Mosze-Szulmajster/6000000009344717321",
-      "Geni · Fela birth": "https://www.geni.com/profile/6000000009344740272/events/6000000009344740274",
       "Geni · Tova": "https://www.geni.com/people/Tova-Szulmajster/6000000009344452708"
     },
     "signatures": null,
@@ -12317,8 +12414,8 @@ const RECORDS = [
       "Łódź, 28 November 1928. Before the undersigned civil registrar appeared Szmul Prager and Hersz [Lifszycowski? uncertain reading], adult employees of the religious community residing in Łódź. They declared that on 27 November of the current year at two o’clock in the afternoon Dawid Josek Perel died in Łódź, aged seventy, born in Żarki, permanent resident of Żarki, of the Jewish faith, son of Chaim Szlama and Fajga, spouses Perel. The deceased left a widow, Bajla née Hofman. After personally ascertaining Dawid Josek Perel’s death, the act was read, approved and signed."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\nשם דוד יוסף ושלמה מחזקים את הזיהוי. י״ד בכסלו תרפ״ט חל ב־27.11.1928, יום הפטירה בתעודה 1826/1928. בתעודה גיל 70 ובמצבה נראה גיל 71; אין ליישב בכוח. שם האב בתעודה חיים שלמה. מועד חקיקת המצבה והצילום לא נמסרו.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\nDavid Yosef and Shlomo strengthen identification. 14 Kislev 5689 corresponds to 27 Nov 1928, the death date in act 1826/1928. Age 70 in the act versus apparent age 71 on the stone; do not force reconciliation. The civil act gives the father's name as Chaim Szlama. Erection and photograph dates unknown."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n25.12.2026: הסריקה המקורית הושגה ונקראה מחדש. תאריך הפטירה והדיווח בהפרש יום אחד; האלמנה ביילה הופמן מאומתת על ידי נישואי 247/1921. חיים שלמה ופייגה תואמים בעיקרם את 247 ואת מרשם קוז׳יגלובי 170. נרשם תושב קבע ז׳ארקי, בשונה מקוז׳יגלובי ב־1921; אין בכך הוכחה לשינוי כתובת בפועל. שם משפחת העד השני מסויג. הצילום באתר הוא תקריב מתוך הדף ונושא קרדיט הארכיון; הקישור מפנה לסריקה המלאה.\n\n26.12.2026: תעודת פטירה מקורית 7305/1942, נקראה חזותית, מאמתת את זיהוי ביילה השנייה דרך שם קודם ברויאר ושני שמות ההורים. נפטרה בגטו לודז׳ 16.4.1942 בשעה 6:00, נרשם 23.4, שנת לידה 1856. מקום לידה נרשם טומשוב מזובייצקי בניגוד למוגיילניצה בתעודת הנישואין. סיבת מוות רשומה חולשת זקנה; דף העד מוסר רעב. שתי הגרסאות נשמרות.\n\nשם דוד יוסף ושלמה מחזקים את הזיהוי. י״ד בכסלו תרפ״ט חל ב־27.11.1928, יום הפטירה בתעודה 1826/1928. בתעודה גיל 70 ובמצבה נראה גיל 71; אין ליישב בכוח. שם האב בתעודה חיים שלמה. מועד חקיקת המצבה והצילום לא נמסרו.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n25 Dec 2026: original scan obtained and reread. Death was registered one day later; widow Bajla Hoffman is corroborated by marriage 247/1921. Chaim Szlama/Fajga are broadly consistent with 247 and Koziegłowy register 170. Permanent residence is given as Żarki, versus Koziegłowy in 1921; that does not prove a change in actual residence. The second witness's surname is uncertain. Displayed image is a crop with archive credit; the link leads to the full scan.\n\n26 Dec 2026: Original death act 7305/1942, visually read, establishes the second Bajla's identity by prior married name Breuer and both parents' given names. Died in the Łódź ghetto 16 Apr 1942 at 6 a.m., registered 23 Apr, birth year 1856. Birthplace Tomaszów Mazowiecki conflicts with Mogielnica in the marriage act. Recorded cause debility of old age; testimony reports starvation. Both remain documented.\n\nDavid Yosef and Shlomo strengthen identification. 14 Kislev 5689 corresponds to 27 Nov 1928, the death date in act 1826/1928. Age 70 in the act versus apparent age 71 on the stone; do not force reconciliation. The civil act gives the father's name as Chaim Szlama. Erection and photograph dates unknown.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -12631,8 +12728,7 @@ const RECORDS = [
     ],
     "links": {
       "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=1&plik=157-161.jpg",
-      "Metryki – original index #159": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg",
-      "Geni · formal source abstract, 12 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080949945"
+      "Metryki – original index #159": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg"
     },
     "related": [
       "WA-9880-R200",
@@ -12722,8 +12818,7 @@ const RECORDS = [
     "links": {
       "Metryki – original civil act": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=3&plik=060-067.jpg",
       "Metryki – original index #61": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1824&kt=5&plik=SkUMZ-11.jpg",
-      "Geni – profile": "https://www.geni.com/people/Zelek-Wagowski/6000000229066837003",
-      "Geni – source document": "https://www.geni.com/documents/view?doc_id=6000000229064883214"
+      "Geni – profile": "https://www.geni.com/people/Zelek-Wagowski/6000000229066837003"
     },
     "related": [
       "WA-book-L26",
@@ -13256,8 +13351,7 @@ const RECORDS = [
       "חופה 889": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1919bb&kt=1&plik=888-889.jpg",
       "חופה 890": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1919bb&kt=1&plik=890-891.jpg",
       "Geni – Sura Laja": "https://www.geni.com/people/Sura-Laja-Torner/6000000009344498717",
-      "State Archive · shoelace factory file 1934–35": "https://www.szukajwarchiwach.gov.pl/pl/jednostka/-/jednostka/9586085",
-      "Geni · birth source abstract (10 citations)": "https://www.geni.com/documents/view?doc_id=6000000229079959855"
+      "State Archive · shoelace factory file 1934–35": "https://www.szukajwarchiwach.gov.pl/pl/jednostka/-/jednostka/9586085"
     },
     "related": [
       "WA-Perel-Turner-Family",
@@ -13343,7 +13437,8 @@ const RECORDS = [
         "שם מלא וכתובת פולנוצנה 1 תואמים לדפי העד. תמצית OCR בלבד; נדרשת קריאת צילום ותיק מסחרי.",
         "Exact full name and 1 Północna address match Pages of Testimony. OCR summary only; underlying image and commercial file needed."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1935-P14052-Torner",
@@ -13404,7 +13499,8 @@ const RECORDS = [
         "מספר רישום 14052/A תואם לפרסום 1928. לא ניתן להסיק סיבת חיסול או פשיטת רגל.",
         "Register number 14052/A matches 1928 notice. No inference of bankruptcy or cause of dissolution."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1923-P-Torner-Szmul",
@@ -13468,7 +13564,8 @@ const RECORDS = [
         "שם כפול ועיר תואמים לאבי יונאס בתעודה 887/1919; השערה חזקה בלבד עד אימות פרטי משפחה/מרשם.",
         "Double name and town match Jonas's father in 887/1919; strong hypothesis pending family/register corroboration."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1921-B2712-Torner",
@@ -13543,7 +13640,6 @@ const RECORDS = [
       "מפתח לידות / birth index": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1921ac&kt=1&plik=SkU-68.jpg",
       "מרשם תושבים 1903–1931 (קטלוג בלבד)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208118?refererPlid=20136",
       "Geni – ציר הזמן של האם / mother's timeline": "https://www.geni.com/people/Sura-Laja-Torner/6000000009344498717",
-      "Geni – אירוע הלידה של שלמה יעקב / birth event": "https://www.geni.com/profile/6000000009344755385/events/6000000009344755387",
       "Geni – verified profile": "https://www.geni.com/people/Szlomo-Torner/6000000009344755385"
     },
     "related": [
@@ -13736,8 +13832,7 @@ const RECORDS = [
       "WA-1912-B968-Szulmajster"
     ],
     "links": {
-      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/15770229",
-      "Geni · source abstract, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080323505"
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/15770229"
     },
     "signatures": null,
     "transcript": null,
@@ -13818,8 +13913,7 @@ const RECORDS = [
       "WA-YV-Halpern-Moshe8794340"
     ],
     "links": {
-      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/8789450",
-      "Geni · formal source Eli & Moshe, 16 citations": "https://www.geni.com/documents/view?doc_id=6000000229080841678"
+      "יד ושם · רשומה דיגיטלית / personal record": "https://collections.yadvashem.org/en/names/8789450"
     },
     "signatures": null,
     "transcript": null,
@@ -14564,7 +14658,8 @@ const RECORDS = [
         "שם וכתובת מדויקת תואמים לדף העד 743505. פרסום 27.4 משקף כנראה אותה רשימה; אין לספור כשתי תרומות. המקור בן הזמן מחזק את עדותו המאוחרת של הבן.",
         "Exact name and address match testimony 743505. The 27 April report likely reproduces the same list, so do not count two donations. The contemporary source independently corroborates the later testimony."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "type": "P",
@@ -14625,7 +14720,8 @@ const RECORDS = [
         "אותו שם, כתובת וסכום בפרסום 26.4; חיזוק לקריאת הטקסט, אך לא ראיה עצמאית נוספת לאירוע.",
         "Same name, address and sum as 26 April; confirms the reading, but not a separate independent event."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1939-A109300-Cymerman",
@@ -14681,7 +14777,8 @@ const RECORDS = [
         "השם, העיר ותחום עיסוק דומה מחזקים אפשרות, אך כתובת שונה ושם משפחה נפוץ מחייבים בדיקה. דרוש התיק עצמו.",
         "Name, city and similar occupation support the possibility, but differing address and common surname require further evidence. Obtain the file itself."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1940-D8199-Szumiraj",
@@ -14822,8 +14919,8 @@ const RECORDS = [
       "Litzmannstadt (Łódź), 23 April 1942: Bajla Perel, formerly Breuer in her first marriage (I voto Breuer), maiden surname unknown, without occupation, Jewish, resident of the ghetto at 20. Straße 16, died in the ghetto on 16 April 1942 at 6 a.m. Born in 1856 in Tomaszów Mazowiecki. Father Abram Jakob, surname not reported; mother Sura Laja, surname not reported. Widowed. Registered upon the written notification of the Elder of the Jews in the Litzmannstadt ghetto. Recorded cause of death: debility of old age (Altersschwäche)."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n26.12.2026: נקראה חזותית תעודת המקור בצד ימין. צירוף שם הנישואין הראשון ברויאר, שני שמות ההורים, שם הנישואין פרל והגיל תואם לתעודת הנישואין 247/1921: זיהוי אלמנת דוד יוסק הוא ודאי. התעודה מאמתת את תאריך המוות ושנת הלידה 1856 המופיעים ברשומת גטו 15776979. היא סותרת את מקום הלידה מוגיילניצה בנישואין 1921 ואת שנת 1865 ובז׳ז׳יני בדף העד 1020699; לנישואין בהשתתפותה עדיפות ביחס למקום לידה. טומשוב הייתה מקום רישום הקבע שלה ב־1921. סיבת המוות הרשומה שונה מדף העד (רעב); זו אבחנה מנהלית היסטורית בתנאי הגטו, לא הוכחה שרעב לא תרם. מספר הבית 16 תואם מרשם הגטו, אך שם הרחוב בקוד 20 מצריך הצלבה; קודי הרחובות משתנים בין מפות, אין לקבוע שזו ריבנה או פילסודסקייגו. הסריקה המקורית זמינה בקישור.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n26 Dec 2026: The right-hand original act was visually read. Former married name Breuer, both given names of parents, married name Perel and age match 247/1921: identity as Dawid Josek's widow is confirmed. This act confirms the death date and 1856 birth year in ghetto record 15776979. It conflicts with birthplace Mogielnica in the 1921 marriage and 1865/Brzeziny in testimony 1020699; prefer the marriage act for birthplace because she was present. Tomaszów was her permanent place of registration in 1921. The recorded cause differs from the testimony (starvation); this contemporary administrative diagnosis does not establish that starvation did not contribute. House number 16 matches the ghetto list but code 20 needs reconciliation; codes varied across maps, and do not establish that the street was Rybna or Piłsudskiego. Original image is available via link.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n26.12.2026: נקראה חזותית תעודת המקור בצד ימין. צירוף שם הנישואין הראשון ברויאר, שני שמות ההורים, שם הנישואין פרל והגיל תואם לתעודת הנישואין 247/1921: זיהוי אלמנת דוד יוסק הוא ודאי. התעודה מאמתת את תאריך המוות ושנת הלידה 1856 המופיעים ברשומת גטו 15776979. היא סותרת את מקום הלידה מוגיילניצה בנישואין 1921 ואת שנת 1865 ובז׳ז׳יני בדף העד 1020699; לנישואין בהשתתפותה עדיפות ביחס למקום לידה. טומשוב הייתה מקום רישום הקבע שלה ב־1921. סיבת המוות הרשומה שונה מדף העד (רעב); זו אבחנה מנהלית היסטורית בתנאי הגטו, לא הוכחה שרעב לא תרם. מספר הבית 16 תואם מרשם הגטו, אך שם הרחוב בקוד 20 מצריך הצלבה; קודי הרחובות משתנים בין מפות, אין לקבוע שזו ריבנה או פילסודסקייגו. הסריקה המקורית זמינה בקישור.\n\n26.12.2026, עדות משפחתית: לפי זיכרון המשפחה, ביילה פרל ודבורה מרים פוזנרסון גרו בגטו עם שלמה פוזנרסון וחנה דינה ונפטרו ברעב ב־1942; רגינה ופלה טוביאש, בנותיהם של יצחק אייזיק טוביאש ולאה וגובסקי, התקבלו לביתם לאחר שהוריהן נרצחו לפי העדות ונשארו עמם במהלך המלחמה. רשימת 111 מ־22.10.1944 מציגה את רגינה, פלה וחנה פוזנרסון בשלוש שורות רצופות ומחזקת את הזיכרון על הישארותן יחד, אך אינה מוכיחה כתובת מגורים, גורל ההורים, נוכחות שלמה באותו שילוח או הישארות יחד עד יום השחרור. כתובת דבורסקה 25/16 מתועדת בערך האנציקלופדיה עבור שלמה, חנה ואמו; ביילה נרשמה בתעודת פטירה 7305 ברחוב מקודד 20 מס׳ 16 ובמרשם הגטו בריבנה 16/3, ולכן נדרשת בדיקת מעבר כתובת. סיבת המוות של ביילה בתעודה היא חולשת זקנה, שאינה שוללת תרומת הרעב בתנאי הגטו; גורל דבורה והורי טוביאש טרם אומת בתעודות פטירה.\n\n26.12.2026 — אותרה תעודת פטירה מקורית 3306/1942: דבורה מרים לבית אייזנשמידט, בת אברהם ואסתר לבית Hendlik (קריאה מסויגת), נפטרה 16.2.1942 בשעה 17:00, נרשמה 24.2; סיבת מוות דלקת ריאות. מרשם 4610799 מציין 17.2, שנת לידה 1860 מול 1862 בתעודה; כתובות שונות, ראו המקורות המקושרים.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n26 Dec 2026: The right-hand original act was visually read. Former married name Breuer, both given names of parents, married name Perel and age match 247/1921: identity as Dawid Josek's widow is confirmed. This act confirms the death date and 1856 birth year in ghetto record 15776979. It conflicts with birthplace Mogielnica in the 1921 marriage and 1865/Brzeziny in testimony 1020699; prefer the marriage act for birthplace because she was present. Tomaszów was her permanent place of registration in 1921. The recorded cause differs from the testimony (starvation); this contemporary administrative diagnosis does not establish that starvation did not contribute. House number 16 matches the ghetto list but code 20 needs reconciliation; codes varied across maps, and do not establish that the street was Rybna or Piłsudskiego. Original image is available via link.\n\n26 Dec 2026, family recollection: Bajla Perel and Dwojra Mariem Poznerson reportedly lived in the ghetto with Szlama Poznerson and Chana Dina, and died from starvation in 1942. Regina and Fela Tobiasz, daughters of Icek Ajzyk Tobiasz and Leah Wagowska, were reportedly taken into their household after their parents were murdered and stayed with them during the war. Transport list 111 of 22 Oct 1944 lists Regina, Fela and Hanna Posnersohn on three consecutive lines, supporting continued companionship, but it does not establish the residence, parents' fate, Szlama's presence on the same transport, or their remaining together until liberation. Dworska 25/16 is documented in the encyclopedia for Szlama, Chana and his mother. Bajla's death act 7305 gives coded 20. Straße 16 and the ghetto register Rybna 16/3; address moves need verification. Bajla's recorded cause of death is old-age debility, which does not exclude starvation in ghetto conditions. Dwojra's fate and that of the Tobiasz parents still lack original death acts.\n\n26 Dec 2026 — Original death act 3306/1942 found: Dwojra Mariem née Ejzenszmidt, daughter of Abram and Ester née Hendlik (tentative), died 16 Feb 1942 at 17:00, entered 24 Feb; recorded pneumonia. Ghetto register 4610799 gives 17 Feb, birth year 1860 versus 1862 in the act, and different addresses; see linked records.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "links": {
       "Metryki · original death act 7305, right page": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942dm&kt=1&plik=7304-7305.jpg",
@@ -14864,7 +14961,8 @@ const RECORDS = [
         "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nמקור אזרחי בן הזמן, הודעת הנהלת הגטו בכתב; שם הנישואין הראשון וההורים מאמתים את 247/1921. התאריך ושנת הלידה נתמכים גם במרשם הגטו, שלא בהכרח עצמאי. תעודת הנישואין בנוכחות ביילה עדיפה למקום לידה ולשם נעורים (הופמן); דף העד המאוחר סותר פרטי לידה וסיבת מוות. לתעד את שניהם ולא להסיק שהנסיבות של תנאי הגטו נעדרו.",
         "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nContemporary civil record from written ghetto administration report. Former married surname and parents establish a match with 247/1921. Ghetto index supports both death date and birth year, but may depend on related administrative material. Marriage act with Bajla present takes precedence for birthplace and maiden name (Hofman); later testimony conflicts on birth and cause of death. Preserve both and do not infer the absence of ghetto conditions."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1942-D3306-Poznerson",
@@ -14916,7 +15014,6 @@ const RECORDS = [
       "יד ושם · רשומת גטו / ghetto record": "https://collections.yadvashem.org/en/names/4610799",
       "ארכיון לודז׳ · מפתח מרשם תושבים לפי שם נעורים / index under maiden name": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207962?_Jednostka_cur=26&_Jednostka_delta=20&_Jednostka_resetCur=false&refererPlid=20136",
       "FamilySearch · film 809429, birth acts 1860/1862 (not examined)": "https://www.familysearch.org/search/film/007955593?cat=248378",
-      "Geni · verified source abstract 12 citations": "https://www.geni.com/documents/view?doc_id=6000000229081901031",
       "Geni · Yosef Naftali": "https://www.geni.com/people/Yosef-Naftula-Poznerson/6000000009344305057"
     },
     "related": [
@@ -16870,8 +16967,7 @@ const RECORDS = [
     "links": {
       "Metryki · צילום תעודת הפטירה, צד ימין / original death act, right": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1941dh&kt=1&plik=4776-4777.jpg",
       "יד ושם / Yad Vashem · 14886969": "https://collections.yadvashem.org/en/names/14886969",
-      "Geni · verified profile or source": "https://www.geni.com/people/Mosze-Zajd/6000000009347004677",
-      "Geni · formal source abstract of death and marriage": "https://www.geni.com/documents/view?doc_id=6000000229080938916"
+      "Geni · verified profile or source": "https://www.geni.com/people/Mosze-Zajd/6000000009347004677"
     },
     "related": [
       "WA-1921-M246",
@@ -17266,8 +17362,7 @@ const RECORDS = [
     ],
     "links": {
       "יד ושם / Yad Vashem · 14935698": "https://collections.yadvashem.org/en/names/14935698",
-      "יד ושם / Yad Vashem · 1211721": "https://collections.yadvashem.org/en/names/1211721",
-      "Geni · verified profile or source": "https://www.geni.com/documents/view?doc_id=6000000229080303168"
+      "יד ושם / Yad Vashem · 1211721": "https://collections.yadvashem.org/en/names/1211721"
     },
     "related": [
       "WA-1921-M246",
@@ -17474,16 +17569,15 @@ const RECORDS = [
       "Litzmannstadt, 21 Feb 1942: Dwojra Szulmajster, née Brener, no occupation, Jewish, resident at Bolzengasse 17 in the ghetto, died there 15 Feb 1942 at 11 a.m. Born 1881 in Tomaszów Mazowiecki. Father Moszek (surname unstated), died in Tomaszów Mazowiecki; mother Bajla (surname unstated). Married to Abram Icek Szulmajster. Written notification of the Elder of Jews in the ghetto. Recorded cause: pulmonary tuberculosis."
     ],
     "notes": [
-      "הקשר היסטורי (26.12.2026): שחפת הייתה גורם תמותה מרכזי בגטו. לפי האנציקלופדיה של הגטו, התמותה השנתית משחפת עלתה מ־0.5% ב־1940 ל־2.4% ב־1942 ול־2.6% ב־1943, וכ־20% מהפטירות הרשומות במאי 1940–דצמבר 1943 יוחסו לשחפת. צפיפות, רעב ותת־תזונה החמירו את המחלות. שחפת ריאתית נרשמה במפורש בתעודת דבורה; אין בכך ראיה להדבקה בין בני המשפחה.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\nBolzengasse הוא Gnesenstrasse/Gnieźnieńska לפי מפתח הרחובות של JewishGen; הבית זהה. האבחנה אינה שוללת תרומת הרעב.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.",
-      "Historical context (26 Dec 2026): tuberculosis was a major cause of death in the ghetto. The ghetto encyclopedia gives annual TB mortality of 0.5% in 1940, 2.4% in 1942 and 2.6% in 1943; approximately 20% of recorded deaths from May 1940 to December 1943 were attributed to TB. Overcrowding, starvation and malnutrition aggravated illness. Dwojra's death act specifically records pulmonary tuberculosis; it does not establish transmission between relatives.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\nBolzengasse is Gnesenstrasse/Gnieźnieńska per JewishGen street concordance; same house. Diagnosis does not exclude starvation as a contributing factor.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved."
+      "הקשר היסטורי (26.12.2026): שחפת הייתה גורם תמותה מרכזי בגטו. לפי האנציקלופדיה של הגטו, התמותה השנתית משחפת עלתה מ־0.5% ב־1940 ל־2.4% ב־1942 ול־2.6% ב־1943, וכ־20% מהפטירות הרשומות במאי 1940–דצמבר 1943 יוחסו לשחפת. צפיפות, רעב ותת־תזונה החמירו את המחלות. שחפת ריאתית נרשמה במפורש בתעודת דבורה; אין בכך ראיה להדבקה בין בני המשפחה.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n26.12.2026: תעודת הפטירה 3198/1942 מזהה דבורה לבית ברנר, ילידת 1881 בטומשוב, בת משה וביילה, נשואה לאברהם איצק שולמייסטר; תעודת הלידה 319/1882 מתעדת דבורה ברנר, בת משה ברנר וביילה לבית ברמן/בורמן (קריאה מסויגת), ילידת 1881 בטומשוב. נישואי הבת 680/1932 ורישומי הגטו באותה דירה מחזקים את הזיהוי. מנגד, דף העד 800743 שנמסר ב־1956 מציין אב בשם דוד יוסף ואם ביילה, בהתאם ל-Geni ולמסורת המשפחה. זוהי סתירה מהותית; אין לקבוע שדבורה ברנר ודבורה פרל הן אותה אישה בלי לברר את הקשר. לא הוכח קשר ביולוגי לדוד יוסק. שתי אפשרויות הייחוס מסומנות כמסויגות; עץ Geni לא שונה.\nBolzengasse הוא Gnesenstrasse/Gnieźnieńska לפי מפתח הרחובות של JewishGen; הבית זהה. האבחנה אינה שוללת תרומת הרעב.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "Historical context (26 Dec 2026): tuberculosis was a major cause of death in the ghetto. The ghetto encyclopedia gives annual TB mortality of 0.5% in 1940, 2.4% in 1942 and 2.6% in 1943; approximately 20% of recorded deaths from May 1940 to December 1943 were attributed to TB. Overcrowding, starvation and malnutrition aggravated illness. Dwojra's death act specifically records pulmonary tuberculosis; it does not establish transmission between relatives.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n26 Dec 2026: death act 3198/1942 names Dwojra née Brener, born 1881 in Tomaszów, daughter of Moszek and Bajla, wife of Abram Icek Szulmajster; birth act 319/1882 records Dwojra Brener, daughter of Moszek Brener and Bajla née Berman/Borman (tentative), born 1881 in Tomaszów. Daughter’s marriage 680/1932 and ghetto entries in the same apartment support this identification. Conversely, 1956 testimony 800743 gives father David Yosef and mother Bajla, consistent with Geni and family tradition. This is a substantial conflict; do not assert both women are the same before establishing the relationship. Biological descent from Dawid Josek is not proved. Both parentage alternatives are qualified; Geni was not changed.\nBolzengasse is Gnesenstrasse/Gnieźnieńska per JewishGen street concordance; same house. Diagnosis does not exclude starvation as a contributing factor.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "links": {
       "Metryki · תעודת מקור / original 3198": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942df&kt=1&plik=3198-3199.jpg",
       "יד ושם · מרשם / ghetto entry": "https://collections.yadvashem.org/en/names/15779975",
       "JewishGen · street concordance": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
       "אנציקלופדיה של הגטו / Ghetto encyclopedia": "https://leksykongetta.pl/en/pdf/deaths-in-the-ghetto",
-      "מחקר רפואי / Medical research (2013)": "https://www.ima.org.il/filesupload/imaj/0/64/32128.pdf",
-      "Geni · formal source abstract, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080841231"
+      "מחקר רפואי / Medical research (2013)": "https://www.ima.org.il/filesupload/imaj/0/64/32128.pdf"
     },
     "related": [
       "WA-1885-B46-Brener",
@@ -17571,8 +17665,8 @@ const RECORDS = [
       "Tomaszów, 12/24 Sep 1882, 4 p.m. Moszek Brener, aged 25, textile worker, permanent resident, appeared with Moszek Altman, 38, and Lejbus Bongart, 26 (names tentative). Presented a girl born in town on 15/27 Feb 1881 at 6 a.m. (tentative corrected date reading) to lawful wife Bajla née Hofman (reread), aged 25. Named Dwojra. Reason for late declaration not substantiated; father unable to sign."
     ],
     "notes": [
-      "26.12.2026: המפתח הנוטריוני משנת 1921 נוקב בביילה ברנר ובדוד יוסף פרל, פעולה 422, בדיוק אותו מספר הסכם המופיע בתעודת הנישואין 247. הכתיב Brener והשם Tomaszów Rawski (טומשוב מזובייצקי מאז 1926) מחזקים את הזיהוי. ספר פטירות יהודי 1866–1885 נכלל לפי JRI בסרט LDS 1733563; טרם נקראה בו פטירת משה ב־1883.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nמפתח SkU-02 מזהה את תעודה 319. שם, הורים, שנת ועיר לידה תואמים היטב לתעודת פטירה 3198. אין להסיק שהיא דבורה פרל, ודאי לא שהוריה דוד יוסק וביילה אורבך. נדרשת תעודת נישואין.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\nנבדקו גם פטירה 57/1910 של משה ברנר (אלמנתו פסה, ולא ביילה) ולידת דוד ברנר 244/1887 לאב בשם משה ולאם בשם מלה — אין לשייכם לאב שנפטר ב־1883.",
-      "26 Dec 2026: the 1921 notarial index names Bajla Brener and Dawid Józef Perel, act 422, matching the agreement number in marriage act 247. Spelling Brener and the place name Tomaszów Rawski (Tomaszów Mazowiecki since 1926) strengthen the identification. JRI lists the 1866–1885 Jewish death register under LDS film 1733563; Moszek's 1883 death has not yet been read.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nIndex SkU-02 identifies act 319. Name, parents, birth year and town match death act 3198 strongly. Do not infer that she is Dwora Perel, or that Dawid Josek and Bajla Auerbach were her parents. Seek marriage act.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\nDeath 57/1910 of Moszek Brener (widow Pesa rather than Bajla) and birth of Dawid Brener 244/1887 to a Moszek and Mala were examined; do not identify either father with the man deceased by 1885 (reported 1883)."
+      "26.12.2026: המפתח הנוטריוני משנת 1921 נוקב בביילה ברנר ובדוד יוסף פרל, פעולה 422, בדיוק אותו מספר הסכם המופיע בתעודת הנישואין 247. הכתיב Brener והשם Tomaszów Rawski (טומשוב מזובייצקי מאז 1926) מחזקים את הזיהוי. ספר פטירות יהודי 1866–1885 נכלל לפי JRI בסרט LDS 1733563; טרם נקראה בו פטירת משה ב־1883.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nמפתח SkU-02 מזהה את תעודה 319. שם, הורים, שנת ועיר לידה תואמים היטב לתעודת פטירה 3198. אין להסיק שהיא דבורה פרל, ודאי לא שהוריה דוד יוסק וביילה אורבך. נדרשת תעודת נישואין.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\nנבדקו גם פטירה 57/1910 של משה ברנר (אלמנתו פסה, ולא ביילה) ולידת דוד ברנר 244/1887 לאב בשם משה ולאם בשם מלה — אין לשייכם לאב שנפטר ב־1883.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026: the 1921 notarial index names Bajla Brener and Dawid Józef Perel, act 422, matching the agreement number in marriage act 247. Spelling Brener and the place name Tomaszów Rawski (Tomaszów Mazowiecki since 1926) strengthen the identification. JRI lists the 1866–1885 Jewish death register under LDS film 1733563; Moszek's 1883 death has not yet been read.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nIndex SkU-02 identifies act 319. Name, parents, birth year and town match death act 3198 strongly. Do not infer that she is Dwora Perel, or that Dawid Josek and Bajla Auerbach were her parents. Seek marriage act.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\nDeath 57/1910 of Moszek Brener (widow Pesa rather than Bajla) and birth of Dawid Brener 244/1887 to a Moszek and Mala were examined; do not identify either father with the man deceased by 1885 (reported 1883).\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "links": {
       "Metryki · original birth act": "https://metryki.genealodzy.pl/index.php?op=pg&id=5826&sy=3510&kt=1&plik=317-320.jpg",
@@ -17731,14 +17825,13 @@ const RECORDS = [
       "Dwojra Szulmajster Brezner (as indexed), born 1881, ghetto address Gnieźnieńska 17/2, death 15 Feb 1942."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nאותו יום פטירה והכתובת המקבילה בגרמנית בתעודה 3198; באותה דירה אברהם איצק, שרה מלכה ובעלה הרש חנוך ובנם משה אליהו. שם נעורים וזיהוי דבורה פרל עדיין במחלוקת.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nSame death date and equivalent German address in act 3198; Abram Icek, Sura Malka and her husband Hersz Henoch and son Mojżesz Eljasz also registered at this apartment. Maiden surname and identity with Dwora Perel still disputed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nאותו יום פטירה והכתובת המקבילה בגרמנית בתעודה 3198; באותה דירה אברהם איצק, שרה מלכה ובעלה הרש חנוך ובנם משה אליהו. שם נעורים וזיהוי דבורה פרל עדיין במחלוקת.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nSame death date and equivalent German address in act 3198; Abram Icek, Sura Malka and her husband Hersz Henoch and son Mojżesz Eljasz also registered at this apartment. Maiden surname and identity with Dwora Perel still disputed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "links": {
       "יד ושם · digital record": "https://collections.yadvashem.org/en/names/15779975",
       "Metryki · original death": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1942df&kt=1&plik=3198-3199.jpg",
-      "JewishGen · street names": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html",
-      "Geni · formal source abstract, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080841231"
+      "JewishGen · street names": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html"
     },
     "related": [
       "WA-1885-B46-Brener",
@@ -17891,12 +17984,11 @@ const RECORDS = [
       "Tauba Znamirowski née Shulmeister, born Łódź 1914, daughter of Avraham and Dvora, married. Lived in Łódź before war and Warsaw during war, where murdered according to testimony. Husband’s given name and death date unstated. Moshe Tzamir identified her as his cousin."
     ],
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nזיהוי חזק כטובה, הילדה החמישית בעץ Geni של אברהם ודבורה, משום ששמות הוריה, העיר והמוסר תואמים לדפי העד האחרים. מקור חדש לשם הנישואין והגורל; אין לזהות בעל או ילדים ללא תעודה נוספת.\n\n27.12.2026 — בפרופיל הקיים הושלמו שם נישואין זמיירובסקי, השם טובה/טאובה, לידה בלודז׳ 1914 וגורלה בשואה; תאריך ומקום פטירה מדויקים, בעל וילדים לא נוספו ללא מקור עצמאי.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nStrong identification with Tova, fifth child of Abraham and Dwojra in Geni, matching parents, town and informant of other testimony forms. New evidence of her married surname and fate. Do not identify husband or children without further record.\n\n27 Dec 2026 — existing profile updated with married surname Znamirowski, Tauba/Tova, birth Łódź 1914 and Holocaust fate; exact death date/place, spouse and children not added without independent evidence."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nזיהוי חזק כטובה, הילדה החמישית בעץ Geni של אברהם ודבורה, משום ששמות הוריה, העיר והמוסר תואמים לדפי העד האחרים. מקור חדש לשם הנישואין והגורל; אין לזהות בעל או ילדים ללא תעודה נוספת.\n\n27.12.2026 — בפרופיל הקיים הושלמו שם נישואין זמיירובסקי, השם טובה/טאובה, לידה בלודז׳ 1914 וגורלה בשואה; תאריך ומקום פטירה מדויקים, בעל וילדים לא נוספו ללא מקור עצמאי.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\nStrong identification with Tova, fifth child of Abraham and Dwojra in Geni, matching parents, town and informant of other testimony forms. New evidence of her married surname and fate. Do not identify husband or children without further record.\n\n27 Dec 2026 — existing profile updated with married surname Znamirowski, Tauba/Tova, birth Łódź 1914 and Holocaust fate; exact death date/place, spouse and children not added without independent evidence.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "links": {
-      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1498953",
-      "Geni · formal source, 12 citations": "https://www.geni.com/documents/view?doc_id=6000000229080304613"
+      "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1498953"
     },
     "related": [
       "WA-1885-B46-Brener",
@@ -18172,7 +18264,6 @@ const RECORDS = [
     ],
     "links": {
       "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/401304",
-      "Geni · joint text source, 24 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081831193",
       "Metryki · 1908 marriage index": "https://metryki.genealodzy.pl/id3860-sy1908bb",
       "Metryki · 1909 marriage index": "https://metryki.genealodzy.pl/id3860-sy1909bb",
       "Metryki · 1910–1915 marriage index": "https://metryki.genealodzy.pl/index.php?id=3860&op=kt&sy=1910bc",
@@ -18310,7 +18401,6 @@ const RECORDS = [
     ],
     "links": {
       "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/1988578",
-      "Geni · joint text source, 24 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081831193",
       "Geni · Chaia Rywka profile": "https://www.geni.com/people/Chaia-Rywka-Poznerson/6000000013155397523",
       "Metryki · 1908 marriage index": "https://metryki.genealodzy.pl/id3860-sy1908bb",
       "Metryki · 1909 marriage index": "https://metryki.genealodzy.pl/id3860-sy1909bb",
@@ -18398,7 +18488,6 @@ const RECORDS = [
       "יד ושם · דף עד נוסף": "https://collections.yadvashem.org/en/names/639152",
       "רשומה מקובצת": "https://collections.yadvashem.org/en/names/13519967",
       "Geni · Hersch Reuven": "https://www.geni.com/people/Hersch-Poznerson/6000000229080833490",
-      "Geni · source, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229081901287",
       "Metryki · original birth index 1910–1912": "https://metryki.genealodzy.pl/id3860-sy1910ac"
     },
     "researchAssessment": {
@@ -18557,8 +18646,7 @@ const RECORDS = [
     ],
     "links": {
       "יד ושם · דף עד / testimony": "https://collections.yadvashem.org/en/names/385865",
-      "Geni · Abraham Eliahu": "https://www.geni.com/people/Abraham-Poznerson/6000000229081973100",
-      "Geni · source, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229082044997"
+      "Geni · Abraham Eliahu": "https://www.geni.com/people/Abraham-Poznerson/6000000229081973100"
     },
     "researchAssessment": {
       "delay": [
@@ -19857,8 +19945,8 @@ const RECORDS = [
     "signatures": "A. I. Szulmajster (father)",
     "transcript": null,
     "notes": [
-      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n27.12.2026 — תעודת לידה 968/1912 ומרשם הגטו 15770229 נותנים שנת לידה 1911, בעוד דף העד המשפחתי מציין 1909. שם ופרטי ההורים ותעודת נישואין 680/1932 תומכים בזיהוי שרה מלכה עם מלה. ב-Geni תוקנו השם, שנת הלידה ומקום הלידה בלודז׳; נישואיה לחנוך עודכנו ל־6.5.1932 בלודז׳ (רישום כעבור 68 ימים). תאריך לידה מדויק טרם הוכרע. גיל החתן בתעודת הנישואין מרמז על יליד 1902–1903 מול 1908 בדף העד; לא שונה תאריך לידתו ולא נוספו הוריו בעץ. קיימים בעץ שני הילדים אלי ומשה; אין לזהות את משה בן ה־4 בדף העד עם משה אליהו בן 10 ברשומה אחרת ללא ראיה נוספת.",
-      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n27 Dec 2026 — birth act 968/1912 and ghetto register 15770229 indicate 1911, unlike the family Page of Testimony's 1909. Names and parents in marriage act 680/1932 connect Sura Małka with Mala. In Geni, corrected given name, birth year and Łódź birthplace; marriage to Henoch recorded as 6 May 1932 Łódź (registration 68 days later). Exact birth day remains unresolved. Groom age implies birth 1902–1903 vs 1908 in testimony, so his birth date and parents have not been changed. Existing Geni children Eli and Moshe were located; the boy aged four and Moshe Eliahu aged ten in another testimony should not be conflated."
+      "26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) ושיוכה החזק האפשרי ללידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n27.12.2026 — תעודת לידה 968/1912 ומרשם הגטו 15770229 נותנים שנת לידה 1911, בעוד דף העד המשפחתי מציין 1909. שם ופרטי ההורים ותעודת נישואין 680/1932 תומכים בזיהוי שרה מלכה עם מלה. ב-Geni תוקנו השם, שנת הלידה ומקום הלידה בלודז׳; נישואיה לחנוך עודכנו ל־6.5.1932 בלודז׳ (רישום כעבור 68 ימים). תאריך לידה מדויק טרם הוכרע. גיל החתן בתעודת הנישואין מרמז על יליד 1902–1903 מול 1908 בדף העד; לא שונה תאריך לידתו ולא נוספו הוריו בעץ. קיימים בעץ שני הילדים אלי ומשה; אין לזהות את משה בן ה־4 בדף העד עם משה אליהו בן 10 ברשומה אחרת ללא ראיה נוספת.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n26 Dec 2026, additional investigation: original birth act 968/1912 of Sura Małka, daughter of Abram Icek Szulmajster and Dwojra, expressly names Dwojra née Brener; her husband attended and signed. This corroborates acts 680/1932 and 3198/1942 and strongly supports the candidate born in Tomaszów in 1881 (319/1882). The 1956 Page of Testimony 800743 names David Yosef and Bajla as her parents but does not state the father's surname. Related Pages of Testimony, the business partnership and shared address support genuine family affiliation, not necessarily biological parentage. The balance of evidence now favors Moszek Brener as biological father; fostering or other kinship remains hypothetical. Dwojra and Abram's marriage is needed; do not change Geni parentage without resolving the discrepancy.\n\n26 Dec 2026, source provenance clarified by Aviv Matsa: Sarah Leah Perel herself described Dwojra as her aunt and her children as cousins. Sarah Leah also supplied the information to Moshe Tzamir before he completed the Pages of Testimony; the GENI tree relationship derives from the same testimony. Thus the Pages of Testimony, tree and family tradition should not be counted as independent sources of parentage. Sarah Leah's account supports Dwojra's recognized place as her aunt in family life, but does not necessarily establish biological descent from Dawid Josek. The civil acts (968/1912, 680/1932, 3198/1942) and strong candidate birth act 319/1882 carry greater evidentiary weight for maiden name and parentage. The reason for her connection to the Perel household remains unknown; do not assume adoption, sibling status or absence of biological kinship without further documents.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n27 Dec 2026 — birth act 968/1912 and ghetto register 15770229 indicate 1911, unlike the family Page of Testimony's 1909. Names and parents in marriage act 680/1932 connect Sura Małka with Mala. In Geni, corrected given name, birth year and Łódź birthplace; marriage to Henoch recorded as 6 May 1932 Łódź (registration 68 days later). Exact birth day remains unresolved. Groom age implies birth 1902–1903 vs 1908 in testimony, so his birth date and parents have not been changed. Existing Geni children Eli and Moshe were located; the boy aged four and Moshe Eliahu aged ten in another testimony should not be conflated.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "related": [
       "WA-1885-B46-Brener",
@@ -19876,9 +19964,7 @@ const RECORDS = [
     ],
     "links": {
       "Metryki · original": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1912aa&kt=1&plik=0967-0970.jpg",
-      "Metryki · alphabetical index": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1910ac&kt=1&plik=SkU-175.jpg",
-      "Geni · formal source abstract, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080841231",
-      "Geni · source abstract, 13 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080323505"
+      "Metryki · alphabetical index": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1910ac&kt=1&plik=SkU-175.jpg"
     },
     "relations": [
       {
@@ -19951,8 +20037,8 @@ const RECORDS = [
       "Tomaszów, 1/13 April 1885 at 10 a.m., Bajla Brener née Hofman, widow aged 30 and resident of the town, appeared personally. With Moszek Altman aged 42 and Lejbus Bongart aged 29 (tentative witness readings), she presented a girl born in Tomaszów on 10/22 March 1881 at 2 p.m. (date tentative), daughter of her late lawful husband Moszek Brener. The child was named Dwojra. Reason for late registration was not substantiated; the mother could not sign."
     ],
     "notes": [
-      "26.12.2026: המפתח הנוטריוני משנת 1921 נוקב בביילה ברנר ובדוד יוסף פרל, פעולה 422, בדיוק אותו מספר הסכם המופיע בתעודת הנישואין 247. הכתיב Brener והשם Tomaszów Rawski (טומשוב מזובייצקי מאז 1926) מחזקים את הזיהוי. ספר פטירות יהודי 1866–1885 נכלל לפי JRI בסרט LDS 1733563; טרם נקראה בו פטירת משה ב־1883.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n27.12.2026 — חיפוש נישואי דבורה ואברהם: בסריקות מקור של מפתח לודז׳ לאות Ш משנת 1910 ותחילת 1911 לא נמצא הזוג, אך שולי הדף השני פגומים; השנים הקודמות והעיר טומשוב עדיין טעונות בדיקה. ספרי פטירות טומשוב בסקנוטקה מתחילים ב־1886; לפטירת משה ברנר/ברויאר ב־1883 יש לבדוק סרט FamilySearch 1733563. התעודה טרם אותרה.",
-      "26 Dec 2026: the 1921 notarial index names Bajla Brener and Dawid Józef Perel, act 422, matching the agreement number in marriage act 247. Spelling Brener and the place name Tomaszów Rawski (Tomaszów Mazowiecki since 1926) strengthen the identification. JRI lists the 1866–1885 Jewish death register under LDS film 1733563; Moszek's 1883 death has not yet been read.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n27 Dec 2026 — visually inspected original Łódź marriage indexes under Cyrillic Ш for 1910 and early 1911; no matching Dwojra–Abram couple, but the second page has damaged margins. Earlier years and Tomaszów remain to be checked. Skanoteka death books for Tomaszów start in 1886; FamilySearch film 1733563 covers the 1883 death target of Moszek Brener/Breuer. Act not yet found."
+      "26.12.2026: המפתח הנוטריוני משנת 1921 נוקב בביילה ברנר ובדוד יוסף פרל, פעולה 422, בדיוק אותו מספר הסכם המופיע בתעודת הנישואין 247. הכתיב Brener והשם Tomaszów Rawski (טומשוב מזובייצקי מאז 1926) מחזקים את הזיהוי. ספר פטירות יהודי 1866–1885 נכלל לפי JRI בסרט LDS 1733563; טרם נקראה בו פטירת משה ב־1883.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\n27.12.2026: בפרופיל Geni הקיים של דבורה תוקנו שם הנעורים ברנר, לידתה ב־1881 בטומשוב ופטירתה 15.2.1942 בגטו, סיבת מוות רשומה שחפת ריאות. אביב אישר את מסקנת היותה בת ביילה לבית הופמן מנישואיה למשה ברנר. קשרי ההורות הישנים ב-Geni עדיין נותרו ללא שינוי עד להכרעה בטוחה במבנה המשפחתי; אין לראות בהם אישור להורות ביולוגית. תאריכי הלידה המדויקים הסותרים לא הוכרעו.\n\n27.12.2026 — חיפוש נישואי דבורה ואברהם: בסריקות מקור של מפתח לודז׳ לאות Ш משנת 1910 ותחילת 1911 לא נמצא הזוג, אך שולי הדף השני פגומים; השנים הקודמות והעיר טומשוב עדיין טעונות בדיקה. ספרי פטירות טומשוב בסקנוטקה מתחילים ב־1886; לפטירת משה ברנר/ברויאר ב־1883 יש לבדוק סרט FamilySearch 1733563. התעודה טרם אותרה.\n\n28.12.2026 — קריאה חוזרת של נישואין247/1921 מאשרת Brener ולא Breuer; מקור פטירה1942 מציג כתיב Breuer לפי הקריאה. המקורות הישנים אינם בסיס לקביעה שדבורה היא בתו הביולוגית של דוד יוסק: נולדה למשפחת ברנר, בת ביילה. קשר חורג אינו אימוץ מוכח.",
+      "26 Dec 2026: the 1921 notarial index names Bajla Brener and Dawid Józef Perel, act 422, matching the agreement number in marriage act 247. Spelling Brener and the place name Tomaszów Rawski (Tomaszów Mazowiecki since 1926) strengthen the identification. JRI lists the 1866–1885 Jewish death register under LDS film 1733563; Moszek's 1883 death has not yet been read.\n\n26 Dec 2026 — decisive new evidence and revised conclusion: in Tomaszów birth act 46/1885, Bajla Brener née Hofman, a widow aged 30, appeared personally and presented Dwojra, born 1881 to her late husband Moszek Brener. On rereading 319/1882, the mother's maiden name appears to be Hofman there too (previously tentatively transcribed Berman); Moszek reported in person and the two witnesses closely match (Moszek Altman and Lejbus Bongart, tentative). Two delayed registrations of the same child are a strong hypothesis, but exact birth dates conflict: 15/27 February versus 10/22 March 1881 (tentative readings). Dawid Josek Perel's marriage act 247/1921 identifies his second wife, age 64, née Hofman, widow of Moszek Brener/Breuer who died in Tomaszów in 1883. Names, widowhood, chronology and permanent residence closely match. Ghetto entries 15776979 and 15779975 place Bajla and Dwojra at Gnieźnieńska 17; the Pages of Testimony also give prewar address Piłsudskiego 17. Dwojra Szulmajster was therefore very likely the daughter of Dawid Josek's second wife by her first husband rather than Dawid Josek's biological daughter. The documented stepfamily link arose in 1921, after Mosze Perel's death, while Sarah Leah was a child. No evidence of formal adoption or residence in the Perel household during Dwojra's childhood. Pending her marriage or a connecting household record, the relationship is very probable, not final. Geni not changed.\n\n27 Dec 2026: corrected the existing Geni profile’s maiden surname to Brener, birth year/place to 1881 Tomaszów, and death to 15 Feb 1942 in the ghetto with pulmonary tuberculosis as the recorded cause. Aviv confirms the conclusion that she was the daughter of Bajla née Hofman by Moszek Brener. The legacy Geni parent links remain unchanged pending safe relationship reconciliation; they are not evidence of biological parentage. Conflicting exact birth dates remain unresolved.\n\n27 Dec 2026 — visually inspected original Łódź marriage indexes under Cyrillic Ш for 1910 and early 1911; no matching Dwojra–Abram couple, but the second page has damaged margins. Earlier years and Tomaszów remain to be checked. Skanoteka death books for Tomaszów start in 1886; FamilySearch film 1733563 covers the 1883 death target of Moszek Brener/Breuer. Act not yet found.\n\n28 Dec 2026 — Rereading marriage247/1921 confirms Brener rather than Breuer; separate1942 death record reportedly uses Breuer. Older interpretations do not establish Dvora as Dawid Josek's biological daughter: birth record supports Brener family, Bajla's daughter. Stepfamily relationship does not establish adoption."
     ],
     "relations": [
       {
@@ -19988,7 +20074,6 @@ const RECORDS = [
       "Skanoteka · notarial index 422": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4508&se=&sy=59&kt=&plik=028.jpg",
       "JRI film inventory p.96": "https://jri-poland.org/ldsstat.pdf#page=96",
       "FamilySearch film 1733563 — lead only": "https://www.familysearch.org/search/film/007995377?cat=224497",
-      "Geni · formal source abstract, 14 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080841231",
       "Łódź marriage index 1910/1911 · page 90": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1910bc&kt=1&plik=SkM-090.JPG",
       "Łódź marriage index 1910/1911 · page 91": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1910bc&kt=1&plik=SkM-091.JPG"
     },
@@ -20605,7 +20690,8 @@ const RECORDS = [
         "הקטלוג הוא מקור רשמי למיקום התיק, אך לא מסמך עסקי שנקרא. הודעת המסחר בת הזמן מחזקת את ההתאמה.",
         "Official catalogue establishes the file’s existence, not the unseen business documentation. The contemporary trade notice corroborates the identification."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1924-B973-Torner",
@@ -20676,8 +20762,7 @@ const RECORDS = [
       "Yad Vashem · testimony for brother": "https://collections.yadvashem.org/en/names/1183018",
       "Yad Vashem · testimony for father": "https://collections.yadvashem.org/en/names/1183017",
       "Yad Vashem · testimony for mother": "https://collections.yadvashem.org/en/names/1183016",
-      "Burial candidate · Evel index": "https://www.evel.co.il/home/doc.aspx?Page=2370&f25=&f33a=23%2F06%2F1968&f33b=29%2F07%2F2028&f85=&ft=25.1%2C85.1%2C33.31&mCatID=72&mode=s",
-      "Geni · birth source abstract (10 citations)": "https://www.geni.com/documents/view?doc_id=6000000229079959855"
+      "Burial candidate · Evel index": "https://www.evel.co.il/home/doc.aspx?Page=2370&f25=&f33a=23%2F06%2F1968&f33b=29%2F07%2F2028&f85=&ft=25.1%2C85.1%2C33.31&mCatID=72&mode=s"
     },
     "related": [
       "WA-1919-M887-Torner",
@@ -20752,8 +20837,7 @@ const RECORDS = [
     ],
     "links": {
       "Yad Vashem · testimony for brother": "https://collections.yadvashem.org/en/names/1183018",
-      "Burial candidate (not conclusively identified)": "https://www.evel.co.il/home/doc.aspx?Page=2370&f25=&f33a=23%2F06%2F1968&f33b=29%2F07%2F2028&f85=&ft=25.1%2C85.1%2C33.31&mCatID=72&mode=s",
-      "Geni · birth source abstract (10 citations)": "https://www.geni.com/documents/view?doc_id=6000000229079959855"
+      "Burial candidate (not conclusively identified)": "https://www.evel.co.il/home/doc.aspx?Page=2370&f25=&f33a=23%2F06%2F1968&f33b=29%2F07%2F2028&f85=&ft=25.1%2C85.1%2C33.31&mCatID=72&mode=s"
     },
     "related": [
       "WA-1924-B973-Torner",
@@ -20830,8 +20914,7 @@ const RECORDS = [
     "links": {
       "GenBaza · 1847 birth index (scan 233; act 29 on preceding scan 232)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid",
       "FamilySearch · catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
-      "Łódź State Archive · Jewish civil registers Ujazd 39/1706/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
-      "Geni · source abstract — with 10 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229079300174"
+      "Łódź State Archive · Jewish civil registers Ujazd 39/1706/0": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113"
     },
     "related": [
       "WA-9893-R353",
@@ -20958,8 +21041,7 @@ const RECORDS = [
       "Ujazd 1825 marriage index (part 1)": "https://metryki.genealodzy.pl/index.php?id=500&kt=2&op=pg&plik=SkM-1.jpg&sy=1825",
       "Ujazd 1825 marriage index (part 2)": "https://metryki.genealodzy.pl/index.php?op=pg&id=500&se=&sy=1825&kt=2&plik=SkM-2.jpg&zoom=3.46",
       "JRI public town surnames": "https://jri-poland.org/town/ujazd/ujazd-surnames-list/",
-      "State Archive microfilm inventory pp 52–53": "https://www.lodz.ap.gov.pl/pliki/mflasc%2C47.pdf?view=1#page=52",
-      "Geni · formal marriage source abstract": "https://www.geni.com/documents/view?doc_id=6000000229079166592"
+      "State Archive microfilm inventory pp 52–53": "https://www.lodz.ap.gov.pl/pliki/mflasc%2C47.pdf?view=1#page=52"
     },
     "signatures": "Abraham Kahan · Eyzyk Wagowski · Fayga Blumsztajn · Jakub Wagowski · Wolf Blumsztajn · witnesses · registrar",
     "transcript": null,
@@ -21095,8 +21177,7 @@ const RECORDS = [
       "State Archive microfilm inventory pp 52–53": "https://www.lodz.ap.gov.pl/pliki/mflasc%2C47.pdf?view=1#page=52",
       "Ujazd 1820 original marriage index": "https://metryki.genealodzy.pl/index.php?id=500&kt=2&op=pg&plik=SkM.jpg&sy=1820",
       "Ujazd 1821 original marriage index": "https://metryki.genealodzy.pl/index.php?id=500&kt=2&op=pg&plik=SkM.jpg&sy=1821",
-      "Ujazd 1822 original marriage index": "https://metryki.genealodzy.pl/index.php?id=500&kt=2&op=pg&plik=SkM.jpg&sy=1822",
-      "Geni · formal source abstract, 12 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080949945"
+      "Ujazd 1822 original marriage index": "https://metryki.genealodzy.pl/index.php?id=500&kt=2&op=pg&plik=SkM.jpg&sy=1822"
     },
     "signatures": "✒",
     "related": [
@@ -21191,8 +21272,7 @@ const RECORDS = [
     "links": {
       "FamilySearch · Ujazd catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
       "State Archive · Ujazd civil registers": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
-      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid",
-      "Geni · formal source abstract, 12 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080949945"
+      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid"
     },
     "signatures": "✒",
     "related": [
@@ -21279,8 +21359,7 @@ const RECORDS = [
       "Ujazd 1825 marriage index (part 1)": "https://metryki.genealodzy.pl/index.php?id=500&kt=2&op=pg&plik=SkM-1.jpg&sy=1825",
       "Ujazd 1825 marriage index (part 2)": "https://metryki.genealodzy.pl/index.php?op=pg&id=500&se=&sy=1825&kt=2&plik=SkM-2.jpg&zoom=3.46",
       "JRI public town surnames": "https://jri-poland.org/town/ujazd/ujazd-surnames-list/",
-      "State Archive microfilm inventory pp 52–53": "https://www.lodz.ap.gov.pl/pliki/mflasc%2C47.pdf?view=1#page=52",
-      "Geni · formal certified birth extract abstract": "https://www.geni.com/documents/view?doc_id=6000000229079620333"
+      "State Archive microfilm inventory pp 52–53": "https://www.lodz.ap.gov.pl/pliki/mflasc%2C47.pdf?view=1#page=52"
     },
     "signatures": "✒",
     "related": [
@@ -21380,8 +21459,7 @@ const RECORDS = [
     "links": {
       "FamilySearch · Ujazd catalogue 224825": "https://www.familysearch.org/search/catalog/224825",
       "State Archive · Ujazd civil registers": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/74113",
-      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid",
-      "Geni · formal source abstract, 12 fact citations": "https://www.geni.com/documents/view?doc_id=6000000229080949945"
+      "GenBaza · Ujazd folder navigation (return to Ujazd_moj_1706, open 1847_24)": "https://genbaza.pl/en/metryki/vfegn1ptmn/ap-lodz-39/ujazd-1705/ujazd-moj-1706/1826-1852-01-u/233#grid"
     },
     "signatures": "✒",
     "related": [
@@ -21816,7 +21894,6 @@ const RECORDS = [
       "Metryki · original death act 288, upper right": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1925ca&kt=1&plik=286-289.jpg",
       "Metryki · original death index SkZ-10": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1925cb&kt=1&plik=SkZ-10.jpg",
       "Geni · Miriam existing profile": "https://www.geni.com/people/%D7%9E%D7%A8%D7%99%D7%9D-%D7%A4%D7%95%D7%96%D7%A0%D7%A8%D7%A1%D7%95%D7%9F/6000000009475999224",
-      "Geni · formal source abstract, 12 citations": "https://www.geni.com/documents/view?doc_id=6000000229080950116",
       "Metryki · second marriage act 667/1928": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=666-667.jpg&sy=1928bb",
       "Zgierz · birth register 1878–1887, unit 130": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13432771",
       "Zgierz · birth register 1885 unit 121": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/13432762",
@@ -21923,7 +22000,8 @@ const RECORDS = [
         "הודעת מרשם מסחרי בת הזמן, מקור עצמאי מדף העד. ההופעה בשם הכפול ובאותה עיר היא חיזוק אפשרי; חסרה הצלבת כתובת או קרובים. ההודעה אינה מציינת אם בעלת העסק נכחה בעת הרישום.",
         "Contemporary commercial notice independent of the testimony. The double given name and city offer possible corroboration; address or family identifiers are missing. Informant presence is not specified."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-YV-Bankier-Szyja-Camp",
@@ -22586,17 +22664,17 @@ const RECORDS = [
       {
         "person": "j",
         "role": "g",
-        "probable": false
+        "probable": true
       },
       {
         "person": "d",
         "role": "b",
-        "probable": false
+        "probable": true
       },
       {
         "person": "z",
         "role": "fGroom",
-        "probable": false
+        "probable": true
       },
       {
         "person": "cy",
@@ -22621,7 +22699,7 @@ const RECORDS = [
           "d"
         ],
         "children": [],
-        "probable": false
+        "probable": true
       },
       {
         "pair": [
@@ -22662,8 +22740,8 @@ const RECORDS = [
       "On 10 November 1819 in Lutomiersk, before the commune civil registrar, appeared the Jewish bachelor Jakub Zelkowicz, 23, master tailor residing in Łódź, age supported by an act of notoriety. He was the son of Zelik and Cyrla Jakubowiczow, described in the act as parents already deceased. Jewish unmarried Dobrysz Leyzerowna, 26, appeared as the daughter of Abram and Raya/Rayza Leyzer (maternal name tentatively read), accompanied by both parents, with whom she lived. The banns identify her residence as Lutomiersk. Banns 31 Oct and 7 Nov at noon drew no objection. Both separately consented and the registrar declared the marriage. Among Lutomiersk witnesses were Lipman Moses, 52; Eliasz Boruch, 48; Berek [surname uncertain], 32; and Wolf Abramowicz, 26. Latin and Hebrew-script signatures appear, including Abram Leyzer; not every signature-to-person attribution is verified."
     ],
     "notes": [
-      "התאמת שם פרטי ופטרונים (זלקוביץ׳), שם הכלה, מקצוע החייט, העיר ושמות שלושה הורים שכבר ידועים ממסמכים אחרים הופכת את זיהוי בני הזוג לחזק מאוד. גיל יעקב 23 מתיישב עם לידה סביב 1796, בדומה לגילו 29–30 ב־1824, ופחות עם 1786 במרשם המאוחר. גיל דובריש 26 מצביע על סביב 1793, לעומת סביב 1795–1798 במקורות מאוחרים. אין לקבוע שנת לידה מדויקת מאישורי גיל. סתירה מהותית: התעודה מ־1819 אומרת שהורי החתן אינם בחיים, בעוד יעקב עצמו דיווח ב־1839 על פטירת אמו צירלה. אין לקבוע שצירלה נפטרה לפני 1819, לשנות את תאריך פטירתה או להמציא אם נוספת. אין להוכיח סבים מהכינויים Jakubowiczow/Leyzerow. תעודה סמוכה 31 מתעדת נישואין יהודיים של שמול לבקוביץ׳ והינדה יעקובוביצ׳ובנה באותו יום; שעת הטקס וקשר משפחתי אינם ידועים. Geni: בדקנו במקורות ובמדיה של יעקב ודובריש; תעודה זו לא צורפה. אב הכלה אברם קיים בעץ; האם אינה רשומה שם.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
-      "Very strong match based on given name and patronymic, bride, tailor occupation, location, and three parental names independently reflected in later records. Groom age 23 suggests c1796, consistent with ages 29–30 in 1824 and unlike 1786 in the later register. Bride's age suggests c1793 vs c1795–1798 in later sources. Ages rely on age affidavits, not birth acts. Major contradiction: in 1819 the groom’s parents are said to be deceased, yet Jakub personally reported his mother Cyrla's death in 1839. Do not assert a pre-1819 death date, change the existing death date, or invent another mother. The bynames Jakubowiczow/Leyzerow do not prove grandparents. Adjacent act 31 records another Jewish civil marriage of Szmul Lewkowicz and Hinde Jakubowiczowna on the same date; hour and family relation are not known. Geni Sources and Media for both spouses checked; this act was not attached. Bride's father Abram exists in the tree, her mother is absent.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Rechecked sources: tentative parental identifications explicitly marked; original readings and conflicts retained."
+      "התאמת שם פרטי ופטרונים (זלקוביץ׳), שם הכלה, מקצוע החייט, העיר ושמות שלושה הורים שכבר ידועים ממסמכים אחרים הופכת את זיהוי בני הזוג לחזק מאוד. גיל יעקב 23 מתיישב עם לידה סביב 1796, בדומה לגילו 29–30 ב־1824, ופחות עם 1786 במרשם המאוחר. גיל דובריש 26 מצביע על סביב 1793, לעומת סביב 1795–1798 במקורות מאוחרים. אין לקבוע שנת לידה מדויקת מאישורי גיל. סתירה מהותית: התעודה מ־1819 אומרת שהורי החתן אינם בחיים, בעוד יעקב עצמו דיווח ב־1839 על פטירת אמו צירלה. אין לקבוע שצירלה נפטרה לפני 1819, לשנות את תאריך פטירתה או להמציא אם נוספת. אין להוכיח סבים מהכינויים Jakubowiczow/Leyzerow. תעודה סמוכה 31 מתעדת נישואין יהודיים של שמול לבקוביץ׳ והינדה יעקובוביצ׳ובנה באותו יום; שעת הטקס וקשר משפחתי אינם ידועים. Geni: בדקנו במקורות ובמדיה של יעקב ודובריש; תעודה זו לא צורפה. אב הכלה אברם קיים בעץ; האם אינה רשומה שם.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.\n\n28.12.2026 — טווח גילי יעקב המצוטטים מצביע על שנות לידה שונות בשנות1790, לא שנה מדויקת. שלושה מוקדים של זלק יעקובוביץ׳ (לוטומיירסק1774, לנצ׳יצה1774/1792, וילאמוב1786) מדגימים שם פטרונימי לא ייחודי. אף אחד מהם לא הוכח כאביו.",
+      "Very strong match based on given name and patronymic, bride, tailor occupation, location, and three parental names independently reflected in later records. Groom age 23 suggests c1796, consistent with ages 29–30 in 1824 and unlike 1786 in the later register. Bride's age suggests c1793 vs c1795–1798 in later sources. Ages rely on age affidavits, not birth acts. Major contradiction: in 1819 the groom’s parents are said to be deceased, yet Jakub personally reported his mother Cyrla's death in 1839. Do not assert a pre-1819 death date, change the existing death date, or invent another mother. The bynames Jakubowiczow/Leyzerow do not prove grandparents. Adjacent act 31 records another Jewish civil marriage of Szmul Lewkowicz and Hinde Jakubowiczowna on the same date; hour and family relation are not known. Geni Sources and Media for both spouses checked; this act was not attached. Bride's father Abram exists in the tree, her mother is absent.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Rechecked sources: tentative parental identifications explicitly marked; original readings and conflicts retained.\n\n28 Dec 2026 — Reported ages suggest varying birth years in1790s, not an exact year. Three clusters named Zelek Jakubowicz (Lutomiersk1774, Łęczyca1774/1792, Wilamów1786) show nonunique patronymic. None established as his father."
     ],
     "links": {
       "Skanoteka · act 32 start p.57": "https://metryki.genealodzy.pl/index.php?op=pg&id=535&sy=1819b&kt=1&plik=k56-57.jpg",
@@ -22676,7 +22754,10 @@ const RECORDS = [
       "WA-9893-R353",
       "WA-1822-B74",
       "WA-1824-B159",
-      "WA-1839-D6"
+      "WA-1839-D6",
+      "WA-1774-L-Lutomiersk-Zelek-Jakubowicz",
+      "WA-1786-L-Wilamow-Zelek-Jakubowicz",
+      "WA-1765-R-Strykow-Census-Locator"
     ],
     "researchAssessment": {
       "delay": [
@@ -22754,7 +22835,7 @@ const RECORDS = [
       "The first marriage bann was proclaimed Sunday, 31 October 1819, at noon; the second on 7 November at noon. It names unmarried master tailor Jakub Zelkowicz, 23, resident of Łódź, son of Zelik and Cyrla Jakubowiczow described as deceased; and unmarried Dobrysz Leyzerowna, 26, daughter of Abram and Raya Leyzer, who lived with her parents in Lutomiersk."
     ],
     "notes": [
-      "רישום נפרד של ההכרזות, מאותו הליך ומקור מידע של תעודת 32, אינו ראיה עצמאית לחלוטין. מחזק את מגורי דובריש עם הוריה בלוטומיירסק. לשמות ההורים ולסתירת פטירת צירלה ראו את תעודת הנישואין ואת תעודת 1839.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "רישום נפרד של ההכרזות, מאותו הליך ומקור מידע של תעודת 32, אינו ראיה עצמאית לחלוטין. מחזק את מגורי דובריש עם הוריה בלוטומיירסק. לשמות ההורים ולסתירת פטירת צירלה ראו את תעודת הנישואין ואת תעודת 1839.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Separate entry from same marriage proceeding, not wholly independent. Confirms Dobrysz living with her parents in Lutomiersk. For parental names and conflict concerning Cyrla's death see marriage act and 1839 death.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -22805,7 +22886,7 @@ const RECORDS = [
       "The historian reports that according to 1821–1822 data, nine of Łódź's 58 Jewish families made their living from tailoring, including Jakub Zołkiewicz."
     ],
     "notes": [
-      "השם הפטרונימי, המקצוע, העיר והתקופה מתיישבים היטב עם יעקב זלקוביץ׳ בתעודת נישואין 32/1819. הזיהוי סביר מאוד, אך אין בשורה עצמה הורים או שם משפחה Wagowski. המחבר מפנה ל־Alperin, ולכן שני הספרים אינם מקורות עצמאיים של אותו המפקד. יחידת 39/221/0/2.1/374 (רשימות משפחות יהודיות 1809–1822) אותרה בקטלוג עם 110 סריקות; לא נקראה בשל חסימת גישה. רשימת דצמבר 1821 הקשורה לשמות משפחה קבועים עשויה לברר מתי אומץ Wagowski; זו השערת עבודה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "השם הפטרונימי, המקצוע, העיר והתקופה מתיישבים היטב עם יעקב זלקוביץ׳ בתעודת נישואין 32/1819. הזיהוי סביר מאוד, אך אין בשורה עצמה הורים או שם משפחה Wagowski. המחבר מפנה ל־Alperin, ולכן שני הספרים אינם מקורות עצמאיים של אותו המפקד. יחידת 39/221/0/2.1/374 (רשימות משפחות יהודיות 1809–1822) אותרה בקטלוג עם 110 סריקות; לא נקראה בשל חסימת גישה. רשימת דצמבר 1821 הקשורה לשמות משפחה קבועים עשויה לברר מתי אומץ Wagowski; זו השערת עבודה.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Patronymic, profession, place and period closely fit Jakub Zelkowicz of marriage act 32/1819. Very likely identification, but the line does not give parents or surname Wagowski. Puś cites Alperin, so the two books are not independent evidence of the same census. Archival unit 39/221/0/2.1/374, 110 scans, Jewish family lists 1809–1822, was located in catalogue but access blocked. December 1821 list of fixed surnames may resolve adoption of Wagowski, currently a research hypothesis.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -22867,7 +22948,7 @@ const RECORDS = [
       "Pinkus Tobiasch and his wife thanked friends and acquaintances for their kindness on the occasion of their wedding, signed Pinkus Tobiasch und Frau."
     ],
     "notes": [
-      "זיהוי סביר מאוד עם פנחס פאול טוביאש יליד 1893, לפי השם הנדיר והקשר למינכן בספר הזיכרון; אין שם רעיה, הורים, גיל או תאריך חתונה במודעה. אין לקבוע נישואין ביום הפרסום. שתי מודעות עסקיות של P. Tobiasch במינכן (1919 ו־1936) הן כיוון נוסף בלבד, ללא זיהוי שם פרטי מלא. אין לקבוע את מקצועו של פנחס על בסיסן. קישור בלבד לסריקות. מודעות P. Tobiasch 1921 במינכן, מלאכת צבע, Aventinstraße8, טלפון22192 זהה ל־1919 Rumfordstraße28. המשכיות עסק סבירה, זיהוי פנחס לא מוכח; אין לקבוע מקצוע לפרופיל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "זיהוי סביר מאוד עם פנחס פאול טוביאש יליד 1893, לפי השם הנדיר והקשר למינכן בספר הזיכרון; אין שם רעיה, הורים, גיל או תאריך חתונה במודעה. אין לקבוע נישואין ביום הפרסום. שתי מודעות עסקיות של P. Tobiasch במינכן (1919 ו־1936) הן כיוון נוסף בלבד, ללא זיהוי שם פרטי מלא. אין לקבוע את מקצועו של פנחס על בסיסן. קישור בלבד לסריקות. מודעות P. Tobiasch 1921 במינכן, מלאכת צבע, Aventinstraße8, טלפון22192 זהה ל־1919 Rumfordstraße28. המשכיות עסק סבירה, זיהוי פנחס לא מוכח; אין לקבוע מקצוע לפרופיל.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Very likely match to Pinkus Paul Tobiasch born 1893, based on rare full name and Munich context in the municipal memorial; wife’s name, parents, age and wedding date absent. Do not assign publication date as wedding date. Two Munich advertisements of P. Tobiasch (1919, 1936) are leads only, lacking full given name. His profession remains unproved. Link to scans only. 1921 ads P. Tobiasch, Munich painting business, Aventinstraße8, phone22192 identical to 1919 Rumfordstraße28. Likely business continuity, Pinkus identity unproved; do not set occupation.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -22932,7 +23013,7 @@ const RECORDS = [
       "The official Munich university student directory, summer 1933, lists Sophie Gostinski in medicine (M.) at Pettenkoferstr. 10 a/1."
     ],
     "notes": [
-      "הכתובת תואמת בדיוק לכתובת הוריה אידה ושלמה מאז 15.9.1932 לפי רשומת מינכן. ברשימת 1935 מופיעה אותה כתובת; OCR של שם המשפחה עשוי להיות שגוי, אין להוסיף כתיב מפוקפק. מקור מוסדי בלתי תלוי ברשומת הזיכרון, סביר מאוד שזהו התיעוד המקורי של לימודיה. אין פרטים על קבלה ללימודים או תאריך סיום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "הכתובת תואמת בדיוק לכתובת הוריה אידה ושלמה מאז 15.9.1932 לפי רשומת מינכן. ברשימת 1935 מופיעה אותה כתובת; OCR של שם המשפחה עשוי להיות שגוי, אין להוסיף כתיב מפוקפק. מקור מוסדי בלתי תלוי ברשומת הזיכרון, סביר מאוד שזהו התיעוד המקורי של לימודיה. אין פרטים על קבלה ללימודים או תאריך סיום.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Address exactly matches parents Ida and Samuel's residence from 15 Sep 1932 in Munich memorial. 1935 directory gives the same address with possible OCR surname error; no uncertain spelling added. Independent institutional record, very strong identification of her studies. Admission and graduation dates not stated.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -22990,7 +23071,7 @@ const RECORDS = [
       "The University of Munich doctoral index lists Sophie Krauthamer née Gostinski under medicine, 1939."
     ],
     "notes": [
-      "זהו מקור מוסדי מאוחר, עצמאי מספר הזיכרון; השם לפני ואחרי נישואין ורישום לימודיה במינכן מחזקים מאוד את הזיהוי. הכרך המפורט על דיסרטציות ברפואה 1916–1945 אותר אך לא נקרא. אין שם בעל, כותרת עבודה או יום ההסמכה באינדקס. מקור NLI עם שם דומה Trauthammer ושנת 1914 סותרת נותר כיוון פרטי, ללא שיוך.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "זהו מקור מוסדי מאוחר, עצמאי מספר הזיכרון; השם לפני ואחרי נישואין ורישום לימודיה במינכן מחזקים מאוד את הזיהוי. הכרך המפורט על דיסרטציות ברפואה 1916–1945 אותר אך לא נקרא. אין שם בעל, כותרת עבודה או יום ההסמכה באינדקס. מקור NLI עם שם דומה Trauthammer ושנת 1914 סותרת נותר כיוון פרטי, ללא שיוך.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Later institutional index independent of memorial; matching maiden and married names and Munich medical enrollment strongly support identity. Detailed medical dissertation volume for 1916–1945 located but not read. No husband's name, thesis title or exact degree date in the index. NLI metadata with variant Trauthammer and conflicting 1914 birth year remains an unassigned private lead.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23048,7 +23129,7 @@ const RECORDS = [
       "Belgian National Archives finding aid lists Walter Tockus under item 693 among financial files and correspondence from the 1940–44 occupation. The catalogue is not an inspected individual document."
     ],
     "notes": [
-      "שם מלא נדיר וקשר לבלגיה בתקופה המתאימה מחזקים את ההתאמה לבעלה של גרטה; רשומת השילוח מציינת שגורש מבלגיה ב־1942. עדיין אין בתיאור תאריך לידה או שם אשה. אין להסיק שהיה בעל סכום כסף מסוים, מה הוחרם, או מהי זכותו. יש לעיין בתיק המקורי בארכיון הלאומי 2 בבריסל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "שם מלא נדיר וקשר לבלגיה בתקופה המתאימה מחזקים את ההתאמה לבעלה של גרטה; רשומת השילוח מציינת שגורש מבלגיה ב־1942. עדיין אין בתיאור תאריך לידה או שם אשה. אין להסיק שהיה בעל סכום כסף מסוים, מה הוחרם, או מהי זכותו. יש לעיין בתיק המקורי בארכיון הלאומי 2 בבריסל.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Rare full name and Belgium setting strongly suggest Grete's husband, deported from Belgium in 1942 per transport record. Catalogue does not give DOB or wife. No inference of sums, seizure or property rights; inspect original file at National Archives 2, Brussels.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23118,7 +23199,7 @@ const RECORDS = [
       "The municipal study states the couple reached Bolzano in August 1938, lived at Viale Roma 17 and were forced to leave the province in 1939 because of Polish citizenship. It cites foreign Jewish resident records from the Central State Archive in Rome."
     ],
     "notes": [
-      "כתובת 17 במקור זה מול 7 בספר הזיכרון במינכן; ייתכן טעות העתקה או שינוי כתובת, לא הוכרע. מקור מוסדי נפרד המפנה לרשימת תושבים מקורית, שלא נקראה. אין לקבוע יום עזיבה או מסלול מעבר שלא תועד.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "כתובת 17 במקור זה מול 7 בספר הזיכרון במינכן; ייתכן טעות העתקה או שינוי כתובת, לא הוכרע. מקור מוסדי נפרד המפנה לרשימת תושבים מקורית, שלא נקראה. אין לקבוע יום עזיבה או מסלול מעבר שלא תועד.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Address 17 here versus 7 in Munich memorial; copying discrepancy or change of address unresolved. Independent institutional study citing the original resident list, not itself read. No unverified departure day or migration itinerary inferred.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23185,7 +23266,7 @@ const RECORDS = [
       "The museum section Dom Walda i Aurbachów describes Warszawska 44 (police no.380, mortgage no.167), Wald and Aurbach owners in 1922, 1925 and 1938, and refurbishment around 1930. At Warszawska 36 (formerly Wojciechowskiego), a butcher's shop of Jakób Arenbach and another shop at Spalska 18 are described. Postwar property adjudication names Emma/Emme Orbach/Arenbach (Osbach in one mention), who received part of no.44 and no.36, citing 49/212/0/8/380. Property 321 of Lachmanowicz and Wald at Warszawska 33/35 is described in ownership/tax records 1925 and 1939–40. The author also mentions 382 owned by Hersz Wald in the nineteenth century, but modern numbering conflicts between pages."
     ],
     "notes": [
-      "הכתובת 36 והעיסוק בקצב מחזקים את פרסום 4330/1927 ואת הודעת הירושה מ־1947. שם נוסף Jakób Majer בתיאור החנויות שונה מיעקב אהרן; ייתכן אדם אחר, ואין למזג. שם אמה בנכסים הוא רמז חשוב להליך משפטי, אך לא מוכיח קרבה, הישרדות בתאריך מסוים או מעמד יורשת. יש לאתר את תיק 49/212/0/8/380. נכס 382 מופיע בעמ׳69 כ־30/32 ובעמ׳82 כ־40/42; אין להצמיד כתובת חדשה. אין הוכחה לקשר עם רבקה ולד אם יצחק טוביאש. כל התצלומים והתוכניות נשארו בקישור למוזיאון.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "הכתובת 36 והעיסוק בקצב מחזקים את פרסום 4330/1927 ואת הודעת הירושה מ־1947. שם נוסף Jakób Majer בתיאור החנויות שונה מיעקב אהרן; ייתכן אדם אחר, ואין למזג. שם אמה בנכסים הוא רמז חשוב להליך משפטי, אך לא מוכיח קרבה, הישרדות בתאריך מסוים או מעמד יורשת. יש לאתר את תיק 49/212/0/8/380. נכס 382 מופיע בעמ׳69 כ־30/32 ובעמ׳82 כ־40/42; אין להצמיד כתובת חדשה. אין הוכחה לקשר עם רבקה ולד אם יצחק טוביאש. כל התצלומים והתוכניות נשארו בקישור למוזיאון.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Address 36 and occupation of butcher corroborate notice 4330/1927 and the 1947 inheritance announcement. The name Jakób Majer in shop description differs from Jakub Aron; do not merge. Emma's association is an important clue to legal proceedings but does not demonstrate relationship, survival on a specific date or inheritance status. Locate file 49/212/0/8/380. No.382 is mapped to 30/32 on p.69 and 40/42 on p.82, so no modern address is assigned. No link to Rywka Wald, mother of Icek Tobiasz, established. Images and plans remain linked to museum.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23255,7 +23336,7 @@ const RECORDS = [
       "Building dossier quotes 1928 directory: 'Cymennan U. – krawcy (tailleurs)' at Grodzka 30. Surname may be a transcription/OCR error for Cymerman. Original directory catalogued at Silesian Digital Library."
     ],
     "notes": [
-      "כתובת, מקצוע וראשי תיבות תואמים לפרסום רשמי 1934 ולמחקר על היודנראט 1940. התאמה חזקה, אך לא קראנו את מדריך 1928 עצמו. התיק אינו מוכיח בעלות בבניין, מגורים של ילדיו או רציפות בכל השנים.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "כתובת, מקצוע וראשי תיבות תואמים לפרסום רשמי 1934 ולמחקר על היודנראט 1940. התאמה חזקה, אך לא קראנו את מדריך 1928 עצמו. התיק אינו מוכיח בעלות בבניין, מגורים של ילדיו או רציפות בכל השנים.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Address, occupation and initial align with 1934 official notice and 1940 council study. Strong candidate; original 1928 entry not read. Dossier does not prove building ownership, children’s residence or continuous occupancy.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23276,7 +23357,8 @@ const RECORDS = [
         "תיק מוסדי, אינדוקס טקסט אומת אך המקור אינו מצולם בידינו. אין לשייך בני משפחה נוספים.",
         "Institutional dossier text index checked, no original image read. Do not assign additional relatives."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1927-L-Tobiasch-Prisoners81",
@@ -23308,7 +23390,7 @@ const RECORDS = [
       "List item 81 identifies Jakob Tobiasch from Munich, born 7 Aug 1892, unmarried, one unnamed child; arrested 13 Jul 1925, sentenced 10 Dec 1925 to five years, case 13 J 721/24. Counsel Mayer; at Brandenburg prison; projected end 10 Sep 1930."
     ],
     "notes": [
-      "מקור מודפס בן הזמן של ארגון סיוע לאסירים, ולא התיק המשפטי עצמו. תאריך הלידה מתנגש עם 14.7.1892 במאגר הזיכרון מינכן; לא הבדל יוליאני־גרגוריאני טיפוסי. שם, שנה, מקום ותקופת הליך מתאימים מאוד, ההורים אינם מופיעים; זיהוי האח של אידה עדיין מועמד. מקור מינכן מסתמך על הרשימה ולכן אינו עצמאי לעניין ההליך. הילד אנונימי, לא ליצור פרופיל או לזהות בן זוג. מודעות 1925 משתמשות Albin/Meyer, לא לקבוע ככינוי מוכח.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "מקור מודפס בן הזמן של ארגון סיוע לאסירים, ולא התיק המשפטי עצמו. תאריך הלידה מתנגש עם 14.7.1892 במאגר הזיכרון מינכן; לא הבדל יוליאני־גרגוריאני טיפוסי. שם, שנה, מקום ותקופת הליך מתאימים מאוד, ההורים אינם מופיעים; זיהוי האח של אידה עדיין מועמד. מקור מינכן מסתמך על הרשימה ולכן אינו עצמאי לעניין ההליך. הילד אנונימי, לא ליצור פרופיל או לזהות בן זוג. מודעות 1925 משתמשות Albin/Meyer, לא לקבוע ככינוי מוכח.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Contemporary printed list by prisoners’ relief organization, not court file itself. DOB conflicts with Munich memorial 14 Jul 1892, not typical Julian-Gregorian difference. Name/year/place/period strongly fit, parents absent, link to Ida’s brother still a candidate. Munich memorial derives conviction from list, not independent for it. Child unnamed; no profile/spouse inferred. 1925 press names Albin/Meyer are ambiguous; not confirmed aliases.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23331,7 +23413,8 @@ const RECORDS = [
         "Cover and p14 visually read; short quote records DOB, marital status and child. Strong qualified identification; no parentage proof."
       ]
     },
-    "transcript": "Jakob Tobiasch aus München (9/97) — geboren 7. 8. 1892 — ledig — 1 Kind"
+    "transcript": "Jakob Tobiasch aus München (9/97) — geboren 7. 8. 1892 — ledig — 1 Kind",
+    "relations": []
   },
   {
     "scan": null,
@@ -23393,7 +23476,7 @@ const RECORDS = [
       "Marriage extract 28/1851: Rubin Wejsman, 18, from Przyrów, son of Mosiek and Rywka; Sora Kupfermintz, 16, from Przedbórz, daughter of Wigdor Hersz and Ruchla Aronow? (uncertain patronymic reading)."
     ],
     "notes": [
-      "התמצית נבדקה חזותית פעמיים. הורי שני בני הזוג כבר קיימים בעץ Geni, ופרטי שנת לידה, מקום ובן/בת זוג מתאימים. זה חיזוק ראייתי חדש בארכיון הפרטי ולא גילוי של דמויות חדשות ל־Geni. אין די ראיה לשם הנעורים Gocialk של רחל; אינו נשלל. במקור 1874 מופיעות שתי בנותיהם חוה וארלה. הפנקס המקורי לא נפתח בגלל תקלה זמנית בפורטל; אין לקבוע תאריך/חתימות או נוכחות.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "התמצית נבדקה חזותית פעמיים. הורי שני בני הזוג כבר קיימים בעץ Geni, ופרטי שנת לידה, מקום ובן/בת זוג מתאימים. זה חיזוק ראייתי חדש בארכיון הפרטי ולא גילוי של דמויות חדשות ל־Geni. אין די ראיה לשם הנעורים Gocialk של רחל; אינו נשלל. במקור 1874 מופיעות שתי בנותיהם חוה וארלה. הפנקס המקורי לא נפתח בגלל תקלה זמנית בפורטל; אין לקבוע תאריך/חתימות או נוכחות.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Extract visually checked twice. Both sets of parents already exist in Geni; approximate DOBs, origin and spouses align. New evidence in private archive, not new Geni persons. Ruchla’s Gocialk maiden name is neither demonstrated nor contradicted by the uncertain patronymic. Entries 15 and 16/1874 name their daughters. Original book viewer unavailable; no exact date/signatures/attendance inferred.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23502,7 +23585,7 @@ const RECORDS = [
       "Hawa Pesla Wajsman, 18, daughter of Rubin and Sora Kupferminc, married Mosiek Rozenblat, 18, son of Abram and the late Matla Krakowska? (uncertain reading). Both from Przedbórz."
     ],
     "notes": [
-      "רישום 15 קודם מיד לרישום 16 של נישואי אחותה ארלה מריה לפנחס מאיר וגובסקי. התאמת שני ההורים, היישוב, השנה ובן הזוג מחזקת את הזיהוי עם החוה הקיימת ב־Geni. ייתכן טקס סמוך אך טרם ידוע האם באותו יום או ערב; נדרשת השוואת שני המקוריים. שני גילים משוערים בלבד. הורי משה לא שויכו כדמויות נפרדות לפני בדיקת עץ ומקור.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "רישום 15 קודם מיד לרישום 16 של נישואי אחותה ארלה מריה לפנחס מאיר וגובסקי. התאמת שני ההורים, היישוב, השנה ובן הזוג מחזקת את הזיהוי עם החוה הקיימת ב־Geni. ייתכן טקס סמוך אך טרם ידוע האם באותו יום או ערב; נדרשת השוואת שני המקוריים. שני גילים משוערים בלבד. הורי משה לא שויכו כדמויות נפרדות לפני בדיקת עץ ומקור.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Entry 15 immediately precedes entry 16, the marriage of her sister Erlia Maria to Pinkus Maier Wagowski. Matching parents, town, year and spouse strongly corroborate the existing Geni family. Adjacent registration does not prove a shared wedding day or evening; compare originals. Both ages approximate. Groom’s parents not added separately before checking tree and original.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23618,11 +23701,10 @@ const RECORDS = [
       "Bilingual German/Polish Łódź census card in the 1916–1921 ongoing register: Kiwa Cymerman, father Rachmil, dealer, born 1853 in Gniewoszów, permanent registration Garwolin. Łódź address appears Żórawia 4. Family list: Chaja née Liebhaber born Lublin (year unclear), Chaim 1897, Berek 15 Jul 1902 (date reading tentative), Chana 1905, Mosiek 1908, Szlama (year unclear), the latter five recorded as born Łódź. Notes indicating separate cards for Chaim and Szlama and a tentative military entry for Berek in 1920."
     ],
     "notes": [
-      "סריקת המקור כבר צורפה למדיה של קיבא ב־Geni ב־2019, נבדקה בידי שני חוקרים. מקור ראשוני ולא תגלית מסמך ב־Geni; חדש בארכיון הפרטי. חיזוק נפרד לשנת/עיר לידתו ולאביו (1253/1922). כתובת רישום קבע גרבולין בכרטיס שונה מגנייבושוב בפטירה; ייתכן שינוי או אי־דיוק, לא הכרעה. השם Liebhaber ברור כאן ומתיישב עם נישואי מוטל 728/1913. דפי העד 1956 נוקבים בשמות וגילים אחרים בחלק מהדמויות; משה 1908 לא משויך למשה 1898; אין לזהות חיים/שלמה אוטומטית או לקבוע כל ילידי הבית כבני חיה. צירופי שמות חנה וברק מועמדים מסויגים. תאריך איסוף פרטני לא מצוין; אין חתימה קריאה או מדווח מזוהה. הצילום אינו מועתק; קישור Geni למקור ויחידת ארכיון מדויקת.\n\nבדיקת Geni: חיים, יליד 1897 בלודז׳, כבר מופיע כבן קיבא וחיה; Sources ו־Media ריקים. שלמה זלמה, יליד 1882 בלודז׳ לפי Geni, מועמד חזק לשם שלמה בכרטיס אך הספרה האחרונה לא קריאה בו ודף העד שלו נותן גרסה שונה; לא לשנות גיל. חיה ילידת לובלין c.1866 בעץ; הכרטיס מאמת את העיר ולא את השנה. המקורות והמדיה שלה ושל רחמיל ריקים. אין להוסיף אותם ל־Geni מחדש.\n\n04:00: Geni מציג ברק 15.7.1902 וחנה 1905 ילידי לודז׳; התאמה חזקה לכרטיס, אולם המקור עשוי להיות הכרטיס עצמו. מושיק יליד 1908 פרופיל נפרד ממשה 1898; אין למזג. JRI 39 תוצאות לידות 1880–1910; Chana 406/1906 ילידת 1905 היא בת רחמיל ובלימה Fiszauf ונשללת. לא אותרו לידות ודאיות של האחרים; אין לפצות על כיסוי חסר בהשערה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Original scan already attached to Kiwa's Geni Media in 2019, read by two researchers; new to private archive, not a newly found Geni attachment. Independent corroboration of birth year/place and father (1922 act 1253). Permanent registration differs: Garwolin here, Gniewoszów at death; no resolution. Clear Liebhaber matches Motel's marriage 728/1913. 1956 testimony gives divergent names/years for several individuals; Mosiek 1908 not equated with Mosze 1898, no automatic identification of Chaim/Szlama or maternal parentage of household. Chana/Berek are qualified candidates. Exact entry date, signature and informant unknown. Link to Geni photograph and archive unit only; no copied scan.\n\nGeni check: Chaim, 1897 Łódź, already exists as Kiwa and Chaja's son; Sources and Media empty. Geni Szlama Zalma, 1882 Łódź, strong candidate for Szlama on card, but final digit unclear and PoT differs; no DOB change. Chaja's Geni Lublin birthplace corroborated, c.1866 not confirmed. Chaja and Rachmil Sources/Media empty. Do not duplicate Geni profiles.\n\n04:00: Geni Berek 15 Jul 1902 and Chana 1905 Łódź strongly match card, potentially derived from it. Mosiek 1908 is a separate existing Geni profile from Mosze 1898; do not merge. JRI 39 birth matches 1880–1910; Chana 406/1906 born 1905 has parents Rachmil and Blima Fiszauf, excluded. Other exact births not identified; incomplete coverage.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+      "מקור ראשוני של מרשם תושבי לודז׳ 1916–1921, תאריך איסוף פרטני לא ידוע. כרטיס101 מחזק את שנת הלידה1853 וגנייבושוב, אב רחמיל ומקום רישום קבע גרבולין, בהתאמה לתעודת הפטירה1253/1922. חיה לבית Liebhaber ילידת לובלין; שנת לידה אינה קריאה. חיים מתועד במשק הבית, אך לא תעודת לידה עם שני הורים; יש לסמן את ההורות המשותפת כסבירה. אין לזהות משה1908 עם משה1898 או לקבוע את כל דיירי הבית כילדי חיה. ביום28.12.2026 אומתו ותוקנו פרטי קיבא ב־Geni לפי המקורות (לא שונו יחסים). צילום הכרטיס אינו מוצג לציבור; קישור ליחידה הארכיונית.",
+      "Original Łódź resident register1916–1921; exact individual collection date unknown. Card101 supports birth1853 Gniewoszów, father Rachmil and permanent registration Garwolin, consistent with death act1253/1922. Chaja née Liebhaber born Lublin, year unreadable. Chaim appears in household, not a birth act naming both parents; joint parentage provisional. Do not merge Mosiek1908 with Mosze1898 or identify all residents as Chaja's children. Kiwa's Geni details were verified and corrected28 Dec2026 (relationships unchanged). Card image not shown publicly; archive-unit link."
     ],
     "links": {
-      "Geni · original photographed card": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000008434789219&photo_id=6000000108667875851&position=0",
       "State Archive unit": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208907",
       "Łódź archive · census context and dates": "https://www.lodz.ap.gov.pl/aktualnosci/aktualnosci/Zeskanowany-spis-ludnosci-dawnej-Lodzi-jest-dostepny-w-Internecie/idn%3A123"
     },
@@ -23653,7 +23735,7 @@ const RECORDS = [
         "children": [
           "chaim-cymerman-1897"
         ],
-        "probable": false
+        "probable": true
       }
     ],
     "years": [
@@ -23697,7 +23779,7 @@ const RECORDS = [
       "In the textile-trade listings the directory names Törner I. at 1 Północna."
     ],
     "notes": [
-      "אותה כתובת כמו יונאס טורנר ב־1928 במס׳ 14052/A, וגם תחום הטקסטיל מתאים. האות I יכולה לציין שם אחר, ואין זהות ודאית. כתיב Törner נצפה במקור. תמלול אינדקס, לא סריקה שנקראה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "אותה כתובת כמו יונאס טורנר ב־1928 במס׳ 14052/A, וגם תחום הטקסטיל מתאים. האות I יכולה לציין שם אחר, ואין זהות ודאית. כתיב Törner נצפה במקור. תמלול אינדקס, לא סריקה שנקראה.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Same address and textile trade as Jonas Torner’s business record 14052/A in 1928. Initial I may refer to another name; identity not established. Observed spelling Törner. Indexed OCR, not visually read original.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23722,7 +23804,8 @@ const RECORDS = [
         "OCR אותר פעמיים בבדיקות נפרדות של אותו מקור. כתובת+ענף חיזוק, לא זהות בגלל האות הראשונה.",
         "OCR retrieved twice independently of researcher, same underlying source. Address and trade support candidate only; differing initial."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1829-M2-Kupferminc-Rozenblat",
@@ -23784,7 +23867,7 @@ const RECORDS = [
       "Wigdor Hersz Kupermintz, age 19 of Przedbórz, son of Lewek and Erlia? Wigdorowicz, married Ruchla Rozenblat, 16 of Widoma, daughter of Aron and Rayza Aronowicz."
     ],
     "notes": [
-      "התמצית ונישואי 1851, 1859, 1864, 1877 מתאימים לזהות הזוג בעץ Geni; לייב דוד וירלה כבר בעץ (השם דוד אינו מופיע ב־1829). בתמצית נישואי רחל השניים 1877 האם רייזלה בת דוד; כאן רייזה ארונוביץ׳, אין להכריע. 1828 M25 מתאר ארון המנוח, לא בטוח אותו אדם. לא שונו שדות או קשרים ב־Geni.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
+      "התמצית ונישואי 1851, 1859, 1864, 1877 מתאימים לזהות הזוג בעץ Geni; לייב דוד וירלה כבר בעץ (השם דוד אינו מופיע ב־1829). בתמצית נישואי רחל השניים 1877 האם רייזלה בת דוד; כאן רייזה ארונוביץ׳, אין להכריע. 1828 M25 מתאר ארון המנוח, לא בטוח אותו אדם. לא שונו שדות או קשרים ב־Geni.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
       "Extract and 1851,1859,1864,1877 marriage extracts strongly support the Geni couple; Lewek Dawid and Jerla already in tree (Dawid not recorded in 1829). Mother is Rayza Aronowicz here versus Rajzla daughter of Dawid in 1877; unresolved. 1828 M25 names a deceased Aron, not established as same man. No Geni field/relationship changes.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Rechecked sources: tentative parental identifications explicitly marked; original readings and conflicts retained."
     ],
     "links": {
@@ -23889,7 +23972,7 @@ const RECORDS = [
       "Szaja Kupfermintz, 18, son of Wigdor Hersz and Ruchla Aronowicz, of Widoma, married Marya Chana Secemska, 16, daughter of Michal and Tauba [Jochwet] Szlamowicz, Widoma?"
     ],
     "notes": [
-      "שם כפול של האב ושם האם/פטרונים מחזקים את זיהוי שעיה השיל שכבר קיים ב־Geni; השם השיל לא מופיע בתמצית. הורי הכלה לא שויכו לדמויות נוספות. לא ידוע יום הנישואין.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "שם כפול של האב ושם האם/פטרונים מחזקים את זיהוי שעיה השיל שכבר קיים ב־Geni; השם השיל לא מופיע בתמצית. הורי הכלה לא שויכו לדמויות נוספות. לא ידוע יום הנישואין.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Father's double name and maternal name/patronymic support the identification of existing Geni Szaja Haskiel, although Haskiel is absent from this extract. Bride's parents not added as profiles. Exact date unknown.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -23983,7 +24066,7 @@ const RECORDS = [
       "Alter Kupfermintz, 18, son of Wigdor Hersz and Ruchla Rozenblat, married Fraydla Zacharyasz, 17, daughter of Herszlik and Sora Faygla Liberman. Both of Widoma."
     ],
     "notes": [
-      "התאמת שני ההורים והעיר מחזקת מאוד שהחתן אחיה של סורה, והשם רוזנבלט מאשר את שם נעורי האם. לא אומתו פרופילי הזוג ב־Geni; אין ליצור אותם ב־Geni לפני בדיקת כפל. מקורי טרם נקרא.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "התאמת שני ההורים והעיר מחזקת מאוד שהחתן אחיה של סורה, והשם רוזנבלט מאשר את שם נעורי האם. לא אומתו פרופילי הזוג ב־Geni; אין ליצור אותם ב־Geni לפני בדיקת כפל. מקורי טרם נקרא.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Matching both parents and town strongly supports Alter as Sora's brother; Rozenblat corroborates mother's maiden name. Geni profiles for the couple not yet verified; no Geni creation before duplicate check. Original act not read.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24077,7 +24160,7 @@ const RECORDS = [
       "Rubin Gocialk, widower, 65, son of Gecel and Rajzla daughter of Gecel, of Przedbórz, married widow Ruchla Kupferminc née Rozenblat, 65, daughter of Aron and Rajzla daughter of Dawid, of Widoma."
     ],
     "notes": [
-      "הזוג והוריה של רחל כבר מצויים ב־Geni. שם הנעורים רוזנבלט מתועד גם בתמצית 1829 M2 ו־1864 M32. שם האב של אמה שונה מ־1829, שבו Rayza Aronowicz. גילה 65 תומך בלידה circa 1812; אין יום לידה מוכח. אלמנות מעידה על מצב בשעת הנישואין אך אינה מוכיחה תאריך פטירה מדויק של בעלה הראשון.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
+      "הזוג והוריה של רחל כבר מצויים ב־Geni. שם הנעורים רוזנבלט מתועד גם בתמצית 1829 M2 ו־1864 M32. שם האב של אמה שונה מ־1829, שבו Rayza Aronowicz. גילה 65 תומך בלידה circa 1812; אין יום לידה מוכח. אלמנות מעידה על מצב בשעת הנישואין אך אינה מוכיחה תאריך פטירה מדויק של בעלה הראשון.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
       "Couple and Ruchla's parents already exist in Geni. Maiden name Rozenblat also documented in 1829 M2 and 1864 M32. Mother's patronymic differs from 1829 (Rayza Aronowicz); unresolved. Age 65 implies circa 1812, not a proven DOB. Widowhood establishes marital status, not exact first husband's death date.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Rechecked sources: tentative parental identifications explicitly marked; original readings and conflicts retained."
     ],
     "links": {
@@ -24145,11 +24228,10 @@ const RECORDS = [
       "Camp property card names Daniel Galster, auxiliary worker, born 24 Apr 1914, prisoner no.26508, admitted 10 Sep 1944, transferred from KL-Au. (likely Auschwitz abbreviation). Receiving camp not identified on visible card."
     ],
     "notes": [
-      "הצילום כבר ב־Geni; תוכנו נקרא פעמיים. תאריך הלידה מאוחר ביום לעומת הרשומות בגטו לודז׳ והעץ (23.4.1914). מקור YV 7236654 מציין פלוסנבירג ואותו תאריך לידה; ייתכן מאותו כרטיס ולכן אינו ראיה עצמאית. יש לברר במרשם אסירים 8088400 וברשימות מעבר 8000600. לא לשנות את תאריך הלידה לפני תעודת לידה. גורל משפחה קודמת אינו נלמד מהכרטיס.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "הצילום כבר ב־Geni; תוכנו נקרא פעמיים. תאריך הלידה מאוחר ביום לעומת הרשומות בגטו לודז׳ והעץ (23.4.1914). מקור YV 7236654 מציין פלוסנבירג ואותו תאריך לידה; ייתכן מאותו כרטיס ולכן אינו ראיה עצמאית. יש לברר במרשם אסירים 8088400 וברשימות מעבר 8000600. לא לשנות את תאריך הלידה לפני תעודת לידה. גורל משפחה קודמת אינו נלמד מהכרטיס.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Photo already in Geni; image read twice. DOB differs by one day from Łódź ghetto register and Geni (23 Apr 1914). YV7236654 gives Flossenbürg and same DOB; may derive from same card and not independent. Confirm in registration books 8088400 and transport list 8000600. Do not override DOB without birth act. Card does not document first family fate.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
-      "Geni photograph": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000008452970385&photo_id=6000000153411111833&position=0",
       "YV 7236654": "https://collections.yadvashem.org/en/names/7236654",
       "Arolsen registration books": "https://collections.arolsen-archives.org/en/archive/1-1-8-1_8088400",
       "Transfer files": "https://collections.arolsen-archives.org/en/archive/1-1-2-1_8000600"
@@ -24168,7 +24250,8 @@ const RECORDS = [
         "מקור ראשוני מצולם, זיהוי חזק בשם ובתאריך קרוב. יעד המחנה אינו מזוהה במפורש בצילום; לא להסיק פרטים נוספים.",
         "Original card photographed; strong identification by name and near DOB. Receiving camp not explicit on image."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1989-G-Daniel-Galster",
@@ -24208,12 +24291,10 @@ const RECORDS = [
       "Headstone names Daniel Galster son of Berek, deceased 20 Adar I 5749 (25 Feb 1989). Geni lists Holon Cemetery."
     ],
     "notes": [
-      "צילום המקור נבדק פעמיים. התאריך העברי הומר ל־25.2.1989, תואם לעץ. שם האב ברק מתיישב עם חיל ברק בגלוית Geni; השם חיל אינו מופיע במצבה. Geni מציג את דניאל כבעלה של רעייתו לאחר השואה לאחר השואה; המצבה אינה מעידה על טקס נישואין או משפחה ראשונה. לא הועתק הצילום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Original photograph checked twice; Hebrew date converts to 25 Feb 1989, matching Geni. Berek matches Chil Berek in tree, but Chil not inscribed. Geni shows Daniel as postwar spouse of his postwar wife; marker does not prove a wedding or first family. Photo not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+      "צילום המקור נבדק פעמיים. התאריך העברי הומר ל־25.2.1989, תואם לעץ. שם האב ברק מתיישב עם חיל ברק בגלוית Geni; השם חיל אינו מופיע במצבה. Geni מציג את דניאל כבעלה של רעייתו לאחר השואה לאחר השואה; המצבה אינה מעידה על טקס נישואין או משפחה ראשונה. לא הועתק הצילום.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — צילום או מסמך שמקורו במדיה משפחתית אינו מוצג לציבור; ניתן לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות.",
+      "Original photograph checked twice; Hebrew date converts to 25 Feb 1989, matching Geni. Berek matches Chil Berek in tree, but Chil not inscribed. Geni shows Daniel as postwar spouse of his postwar wife; marker does not prove a wedding or first family. Photo not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Family-media source not publicly exposed here; contact Aviv Matsa to enquire about access, subject to rights."
     ],
-    "links": {
-      "Geni photo": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000008452970385&photo_id=6000000153410961821&position=1"
-    },
+    "links": {},
     "related": [
       "WA-1944-A-Daniel-Galster-26508",
       "WA-YV-Galster-Daniel-Ghetto14932936",
@@ -24278,12 +24359,10 @@ const RECORDS = [
       "Ghetto labour identity card: worker 61489, Torner Jonas, born 20 July 1899, Hohensteiner 9/17, factory 39 electrical department, electrical fitter. Photograph, holder and manager signatures, stamp. Date 12 November 194[3?], last digit partly obscured; attached filename 1943."
     ],
     "notes": [
-      "נבדק חזותית פעמיים, צילום שכבר היה ב־Geni. שם ומקצוע מאששים באופן חזק את תעודת נישואי 887/1919 (טכנאי חשמל); מציג מגורים ועבודה בגטו באותה תקופה. תאריך הלידה 20.7.1899 סותר 25.8.1899 בעץ ואת 1896/1900 בדפי העד. מסמך בנוכחות המחזיק וחתימתו עדיף לעניין העיסוק, אך אין להכריע תאריך לידה ללא תעודה. אינו ראיה לגורלו לאחר הרישום. לא הועתק הצילום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Visually checked twice; photo already in Geni. Name and occupation strongly corroborate marriage act 887/1919 (electrical technician); documents ghetto address and work at time of issue. DOB 20 Jul 1899 conflicts with Geni 25 Aug 1899 and 1896/1900 testimony. Signed holder's card preferable for occupation, but a birth act is needed to resolve DOB. Not proof of ultimate fate. Photo not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+      "נבדק חזותית פעמיים, צילום שכבר היה ב־Geni. שם ומקצוע מאששים באופן חזק את תעודת נישואי 887/1919 (טכנאי חשמל); מציג מגורים ועבודה בגטו באותה תקופה. תאריך הלידה 20.7.1899 סותר 25.8.1899 בעץ ואת 1896/1900 בדפי העד. מסמך בנוכחות המחזיק וחתימתו עדיף לעניין העיסוק, אך אין להכריע תאריך לידה ללא תעודה. אינו ראיה לגורלו לאחר הרישום. לא הועתק הצילום.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — צילום או מסמך שמקורו במדיה משפחתית אינו מוצג לציבור; ניתן לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות.",
+      "Visually checked twice; photo already in Geni. Name and occupation strongly corroborate marriage act 887/1919 (electrical technician); documents ghetto address and work at time of issue. DOB 20 Jul 1899 conflicts with Geni 25 Aug 1899 and 1896/1900 testimony. Signed holder's card preferable for occupation, but a birth act is needed to resolve DOB. Not proof of ultimate fate. Photo not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Family-media source not publicly exposed here; contact Aviv Matsa to enquire about access, subject to rights."
     ],
-    "links": {
-      "Geni · original card": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000080084858284&photo_id=6000000087460380848&position=0"
-    },
+    "links": {},
     "related": [
       "WA-1919-M887-Torner",
       "WA-1924-B973-Torner",
@@ -24300,7 +24379,8 @@ const RECORDS = [
         "מקור ראשוני עם חתימת האדם והצילום, חזק לפרטים שהצהיר, לא תעודת לידה; סתירות מפורשות.",
         "Original with holder signature and photo, strong for reported details, not a birth act; conflicts explicit."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "scan": null,
@@ -24351,7 +24431,7 @@ const RECORDS = [
       "Hinda Tauba Goldberg, 23, daughter of Michal and Ester Aronowicz, married Berek Gocialk, 21, son of the late Izrael and Bayla Rozenblat. Both Przedbórz."
     ],
     "notes": [
-      "נבדקה תמצית חזותית, לא תעודה מקורית. Geni כבר מציין את הינדה כאחות משה ברק, בת אותם הורים ורעיית ברק, ילידת 1851. שילוב שני ההורים והעיר חיזוק חזק; אסתר ארונוביץ׳ מול TANUR? ב־1881 ואסתר לאה ב־1886. ארונוביץ׳ עשוי פטרונים; לא לקבוע שם נעורים. לא נוספו הורי הבעל כדמויות ללא בדיקת כפל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "נבדקה תמצית חזותית, לא תעודה מקורית. Geni כבר מציין את הינדה כאחות משה ברק, בת אותם הורים ורעיית ברק, ילידת 1851. שילוב שני ההורים והעיר חיזוק חזק; אסתר ארונוביץ׳ מול TANUR? ב־1881 ואסתר לאה ב־1886. ארונוביץ׳ עשוי פטרונים; לא לקבוע שם נעורים. לא נוספו הורי הבעל כדמויות ללא בדיקת כפל.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Visually verified archival extract, not original act. Geni already gives Hinda as Mosiek Berek's sister, same parents and spouse, born1851. Matching parents and town strong; Ester Aronowicz versus TANUR? in 1881 and Ester Laia in 1886. Aronowicz may be patronymic, not established maiden surname. Groom’s parents not added without duplicate check.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24445,7 +24525,7 @@ const RECORDS = [
       "Haim Gersz Brener, 22, son of Szlama and Hana Dwojra Gluzowska? of Gorzkowice?, married Hana Goldberg, 19, daughter of Michal and Ester Laia of Przedbórz."
     ],
     "notes": [
-      "נבדקה תמצית חזותית פעמיים. שם שני ההורים והעיר מחזקים השערת אחות למשה, אך עדיין לא אומתה תעודת הלידה 46/1866 ולא מוכרת כבת בעץ שנבדק. אסתר לאה מול ארונוביץ׳ ו־TANUR?; ייתכן שם כפול, לא להחליט. אין לשייך את חנה זו לחנה בנקייר אשת משה. שם משפחת הבעל ברנר אינו ראיה לקשר לדבורה לבית ברנר בלודז׳. קריאות Gluzowska/Gorzkowice מסויגות.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "נבדקה תמצית חזותית פעמיים. שם שני ההורים והעיר מחזקים השערת אחות למשה, אך עדיין לא אומתה תעודת הלידה 46/1866 ולא מוכרת כבת בעץ שנבדק. אסתר לאה מול ארונוביץ׳ ו־TANUR?; ייתכן שם כפול, לא להחליט. אין לשייך את חנה זו לחנה בנקייר אשת משה. שם משפחת הבעל ברנר אינו ראיה לקשר לדבורה לבית ברנר בלודז׳. קריאות Gluzowska/Gorzkowice מסויגות.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Extract visually checked twice. Both parental names and town support candidate sister of Mosiek, but birth act46/1866 not read and not listed as daughter on tree reviewed. Ester Laia could be double name, versus Aronowicz and TANUR?; unresolved. Not Hana née Bankier (Mosiek’s spouse). Shared Brener surname does not establish relation to Dwojra Brener in Łódź. Gluzowska/Gorzkowice readings tentative.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24528,7 +24608,7 @@ const RECORDS = [
       "Two entries in the same compilation name Daniel Galster, born 23 Apr 1914, Ackerweg (ul. Lewa Kielma) 1, flats18 and16 respectively. Ajdla Galster is separately listed at flat16."
     ],
     "notes": [
-      "אותו מפתח ולא שני מקורות עצמאיים. התאמת דירה 16 מחזקת עדות איידלה על קשר הנישואין, לא הוכחה לנישואין כשלעצמה. סיווג ״presumably murdered״ במאגר שגוי ביחס לדניאל, שנפטר ב־1989 לפי המצבה. 23.4 לעומת 24.4 בכרטיס המחנה. שנת לידה/יום נותרו להכרעה באמצעות תעודת לידה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "אותו מפתח ולא שני מקורות עצמאיים. התאמת דירה 16 מחזקת עדות איידלה על קשר הנישואין, לא הוכחה לנישואין כשלעצמה. סיווג ״presumably murdered״ במאגר שגוי ביחס לדניאל, שנפטר ב־1989 לפי המצבה. 23.4 לעומת 24.4 בכרטיס המחנה. שנת לידה/יום נותרו להכרעה באמצעות תעודת לידה.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "One compilation, not two independent sources. Flat16 matches Ajdla's testimony and ghetto entry, corroborating household (not marriage alone). 'Presumably murdered' label disproved by Daniel’s 1989 gravestone. DOB23 Apr versus 24 Apr on camp card; birth act required.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24552,7 +24632,8 @@ const RECORDS = [
         "שני פריטים נקראו בפועל; כתובת תואמת לאיידלה, לא ראיית נישואין או פטירה.",
         "Both entries read; address corroborates Ajdla, not marriage or death alone."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "scan": null,
@@ -24596,7 +24677,7 @@ const RECORDS = [
       "Ajdla/Eidle Galster née Wendel/Vandel, born 14 June 1919 Bełchatów, daughter of Khaim and Rakhel, married Daniel. Ghetto address Ackerweg 1 flat16. PoT reports deportation to Auschwitz and death in Stutthof aged25; no exact death date. Family testimony."
     ],
     "notes": [
-      "קשר הנישואין נתמך בדף עד וכתובת משותפת במרשם הגטו הנפרד 4505424/4505434. דף העד על הבת מאותו מוסר ולכן אינו עצמאית. טרם נמצאו תעודת נישואין או תעודת פטירה; תאריך הנישואין לפני פרוץ המלחמה לא הוכח. מקום/גיל הפטירה לפי העדות בלבד; נדרש שילוח או מקור שטוטהוף. לא שונו יחסי Geni ולא נוצרו פרופילים חדשים.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "קשר הנישואין נתמך בדף עד וכתובת משותפת במרשם הגטו הנפרד 4505424/4505434. דף העד על הבת מאותו מוסר ולכן אינו עצמאית. טרם נמצאו תעודת נישואין או תעודת פטירה; תאריך הנישואין לפני פרוץ המלחמה לא הוכח. מקום/גיל הפטירה לפי העדות בלבד; נדרש שילוח או מקור שטוטהוף. לא שונו יחסי Geni ולא נוצרו פרופילים חדשים.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Marriage strongly supported by PoT and shared address in independent ghetto record4505424/4505434. Daughter's PoT from same submitter, not independent. Marriage act and death act not found; prewar ceremony date unproved. Stutthof and age at death are testimonial, require archival confirmation. No new Geni profile or relations.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24670,7 +24751,7 @@ const RECORDS = [
       "Entry 4505424: Ajdla Galster born 14 June 1919, ACKER WEG (ul. Lewa Kielma) 1 flat16; ghetto prisoner, no death details."
     ],
     "notes": [
-      "שם, תאריך לידה וכתובת תואמים לדף עד 13445771. דירה 16 תואמת לרשומה נפרדת של דניאל 4505434. לא נרשמו הורים/שם נעורים או פטירה. זו ראיה עצמאית מהעדות אך אינה הוכחת גורל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "שם, תאריך לידה וכתובת תואמים לדף עד 13445771. דירה 16 תואמת לרשומה נפרדת של דניאל 4505434. לא נרשמו הורים/שם נעורים או פטירה. זו ראיה עצמאית מהעדות אך אינה הוכחת גורל.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Name, DOB and address match PoT13445771; flat16 matches Daniel's separate ghetto index4505434. No parents, maiden name or death details. Evidence independent of PoT, not proof of fate.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24692,7 +24773,8 @@ const RECORDS = [
         "שם ודירה זהים לעדות ומשק בית; לא תעודת פטירה.",
         "Matching name and flat independent support; not death record."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "scan": null,
@@ -24738,7 +24820,7 @@ const RECORDS = [
       "Breine Rojze Galster, born per testimony 27 Sep 1941 in Łódź ghetto, daughter of Daniel and Ajdla née Wendel. Address Ackerweg1 flat16. Reported death 26 Aug 1942 in ghetto before first birthday. Family testimony."
     ],
     "notes": [
-      "שם הילדה מופיע במפתח הלידות המקורי 1941 W-714, התומך בקיומה אך אינו מציין הורים או תאריכים מדויקים. דפי העד של הילדה ואמה מאותו מוסר — אינם עצמאיים. אין תעודת פטירה; Metryki register 1942dt נסגר 30.6.1942, לפני האירוע המדווח; נדרש ספר הפטירות של הגטו 39/278/0/13.2/958 או רשימות יומיות 962. לא נוצר פרופיל Geni.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "שם הילדה מופיע במפתח הלידות המקורי 1941 W-714, התומך בקיומה אך אינו מציין הורים או תאריכים מדויקים. דפי העד של הילדה ואמה מאותו מוסר — אינם עצמאיים. אין תעודת פטירה; Metryki register 1942dt נסגר 30.6.1942, לפני האירוע המדווח; נדרש ספר הפטירות של הגטו 39/278/0/13.2/958 או רשימות יומיות 962. לא נוצר פרופיל Geni.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Child's name occurs in original 1941 W-714 birth index, corroborating existence but not exact DOB or parents. Child and mother's PoTs same informant, not independent. No death certificate; digitized Jewish death register 1942dt closes 30 Jun 1942, before reported death. Seek ghetto death register fonds39/278/0/13.2/958 or daily lists962. No Geni profile created.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24830,7 +24912,7 @@ const RECORDS = [
       "1941 birth-index entry: Galster, Breine Rauße/Roiße (second name reading uncertain), book number W-714. No birth date or parent names in entry."
     ],
     "notes": [
-      "צילום המפתח המקורי נקרא בפועל בידי שני חוקרים. התאמה בשם הנדיר, עיר ושנה לדף העד 13445772, ראיה בלתי תלויה לקיום הילדה אך לא לתאריך/הורות. הקטלוג 4852 אינו כולל מעשה לידה פרטני W-714; לפנות לארכיון לאחר אישור. לא הועתק הצילום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "צילום המפתח המקורי נקרא בפועל בידי שני חוקרים. התאמה בשם הנדיר, עיר ושנה לדף העד 13445772, ראיה בלתי תלויה לקיום הילדה אך לא לתאריך/הורות. הקטלוג 4852 אינו כולל מעשה לידה פרטני W-714; לפנות לארכיון לאחר אישור. לא הועתק הצילום.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
       "Original index image read by two researchers. Rare name, town and year strongly match PoT13445772; independent evidence of child’s registration, not parentage or date. Catalogue4852 lacks individual birth act W-714; request after approval. Scan not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
     ],
     "links": {
@@ -24852,7 +24934,8 @@ const RECORDS = [
         "מפתח מקורי מצולם, לא תעודת לידה מלאה; אימות השם והלידה הרשומה ב־1941 בלבד.",
         "Original photographed index, not full birth act; corroborates name and 1941 registration only."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "scan": null,
@@ -24891,11 +24974,12 @@ const RECORDS = [
       "Burial index names Icek Ajzyk Tobiasz, birth circa1886, death28 Apr1941, Łódź New Cemetery, father Benjamin Mojsze Tobiasz."
     ],
     "notes": [
-      "מקור JOWBR המצורף ל־Geni נבדק בפועל; שם כפול של הנפטר ושל האב תואמים במובהק לנישואי 443/1911. מועד הפטירה מחזק את דף העד על מוות בגטו אך אינו תעודה מקורית. לידה1886 משוערת, מול 1885 בעץ/מרשם ו־1880 בדף העד. בדקנו 70 תעודות פטירה 4212–4281, רובן 28–29.4.1941, נרשמו 8.7.1941; לא נמצא טוביאש. שתי תעודות מקור חסרות בסריקות 4210–4211; אין ודאות שאחת שלו, נדרש בירור. רשימת בית העלמין החלקית לא הוכיחה היעדר.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.\n\n28.12.2026 — קישור ספר הפטירות הוא לראש הפנקס, לא לתעודה שלו. שתי הסריקות 4210–4211 חסרות; לא נמצא מקור הפטירה.",
-      "Actual Geni JOWBR source match examined; double names of deceased and father match 1911 marriage, supporting very strong identification. Date corroborates ghetto death testimony, not original act. Birth circa1886 vs 1885 Geni/register, 1880 PoT. Reviewed 70 death acts4212–4281, mostly deaths Apr28–29, registered Jul8; no Tobiasz. Missing scans4210–4211 could be relevant but no certainty. Partial cemetery list cannot exclude him.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Death-register link is to the book, not his act. Scans 4210–4211 are missing; no original death act located."
+      "מקור JOWBR המצורף ל־Geni נבדק בפועל; שם כפול של הנפטר ושל האב תואמים במובהק לנישואי 443/1911. מועד הפטירה מחזק את דף העד על מוות בגטו אך אינו תעודה מקורית. לידה1886 משוערת, מול 1885 בעץ/מרשם ו־1880 בדף העד. בדקנו 70 תעודות פטירה 4212–4281, רובן 28–29.4.1941, נרשמו 8.7.1941; לא נמצא טוביאש. שתי תעודות מקור חסרות בסריקות 4210–4211; אין ודאות שאחת שלו, נדרש בירור. רשימת בית העלמין החלקית לא הוכיחה היעדר.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — קישור ספר הפטירות הוא לראש הפנקס, לא לתעודה שלו. שתי הסריקות 4210–4211 חסרות; לא נמצא מקור הפטירה.\n\n28.12.2026 — קישור פנקס פטירות1941 הוא בדיקה חלקית שלילית, לא מקור ישיר לרשומת JOWBR. תמצית קבורה אינה תעודת פטירה.",
+      "Actual Geni JOWBR source match examined; double names of deceased and father match 1911 marriage, supporting very strong identification. Date corroborates ghetto death testimony, not original act. Birth circa1886 vs 1885 Geni/register, 1880 PoT. Reviewed 70 death acts4212–4281, mostly deaths Apr28–29, registered Jul8; no Tobiasz. Missing scans4210–4211 could be relevant but no certainty. Partial cemetery list cannot exclude him.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Death-register link is to the book, not his act. Scans 4210–4211 are missing; no original death act located.\n\n28 Dec 2026 — 1941 register link is a partial negative search, not direct JOWBR record. Burial index is not a death certificate."
     ],
     "links": {
-      "1941 death register": "https://metryki.genealodzy.pl/id4852-sy1941dh"
+      "1941 death register": "https://metryki.genealodzy.pl/id4852-sy1941dh",
+      "JewishGen JOWBR database · search Icek Ajzyk Tobiasz": "https://www.jewishgen.org/databases/Cemetery/"
     },
     "related": [
       "WA-1911-M443",
@@ -24912,7 +24996,8 @@ const RECORDS = [
         "אינדקס מצורף, התאמת האב ושם כפול חזקה; דרוש מקור רשמי או מצבה.",
         "Attached burial index, strong double-name and father match; official act or marker needed."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-NDB-Erich-Wagowski",
@@ -25061,7 +25146,8 @@ const RECORDS = [
         "שם ועיר לידה מחזקים זיהוי; תאריכים סותרים, נדרש מקור מלא. אין לשנות פטירה.",
         "Name and birthplace support identification; date conflicts require originals. Do not change death."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1936-L-Urysz-Wajs",
@@ -25114,7 +25200,8 @@ const RECORDS = [
         "עדות תומכת בשם ובעיסוק; פרוטוקול מקורי נדרש לאימות מלא.",
         "Supports name and occupation; original minutes needed for full verification."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "WA-1821-R-Lodz-Zolkiewicz-Candidate",
@@ -25175,5 +25262,1251 @@ const RECORDS = [
         "Significant candidate but adopted surname conflicts; requires continuous evidence. No identity or Goldberg relation assigned."
       ]
     }
+  },
+  {
+    "id": "WA-YV-Bankier-Emanuel-Ghetto",
+    "title": [
+      "עמנואל בנקר · רשימות גטו לודז׳",
+      "Emanuel Bankier · Łódź Ghetto register"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4450478 / 4451184",
+    "event": "1943-12-12",
+    "written": null,
+    "people": [
+      {
+        "person": "emanuel-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Łódź ghetto inhabitants list (1940–1944), YV/OFRLI 1994 · items 4450478, 4451184",
+    "text": [
+      "עמנואל Banker, יליד 1885, בן 58, מת בגטו לודז׳ ב־12.12.1943 לפי 4450478. רישום אחד מציין סטודולניאנה 11, ומעבר לברז׳ז׳ינסקה (Sulzfelderstr.) 14 דירה 4; ברישום האחר: טרגובה 33, סטודולניאנה 11 דירה 20A, וברז׳ז׳ינסקה 14. רישום 4451184 מציג גם כתיב Baukicz/Banker, ללא תאריך פטירה.",
+      "Emanuel Banker, born 1885, age 58, died in Łódź Ghetto on 12 Dec 1943 according to item 4450478. One entry gives Stodolniana 11 and Brzezińska (Sulzfelderstr.) 14 apartment 4; the other gives Targowa 33, Stodolniana 11 apartment 20A, then Brzezińska 14. Item 4451184 also shows Baukicz/Banker, with no death date."
+    ],
+    "notes": [
+      "שני האינדקסים נלקחו מאותה רשימת תושבים ולכן אינם שתי ראיות עצמאיות. התאריכים מופיעים בתמלול דיגיטלי; לא נקראה תמונת המקור. זיהוי מתחזק בזכות תעודות הלידה והנישואין ובכתובות המשותפות. דף העד העצמאי 9415193 מאשר את חודש הפטירה והכתובות. טרם נקרא פנקס אשפוז אישי.",
+      "The two indexes derive from the same population register and are not independent evidence. Digital transcription checked; original image not read. Identification is reinforced by birth/marriage acts and shared addresses. Independent Page of Testimony 9415193 corroborates the death month and addresses. Personal hospitalization record not examined."
+    ],
+    "links": {
+      "Yad Vashem · 4450478": "https://collections.yadvashem.org/en/names/4450478",
+      "Yad Vashem · 4451184": "https://collections.yadvashem.org/en/names/4451184",
+      "Hospital records collection (not personal record)": "https://www.jewishgen.org/databases/holocaust/0093_Lodz-hospital.html"
+    },
+    "related": [
+      "WA-YV-Bankier-Emanuel-Testimony",
+      "WA-1913-M725",
+      "WA-Bankier-Salek-Family",
+      "WA-Lodz-C-Emanuel-Bankier-candidate"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מרשם שנאסף בשנים 1940–1944 ופורסם בתמצית ב־1994; מועד רישום הפרט המדויק אינו ידוע.",
+        "Register compiled during 1940–1944, published as an index in 1994; individual entry date unknown."
+      ],
+      "evidence": [
+        "הרשימה מאמתת תאריך פטירה, דף עד מאוחר מחזק את החודש; שם בית החולים לא הוכח באמצעות מסמך אישי.",
+        "Ghetto index establishes reported death date, later independent testimony corroborates month; hospital not independently verified."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Emanuel-Testimony",
+    "title": [
+      "עמנואל בנקר · דף עד",
+      "Emanuel Bankier · Page of Testimony"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "9415193",
+    "event": "1943-12",
+    "written": null,
+    "people": [
+      {
+        "person": "emanuel-bankier",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "rachla-szumiraj-bankier",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Page of Testimony · item 9415193",
+    "text": [
+      "דף העד המשפחתי מציין עמנואל בנקר יליד 1885 בלודז׳, אורג, בעלה של רחל לבית שומיראי, כתובת סטודולניאנה 11 וברז׳ז׳ינסקה 14/4 בגטו; נפטר בגטו לודז׳ בדצמבר 1943. התאריך המדויק של העדות לא נבדק בתמונת המקור.",
+      "Family Page of Testimony names Emanuel Bankier, born 1885 in Łódź, weaver, husband of Rachel née Szumiraj, Stodolniana 11 and Brzezińska 14/4, died in Łódź Ghetto December 1943. Exact testimony date not read from the original image."
+    ],
+    "notes": [
+      "דף עד משפחתי מאוחר. מקום לידה לודז׳ סותר את פשדבוז׳ לפי תעודת הנישואין 1913, ולכן יש להעדיף בזהירות את המקור בן הזמן. קישור לרשומה בלבד, ללא הצילום.",
+      "Later family testimony. Łódź as birthplace conflicts with Przedbórz in marriage record1913; give greater weight to contemporary source. Link to record only, no photograph."
+    ],
+    "links": {
+      "Yad Vashem · Page of Testimony": "https://collections.yadvashem.org/en/names/14057507"
+    },
+    "related": [
+      "WA-YV-Bankier-Emanuel-Ghetto",
+      "WA-1913-M725",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "העדות נמסרה לאחר האירוע; התאריך המדויק לא נקרא ולכן אין לחשב פער.",
+        "Later testimony; exact date not read, delay cannot be calculated."
+      ],
+      "evidence": [
+        "עדות משפחתית מאוחרת; להצליב עם תעודות בן הזמן, בלי לקבוע תאריך מדויק או גורל נוסף מן העדות בלבד.",
+        "Later family testimony; compare contemporary records, do not assert exact date or further fate solely from testimony."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Rachla-Ghetto",
+    "title": [
+      "רחל בנקר לבית שומיראי · רשימות הגטו",
+      "Rachla née Szumiraj Bankier · Ghetto register"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4450481 / 4451186",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "rachla-szumiraj-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Łódź ghetto inhabitants list 1940–1944 (1994) · items 4450481, 4451186",
+    "text": [
+      "רחל Banker (גם Baukicz/Banker), נולדה 2.3.1883 לפי הרשימות. רישום אחד מציין סטודולניאנה 11, ומעבר לברז׳ז׳ינסקה (Sulzfelderstr.) 14 דירה 4; ברישום האחר: טרגובה 33, סטודולניאנה 11 דירה 20A, וברז׳ז׳ינסקה 14. אין תאריך פטירה ברשומות.",
+      "Rachla Banker (also Baukicz/Banker), born 2 Mar 1883 according to the register. One entry gives Stodolniana 11 and Brzezińska (Sulzfelderstr.) 14 apartment 4; the other gives Targowa 33, Stodolniana 11 apartment 20A, then Brzezińska 14. No death date in the entries."
+    ],
+    "notes": [
+      "שני האינדקסים נלקחו מאותה רשימת תושבים ולכן אינם שתי ראיות עצמאיות. התאריכים מופיעים בתמלול דיגיטלי; לא נקראה תמונת המקור. זיהוי מתחזק בזכות תעודות הלידה והנישואין ובכתובות המשותפות. הכיתוב באתר 'presumably murdered' איננו דיווח פטירה מקורי.",
+      "The two indexes derive from the same population register and are not independent evidence. Digital transcription checked; original image not read. Identification is reinforced by birth/marriage acts and shared addresses. The site’s ‘presumably murdered’ label is not an original death report."
+    ],
+    "links": {
+      "Yad Vashem · two ghetto entries": "https://collections.yadvashem.org/en/names/14955635"
+    },
+    "related": [
+      "WA-YV-Bankier-Rachla-Testimony",
+      "WA-YV-Bankier-Rachla-Camp",
+      "WA-1913-M725",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מרשם שנאסף בשנים 1940–1944 ופורסם בתמצית ב־1994; מועד רישום הפרט המדויק אינו ידוע.",
+        "Register compiled during 1940–1944, published as an index in 1994; individual entry date unknown."
+      ],
+      "evidence": [
+        "הכתובות תואמות לעמנואל וילדיהם; דף העד וכרטיס המחנה מספקים ראיות נפרדות.",
+        "Addresses match Emanuel and children; testimony and camp card are independent evidence."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Rachla-Testimony",
+    "title": [
+      "רחל בנקר · דף עד",
+      "Rachla Bankier · Page of Testimony"
+    ],
+    "type": "D",
+    "kind": "testimony",
+    "number": "9415192",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "rachla-szumiraj-bankier",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "emanuel-bankier",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Page of Testimony · item 9415192",
+    "text": [
+      "רחל Rakhel Banker לבית שומיראי, ילידת 1883 בפולין, בת 60, אשת עמנואל, כתובות סטודולניאנה 11 וברז׳ז׳ינסקה 14/4; העדות מציינת שנספתה באושוויץ, ללא תאריך.",
+      "Rachla Rakhel Banker née Szumiraj, born 1883 in Poland, aged 60, wife of Emanuel, addresses Stodolniana 11, Brzezińska 14/4; the testimony reports death at Auschwitz, no date."
+    ],
+    "notes": [
+      "דף עד משפחתי מאוחר, לא תעודת פטירה. רשומה דיגיטלית נוספת מזכירה אושוויץ, אך המקור המצולם אינו לפנינו, ואין ודאות לגבי מעמד או תאריך פטירה.",
+      "Later family testimony, not a death certificate. Another digital entry mentions Auschwitz; underlying image unavailable, status and death date unverified."
+    ],
+    "links": {
+      "Yad Vashem · Page of Testimony": "https://collections.yadvashem.org/en/names/14057506"
+    },
+    "related": [
+      "WA-YV-Bankier-Rachla-Ghetto",
+      "WA-YV-Bankier-Rachla-Camp",
+      "WA-1913-M725",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "תאריך העדות לא נקרא מתמונת המקור; לא ניתן לחשב את הפער.",
+        "Original testimony date not read; delay unknown."
+      ],
+      "evidence": [
+        "עדות משפחתית מאוחרת; להצליב עם תעודות בן הזמן, בלי לקבוע תאריך מדויק או גורל נוסף מן העדות בלבד.",
+        "Later family testimony; compare contemporary records, do not assert exact date or further fate solely from testimony."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Rachla-Camp",
+    "title": [
+      "רחל בנקר · כרטיס מחנה",
+      "Rachla Bankier · camp card"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "16339890",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "rachla-szumiraj-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · card file of Mauthausen camp inmates · digital record 16339890 / collection 4432668",
+    "text": [
+      "תמצית כרטיס בארכיון יד ושם מזכירה את רחל בנקר לבית שומיראי, אזרחות פולנית, כתובת Sulzfelderstr. 14 ואושוויץ. לא נקראה תמונת המקור, מעמדה בכרטיס וגורלה הסופי לא אומתו.",
+      "The Yad Vashem digital card entry names Rachla Bankier née Szumiraj, Polish citizenship, Sulzfelderstr.14 and Auschwitz. Underlying scan not read; status and ultimate fate unverified."
+    ],
+    "notes": [
+      "שם נעורים וכתובת תומכים בזיהוי. השתייכות לאוסף כרטיסי מאוטהאוזן אינה מוכיחה שהועברה לשם; אין ראיה לתאריך פטירה או למקום פטירה מן התמצית.",
+      "Maiden name and address support identity. Inclusion in Mauthausen card collection does not establish transfer there; death date/place not inferred."
+    ],
+    "links": {
+      "Yad Vashem · individual camp record": "https://collections.yadvashem.org/en/names/16339890",
+      "Yad Vashem · collection": "https://collections.yadvashem.org/en/documents/4432668"
+    },
+    "related": [
+      "WA-YV-Bankier-Rachla-Ghetto",
+      "WA-YV-Bankier-Rachla-Testimony",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד יצירת הכרטיס אינו ידוע.",
+        "Card creation date unknown."
+      ],
+      "evidence": [
+        "מקור ארכיוני עצמאי מאשר נוכחות באושוויץ; אינו קובע תאריך או מקום מוות ודאיים.",
+        "Independent archival index establishes Auschwitz presence; no definitive death date or location."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Szyja-Ghetto",
+    "title": [
+      "שעיה בנקר (סלק) · רשימות הגטו",
+      "Szyja (Salek) Bankier · Ghetto register"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4450484 / 4450540",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "szyja-salek-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Łódź ghetto inhabitants list 1940–1944 (1994) · items 4450484, 4450540",
+    "text": [
+      "שייע Bankier יליד 2.4.1917. 4450484: סטודולניאנה 11, ברז׳ז׳ינסקה 14/4, מרישינסקה 44. 4450540: ברז׳ז׳ינסקה 14, מרישינסקה 44a/23.",
+      "Szyja Bankier born 2 Apr 1917. 4450484: Stodolniana 11, Brzezińska 14/4, Marysińska 44; 4450540: Brzezińska 14, Marysińska 44a/23."
+    ],
+    "notes": [
+      "שני האינדקסים נלקחו מאותה רשימת תושבים ולכן אינם שתי ראיות עצמאיות. התאריכים מופיעים בתמלול דיגיטלי; לא נקראה תמונת המקור. זיהוי מתחזק בזכות תעודות הלידה והנישואין ובכתובות המשותפות. תאריך הלידה תואם במדויק לתעודה 2098/1917.",
+      "The two indexes derive from the same population register and are not independent evidence. Digital transcription checked; original image not read. Identification is reinforced by birth/marriage acts and shared addresses. Exact birth date matches act 2098/1917."
+    ],
+    "links": {
+      "Yad Vashem · four linked records": "https://collections.yadvashem.org/en/names/14295540"
+    },
+    "related": [
+      "WA-1917-B2098-Bankier",
+      "WA-YV-Bankier-Szyja-Camp",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מרשם שנאסף בשנים 1940–1944 ופורסם בתמצית ב־1994; מועד רישום הפרט המדויק אינו ידוע.",
+        "Register compiled during 1940–1944, published as an index in 1994; individual entry date unknown."
+      ],
+      "evidence": [
+        "הצלבה חזקה על בסיס תאריך לידה מדויק וכתובות המשפחה.",
+        "Strong identification by exact birth date and family addresses."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-HerszAbram-Ghetto",
+    "title": [
+      "הרש אברהם בנקר · רשימות הגטו",
+      "Hersz Abram Bankier · Ghetto register"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4450479 / 4451185",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "hersz-abram-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Łódź ghetto inhabitants list 1940–1944 (1994) · items 4450479, 4451185",
+    "text": [
+      "Abram Bankier (גם Baukicz/Banker), יליד 24.6.1914. רישום אחד מציין סטודולניאנה 11, ומעבר לברז׳ז׳ינסקה (Sulzfelderstr.) 14 דירה 4; ברישום האחר: טרגובה 33, סטודולניאנה 11 דירה 20A, וברז׳ז׳ינסקה 14.",
+      "Abram Bankier (also Baukicz/Banker), born 24 Jun 1914. One entry gives Stodolniana 11 and Brzezińska (Sulzfelderstr.) 14 apartment 4; the other gives Targowa 33, Stodolniana 11 apartment 20A, then Brzezińska 14."
+    ],
+    "notes": [
+      "שתי רשומות הגטו נגזרות מאותו מקור. כרטיס המחנה מזכיר אותו תאריך לידה, שם האם וכתובות תואמות, ולכן הזיהוי חזק. אין תאריך פטירה או שחרור בכרטיס; הכיתוב 'נרצח ככל הנראה' אינו תעודת פטירה. מחקר מאוחר מעלה מועמד בשם אברהם בנקר, יליד1914, כנוסע באוניית וג׳ווד ב1946; טרם הוכח שמדובר באותו אדם. עיתונות בת הזמן מאמתת את הגעת האונייה בלבד, לא את זהות הנוסע.",
+      "Both ghetto entries derive from one register. Camp card supports identity through birth date, mother and overlapping addresses. No death or liberation date; 'presumably murdered' is not a death act. Later research suggests a same-name Avraham Bankier, born1914, may have sailed on Josiah Wedgwood in1946; identity unproven. Contemporary arrival report supports the vessel's arrival, not passenger identity."
+    ],
+    "links": {
+      "Yad Vashem · ghetto and camp records": "https://collections.yadvashem.org/en/names/14979737",
+      "Yad Vashem · linked ghetto and camp records": "https://collections.yadvashem.org/en/names/14979737",
+      "Yad Vashem · Mauthausen personal card 4142354": "https://collections.yadvashem.org/en/names/4142354",
+      "Yad Vashem · card file collection 4432668": "https://collections.yadvashem.org/en/documents/4432668",
+      "JTA · contemporary arrival report 28 Jun 1946": "https://www.jta.org/archive/800-men-500-women-landed-at-haifa-from-josiah-wedgwood-vessels-captain-disappears",
+      "Mauthausen Memorial · archive search guidance": "https://www.mauthausen-memorial.org/en/Research/Searching-for-persons"
+    },
+    "related": [
+      "WA-1920-B3401A-Bankier",
+      "WA-YV-Bankier-HerszAbram-Camp",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מרשם שנאסף בשנים 1940–1944 ופורסם בתמצית ב־1994; מועד רישום הפרט המדויק אינו ידוע.",
+        "Register compiled during 1940–1944, published as an index in 1994; individual entry date unknown."
+      ],
+      "evidence": [
+        "שתי רשומות הגטו נגזרות מאותו מקור. כרטיס המחנה מזכיר אותו תאריך לידה, שם האם וכתובות תואמות, ולכן הזיהוי חזק. אין תאריך פטירה או שחרור בכרטיס; הכיתוב 'נרצח ככל הנראה' אינו תעודת פטירה. מחקר מאוחר מעלה מועמד בשם אברהם בנקר, יליד1914, כנוסע באוניית וג׳ווד ב1946; טרם הוכח שמדובר באותו אדם. עיתונות בת הזמן מאמתת את הגעת האונייה בלבד, לא את זהות הנוסע.",
+        "Both ghetto entries derive from one register. Camp card supports identity through birth date, mother and overlapping addresses. No death or liberation date; 'presumably murdered' is not a death act. Later research suggests a same-name Avraham Bankier, born1914, may have sailed on Josiah Wedgwood in1946; identity unproven. Contemporary arrival report supports the vessel's arrival, not passenger identity."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-HerszAbram-Camp",
+    "title": [
+      "הרש אברהם בנקר · כרטיס מחנה",
+      "Hersz Abram Bankier · camp card"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4142354",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "hersz-abram-bankier",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "rachla-szumiraj-bankier",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · camp card 4142354",
+    "text": [
+      "Abram Bankier, יליד לודז׳ 24.6.1914, אמו Rachla לבית Szumiraj, רווק, כתובת Sulzfelderstr. 14. מתועדים מאוטהאוזן, אושוויץ וגרוס־רוזן. הגורל הסופי אינו רשום.",
+      "Abram Bankier, born Łódź 24 Jun 1914, mother Rachla née Szumiraj, single, address Sulzfelderstr. 14. Card lists Mauthausen, Auschwitz and Gross-Rosen. Final fate not stated."
+    ],
+    "notes": [
+      "שתי רשומות הגטו נגזרות מאותו מקור. כרטיס המחנה מזכיר אותו תאריך לידה, שם האם וכתובות תואמות, ולכן הזיהוי חזק. אין תאריך פטירה או שחרור בכרטיס; הכיתוב 'נרצח ככל הנראה' אינו תעודת פטירה. מחקר מאוחר מעלה מועמד בשם אברהם בנקר, יליד1914, כנוסע באוניית וג׳ווד ב1946; טרם הוכח שמדובר באותו אדם. עיתונות בת הזמן מאמתת את הגעת האונייה בלבד, לא את זהות הנוסע.",
+      "Both ghetto entries derive from one register. Camp card supports identity through birth date, mother and overlapping addresses. No death or liberation date; 'presumably murdered' is not a death act. Later research suggests a same-name Avraham Bankier, born1914, may have sailed on Josiah Wedgwood in1946; identity unproven. Contemporary arrival report supports the vessel's arrival, not passenger identity."
+    ],
+    "links": {
+      "Yad Vashem · individual camp card": "https://collections.yadvashem.org/en/names/14979737",
+      "Yad Vashem · linked ghetto and camp records": "https://collections.yadvashem.org/en/names/14979737",
+      "Yad Vashem · Mauthausen personal card 4142354": "https://collections.yadvashem.org/en/names/4142354",
+      "Yad Vashem · card file collection 4432668": "https://collections.yadvashem.org/en/documents/4432668",
+      "JTA · contemporary arrival report 28 Jun 1946": "https://www.jta.org/archive/800-men-500-women-landed-at-haifa-from-josiah-wedgwood-vessels-captain-disappears",
+      "Mauthausen Memorial · archive search guidance": "https://www.mauthausen-memorial.org/en/Research/Searching-for-persons"
+    },
+    "related": [
+      "WA-YV-Bankier-HerszAbram-Ghetto",
+      "WA-1920-B3401A-Bankier",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד כתיבת הכרטיס אינו ידוע מהתמלול.",
+        "Card preparation date unknown from transcription."
+      ],
+      "evidence": [
+        "שתי רשומות הגטו נגזרות מאותו מקור. כרטיס המחנה מזכיר אותו תאריך לידה, שם האם וכתובות תואמות, ולכן הזיהוי חזק. אין תאריך פטירה או שחרור בכרטיס; הכיתוב 'נרצח ככל הנראה' אינו תעודת פטירה. מחקר מאוחר מעלה מועמד בשם אברהם בנקר, יליד1914, כנוסע באוניית וג׳ווד ב1946; טרם הוכח שמדובר באותו אדם. עיתונות בת הזמן מאמתת את הגעת האונייה בלבד, לא את זהות הנוסע.",
+        "Both ghetto entries derive from one register. Camp card supports identity through birth date, mother and overlapping addresses. No death or liberation date; 'presumably murdered' is not a death act. Later research suggests a same-name Avraham Bankier, born1914, may have sailed on Josiah Wedgwood in1946; identity unproven. Contemporary arrival report supports the vessel's arrival, not passenger identity."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-YV-Bankier-Aron-Ghetto",
+    "title": [
+      "אהרן בנקר · רשימות הגטו",
+      "Aron Bankier · Ghetto register"
+    ],
+    "type": "R",
+    "kind": "index",
+    "number": "4450475 / 4451183",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "aron-bankier",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Bankier",
+      "Szumiraj"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "relations": [],
+    "scan": null,
+    "transcript": null,
+    "signatures": null,
+    "source": "Yad Vashem · Łódź ghetto inhabitants list 1940–1944 (1994) · items 4450475, 4451183",
+    "text": [
+      "Aron Banker (גם Baukicz/Banker), יליד 24.7.1921 בשני האינדקסים. רישום אחד מציין סטודולניאנה 11, ומעבר לברז׳ז׳ינסקה (Sulzfelderstr.) 14 דירה 4; ברישום האחר: טרגובה 33, סטודולניאנה 11 דירה 20A, וברז׳ז׳ינסקה 14.",
+      "Aron Banker (also Baukicz/Banker), born 24 Jul 1921 in both entries. One entry gives Stodolniana 11 and Brzezińska (Sulzfelderstr.) 14 apartment 4; the other gives Targowa 33, Stodolniana 11 apartment 20A, then Brzezińska 14."
+    ],
+    "notes": [
+      "שני האינדקסים נלקחו מאותה רשימת תושבים ולכן אינם שתי ראיות עצמאיות. התאריכים מופיעים בתמלול דיגיטלי; לא נקראה תמונת המקור. זיהוי מתחזק בזכות תעודות הלידה והנישואין ובכתובות המשותפות. תאריך הלידה מוקדם בחמישה ימים מתעודת הלידה 2581/1921 (29.7.1921); מקור בן הזמן עדיף. אין תאריך פטירה או גורל סופי מאומת.",
+      "The two indexes derive from the same population register and are not independent evidence. Digital transcription checked; original image not read. Identification is reinforced by birth/marriage acts and shared addresses. DOB is five days earlier than original birth act 2581/1921 (29 Jul 1921); prefer original. No confirmed death date or final fate."
+    ],
+    "links": {
+      "Yad Vashem · two digital ghetto records": "https://collections.yadvashem.org/en/names/14794108"
+    },
+    "related": [
+      "WA-1921-B2581-Bankier",
+      "WA-Bankier-Salek-Family"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מרשם שנאסף בשנים 1940–1944 ופורסם בתמצית ב־1994; מועד רישום הפרט המדויק אינו ידוע.",
+        "Register compiled during 1940–1944, published as an index in 1994; individual entry date unknown."
+      ],
+      "evidence": [
+        "כתובות ואחים תואמים; יש לשמור את שתי גרסאות תאריך הלידה. אין להסיק מוות מכיתוב כללי.",
+        "Addresses and siblings match; preserve both date variants. Generic site fate label not evidence of death."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1821-M9-Strykow-Zelkowicz",
+    "title": [
+      "סטריקוב, 1821 · נישואי מרק ובסיה בת יצחק ודאי[ה] זלקוביץ׳ (מועמדת בלבד)",
+      "Stryków1821 · Marriage of Marek and Basia daughter of Icek and Dai[h]e Zelkowicz (unlinked)"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "event": "1821-06-12",
+    "written": "1821-06-12",
+    "year": "1821",
+    "years": [
+      "1821"
+    ],
+    "people": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Stryków"
+    ],
+    "source": "PTG Skanoteka id533, sy1821 kt2, M9, scan009–011; annex unit7000 scans028/029",
+    "text": [
+      "12 ביוני1821 הופיעו מרק מושקוביץ׳ בן35, בן משה וטרנה אברמוביץ׳, ובסיה בת22, בת יצחק יעקובוביץ׳ החייט ואמה דאיה/דאיח[ה] זלקוביץ׳. שני הזוגות של הורי החתן והכלה מתוארים כנוכחים. עדים כוללים מאיר דוד רוזנברג, משה אברמוביץ׳; חתימות עבריות לצד חתימת הפקיד.",
+      "12 June1821: Marek Moskowicz35, son of Mosiek and Trana Abraamowicz, and Basia22, daughter of tailor Icek Jakubowicz and Daihe/Daiha Zelkowicz (reading tentative). Parents are described as accompanying both; witnesses include Majer Dawid Rosenberg and Mosiek Abraamowicz; Hebrew signatures and clerk signature."
+    ],
+    "notes": [
+      "מקור נישואין נקרא חזותית, תאריך הטקס האזרחי והרישום12.6. נספח גיל24.5 ובאנויה10.6 תומכים בהורות/מקום, סותרים בגיל22/24. כתיב זלקוביץ׳ ומקצוע האב מחזקים כיוון חיפוש (יעקב חייט מסטריקוב1819), אך זלקוביץ׳ פטרונים נפוץ יחסית; אין קשר מוכח. לא ניתן לשייך חתימה מסוימת להורה. שלוש תמונות מקור נשמרו בפרטי לשימוש מחקרי.\n\n28.12.2026 — תעודות M2 ונספחים 1825 מורות על שרה בת איצק יעקב החייט ודאחה ברז׳ינסקי, אב54 אם44. התאמה חזקה למשפחה זו, לא קישור ליעקב וגובסקי.",
+      "Original marriage visually read; civil act12 June. Age attestation24 May and bann document10 June support identity but disagree on age22/24. Same patronymic and trade as research context (Jakob tailor from Stryków1819) are not proof. Specific signatory identity not established. Three original scans preserved privately.\n\n28 Dec 2026 — M2/1825 and annex attest Sara, daughter of tailor Icek Jakob and Dacha Brzezinski, father54 mother44. Strong match to household, not Jakob Wagowski."
+    ],
+    "links": {
+      "Original M9": "https://skanoteka.genealodzy.pl/index.php?id=533&kt=2&op=pg&plik=009-011.jpg&sy=1821",
+      "Annex 028": "https://metryki.genealodzy.pl/index.php?op=pg&id=533&se=&sy=7000&kt=1821&plik=028.jpg",
+      "Annex 029": "https://metryki.genealodzy.pl/index.php?op=pg&id=533&se=&sy=7000&kt=1821&plik=029.jpg"
+    },
+    "related": [
+      "WA-1819-M32-Lutomiersk",
+      "WA-1821-A9-Strykow-Basia",
+      "WA-1825-M2-Strykow-Brzezinski",
+      "WA-1825-A2-Strykow-Sara"
+    ],
+    "scan": null,
+    "signatures": null,
+    "relations": [],
+    "transcript": "Icka Jakubowicza … Krawca · Daihe Zelkowiczów",
+    "researchAssessment": {
+      "delay": [
+        "הרישום האזרחי ביום12.6.1821, לא נזכר טקס דתי קודם. אין פער.",
+        "Civil act same day12 June1821; no earlier religious ceremony recorded."
+      ],
+      "evidence": [
+        "המקור מתעד זוג/הורים ומקצוע; אין הוכחה לקרבה ליעקב או לשושלת אביב.",
+        "Primary evidence for couple/parents and occupation, not kinship to Jakob or Aviv."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1821-A9-Strykow-Basia",
+    "title": [
+      "סטריקוב, 1821 · עדות גיל לבסיה והכרזה על נישואין (לא משויך)",
+      "Stryków1821 · Basia age attestation and bann certificate (unlinked)"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "event": "1821-05-24",
+    "written": "1821-06-10",
+    "year": "1821",
+    "years": [
+      "1821"
+    ],
+    "people": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Stryków",
+      "Bratoszewice"
+    ],
+    "source": "PTG Metryki id533 unit7000 A-1812–1876, kt1821 scans028–029",
+    "text": [
+      "ב־24 במאי1821 בסיה הופיעה לפני ראש העיר, בת22 ילידת סטריקוב, עדות שני מכרים מילדות; אין פנקס לידה יהודי מוקדם לפי הנספח. שם האב יצחק יעקובוביץ׳ חייט, האם דאיה זלקוביץ׳ (קריאה משוערת). אישור הכרזות מ־10 ביוני מציין את בסיה כבת24.",
+      "On24 May1821 Basia appeared before the mayor, age22 born in Stryków, two witnesses knew her since childhood; no earlier Jewish birth register per document. Father Icek Jakubowicz tailor and mother Daihe Zelkowicz (tentative). Banns certificate dated10 June gives bride age24."
+    ],
+    "notes": [
+      "גיל22 מופיע גם בנישואי12.6; גיל24 בבאנויה, סתירה של שנתיים. נותנים עדיפות זהירה לעדות האישית עם מכרים מילדות, לא תעודת לידה. סימני שלושה עיגולים של הכלה, חתימות ראש העיר והפקיד; לא ניתן לקרוא כל שמות העדים. גיל22 ב1821=לידה סביב1798–99. קשר זלקוביץ׳ ליעקב לא הוכח.\n\n28.12.2026 — תעודות M2 ונספחים 1825 מורות על שרה בת איצק יעקב החייט ודאחה ברז׳ינסקי, אב54 אם44. התאמה חזקה למשפחה זו, לא קישור ליעקב וגובסקי.",
+      "Age22 agrees with marriage; banns24 conflict. Prefer cautious direct attestation with childhood witnesses, not contemporaneous birth record. Bride signed by three circles, mayor/clerk signed; some witness names uncertain. Age22 implies born c1798–99. No proof of kinship with Jakob.\n\n28 Dec 2026 — M2/1825 and annex attest Sara, daughter of tailor Icek Jakob and Dacha Brzezinski, father54 mother44. Strong match to household, not Jakob Wagowski."
+    ],
+    "links": {
+      "Age statement 028": "https://metryki.genealodzy.pl/index.php?op=pg&id=533&se=&sy=7000&kt=1821&plik=028.jpg",
+      "Continuation and banns 029": "https://metryki.genealodzy.pl/index.php?op=pg&id=533&se=&sy=7000&kt=1821&plik=029.jpg"
+    },
+    "related": [
+      "WA-1821-M9-Strykow-Zelkowicz",
+      "WA-1825-M2-Strykow-Brzezinski",
+      "WA-1825-A2-Strykow-Sara"
+    ],
+    "scan": null,
+    "signatures": null,
+    "relations": [],
+    "transcript": "ma lat Dwadziescia Dwa / lat dwadziescia cztery",
+    "researchAssessment": {
+      "delay": [
+        "עדות1821 על לידה כ־22 שנים קודם, הכרזות10.6 לפני נישואין12.6; הערת בית המשפט26.5.",
+        "1821 attestation about birth ~22 years earlier; banns10 June 2 days before marriage; court notation26 May."
+      ],
+      "evidence": [
+        "המסמך העיקרי עדות בגוף ראשון ומכרים מילדות תומך בשנת לידה משוערת, אינו פותר יוחסין להשוואה.",
+        "First-person age attestation and childhood witnesses support approximate birth, not lineage to family."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1825-M2-Strykow-Brzezinski",
+    "title": [
+      "סטריקוב 1825 · נישואי שרה ברז׳ינסקה ויעקב רוזנפלד (ענף לא משויך)",
+      "Stryków 1825 · Sara Brzezinska and Jakob Rozenfeld marriage (unlinked)"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "event": "1825-01-19",
+    "written": "1825-01-19",
+    "number": "2",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Stryków"
+    ],
+    "source": "AP Łódź / PTG Skanoteka, mixed parish civil volume 1682d id533, UMZ1825, M2 scans001–002 and003–004",
+    "text": [
+      "החתן יורה? יעקב רוזנפלד בן22, רווק מבית הוריו יעקב וגיטה רוזנפלד; הכלה שרה ברז׳ינסקה בת21, בת יצחק יעקב ודאחה ברז׳ינסקי, תושבי סטריקוב. שני בני הזוג הופיעו בליווי הוריהם, גיליהם מאושרים בתצהירי10.1, בית משפט11.1; הכרזות9 ו־16 בינואר. חתימות עבריות של עדים, לא כל השיוכים נקראו.",
+      "Groom Jure? Jakob Rozenfeld, bachelor22, residing with his parents Jakob and Gita; bride Sara Brzezinska21, daughter of Icek Jakob and Dacha Brzezinski, all Stryków residents. Both parties accompanied by parents; age attestations10 Jan, court11 Jan; banns9 and16 Jan. Hebrew witness signatures, not all identified."
+    ],
+    "notes": [
+      "תעודת M9/1821 מזכירה בסיה בת איצק יעקובוביץ׳ החייט ודאיה זלקוביץ׳. נספח 1825 מראה בדיוק איצק יעקב החייט ודאחה, התאמה חזקה (אולי אימוץ שם ברז׳ינסקי). אין עדיין מקור המוכיח שדאחה היא קרובת יעקב וגובסקי. מקור מס׳3 מתחיל באותו תאריך 19.1, ללא שעה משותפת; אין קרבה מבוססת. שני עמודי מקור נשמרו בפרטי.",
+      "M9/1821 names Basia daughter of tailor Icek Jakubowicz and Daiha Zelkowicz. The 1825 annex names tailor Icek Jakob and Dacha — strong possible continuity (Brzezinski surname adoption not documented). No proof of kinship to Jakob Wagowski. Act3 opens on same date19 Jan, no shared evening established. Two images retained privately."
+    ],
+    "links": {
+      "Act M2": "https://skanoteka.genealodzy.pl/index.php?id=533&kt=2&op=pg&plik=001-002.jpg&sy=1825",
+      "Continuation": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=533&sy=1825&kt=2&plik=003-004.jpg"
+    },
+    "related": [
+      "WA-1821-M9-Strykow-Zelkowicz",
+      "WA-1821-A9-Strykow-Basia",
+      "WA-1825-A2-Strykow-Sara"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Córka Starozakonnych Icka Jakoba i Dachi Brzezinskich",
+    "researchAssessment": {
+      "delay": [
+        "הרישום האזרחי ביום הטקס, אפס ימים; עדות גיל תשעה ימים לפני.",
+        "Civil registration same day; age attestation nine days earlier."
+      ],
+      "evidence": [
+        "מקור מקורי חזותי, הורים נוכחים; זהות משפחת 1821 סבירה מאוד, לא יוחסין לוגובסקי.",
+        "Original visually inspected, parents present; 1821 household match very probable, no Wagowski lineage."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1825-A2-Strykow-Sara",
+    "title": [
+      "סטריקוב · עדות גילה של שרה, 10.1.1825, הורים ילידי המאה ה־18 (לא משויך)",
+      "Stryków · Sara's age attestation10 Jan1825, parents born in the 18th century (unlinked)"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "event": "1825-01-10",
+    "written": "1825-01-11",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Stryków"
+    ],
+    "source": "AP Łódź / PTG Metryki id533 unit7000 A-1812–1876 kt1825 scans004,005",
+    "text": [
+      "שרה בת21 מתייצבת בפני ראש העיר לקבלת תצהיר לידה חסר, עם שני מכרים. אחד העדים מכנה את אביה איצק יעקב ברז׳ינסקי חייט, בן54; אשתו דאחה בת44 (בקרת רכז: 'czterdzieści cztery', לא 54), שניהם חיים. שרה ילידת סטריקוב, גרה עם ההורים. שרה חתמה בשלושה עיגולים, עדים בכתב עברי; אישור חותמת וערעור/אישור בית המשפט 11.1.",
+      "Sara21 appeared at mayor's office seeking an age attestation in lieu of a birth record, accompanied by two acquaintances. One calls her father Icek Jakob Brzezinski, tailor54, and his wife Dacha44 (central visual check reads 'czterdzieści cztery', not54), both alive. Sara born in Stryków and lives with parents. Three-circle mark for Sara, Hebrew witness signatures, mayor seal and court certification11 Jan."
+    ],
+    "notes": [
+      "גיל האב54 משמעו לידה משוערת1770–71, האם44 סביב1780–81. דיווח מאוחר על גיל, לא תעודת לידה. התאמה לשמות/מקצוע ב־M9/1821 מחזקת זיהוי אפשרי של אותה משפחה, לא שיוך לווגובסקי. מקור מאוחר טעון בדיקה, אין לקבוע תאריך לידה או הורות נוספת.",
+      "Father54 implies c1770–71, mother44 c1780–81. A later age declaration, not birth acts. Corresponding names/trade in M9/1821 support a possible common household, not a link to Wagowski. A later source needs checking; no exact birth date or further genealogy."
+    ],
+    "links": {
+      "Attestation 004": "https://metryki.genealodzy.pl/index.php?id=533&kt=1825&op=pg&plik=004.jpg&sy=7000",
+      "Continuation 005": "https://metryki.genealodzy.pl/index.php?op=pg&id=533&se=&sy=7000&kt=1825&plik=005.jpg"
+    },
+    "related": [
+      "WA-1825-M2-Strykow-Brzezinski",
+      "WA-1821-M9-Strykow-Zelkowicz"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Icka Jakoba Brzezinskiego krawca lat pięćdziesiąt cztery ... i Dacha lat czterdzieści cztery",
+    "researchAssessment": {
+      "delay": [
+        "כ־21 שנים לאחר הלידה; אישור משפטי למחרת.",
+        "About21 years after birth; court certification next day."
+      ],
+      "evidence": [
+        "גיל האב54 משמעו לידה משוערת1770–71, האם44 סביב1780–81. דיווח מאוחר על גיל, לא תעודת לידה. התאמה לשמות/מקצוע ב־M9/1821 מחזקת זיהוי אפשרי של אותה משפחה, לא שיוך לווגובסקי. מקור מאוחר טעון בדיקה, אין לקבוע תאריך לידה או הורות נוספת.",
+        "Father54 implies c1770–71, mother44 c1780–81. A later age declaration, not birth acts. Corresponding names/trade in M9/1821 support a possible common household, not a link to Wagowski. A later source needs checking; no exact birth date or further genealogy."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1765-R-Strykow-Census-Locator",
+    "title": [
+      "סטריקוב · מפקד יהודים שמי 15.12.1764, הוגש 2.1.1765",
+      "Stryków · Named Jewish household census 15 Dec 1764, filed 2 Jan 1765"
+    ],
+    "type": "R",
+    "kind": "primary",
+    "event": "1764-12-15",
+    "written": "1765-01-02",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Stryków"
+    ],
+    "source": "AGAD 1/67/0/4/240 Prothocollon relationum et oblatarum, 1765, scans 559–569; city households scans560–566, folios542r–548r, original images visually reviewed 28 Dec 2026; Źródła Cyfrowe viewer, original official archival links",
+    "text": [
+      "מפקד שמי של יהודי סטריקוב נערך ב־15 בדצמבר1764 והוגש בלנצ׳יצה ב־2 בינואר1765, 18 יום לאחר מכן. נמנו 48 בתי מגורים/רשומות ו־488 נפשות, לרבות שני נעדרים לרגל גבייה. בסריקות560–566 רשימות העיר, בסריקות567–569 אזורים סמוכים. בשלושה בתים17,26,27 מופיעים ילדים בשם זלק/זייליק; אף אחד לא זוהה כאבי יעקב וגובסקי.",
+      "Named Jewish census of Stryków compiled15 Dec1764 and submitted in Łęczyca2 Jan1765, 18days later. 48 household entries and488 persons including two absent collecting dues. City scans560–566, adjoining localities567–569. Children named Zelek/Zeylik appear in households17,26,27; no identity as Jakub Wagowski's father established."
+    ],
+    "notes": [
+      "הקריאה החזותית אימתה את שלושת משקי הבית: בבית17 אברם וזלק; בבית26 זלק בן לווק; בבית27 זייליק. ריבוי פטרונים ושמות שכיחים מוכיח צורך בראיה מקשרת. מפקד רשמי אך אין ודאות אם כל אחד נכח בעת הרישום. תמונת המקור מקושרת, לא הועתקה.",
+      "Visual reading confirms the three households: Abram and Zelek in17, Zelek son of Lewek in26, Zeylik in27. Shared given names and patronymics require linkage. Official census, individual presence unproven. Source linked, not copied."
+    ],
+    "links": {
+      "Digital Sources census start scan560": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-240&skan=560",
+      "House5/9 Pinches scan561": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-240&skan=561#w822",
+      "House17 Zelek scan563": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-240&skan=563#w1017",
+      "House26 and27 scan564": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-240&skan=564#w1161",
+      "House36/38 scan565": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-240&skan=565#w1339",
+      "City total 488 and Jakub Pinches scan566": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-240&skan=566#w1463",
+      "Original AGAD unit": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17723954",
+      "AGAD official scan560": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/133d551230c6f01a2f1affe2da5ba1b06acd552a09cb6072966bd7af25363892",
+      "AGAD official scan561": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/74f5fb07db3a90241f894ff602adf06b482204376e3d4a800be47347937be09c",
+      "AGAD official scan563": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/1ea37aec9bdce853773fbcff4204b31dba85a4e41b383659d32e1e08c19fc0d0",
+      "AGAD official scan564": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/398c2fd562981961947d12c622895a4cdaea7f734234d1db1d723cf99176d34c",
+      "AGAD official scan565": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/cb9ca4e07a2dee6abf3f01b00ee4f2424f8e9f18e5dec6c7a32c51a49045071b",
+      "AGAD official scan566": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/f9140380ce910157a5a5f1fe725acc00439922045f17628f95ff86934dc6f661",
+      "Archive reuse policy": "https://www.szukajwarchiwach.gov.pl/en/ponowne-wykorzystanie"
+    },
+    "related": [
+      "WA-1821-M9-Strykow-Zelkowicz",
+      "WA-1825-A2-Strykow-Sara",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1774-L-Lutomiersk-Zelek-Jakubowicz",
+      "WA-1774-L-Strykow-Jozwowicz-Brothers",
+      "WA-1775-L-Wroblewo-Zelek-Lewkowicz"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Rewizya Żydostwa Synagogi Strykowskiey",
+    "researchAssessment": {
+      "delay": [
+        "מפקד15.12.1764 והגשה2.1.1765 — 18 יום. לא פרטי לידה/פטירה אלא מצב משפחות ביום המפקד.",
+        "Census15 Dec1764, filed2 Jan1765 — 18 days. Household snapshot, not birth/death evidence."
+      ],
+      "evidence": [
+        "הקריאה החזותית אימתה את שלושת משקי הבית: בבית17 אברם וזלק; בבית26 זלק בן לווק; בבית27 זייליק. ריבוי פטרונים ושמות שכיחים מוכיח צורך בראיה מקשרת. מפקד רשמי אך אין ודאות אם כל אחד נכח בעת הרישום. תמונת המקור מקושרת, לא הועתקה.",
+        "Visual reading confirms the three households: Abram and Zelek in17, Zelek son of Lewek in26, Zeylik in27. Shared given names and patronymics require linkage. Official census, individual presence unproven. Source linked, not copied."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1774-L-Lutomiersk-Zelek-Jakubowicz",
+    "title": [
+      "לוטומיירסק · זלק יעקובוביץ׳, תלונה משפטית 24.1.1774 (מועמד לאב יעקב)",
+      "Lutomiersk · Zelek Jakubowicz in legal complaint 24 Jan1774 (potential ancestral candidate)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1774-01-24",
+    "written": "1774-01-24",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Lutomiersk",
+      "Łęczyca"
+    ],
+    "source": "AGAD Łęczyca castle court 1/67/0/4/246 scan18 folio11r; date heading scan15 folio9r; Latin manuscript visually read 28 Dec 2026",
+    "text": [
+      "בתאריך24.1.1774, בפני בית המשפט בלנצ׳יצה, סטניסלב טרבסקי (קריאה Terawski) התלונן נגד שמואל הרשוביץ׳ וזלק יעקובוביץ׳, יהודים מלוטומיירסק, בעניין עניינים מסוימים ופגיעות שפורטו בעותק נפרד. לא ידוע מהות הפגיעה או תוצאת ההליך.",
+      "On 24 Jan1774 in the Łęczyca court, Stanislaus Terawski (reading tentative) lodged a complaint against Szmul Herszowicz and Zelek Jakubowicz, Jews of Lutomiersk, on certain matters and injuries described in a separate copy. Substance and outcome unknown."
+    ],
+    "notes": [
+      "שם זלק יעקובוביץ׳ תואם לשם האב ברישום נישואין1819 בלוטומיירסק, אך אין שם אשתו/ילדיו, גיל או מקצוע במקור1774. שני מוקדים נוספים של אותו שם נמצאו בלנצ׳יצה1774/1792 ובווילאמוב1786, ואחד מוכיח ש־Jakubowicz פטרון. אין זיהוי משפחתי או הכרעת אשמה. התובע נוכח, הנתבעים לא נזכרו כנוכחים.",
+      "Name matches that of the father in the 1819 marriage in Lutomiersk, but 1774 lacks spouse/child, age or trade. Further same-name clusters in Łęczyca1774/1792 and Wilamów1786; one establishes patronymic. No kinship or adjudication of fault. Complainant present, defendants' presence unverified."
+    ],
+    "links": {
+      "Original scan18 line1179": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-246&skan=18#w1179",
+      "Date heading scan15 line930": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-246&skan=15#w930",
+      "AGAD official scan18": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/3c7499eefb28ef108e5dadcc96a24889fdb0cca388495ed058375d7d5bdafc2a"
+    },
+    "transcript": "Smul Herszowicz et Zelek Jakubowicz Judeos Lutomirscenses",
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "תאריך יום בית המשפט24.1.1774 בכותרת הקודמת. מועד העוולה הנטענת לא ידוע.",
+        "Court entry date24 Jan1774 from preceding heading; alleged incident date unknown."
+      ],
+      "evidence": [
+        "שם מלא ומקום מופיעים במקור משפטי בן הזמן. התאמה משמעותית למחקר אך אין הורות או זיהוי מוכחים.",
+        "Contemporary primary court entry names person and town. Promising matching candidate, not identified parentage."
+      ]
+    },
+    "related": [
+      "WA-1819-M32-Lutomiersk",
+      "WA-1765-R-Strykow-Census-Locator",
+      "WA-1774-L-Leczyca-Zelek-Jakubowicz-Elder",
+      "WA-1792-L-Leczyca-Zelka-Jakubowicz-Elder",
+      "WA-1786-L-Wilamow-Zelek-Jakubowicz"
+    ],
+    "withheld": true
+  },
+  {
+    "id": "WA-1774-L-Leczyca-Zelek-Jakubowicz-Elder",
+    "title": [
+      "לנצ׳יצה · זלק יעקובוביץ׳ מראשי הקהילה, 14.2.1774 (לא משויך)",
+      "Łęczyca · Zelek Jakubowicz among community elders, 14 Feb1774 (unlinked)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1774-02-14",
+    "written": "1774-02-14",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łęczyca"
+    ],
+    "source": "AGAD 1/66/0/1/123A scan382 p759; Latin manuscript visually read, heading on facing page 14 Feb1774",
+    "text": [
+      "זלק יעקובוביץ׳ נמנה בין ראשי קהילת לנצ׳יצה; ענייני חובות הקהילה בסך2,000 זלוטי משנת1769 וציווי מראשית ינואר1774. אין שמות בני משפחה.",
+      "Zelek Jakubowicz appears among the elders of the Łęczyca synagogue/community in proceedings concerning community debt of 2,000 zl dating to1769 and a decree from early Jan1774. No family members named."
+    ],
+    "notes": [
+      "אותו שם מלא מופיע בלוטומיירסק בינואר1774, אך עיר ותפקיד אחרים, לא הוכח זהות. תלונה1792 לנצ׳יצה מציינת גם שם וסטטוס דומים, רצף אפשרי באותה קהילה, לא הוכחה לאב יעקב. תאריך הדיון/הרישום בכותרת; אין נוכחות אישית מוכחת לכל ראשי הקהילה; אין צילום שמור.",
+      "Same full name appears in Lutomiersk Jan1774, but town/role differ, no proven identity. Łęczyca1792 complaint has analogous name and role, plausible continuity in same community, not proof of father of Jakub. Entry date by heading, presence not proved for all elders; no saved image."
+    ],
+    "links": {
+      "Źródła Cyfrowe scan382 line1273": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=66-1-123A&skan=382#w1273",
+      "Official AGAD scan": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/bc4f055db529b782493727bb5ad3faf3546eb6168f7619a8e71b31469bb62e1e"
+    },
+    "transcript": "Zelek Jakubowicz … Sinagogae Lancicien Senioribus",
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "חוב1769, רישום14.2.1774, כ־5 שנים; מועד תחילת החוב לא מדויק.",
+        "Debt1769, entry14 Feb1774, c5 years; exact debt date unknown."
+      ],
+      "evidence": [
+        "מסמך משפטי ראשוני, תפקיד קהילה, לא תעודת הורות או קשר לענף.",
+        "Primary court entry, community role, not parentage or family linkage."
+      ]
+    },
+    "related": [
+      "WA-1774-L-Lutomiersk-Zelek-Jakubowicz",
+      "WA-1792-L-Leczyca-Zelka-Jakubowicz-Elder"
+    ],
+    "withheld": true
+  },
+  {
+    "id": "WA-1792-L-Leczyca-Zelka-Jakubowicz-Elder",
+    "title": [
+      "לנצ׳יצה · זלק יעקובוביץ׳ וראשי הקהילה בתלונה, 26.4.1792 (לא משויך)",
+      "Łęczyca · Zelka Jakubowicz and community elders in complaint, 26 Apr1792 (unlinked)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1792-04-26",
+    "written": "1792-04-26",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łęczyca"
+    ],
+    "source": "AGAD 1/67/0/4/267 scan42; date heading scan41 lines1315–1317; Polish original visually read 28 Dec2026",
+    "text": [
+      "ראשי הקהילה וסוחרי לנצ׳יצה Marek Faybusiewicz, Zelka Jakubowicz, Hersz Michałowicz? התייצבו אישית והגישו תלונה בשם הקהילה על מכרז מקרקעין שהוצג כבלתי חוקי. זיהוי שם שלישי מסויג; אין הכרעת בית הדין.",
+      "Łęczyca elders and merchants Marek Faybusiewicz, Zelka Jakubowicz, Hersz Michałowicz? appeared in person and filed a community complaint about an allegedly unlawful land auction. Third name tentative, no finding of outcome."
+    ],
+    "notes": [
+      "שם מלא ותפקיד תואמים למקור לנצ׳יצה1774 (18 שנה קודם), לכן זיהוי אותו איש סביר, לא ודאי; אין שם רעיה או בן. יש להפריד את זלק מלוטומיירסק1774, כל עוד אין מסמך מקשר. אין לזהות אבות משפחה על סמך שם בלבד. צילום לא נשמר.",
+      "Full name and role match Łęczyca1774 (18 years earlier), probable but unproved continuity; no spouse or child. Keep separate from Lutomiersk1774 namesake pending connection. No ancestral identification by name alone. No saved image."
+    ],
+    "links": {
+      "Scan42 line1408": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-267&skan=42#w1408",
+      "Date heading scan41": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-267&skan=41#w1315",
+      "Official AGAD scan42": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/f129d5ebff90d02e1100bb893331216cea5ef83dcffce0de801d4f8ac4d06369"
+    },
+    "transcript": "Zelka Jakubowicza … Starszych Obywateli i kupcow … Łęczycy",
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "יום הרישום26.4.1792; מועד המכרז הקודם לא ידוע.",
+        "Entry26 Apr1792; earlier auction date unknown."
+      ],
+      "evidence": [
+        "מסמך משפטי ראשוני, שם ותפקיד ונוכחות. זיהוי מהווה מועמד לאותו איש1774 בלנצ׳יצה, לא הורות.",
+        "Primary court record, name, role and presence. Possible identity with Łęczyca1774, not parentage."
+      ]
+    },
+    "related": [
+      "WA-1774-L-Leczyca-Zelek-Jakubowicz-Elder",
+      "WA-1774-L-Lutomiersk-Zelek-Jakubowicz"
+    ],
+    "withheld": true
+  },
+  {
+    "id": "WA-1774-L-Strykow-Jozwowicz-Brothers",
+    "title": [
+      "סטריקוב · דוד ואברהם יוזבוביץ׳ אחים, 31.1.1774 (הקשר קהילתי)",
+      "Stryków · Dawid and Abram Jozwowicz, brothers, 31 Jan1774 (community context)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1774-01-31",
+    "written": "1774-01-31",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Stryków",
+      "Łęczyca"
+    ],
+    "source": "AGAD 1/66/0/1/118B scan302 p597, Latin primary court manuscript visually read 28 Dec2026",
+    "text": [
+      "דוד יוזבוביץ׳, סוחר יהודי מקהילת סטריקוב, הופיע אישית בהליך נגד אברהם יוזבוביץ׳ המתואר כאחיו המלא (Fratrem germanum); ענייני חלוקת רכוש, בית וסכום500 זלוטי. הליך נפרד באותו עמוד מזכיר ראשי קהילה ובהם שייע שמולוביץ׳ ו־לווק קסייר, חוב/הוצאות בעקבות החלטה25.10.1773.",
+      "Dawid Jozwowicz, Jewish merchant of Stryków, appeared personally in a case against Abraam Jozwowicz, explicitly his full brother (Fratrem germanum), concerning property allocation, a house and 500 zl. Another entry on page names elders including Szaja Smolowicz and Lewek Kassier, expenses/debt following25 Oct1773 decision."
+    ],
+    "notes": [
+      "מפקד1764 בית13 Abram ובית32 Dawid Jozwowicz, התאמה סבירה מאוד לשמות ועיר, אך אינה זיהוי ודאי ללא גיל/בית מקשר. בית18 Szaja Szmulowicz דומה לראש קהילה1774, לא שיוך לאביב. עדות מדגימה איך לחבר בזהירות פנקסים שונים על בסיס ראיה מפורשת, לא רק שמות. חתימות עבריות קיימות בשני פריטים, לא זוהו כולם. אין צילום שמור.",
+      "1764 census houses13 Abram and32 Dawid Jozwowicz correspond strongly by names and town, but exact identity not proved without linking age/address. House18 Szaja Szmulowicz resembles elder1774, no link to Aviv. Demonstrates how explicit evidence can connect records cautiously. Hebrew signatures on two entries, individual assignments unverified. No saved image."
+    ],
+    "links": {
+      "Scan302 line1212": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=66-1-118B&skan=302#w1212",
+      "Official scan": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/016217ebf5bffd466096eef6b30b08ecd01c5c4ecf2372374fc6c7be0e4ed25c"
+    },
+    "transcript": "Dawid Jozwowicz … Abraam Jozwowicz … Fratrem germanum",
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "רישום31.1.1774; מועד החוב/החלוקה לא ידוע. הליך נפרד מהחלטה25.10.1773, כ־3 חודשים.",
+        "Entry31 Jan1774; underlying property/debt date unknown. Separate case following25 Oct1773 decision about3 months."
+      ],
+      "evidence": [
+        "ראיה ראשונית לאחאותם של שני אנשי הקהילה במקור זה. אין זיקה למשפחה הנחקרת.",
+        "Direct primary brotherhood statement concerning these two community members. No kinship to current family."
+      ]
+    },
+    "related": [
+      "WA-1765-R-Strykow-Census-Locator"
+    ],
+    "withheld": true
+  },
+  {
+    "id": "WA-1775-L-Wroblewo-Zelek-Lewkowicz",
+    "title": [
+      "ורובלבו · זלק לבקוביץ׳, חוכר מבשלה, 1775 (מועמד לא משויך)",
+      "Wróblewo · Zelek Lewkowicz, brewery lessee, 1775 (unlinked candidate)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1775",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Wróblewo",
+      "Łęczyca"
+    ],
+    "source": "AGAD 1/67/0/4/247 scan10, Latin original visually read; entry precedes 11 Jan1775 heading, exact date unverified",
+    "text": [
+      "Zelek Lewkowicz de bonis Wroblewo הופיע אישית עם חוכרי מבשלות נוספים בתלונה מול ראשי קהילת לנצ׳יצה. אין הורים/שם רעיה/גיל.",
+      "Zelek Lewkowicz of the Wróblewo estate appeared in person with other brewery leaseholders complaining against elders of the Łęczyca community. No parent names, spouse or age."
+    ],
+    "notes": [
+      "ייתכן זלק בן לווק ממפקד1764 בית26, אך הראיות הן שם ופטרון בלבד, עיר שונה. לא הוכח שהוא קשור ליעקב וגובסקי. חתימות עבריות לא שויכו. המקור מקושר ולא הועתק.",
+      "Possible Zelek son of Lewek from 1764 census household26, but only name and patronymic match, different town. No proof of relationship to Jakub Wagowski. Hebrew signatures unattributed. Link only."
+    ],
+    "links": {
+      "Scan10 line478": "https://zrodlacyfrowe.pl/en/leczyca/?ksiega=67-4-247&skan=10#w478",
+      "Official scan": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/6b44cd2640ad2df2f31033b1fb79183fb01d640ce1cee6c11f3ca484eeaccabc"
+    },
+    "transcript": "Zelek Lewkowicz de bonis Wroblewo",
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "שנת הכרך1775, כותרת11.1 אחריו, יום הרישום לא אומת.",
+        "Volume1775; 11 Jan heading follows entry, exact date unverified."
+      ],
+      "evidence": [
+        "שם/מקום/תפקיד במקור משפטי; זיהוי עם ילד1764 מסויג בלבד.",
+        "Primary court entry name/place/role; identity with1764 child provisional only."
+      ]
+    },
+    "related": [
+      "WA-1765-R-Strykow-Census-Locator"
+    ],
+    "withheld": true
+  },
+  {
+    "type": "L",
+    "kind": "primary",
+    "people": [],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Zelek Jakubowicz Swym y Matki i Brata Jmieniem",
+    "id": "WA-1786-L-Wilamow-Zelek-Jakubowicz",
+    "title": [
+      "וילאמוב · זלק יעקובוביץ׳ ואחיו, 31.5.1786 (מועמד מתחרה בלתי משויך)",
+      "Wilamów · Zelek Jakubowicz and brothers, 31 May1786 (unlinked competing candidate)"
+    ],
+    "event": "1786-05-31",
+    "written": "1786-05-31",
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Wilamów",
+      "Sieradz"
+    ],
+    "source": "AGAD Sieradz castle court books fonds56 series6 no172, PTG Skanoteka scans63–64 pp111–112, Źródła Cyfrowe; visually read by two researchers 28 Dec2026",
+    "text": [
+      "בפני בית המשפט הופיעו זלק ומרק, בני יעקב גוטמנוביץ׳ המנוח (חוכר מבשלה בווילאמוב); אמם שרה האלמנה ואחיהם אברם נזכרים בתביעה בעניין רכוש המשפחה. בסוף הרישום ״Zelek Jakubowicz Swym y Matki i Brata Jmieniem״, כלומר בשמו ובשם אמו ואחיו. חתימה בעברית נראית, קריאתה לא הושלמה.",
+      "Zelek and Marek, sons of the deceased Jakub Gutmanowicz, brewery lessee in Wilamów, appeared in court; widowed mother Sara and brother Abram are named in a property complaint. The concluding line names Zelek Jakubowicz acting in his own, his mother's and brother's name. A Hebrew signature is visible but not securely read."
+    ],
+    "notes": [
+      "מקור ראשוני קובע אחאות/אב/אם עבור משפחה זו, לא קשר למשפחת וגובסקי. Jakubowicz מתברר כאן כפטרון, לא שם משפחה ייחודי. זה מועמד שלישי המאיים על זיהוי אבי יעקב מתוך שם בלבד, לצד זלק לוטומיירסק1774 ולנצ׳יצה1774/1792. אין גשר גאוגרפי או משפחתי מוכח, אין להוסיף אנשים אלה לעץ. התלונה אינה הוכחת אשמת הצד האחר. סריקות PTG לא הועתקו (זכויות מדויקות לא אומתו).",
+      "Primary evidence establishes father/mother and brothers for this family, not kinship to Wagowski. Jakubowicz is demonstrably a patronymic here and nonunique. A third candidate alongside Lutomiersk1774 and Łęczyca1774/1792, not a proven bridge; no people added to tree. The complaint is not proof of the other side's fault. PTG scans linked, not copied pending rights."
+    ],
+    "links": {
+      "scan63 p111": "https://zrodlacyfrowe.pl/en/ksiegi-sieradzkie/?ksiega=6-172&skan=63#w83",
+      "scan64 p112": "https://zrodlacyfrowe.pl/en/ksiegi-sieradzkie/?ksiega=6-172&skan=64#w8"
+    },
+    "related": [
+      "WA-1774-L-Lutomiersk-Zelek-Jakubowicz",
+      "WA-1774-L-Leczyca-Zelek-Jakubowicz-Elder",
+      "WA-1819-M32-Lutomiersk"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "הרישום המשפטי31.5.1786, התלונה נרשמה בהופעה; התאריך המדויק של המעשה שבגינו התלוננו לא נקבע.",
+        "Court entry31 May1786; complaint recorded upon appearance; underlying incident date unverified."
+      ],
+      "evidence": [
+        "שתי קריאות חזותיות; יחס משפחתי מקומי מפורש, לא זיהוי בעץ. חתימה לא פוענחה.",
+        "Two visual checks, explicit kinship in that household, no identification in current tree; signature not securely transcribed."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1852-M14-Bedzin-Eljasz-Orbach",
+    "title": [
+      "בנדין · אליהו אורבך בן חסקל ופרלה, נישואין 18.6.1852 (ענף לא משויך)",
+      "Będzin · Eljasz Orbach son of Haskel and Perla, marriage18 Jun1852 (unlinked)"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "event": "1852-06-18",
+    "written": "1852-06-18",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Perel"
+    ],
+    "places": [
+      "Będzin",
+      "Żarki"
+    ],
+    "source": "AP Częstochowa/PTG Metryki id3084 sy1852 kt2, act14 p68 (left), scan014–015; Polish original visually read by researcher on28 Dec2026",
+    "text": [
+      "אליהו אורבך, בן18, יליד ותושב ז׳ארקי, בן חסקל המנוח ואמו פרלה תושבת ז׳ארקי, נשא לאישה את לאיה הנדלר, בת18, בת קופל ואסתר. הטקס והרישום ב־18.6.1852 באותו יום, שעה סביב17:00 (קריאה שטרם אומתה). חתימות מקוריות עבריות/יידיות לצד התעתיק הפולני, שמות חתימות לא פוענחו.",
+      "Eljasz Orbach, aged18, born and resident Żarki, son of deceased Haskel and living Perla resident Żarki, married Laja Hendler18, daughter of Kopel and Estera. Ceremony and registration18 Jun1852 same day; hour c17:00 tentative. Hebrew/Yiddish signatures beside Polish transcription, identities not deciphered."
+    ],
+    "notes": [
+      "מקור בן הזמן מאמת שהורי החתן חסקל ופרלה מז׳ארקי. השם והעיר תואמים לרישומים נוטריוניים מוקדמים אך לא הוכח שזה אותו חסקל. אין קשר מוכח למשפחת אברהם/ליטמן אורבך, ולכן לא משויך לעץ. קישור לסריקה בלבד.",
+      "Contemporary source confirms groom's parents Haskel and Perla in Żarki. Early notarial records match name and town but identity not proven. No link to Abram/Litman Orbach, no tree attachment. Scan linked only."
+    ],
+    "links": {
+      "Original marriage act14 p68": "https://metryki.genealodzy.pl/index.php?op=pg&id=3084&sy=1852&kt=2&plik=014-015.jpg"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "transcript": "synem zmarłego Haskla i Perli Orbachów",
+    "researchAssessment": {
+      "delay": [
+        "טקס ורישום באותו יום, בני הזוג נוכחים. שעה מסויגת.",
+        "Ceremony and registration same day, spouses present, hour tentative."
+      ],
+      "evidence": [
+        "הורות מפורשת במקור בן הזמן; התאמה לנוטריונים אפשרית בלבד.",
+        "Explicit parentage in contemporary original, possible notarial identity only."
+      ]
+    },
+    "withheld": true
+  },
+  {
+    "id": "WA-1933-L-Uszer-Cymerman-Guild-Credit",
+    "title": [
+      "לובלין · אושר צימרמן בוועדת אשראי לבעלי מלאכה, 1933",
+      "Lublin · Uszer Cymerman crafts credit committee, 1933"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": "1933",
+    "written": "2020",
+    "people": [
+      {
+        "person": "urish-cymerman",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Cymerman"
+    ],
+    "places": [
+      "Lublin"
+    ],
+    "source": "Piotr Sewruk, Rzemiosło żydowskie w Lublinie i jego instytucje w latach trzydziestych XX wieku, Studia Judaica2020 pp184,195, table3 and footnote91; AP Lublin UWL WP846 (35/403/0/8.4/846, 1930–37, no scans)",
+    "text": [
+      "המאמר מציין ״i krawiec Uszer Cymerman״, חייט אושר צימרמן, כחבר בוועדה בת חמישה לחלוקת אשראי BGK ב־1933. המקור המשני מפנה לתיק של שלטון המחוז בלובלין; התיק טרם נקרא.",
+      "The study identifies tailor Uszer Cymerman as a member of the five-person committee distributing BGK credit in1933. The underlying provincial archive file remains unread."
+    ],
+    "notes": [
+      "זיהוי חזק מכוח שם, עיסוק, מקום ותקופה, והמסמך הרשמי מ־1934. המקור אינו תעודה מקורית ואינו מוכיח שייכות לכל אושר צימרמן. הודעת אובדן מסמך גיוס Łódź1934 על אושר יליד1910 בן חנוך, Północna27, מתייחסת לאדם אחר מאוריש יליד1888 בן קיבא. דוח שנתי UMCS1933 לא נפתח; לא עוקפים. אין צילום מועתק.",
+      "Strong identification via name, trade, place and period, supported by 1934 official record. Secondary evidence; not every Uszer Cymerman is this man. Łódź1934 lost conscription document identifies another Uszer born1910, son Henoch. UMCS annual report link failed, no bypass; no copied image."
+    ],
+    "links": {
+      "Sewruk 2020 p195": "https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/c729585d-c37a-48bb-bb08-9acf9ce8f478/pobierz#page=27",
+      "Annual report 1933 (not opened)": "https://dlibra.umcs.lublin.pl/dlibra/publication/343/edition/276",
+      "Łódź official gazette 1934 different Uszer p18": "https://bc.wbp.lodz.pl/Content/69122/Lodzki_Dziennik_Wojewodzki1934no10a.pdf#page=18"
+    },
+    "related": [
+      "WA-1934-Guild-Uszer",
+      "WA-1934-P130-Urysz",
+      "WA-1940-A-Lublin-Judenrat-Urysz"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "i krawiec Uszer Cymerman",
+    "researchAssessment": {
+      "delay": [
+        "מחקר2020 על1933; המקור בן הזמן טרם נקרא, לא ניתן לחשב עיכוב דיווח.",
+        "2020 study on1933; original not read, reporting lag unknown."
+      ],
+      "evidence": [
+        "שם+עיסוק+עיר, מקור משני. אינו מוכיח הורות או תאריך פטירה.",
+        "Name/trade/city, secondary source, no proof of parentage or death."
+      ]
+    },
+    "withheld": true
   }
 ];
