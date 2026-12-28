@@ -10095,8 +10095,8 @@ const RECORDS = [
       "The victims list includes Jakob Aharon Orbach (no. 43) and Malka Orbach née Wald (no. 92). Other Orbach entries include Jakob (91), Malka (44) and repeated names Golda Lea, Meir, Mosze, Jeszayahu and Sara. The number sequences 43–49 and 91–97 may reflect duplicate submissions for a family, but do not establish parentage or any family relationship; do not link the others as children without suitable evidence."
     ],
     "notes": [
-      "25.12.2026: תעתיק דיגיטלי של רשימת ההנצחה, בה חברי הקהילה מסרו שמות קרובים וחברים; ספר 1969 מאוחר ואינו תעודת פטירה. ההתאמה של שמו הכפול של יעקב אהרן ושל שמה של מלכה לבית ולד, עם העיר, להודעה הרשמית מ־1947 מחזקת באופן משמעותי את הזיהוי. הרשימה אינה מספקת תאריך או מקום פטירה אישיים.\n\n26.12.2026 — דפי העד של אברהם ויונה אורבך מזהים מילולית את ההורים של מאיר, ישעיהו, משה, שרה וגולדה לאה (לגולדה סתירה בשם האב השני). בכך נפתרה שאלת הקרבה ברשימת הספר ביחס לחמישה שמות; עשרה ילדים בדפי ההורים, והאחרים דורשים איתור. אין לקבוע תאריכי לידה לפי גילי דפי העד ללא תעודות.",
-      "25 Dec 2026: digital transcription of a memorial list compiled from relatives and friends of victims. The 1969 book is retrospective, not a death certificate. The matching double given name of Jakob Aharon and Malka’s maiden name Wald, in the same town, significantly corroborate the 1947 official notice. The list does not give individual death dates or locations.\n\n26 Dec 2026 — Avraham and Yona Auerbach's testimonies explicitly identify parents of Meir, Yeshayahu, Moshe, Sara and Golda Lea (Golda has a discrepancy in her father's second name). This clarifies the relationships of five names in the memorial list. The parents' forms report ten children; others need research. Do not infer precise birth dates from ages without records."
+      "25.12.2026: תעתיק דיגיטלי של רשימת ההנצחה, בה חברי הקהילה מסרו שמות קרובים וחברים; ספר 1969 מאוחר ואינו תעודת פטירה. ההתאמה של שמו הכפול של יעקב אהרן ושל שמה של מלכה לבית ולד, עם העיר, להודעה הרשמית מ־1947 מחזקת באופן משמעותי את הזיהוי. הרשימה אינה מספקת תאריך או מקום פטירה אישיים.\n\n26.12.2026 — דפי העד של בן ונכד המשפחה מזהים מילולית את ההורים של מאיר, ישעיהו, משה, שרה וגולדה לאה (לגולדה סתירה בשם האב השני). בכך נפתרה שאלת הקרבה ברשימת הספר ביחס לחמישה שמות; עשרה ילדים בדפי ההורים, והאחרים דורשים איתור. אין לקבוע תאריכי לידה לפי גילי דפי העד ללא תעודות.",
+      "25 Dec 2026: digital transcription of a memorial list compiled from relatives and friends of victims. The 1969 book is retrospective, not a death certificate. The matching double given name of Jakob Aharon and Malka’s maiden name Wald, in the same town, significantly corroborate the 1947 official notice. The list does not give individual death dates or locations.\n\n26 Dec 2026 — Testimonies by a son and grandson explicitly identify parents of Meir, Yeshayahu, Moshe, Sara and Golda Lea (Golda has a discrepancy in her father's second name). This clarifies the relationships of five names in the memorial list. The parents' forms report ten children; others need research. Do not infer precise birth dates from ages without records."
     ],
     "related": [
       "WA-1947-A19-Orbach",
@@ -13898,12 +13898,12 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem · Page of Testimony 8789450 · digital record · accessed 26 Dec 2026",
     "text": [
-      "משה אליהו בן 10, בן גרשון חנוך ושרה לבית שולמייסטר, התגורר בלודז׳ לפני המלחמה ובמהלכה ונספה. עדות עדה זעירא. ללא מועד ומקום מוות.",
-      "Moshe Eliahu, age ten, son of Gershon Chanoch and Sara née Shulmeister, lived in Łódź before and during the war and was murdered. Testimony by Ada Zeira. No death date or place."
+      "משה אליהו בן 10, בן גרשון חנוך ושרה לבית שולמייסטר, התגורר בלודז׳ לפני המלחמה ובמהלכה ונספה. לפי דף העד. ללא מועד ומקום מוות.",
+      "Moshe Eliahu, age ten, son of Gershon Chanoch and Sara née Shulmeister, lived in Łódź before and during the war and was murdered. According to the Page of Testimony. No death date or place."
     ],
     "notes": [
-      "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.\n\n27.12.2026 — שני הפרופילים הקיימים של אלי ומשה הלפרן עודכנו בשמות באנגלית ובגורלם לפי דפי העד. משה בן הארבע בדף העד, משה אליהו בן העשר בעדות אחרת, והילד שנולד 10.5.1931 בתעודת הנישואין הם זיהויים אפשריים של אותה דמות; לא נוצר פרופיל נוסף ולא נקבעו תאריך לידה/פטירה או מקום פטירה ללא הכרעה.",
-      "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved.\n\n27 Dec 2026 — both existing Eli and Moshe Halpern profiles now include English names and Holocaust fate per testimony. Moshe aged four, Moshe Eliahu aged ten in another testimony, and the child born 10 May 1931 in the marriage act are potential matches; no further profile created and no birth/death date or death location assigned until resolved."
+      "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. זהות דבורה כבתם של משה ברנר וביילה לבית הופמן הובהרה מאז בתעודות 319/1882 ו־46/1885, ובהכרעת המשפחה.\n\n27.12.2026 — שני הפרופילים הקיימים של אלי ומשה הלפרן עודכנו בשמות באנגלית ובגורלם לפי דפי העד. משה בן הארבע בדף העד, משה אליהו בן העשר בעדות אחרת, והילד שנולד 10.5.1931 בתעודת הנישואין הם זיהויים אפשריים של אותה דמות; לא נוצר פרופיל נוסף ולא נקבעו תאריך לידה/פטירה או מקום פטירה ללא הכרעה.",
+      "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra’s identity as the daughter of Moszek Brener and Bajla née Hofman was subsequently established by acts 319/1882 and 46/1885 and confirmed by the family.\n\n27 Dec 2026 — both existing Eli and Moshe Halpern profiles now include English names and Holocaust fate per testimony. Moshe aged four, Moshe Eliahu aged ten in another testimony, and the child born 10 May 1931 in the marriage act are potential matches; no further profile created and no birth/death date or death location assigned until resolved."
     ],
     "related": [
       "WA-1932-M680-Halpern",
@@ -13923,8 +13923,8 @@ const RECORDS = [
         "Postwar testimony; exact submission date not verified, so reporting delay unknown."
       ],
       "evidence": [
-        "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. הסתירה בשם נעורי דבורה ברנר נותרה פתוחה.\n\n27.12.2026 — שני הפרופילים הקיימים של אלי ומשה הלפרן עודכנו בשמות באנגלית ובגורלם לפי דפי העד. משה בן הארבע בדף העד, משה אליהו בן העשר בעדות אחרת, והילד שנולד 10.5.1931 בתעודת הנישואין הם זיהויים אפשריים של אותה דמות; לא נוצר פרופיל נוסף ולא נקבעו תאריך לידה/פטירה או מקום פטירה ללא הכרעה.",
-        "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra's maiden surname Brener remains unresolved.\n\n27 Dec 2026 — both existing Eli and Moshe Halpern profiles now include English names and Holocaust fate per testimony. Moshe aged four, Moshe Eliahu aged ten in another testimony, and the child born 10 May 1931 in the marriage act are potential matches; no further profile created and no birth/death date or death location assigned until resolved."
+        "26.12.2026: שם כפול ותאריך לידה מדויק 10.5.1931 ברשימת הגטו תואמים לתעודת הנישואין 680/1932. משה אליהו, הרש חנוך ושרה מלכה רשומים באותה כתובת Gnieźnieńska 17/2. שנות הלידה של ההורים, 1902 ו־1911, מתאימות לגילי הנישואין. דף העד הנפרד 8789450 קובע שמשה אליהו בן גרשון חנוך ושרה שולמייסטר נספה בגיל 10. בהנחה שהגיל מדויק, מדובר במאי 1941–מאי 1942, אך אין מועד או מקום פטירה ודאיים. דף 8794340 מתייחס למשה בן 4 בוורשה; אין לאחד ללא הכרעה. זהות דבורה כבתם של משה ברנר וביילה לבית הופמן הובהרה מאז בתעודות 319/1882 ו־46/1885, ובהכרעת המשפחה.\n\n27.12.2026 — שני הפרופילים הקיימים של אלי ומשה הלפרן עודכנו בשמות באנגלית ובגורלם לפי דפי העד. משה בן הארבע בדף העד, משה אליהו בן העשר בעדות אחרת, והילד שנולד 10.5.1931 בתעודת הנישואין הם זיהויים אפשריים של אותה דמות; לא נוצר פרופיל נוסף ולא נקבעו תאריך לידה/פטירה או מקום פטירה ללא הכרעה.",
+        "26 Dec 2026: The double given name and exact date of birth 10 May 1931 in the ghetto register match marriage act 680/1932. Mojżesz Eljasz, Hersz Henoch and Sura Malka share Gnieźnieńska 17/2 and the parents' birth years 1902 and 1911 fit the marriage ages. Separate testimony 8789450 records that Moshe Eliahu, son of Gershon Chanoch and Sara Shulmeister, was murdered at age ten. If age is accurate, death was May 1941–May 1942, but date and place unknown. Testimony 8794340 concerns four-year-old Moshe in Warsaw; do not merge without resolving the conflict. Dwojra’s identity as the daughter of Moszek Brener and Bajla née Hofman was subsequently established by acts 319/1882 and 46/1885 and confirmed by the family.\n\n27 Dec 2026 — both existing Eli and Moshe Halpern profiles now include English names and Holocaust fate per testimony. Moshe aged four, Moshe Eliahu aged ten in another testimony, and the child born 10 May 1931 in the marriage act are potential matches; no further profile created and no birth/death date or death location assigned until resolved."
       ]
     }
   },
@@ -15460,8 +15460,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 1845890, 6407092",
     "text": [
-      "בדף העד 1845890 שמסר אברהם אורבך, בן יעקב אהרן, נרשם אביו יליד 1876 בטומשוב מזובייצקה, קצב, בן אברהם יצחק וגולדה לאה, נשוי לשיינדל מלכה ולד ואב לעשרה ילדים; גיל 66 לפי כתב היד, מועד ומקום הפטירה אינם ידועים למוסר. בדף נוסף 6407092 של נכדו יונה אורבך מופיע השם אהרן יעקב, קצב יליד טומשוב, שנרצח בטרבלינקה.",
-      "On testimony 1845890 by his son Avraham Auerbach, Jacob Aron is recorded born in 1876 in Tomaszów Mazowiecki, a butcher, son of Avraham Yitzhak and Golda Lea, husband of Sheindl Malka Wald and father of ten children; age 66 in the handwriting, date and place of death unknown to this submitter. Additional testimony 6407092 from his grandson Yona gives Aharon Yaakov, a butcher born in Tomaszów, murdered in Treblinka."
+      "בדף העד 1845890 שמסר אברהם אורבך, בן יעקב אהרן, נרשם אביו יליד 1876 בטומשוב מזובייצקה, קצב, בן אברהם יצחק וגולדה לאה, נשוי לשיינדל מלכה ולד ואב לעשרה ילדים; גיל 66 לפי כתב היד, מועד ומקום הפטירה אינם ידועים למוסר. בדף נוסף 6407092 של נכדו מופיע השם אהרן יעקב, קצב יליד טומשוב, שנרצח בטרבלינקה.",
+      "On testimony 1845890 by his son Avraham Auerbach, Jacob Aron is recorded born in 1876 in Tomaszów Mazowiecki, a butcher, son of Avraham Yitzhak and Golda Lea, husband of Sheindl Malka Wald and father of ten children; age 66 in the handwriting, date and place of death unknown to this submitter. Additional testimony 6407092 from his grandson gives Aharon Yaakov, a butcher born in Tomaszów, murdered in Treblinka."
     ],
     "notes": [
       "צילום 1845890 נקרא חזותית. שם כפול, שם רעיה, העיר והמקצוע מצטרפים להודעת ירושה 1947, דף עסק 1927 וספר 1969; זיהוי חזק ביותר של יעקב אהרן עצמו. אך דף העד סותר את שם האם צארנה לבית דנקר שבהודעת הירושה; אין להחליף או לשייך אם אחרת ללא תעודת לידה. לפיכך הקשר כאח של ביילה פריידלה עדיין השערה חזקה ולא ודאות. העדויות שונות לגבי מקום המוות; העובדה שאברהם לא ידע אינה מפריכה את עדות הנכד, אך אינה הוכחת מקום/יום פטירה. עשרה ילדים הוא נתון ישיר בדף העד, לא אומדן לפי רשימת הנספים.",
@@ -15539,8 +15539,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 1845785, 961067",
     "text": [
-      "אברהם אורבך מסר שדף העד 1845785 הוא על אמו שיינדלה מלכה, ילידת 1869 בטומשוב מזובייצקה, בת נפתלי דוד וחנה, עקרת בית, אשת יעקב אהרן ואם לעשרה ילדים. בכתב היד נרשם שם נעורים ולד (התמלול הממוחשב מקריא Wolf/Volf), ומקום המוות לא נמסר בבירור. דף נוסף 961067 מאת נכדה יונה מציין מלכה אורבך, מקום לידה טומשוב (המקום הדיגיטלי סווג כטומשוב לובלסקי), נספתה בטרבלינקה.",
-      "Avraham Auerbach reported his mother Scheindl Malka in 1845785, born 1869 in Tomaszów Mazowiecki, daughter of Naftali David and Chana, housewife, wife of Jacob Aron and mother of ten children. The handwritten maiden surname reads Wald (the machine transcription gives Wolf/Volf); death location not clearly stated. Additional testimony 961067 by grandson Yona gives Malka Auerbach, born Tomaszów (digital place resolves to Tomaszów Lubelski), murdered in Treblinka."
+      "אברהם אורבך מסר שדף העד 1845785 הוא על אמו שיינדלה מלכה, ילידת 1869 בטומשוב מזובייצקה, בת נפתלי דוד וחנה, עקרת בית, אשת יעקב אהרן ואם לעשרה ילדים. בכתב היד נרשם שם נעורים ולד (התמלול הממוחשב מקריא Wolf/Volf), ומקום המוות לא נמסר בבירור. דף נוסף 961067 מאת נכדה מציין מלכה אורבך, מקום לידה טומשוב (המקום הדיגיטלי סווג כטומשוב לובלסקי), נספתה בטרבלינקה.",
+      "Avraham Auerbach reported his mother Scheindl Malka in 1845785, born 1869 in Tomaszów Mazowiecki, daughter of Naftali David and Chana, housewife, wife of Jacob Aron and mother of ten children. The handwritten maiden surname reads Wald (the machine transcription gives Wolf/Volf); death location not clearly stated. Additional testimony 961067 by her grandson gives Malka Auerbach, born Tomaszów (digital place resolves to Tomaszów Lubelski), murdered in Treblinka."
     ],
     "notes": [
       "צילום 1845785 נקרא חזותית, לרבות עשרה ילדים ושם הבעל. הודעת ירושה 1947 נותנת דוד וחנה לבית רומר, ולד; דף העד אינו נותן שם נעורים של האם. גם דף הבן על ישעיהו 1845898 מציין במפורש Wald/Vald. שילוב שם כפול, שני שמות ההורים, בן הזוג והעיר מחזק מאוד את הזיהוי למרות פער התעתיק. לא להכריע במקום וביום הפטירה מתוך הודעה משפטית ודפי עד מאוחרים בלבד.",
@@ -15614,8 +15614,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 962220, 1375483",
     "text": [
-      "דף 962220 של נכד יונה מזהה בן יעקב אהרן ומלכה, יליד טומשוב; דף 1375483 של האח אברהם: בן יעקב אהרן ושיינדלה מלכה, נשוי, קצב, בן 53. מקום הפטירה בעדות יונה טרבלינקה, בעדות אברהם ברגן בלזן.",
-      "Yona's testimony 962220 identifies son of Jacob Aron and Malka, born Tomaszów. Brother Avraham's testimony 1375483 gives son of Jacob Aron and Sheindl Malka, married, butcher, age 53. Yona reports Treblinka, Avraham Bergen-Belsen."
+      "דף 962220 של אחיין מזהה בן יעקב אהרן ומלכה, יליד טומשוב; דף 1375483 של האח אברהם: בן יעקב אהרן ושיינדלה מלכה, נשוי, קצב, בן 53. מקום הפטירה בעדות האחיין טרבלינקה, בעדות אברהם ברגן בלזן.",
+      "The nephew's testimony 962220 identifies son of Jacob Aron and Malka, born Tomaszów. Brother Avraham's testimony 1375483 gives son of Jacob Aron and Sheindl Malka, married, butcher, age 53. The nephew reports Treblinka, Avraham Bergen-Belsen."
     ],
     "notes": [
       "שני מוסרי עדות קרובים נותנים אותם הורים ועיר, אך מקומות פטירה סותרים. גיל 53 ב־1942 יוצר גיל אב צעיר מאוד לפי 1876; אין להסיק שנת לידה ללא מקור. השם מופיע גם בספר יזכור.",
@@ -15694,8 +15694,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 883437, 1826220",
     "text": [
-      "יונה מסר על דודתו גולדה לאה, בת יעקב אהרן ומלכה, ילידת טומשוב ונספתה בטרבלינקה. אברהם מסר על אחותו גולדה לאה אורבך/ברייטשטיין, בת יעקב אליהו ושיינדלה מלכה, נשואה למרדכי, בת 55.",
-      "Yona named his aunt Golda Lea, daughter of Jacob Aron and Malka, born Tomaszów and murdered in Treblinka. Avraham named his sister Golda Lea Auerbach/Breitshtein, daughter of Jacob Eliyahu and Sheindl Malka, married to Mordechai, age 55."
+      "אחיינה מסר על דודתו גולדה לאה, בת יעקב אהרן ומלכה, ילידת טומשוב ונספתה בטרבלינקה. אברהם מסר על אחותו גולדה לאה אורבך/ברייטשטיין, בת יעקב אליהו ושיינדלה מלכה, נשואה למרדכי, בת 55.",
+      "A nephew named his aunt Golda Lea, daughter of Jacob Aron and Malka, born Tomaszów and murdered in Treblinka. Avraham named his sister Golda Lea Auerbach/Breitshtein, daughter of Jacob Eliyahu and Sheindl Malka, married to Mordechai, age 55."
     ],
     "notes": [
       "אותו שם כפול, אותה אם, עיר וקרבה לשני מוסרים מחזקים זיהוי, אבל שם האב השני אהרן לעומת אליהו וגיל 55 יוצרים סתירה; שם ברייטשטיין והבעל נרשמים כמועמדים ולא נוצר פרופיל נוסף בלי תעודת נישואין.",
@@ -15774,8 +15774,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 6407091, 1845898",
     "text": [
-      "יונה מעיד על דודו ישעיהו, בן אהרן יעקב ומלכה, יליד טומשוב, נספה בטרבלינקה. אברהם מעיד על אחיו שייע (Schaja/Shiye), בן יעקב אהרן ושיינדלה מלכה לבית ולד, בן 46, תושב טומשוב.",
-      "Yona testifies about uncle Yeshayahu, son of Aron Jacob and Malka, born Tomaszów and murdered in Treblinka. Avraham reports brother Schaja/Shiye, son of Jacob Aron and Sheindl Malka née Wald, age 46, resident of Tomaszów."
+      "אחיינו מעיד על דודו ישעיהו, בן אהרן יעקב ומלכה, יליד טומשוב, נספה בטרבלינקה. אברהם מעיד על אחיו שייע (Schaja/Shiye), בן יעקב אהרן ושיינדלה מלכה לבית ולד, בן 46, תושב טומשוב.",
+      "A nephew testifies about uncle Yeshayahu, son of Aron Jacob and Malka, born Tomaszów and murdered in Treblinka. Avraham reports brother Schaja/Shiye, son of Jacob Aron and Sheindl Malka née Wald, age 46, resident of Tomaszów."
     ],
     "notes": [
       "השם העברי ישעיהו תואם את שייע; שם האם המלא כולל ולד בדף אברהם. שני הדפים ורשימת היזכור תומכים בקשר משפחתי; אין תאריך פטירה מדויק.",
@@ -15854,8 +15854,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 6407090",
     "text": [
-      "דף העד של יונה על דודו משה אורבך, יליד טומשוב מזובייצקה, בן אהרן יעקב ומלכה, נרצח בטרבלינקה.",
-      "Yona's testimony on uncle Moshe Orbach, born Tomaszów Mazowiecki, son of Aron Jacob and Malka, murdered in Treblinka."
+      "דף העד של אחיינו על דודו משה אורבך, יליד טומשוב מזובייצקה, בן אהרן יעקב ומלכה, נרצח בטרבלינקה.",
+      "A nephew's testimony on uncle Moshe Orbach, born Tomaszów Mazowiecki, son of Aron Jacob and Malka, murdered in Treblinka."
     ],
     "notes": [
       "הורות מפורשת בדף העד; השם מופיע גם לצד ההורים ושאר הילדים בספר יזכור, אך מדובר במקורות מאוחרים. אין שנת לידה או תאריך פטירה.",
@@ -15933,8 +15933,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem Pages of Testimony, individual item(s) 1375482, 6407093",
     "text": [
-      "אברהם מסר על אחותו שרה, בת יעקב אהרן ושיינדלה מלכה, ילידת טומשוב, נשואה, בת 41. יונה מסר על דודתו שרה, בת אהרן יעקב ומלכה, נספתה בטרבלינקה. שני הדפים מקובצים בעמוד יד ושם 13755516.",
-      "Avraham testified about his married sister Sara, daughter of Jacob Aron and Sheindl Malka, born Tomaszów, age 41. Yona testified about aunt Sara, daughter of Aron Jacob and Malka, murdered in Treblinka. Both forms are grouped on Yad Vashem page 13755516."
+      "אברהם מסר על אחותו שרה, בת יעקב אהרן ושיינדלה מלכה, ילידת טומשוב, נשואה, בת 41. אחיינה מסר על דודתו שרה, בת אהרן יעקב ומלכה, נספתה בטרבלינקה. שני הדפים מקובצים בעמוד יד ושם 13755516.",
+      "Avraham testified about his married sister Sara, daughter of Jacob Aron and Sheindl Malka, born Tomaszów, age 41. A nephew testified about aunt Sara, daughter of Aron Jacob and Malka, murdered in Treblinka. Both forms are grouped on Yad Vashem page 13755516."
     ],
     "notes": [
       "שני מוסרים מציינים אותה הורות; תואם שם בספר יזכור. בן זוג אינו מזוהה ולא ידוע יום פטירה מדויק.",
@@ -17035,12 +17035,12 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem · Pages of Testimony · 1986677, 818442, 1212728 · accessed 26 Dec 2026",
     "text": [
-      "דף עד 1986677 (מוסר/ים לפי אינדקס Golda Moshe Tzamir) מוסר יוכבד זייד לבית גולדברג, ילידת לודז׳ 1892, בת משה וחנה, נשואה לאברהם. חייתה בגטו ונרצחה במחנה שלא פורש. בצילום נרשמו גם רבקה ושרה, בגילים 12 ו־9. דף 818442 של בנה יהושע זייד מוסר אותם שמות הורים ובעל, לידה 1897 בלודז׳, רצח באושוויץ בשנת 1944 בגיל 47. דף 1212728 של חברה סוניה שורד מוסר שנת לידה 1890, מוות בשנת 1944, גיל 54, מחנה לא מזוהה.",
-      "Page 1986677 (indexed submitter Golda Moshe Tzamir) reports Jochewet Zajd née Goldberg, born Łódź in 1892, daughter of Moshe and Chana, wife of Avraham. Lived in the ghetto and was murdered in an unspecified camp. The image also lists Rivka and Sara, aged 12 and 9. Page 818442 by her son Yehoshua Zeid gives the same parents and husband, birth in Łódź in 1897, murder at Auschwitz in 1944 at age 47. Page 1212728 by friend Sonia Shored gives birth year 1890, death in 1944 at age 54, camp not specified."
+      "דף עד 1986677 מוסר יוכבד זייד לבית גולדברג, ילידת לודז׳ 1892, בת משה וחנה, נשואה לאברהם. חייתה בגטו ונרצחה במחנה שלא פורש. בצילום נרשמו גם רבקה ושרה, בגילים 12 ו־9. דף 818442 של בנה מוסר אותם שמות הורים ובעל, לידה 1897 בלודז׳, רצח באושוויץ בשנת 1944 בגיל 47. דף 1212728 של חברה מוסר שנת לידה 1890, מוות בשנת 1944, גיל 54, מחנה לא מזוהה.",
+      "Page 1986677 reports Jochewet Zajd née Goldberg, born Łódź in 1892, daughter of Moshe and Chana, wife of Avraham. Lived in the ghetto and was murdered in an unspecified camp. The image also lists Rivka and Sara, aged 12 and 9. Page 818442 by her son gives the same parents and husband, birth in Łódź in 1897, murder at Auschwitz in 1944 at age 47. Page 1212728 by a friend gives birth year 1890, death in 1944 at age 54, camp not specified."
     ],
     "notes": [
-      "צילומי 1986677 ו־818442 נקראו חזותית; 1212728 לפי תמלול האינדקס. שני ההורים, שם הלידה והבעל מאמתים את זיהויה כאחות פרידה גולדברג, כפי שהוכח בתעודה 246/1921. נוכחותה בנישואין והגיל 30 בשנת 1921 (ילידת בערך 1890–1891) מתאימים יותר לרישום הגטו 1890 ולעדות סוניה מאשר לשנות 1892/1897. יש להעדיף פשדבוז׳ כמקום הלידה הרשום בנישואיה לעומת לודז׳ בדפי העד, עד תעודת לידה. שנת 1944 נתמכת בידי הבן והחברה; מקום אושוויץ נמסר רק בידי הבן, לא ראיה לשילוח מסוים. רישומי הילדות של דף 1986677 נגזרו מאותו טופס ולכן אינם עצמאיים ממנו.",
-      "Images of 1986677 and 818442 were visually read; 1212728 is from the index transcription. Both parents, maiden name and spouse confirm identification as Frida Goldberg's sister, established by act 246/1921. Her presence at marriage and the reported age 30 in 1921 (birth circa 1890–91) agree better with the ghetto register's 1890 and Sonia's testimony than 1892/1897. Prefer Przedbórz as recorded in the marriage act over Łódź on testimony pending birth act. 1944 is supported by son and friend; Auschwitz is reported by the son only, not proof of a specific transport. Child records derived from page 1986677 are not independent of that form."
+      "צילומי 1986677 ו־818442 נקראו חזותית; 1212728 לפי תמלול האינדקס. שני ההורים, שם הלידה והבעל מאמתים את זיהויה כאחות פרידה גולדברג, כפי שהוכח בתעודה 246/1921. נוכחותה בנישואין והגיל 30 בשנת 1921 (ילידת בערך 1890–1891) מתאימים יותר לרישום הגטו 1890 ולעדות החברה מאשר לשנות 1892/1897. יש להעדיף פשדבוז׳ כמקום הלידה הרשום בנישואיה לעומת לודז׳ בדפי העד, עד תעודת לידה. שנת 1944 נתמכת בידי הבן והחברה; מקום אושוויץ נמסר רק בידי הבן, לא ראיה לשילוח מסוים. רישומי הילדות של דף 1986677 נגזרו מאותו טופס ולכן אינם עצמאיים ממנו.",
+      "Images of 1986677 and 818442 were visually read; 1212728 is from the index transcription. Both parents, maiden name and spouse confirm identification as Frida Goldberg's sister, established by act 246/1921. Her presence at marriage and the reported age 30 in 1921 (birth circa 1890–91) agree better with the ghetto register's 1890 and the friend's testimony than 1892/1897. Prefer Przedbórz as recorded in the marriage act over Łódź on testimony pending birth act. 1944 is supported by son and friend; Auschwitz is reported by the son only, not proof of a specific transport. Child records derived from page 1986677 are not independent of that form."
     ],
     "links": {
       "יד ושם / Yad Vashem · 1986677": "https://collections.yadvashem.org/en/names/1986677",
@@ -17064,8 +17064,8 @@ const RECORDS = [
         "Postwar testimony; exact submission date not verified. Exact delay requires verified dates of death and submission."
       ],
       "evidence": [
-        "צילומי 1986677 ו־818442 נקראו חזותית; 1212728 לפי תמלול האינדקס. שני ההורים, שם הלידה והבעל מאמתים את זיהויה כאחות פרידה גולדברג, כפי שהוכח בתעודה 246/1921. נוכחותה בנישואין והגיל 30 בשנת 1921 (ילידת בערך 1890–1891) מתאימים יותר לרישום הגטו 1890 ולעדות סוניה מאשר לשנות 1892/1897. יש להעדיף פשדבוז׳ כמקום הלידה הרשום בנישואיה לעומת לודז׳ בדפי העד, עד תעודת לידה. שנת 1944 נתמכת בידי הבן והחברה; מקום אושוויץ נמסר רק בידי הבן, לא ראיה לשילוח מסוים. רישומי הילדות של דף 1986677 נגזרו מאותו טופס ולכן אינם עצמאיים ממנו.",
-        "Images of 1986677 and 818442 were visually read; 1212728 is from the index transcription. Both parents, maiden name and spouse confirm identification as Frida Goldberg's sister, established by act 246/1921. Her presence at marriage and the reported age 30 in 1921 (birth circa 1890–91) agree better with the ghetto register's 1890 and Sonia's testimony than 1892/1897. Prefer Przedbórz as recorded in the marriage act over Łódź on testimony pending birth act. 1944 is supported by son and friend; Auschwitz is reported by the son only, not proof of a specific transport. Child records derived from page 1986677 are not independent of that form."
+        "צילומי 1986677 ו־818442 נקראו חזותית; 1212728 לפי תמלול האינדקס. שני ההורים, שם הלידה והבעל מאמתים את זיהויה כאחות פרידה גולדברג, כפי שהוכח בתעודה 246/1921. נוכחותה בנישואין והגיל 30 בשנת 1921 (ילידת בערך 1890–1891) מתאימים יותר לרישום הגטו 1890 ולעדות החברה מאשר לשנות 1892/1897. יש להעדיף פשדבוז׳ כמקום הלידה הרשום בנישואיה לעומת לודז׳ בדפי העד, עד תעודת לידה. שנת 1944 נתמכת בידי הבן והחברה; מקום אושוויץ נמסר רק בידי הבן, לא ראיה לשילוח מסוים. רישומי הילדות של דף 1986677 נגזרו מאותו טופס ולכן אינם עצמאיים ממנו.",
+        "Images of 1986677 and 818442 were visually read; 1212728 is from the index transcription. Both parents, maiden name and spouse confirm identification as Frida Goldberg's sister, established by act 246/1921. Her presence at marriage and the reported age 30 in 1921 (birth circa 1890–91) agree better with the ghetto register's 1890 and the friend's testimony than 1892/1897. Prefer Przedbórz as recorded in the marriage act over Łódź on testimony pending birth act. 1944 is supported by son and friend; Auschwitz is reported by the son only, not proof of a specific transport. Child records derived from page 1986677 are not independent of that form."
       ]
     },
     "years": [
@@ -17266,8 +17266,8 @@ const RECORDS = [
     "scan": null,
     "source": "Yad Vashem · Pages of Testimony · 328040, 8646336, 8900102, 1826969 · accessed 26 Dec 2026",
     "text": [
-      "יהושע זייד, אחיה, מסר בדף 328040 כי רבקה חנה נולדה בלודז׳ בשנת 1925, בת אברהם ויוכבד, תלמידה רווקה, נרצחה לפי העדות באושוויץ ב־1943. רשומה 8900102 שלו מציינת אותם הורים ושם נעוריה של האם. רשומה 8646336, בת 12, נגזרת מדף העד על אמה. בדף 1826969 של חברתה סוניה שורד נרשמו תאריך הלידה 17.7.1925, האם יוכבד, גיל 19, מוות בשנת 1944 במחנה לא מפורש.",
-      "Her brother Yehoshua Zeid reported in page 328040 that Rebeka Hena was born Łódź in 1925, daughter of Avraham and Yokheved, single pupil, murdered according to his testimony at Auschwitz in 1943. His entry 8900102 gives the same parents and mother's maiden name. Entry 8646336, aged 12, derives from her mother's form. Friend Sonia Shored's page 1826969 gives exact birth date 17 July 1925, mother Jochweta, age 19, death in 1944 in an unspecified camp."
+      "אחיה מסר בדף 328040 כי רבקה חנה נולדה בלודז׳ בשנת 1925, בת אברהם ויוכבד, תלמידה רווקה, נרצחה לפי העדות באושוויץ ב־1943. רשומה 8900102 שלו מציינת אותם הורים ושם נעוריה של האם. רשומה 8646336, בת 12, נגזרת מדף העד על אמה. בדף 1826969 של חברתה נרשמו תאריך הלידה 17.7.1925, האם יוכבד, גיל 19, מוות בשנת 1944 במחנה לא מפורש.",
+      "Her brother reported in page 328040 that Rebeka Hena was born Łódź in 1925, daughter of Avraham and Yokheved, single pupil, murdered according to his testimony at Auschwitz in 1943. His entry 8900102 gives the same parents and mother's maiden name. Entry 8646336, aged 12, derives from her mother's form. A friend's page 1826969 gives exact birth date 17 July 1925, mother Jochweta, age 19, death in 1944 in an unspecified camp."
     ],
     "notes": [
       "האינדקסים נקראו, לא כל הצילומים. ההורים, השם הכפול ותאריך 17.7.1925 נתמכים גם ברשומת הגטו 4671941 ובכתובת משפחת ההורים. הזיהוי המשפחתי חזק מאוד. קיימת סתירה מפורשת בין 1943 באושוויץ (האח) ל־1944 במחנה לא מזוהה (החברה); גיל 19 מתאים ל־1944 וגיל 12 בדף האם אינו מתיישב עם שנת לידה זו במועד גטו 1940–44. אין לבחור תאריך פטירה עד מקור שילוח/פטירה נוסף. מאותה עדות משפחתית עשוי להיגזר יותר מאינדקס אחד.\n\nפרופיל רבקה הקיים עודכן בשם רבקה חנה ובתאריך לידה 17.7.1925 בלודז׳; הסתירה בתאריך הפטירה נשמרה.",
