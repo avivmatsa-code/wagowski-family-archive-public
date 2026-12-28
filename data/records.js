@@ -578,12 +578,14 @@ const RECORDS = [
     ],
     "signatures": "Jakób Tobiasz · ✒",
     "notes": [
-      "״Matka Jego״ קושר את צירל ישירות ליעקב. שני ילדיה האחרים ובעלה המנוח אינם נקובים בשמותיהם.",
-      "“Matka Jego” identifies Cyrl as Jakub’s mother. Neither the other two children nor her late husband are named here."
+      "״Matka Jego״ קושר את צירל ישירות ליעקב. שני ילדיה האחרים ובעלה המנוח אינם נקובים בשמותיהם. סתירה חדשה: נישואי 1819 מציינים במפורש ששני הורי יעקב כבר אינם בחיים; כאן יעקב עצמו זיהה את צירלה כאמו ודיווח על מותה. הסתירה פתוחה, ואין לשנות את תאריך הפטירה או להסיק שהייתה אם נוספת.",
+      "“Matka Jego” identifies Cyrl as Jakub’s mother. Neither the other two children nor her late husband are named here. New conflict: the 1819 marriage explicitly says both parents of Jakub were deceased; here Jakub himself identifies Cyrla as his mother and reports her death. The contradiction remains open; do not amend the death date or infer another mother."
     ],
     "related": [
       "WA-9893-R353",
-      "WA-9880-R200"
+      "WA-9880-R200",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1819-A32-Lutomiersk-Banns"
     ],
     "links": {
       "FamilySearch · film 809427 (register; access may be limited)": "https://www.familysearch.org/search/film/007955591?cat=248378",
@@ -599,8 +601,8 @@ const RECORDS = [
         "Likely one day; registration day tentative."
       ],
       "evidence": [
-        "יעקב עצמו זיהה את המנוחה כאמו. זו עדות ישירה וחזקה יותר ממסורת מאוחרת ליחסי אם–בן; דף 353 מחזק את שם צירל ומוסיף את שם האב זלק. המסמך אינו נותן את שמות שני הילדים האחרים או הבעל המנוח. יעקב עצמו נוכח ודיווח על אמו, ולכן ההורות חזקה; גילו 40 היה מצביע על לידה סביב 1798–1799, בניגוד ל־1786 בדף 200 (כרך 1836–1841). שני המקורות נוצרו עשרות שנים לאחר לידתו ולכן גם נוכחותו אינה הופכת גיל מעוגל לשנת לידה מוכחת.",
-        "Jakub himself identified the deceased as his mother. This is firsthand evidence stronger than later tradition for the relationship; page 353 corroborates Cyrl and adds father Zelka. Neither the other two children nor the deceased husband is named here. Jakub himself attended and reported his mother, strengthening the relationship; age 40 implies birth about 1798–1799, contradicting 1786 on page 200 (volume 1836–1841). Both sources were created decades after his birth; his presence does not turn a rounded age into a proven birth year."
+        "יעקב עצמו זיהה את המנוחה כאמו. זו עדות ישירה וחזקה יותר ממסורת מאוחרת ליחסי אם–בן; דף 353 מחזק את שם צירל ומוסיף את שם האב זלק. המסמך אינו נותן את שמות שני הילדים האחרים או הבעל המנוח. יעקב עצמו נוכח ודיווח על אמו, ולכן ההורות חזקה; גילו 40 היה מצביע על לידה סביב 1798–1799, בניגוד ל־1786 בדף 200 (כרך 1836–1841). שני המקורות נוצרו עשרות שנים לאחר לידתו ולכן גם נוכחותו אינה הופכת גיל מעוגל לשנת לידה מוכחת. סתירה חדשה: נישואי 1819 מציינים במפורש ששני הורי יעקב כבר אינם בחיים; כאן יעקב עצמו זיהה את צירלה כאמו ודיווח על מותה. הסתירה פתוחה, ואין לשנות את תאריך הפטירה או להסיק שהייתה אם נוספת.",
+        "Jakub himself identified the deceased as his mother. This is firsthand evidence stronger than later tradition for the relationship; page 353 corroborates Cyrl and adds father Zelka. Neither the other two children nor the deceased husband is named here. Jakub himself attended and reported his mother, strengthening the relationship; age 40 implies birth about 1798–1799, contradicting 1786 on page 200 (volume 1836–1841). Both sources were created decades after his birth; his presence does not turn a rounded age into a proven birth year. New conflict: the 1819 marriage explicitly says both parents of Jakub were deceased; here Jakub himself identifies Cyrla as his mother and reports her death. The contradiction remains open; do not amend the death date or infer another mother."
       ]
     }
   },
@@ -1826,7 +1828,9 @@ const RECORDS = [
       "WA-1893-D1085",
       "WA-1822-B74",
       "WA-1824-B159",
-      "WA-1824-D61"
+      "WA-1824-D61",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1819-A32-Lutomiersk-Banns"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/9880 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207945",
@@ -2002,7 +2006,9 @@ const RECORDS = [
       "WA-1846-A536-Wagowski",
       "WA-1847-A537-Wagowski",
       "WA-1829-B8-Blumsztajn-Extract",
-      "WA-1824-B159-Wagowski-Extract"
+      "WA-1824-B159-Wagowski-Extract",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1819-A32-Lutomiersk-Banns"
     ],
     "links": {
       "Szukaj w Archiwach · 39/221/0/3.2.3/9893 · scan catalogue": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6207959",
@@ -2249,7 +2255,8 @@ const RECORDS = [
       "WA-1874-M16",
       "WA-1894-M421",
       "WA-1898-D980",
-      "WA-grave-Wagowski-Pinkus"
+      "WA-grave-Wagowski-Pinkus",
+      "WA-1851-M28-Wajsman-Kupferminc"
     ],
     "links": {
       "Szukaj w Archiwach · 39/2153/0/6/78 · catalogue (not digitised)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12371610",
@@ -4504,7 +4511,8 @@ const RECORDS = [
       "WA-YV-Tobiyash-Izchak431644",
       "WA-1884-B81-Tobiasz",
       "WA-1884-B82-Tobiasz",
-      "WA-YV-Tobiasz-Scheindel1533241"
+      "WA-YV-Tobiasz-Scheindel1533241",
+      "WA-1941-D-Tobiasz-JOWBR"
     ],
     "links": {
       "Metryki": "https://metryki.genealodzy.pl/index.php?id=3860&kt=1&op=pg&plik=442-443.jpg&sy=1911ba",
@@ -5796,8 +5804,8 @@ const RECORDS = [
     "kind": "index",
     "signatures": null,
     "notes": [
-      "הפניה מחקרית בלבד. הסריקה המקורית לא נבדקה.",
-      "Research reference only. Original scan not examined."
+      "הפניה מחקרית בלבד. הסריקה המקורית לא נבדקה.\n\n28.12.2026: בתמצית הקודמת מס׳ 15 נרשמו נישואי חוה פסלה, אחות ארלה לפי שני ההורים ו־Geni. טרם נבדקו תאריכי הטקסים; אין להסיק שהתקיימו יחד.",
+      "Research reference only. Original scan not examined.\n\n28 Dec 2026: immediately preceding extract 15 records marriage of Hawa Pesla, sister of Erlia per both parents and Geni. Dates of ceremonies not read; no shared wedding inferred."
     ],
     "links": {
       "JRI-Poland": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51"
@@ -5805,7 +5813,9 @@ const RECORDS = [
     "transcript": null,
     "related": [
       "WA-78-R664",
-      "WA-1855-B63"
+      "WA-1855-B63",
+      "WA-1851-M28-Wajsman-Kupferminc",
+      "WA-1874-M15-Wajsman-Rozenblat"
     ],
     "years": [
       "1874"
@@ -6287,7 +6297,8 @@ const RECORDS = [
       "WA-1928-P14052-Torner",
       "WA-1923-P-Torner-Szmul",
       "WA-1924-B973-Torner",
-      "WA-2005-Torner-FamilyDeath"
+      "WA-2005-Torner-FamilyDeath",
+      "WA-1921-B2712-Torner"
     ],
     "relations": [
       {
@@ -6515,8 +6526,8 @@ const RECORDS = [
       "On 1 September 1922 in Łódź, Markus Rapaport and Izydor Nadel, both adult employees of the religious community and residents of Łódź, declared that the previous day (31 August 1922) at 3 p.m., Kiwa Cymerman died in Łódź aged 69. He was born in and permanently registered in Gniewoszów, of the Jewish faith, son of Rachmil, widower of Frajda Zelda. No further details."
     ],
     "notes": [
-      "התעודה המקורית קובעת גיל 69, כלומר שנת לידה משוערת 1853, בהתאמה לתג קיבא צימרמן יליד 1853 בכרטיסי התושבים של לודז׳ (1916–1921). דפי העד של ששת הילדים מציינים קיבא וחיה; פריידה זלדה עשויה להיות רעיה אחרת או שם נוסף, אך אין לכך הוכחה. כיוון מחקר: JRI גנייבושוב, פטירת רחמיל 1854 מס׳ 40, אך אין עדיין תעודה הקושרת את הנפטר ההוא לקיבא. תעודה 728/1913 מאמתת את חיה כרעייתו ואם מוטל ב־1913; ייתכן שפריידה־זלדה הייתה רעיה אחרת. אין עדיין הוכחה לסדר הנישואין או לזהות משותפת.\n\n26.12.2026: אומת קטלוג הארכיון הממלכתי ברדום (אוסף 58/184/0). קיימים ספרי לידה, נישואין ופטירה של המחוז היהודי גנייבושוב–גרניצה בשנים 1826–1894 ו־1897–1913 וכן נספחי נישואין בחלק מן השנים. ספרי השנים 1853 ו־1854 כוללים מפתחות; האתר החזיר שגיאת זמינות של יחידת הארכיון, ולכן לא נקראו התעודות ולא אומת קשר לרחמיל שנפטר ב־1854. זהו יעד מדויק לבירור, לא תעודת לידה שאותרה.",
-      "The original gives age 69, implying birth circa 1853, consistent with the Kiwa Cymerman born 1853 tag in the Łódź resident-card unit (1916–1921). Six children’s Pages of Testimony name Kiwa and Chaya; Frajda Zelda may be a different spouse or additional name, but neither is proved. Research lead: Gniewoszów 1854 death act 40 for Rachmil; the deceased has not yet been tied to Kiwa. Act 728/1913 confirms Chaja was his wife and Motel's mother in 1913; Frajda Zelda may have been another wife. Marriage sequence or shared identity is unproved.\n\n26 Dec 2026: verified the Radom State Archive catalogue (fonds 58/184/0), retaining birth, marriage and death books for the Gniewoszów–Granica Jewish civil district for 1826–1894 and 1897–1913 plus marriage annexes for selected years. The 1853 and 1854 volumes contain indexes; the archive unit viewer returned a temporary-service error, so the acts were not read and the 1854 Rachmil death has not been connected to Kiwa. This is a precise research target, not a located birth act."
+      "התעודה המקורית קובעת גיל 69, כלומר שנת לידה משוערת 1853, בהתאמה לתג קיבא צימרמן יליד 1853 בכרטיסי התושבים של לודז׳ (1916–1921). דפי העד של ששת הילדים מציינים קיבא וחיה; פריידה זלדה עשויה להיות רעיה אחרת או שם נוסף, אך אין לכך הוכחה. כיוון מחקר: JRI גנייבושוב, פטירת רחמיל 1854 מס׳ 40, אך אין עדיין תעודה הקושרת את הנפטר ההוא לקיבא. תעודה 728/1913 מאמתת את חיה כרעייתו ואם מוטל ב־1913; ייתכן שפריידה־זלדה הייתה רעיה אחרת. אין עדיין הוכחה לסדר הנישואין או לזהות משותפת.\n\n26.12.2026: אומת קטלוג הארכיון הממלכתי ברדום (אוסף 58/184/0). קיימים ספרי לידה, נישואין ופטירה של המחוז היהודי גנייבושוב–גרניצה בשנים 1826–1894 ו־1897–1913 וכן נספחי נישואין בחלק מן השנים. ספרי השנים 1853 ו־1854 כוללים מפתחות; האתר החזיר שגיאת זמינות של יחידת הארכיון, ולכן לא נקראו התעודות ולא אומת קשר לרחמיל שנפטר ב־1854. זהו יעד מדויק לבירור, לא תעודת לידה שאותרה.\n\n28.12.2026: כרטיס מפקד 101 (1916–1921), סריקה שכבר הייתה במדיה Geni, נקרא ומחזק את שם האב רחמיל, ילידות קיבא בגנייבושוב 1853, והשם Liebhaber של חיה. רישום הקבע בכרטיס גרבולין לעומת תעודת הפטירה גנייבושוב; אין להכריע.",
+      "The original gives age 69, implying birth circa 1853, consistent with the Kiwa Cymerman born 1853 tag in the Łódź resident-card unit (1916–1921). Six children’s Pages of Testimony name Kiwa and Chaya; Frajda Zelda may be a different spouse or additional name, but neither is proved. Research lead: Gniewoszów 1854 death act 40 for Rachmil; the deceased has not yet been tied to Kiwa. Act 728/1913 confirms Chaja was his wife and Motel's mother in 1913; Frajda Zelda may have been another wife. Marriage sequence or shared identity is unproved.\n\n26 Dec 2026: verified the Radom State Archive catalogue (fonds 58/184/0), retaining birth, marriage and death books for the Gniewoszów–Granica Jewish civil district for 1826–1894 and 1897–1913 plus marriage annexes for selected years. The 1853 and 1854 volumes contain indexes; the archive unit viewer returned a temporary-service error, so the acts were not read and the 1854 Rachmil death has not been connected to Kiwa. This is a precise research target, not a located birth act.\n\n28 Dec 2026: original census card 101 (1916–1921), already attached in Geni Media, read. It supports Rachmil, Kiwa's birth in Gniewoszów 1853, and Chaja's maiden name Liebhaber. Permanent-registration Garwolin differs from death act's Gniewoszów; unresolved."
     ],
     "links": {
       "Metryki – original death act 1253": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1922cb&kt=1&plik=1251-1254.jpg",
@@ -6536,7 +6547,8 @@ const RECORDS = [
       "WA-YV-Cymerman-Berl",
       "WA-YV-Cymerman-Chana",
       "WA-YV-Cymerman-Mosze1898",
-      "WA-1913-M728"
+      "WA-1913-M728",
+      "WA-1916-1921-R-Kiwa-Cymerman101"
     ],
     "milestones": [
       {
@@ -7618,7 +7630,8 @@ const RECORDS = [
       "WA-1939-A109300-Cymerman",
       "WA-YV-Zajd-Juchweta1986677",
       "WA-YV-Zajd-4671934-household",
-      "WA-1941-D4777-Zajd"
+      "WA-1941-D4777-Zajd",
+      "WA-1916-1921-R-Kiwa-Cymerman101"
     ],
     "researchAssessment": {
       "delay": [
@@ -7712,8 +7725,8 @@ const RECORDS = [
       "JRI index entry 12, Przedbórz, 1881: Mosiek Berek Goldberg married Hana Bankier. His parents are Michal and Ester; hers Szaja and Rywka. The expanded published transcription gives groom age 21 and bride 22, groom's father living and bride's father deceased; Ester’s maiden name is transcribed TANUR? and Rywka's SPEREN? (question marks in the source)."
     ],
     "notes": [
-      "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה. נמצאו שלוש רשומות נישואין של ילדי שייע ורבקה: ליבה 1864, דוד יעקב 1866 ומירלה 1870. אינדקס 99/1850 של הרש אבא בן שייע ורבקה אברמוביץ׳, ואב עמנואל בתעודת 725/1913, מחזקים את ההשערה של קשר בין המשפחות. שם הנעורים של רבקה כאן נותר סותר. עץ Geni תואם לגיל חנה, בעלה וילדיה חיה ושייע; מציג גם את מירלה ומנדל ויגדור כאחות ואח למחצה, בהתאמה. מקור העץ עשוי להיות אותם אינדקסים.\n\nתעודה 246/1921 מזהה בת נוספת, יוכבד גולדברג, מאותם הורים ומאותה עיר.\nקטלוג מרשם בעלי המגורים הקבועים, כרך IV בתים 141–195, מציין Goldberg Frajda ו־Goldberg Moszek Berek באותו בית 175. זה חיזוק נסיבתי למגורים, לא הוכחת הורות כשלעצמה. יחידת תעודת 1881: 48/334/0/-/10, סרט 1713985.\n\n26.12.2026: שלושה מסמכים נפרדים (99/1850, 34/1864 ו־9/1866) מכנים את אם ילדי שייע בנקר רבקה אברמוביץ׳. זהו חיזוק משמעותי לזהות האישה באותם שלושה רישומים, אך שם נעוריה של אם חנה בנישואין 12/1881 עדיין נקרא SPEREN? בתמלול; ייתכן שיבוש או אישה אחרת. נדרשת קריאת תעודות המקור.\n\n26.12.2026: בבית 175 במרשם התושבים מופיעה גם Estera Łaja Goldberg, מועמדת לאסתר אם משה ברק. השם והבית מחזקים את ההשערה אך אינם מזהים אותה בוודאות.",
-      "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified. Three marriage indexes identify children of Szaja and Rywka: Liba (1864), Dawid Jakob (1866), and Mirla (1870). Birth index 99/1850 for Hersz Aba son of Szyia and Rywka Abramowicz, and Emanuel’s father in act 725/1913, strengthen the proposed relationship. Rywka’s maiden name remains conflicting. Geni matches Hana’s age, spouse, Haja and Szyia children, and names Mirla as sister and Mendel Wigdor as half brother; the tree may use the same indexes.\n\nAct 246/1921 identifies an additional daughter, Juchweta Goldberg, of the same parents and birthplace.\nPermanent population register catalog, vol. IV houses 141–195, lists Goldberg Frajda and Goldberg Moszek Berek at house 175. This is circumstantial residence corroboration, not parentage proof. Original 1881 marriage unit 48/334/0/-/10, film 1713985.\n\n26 Dec 2026: Three separate acts (birth 99/1850 and marriages 34/1864, 9/1866) name Szaja Bankier's children’s mother as Rywka Abramowicz. This strongly supports the name across those records, but Hana's mother's maiden name in marriage 12/1881 is still transcribed SPEREN?; possible misreading or another woman. Original images remain necessary.\n\n26 Dec 2026: House 175 also indexes Estera Łaja Goldberg, a candidate for Ester, Mosiek Berek’s mother. Name and house reinforce the hypothesis but do not prove identity."
+      "צירוף שמות שני בני הזוג, שם נעורים ומקום תואם את פרטי הורי פריידה בתעודת 728/1913. שני מקורות תמלול אינם שני מקורות עצמאיים אם נלקחו מאותו פנקס. שמות הנעורים של האימהות מסומנים כספק ואין לקבוע אותם לפני בדיקת מקור. מועמדות לאחיות משה ברק: הינדה טאובה (נישואין 1874 #24) וחנה (לידה 1866 #46 ונישואין 1886 #35), בת מיכאל ואסתר/אסתר לאה. מועמדים בלבד עד בדיקת תעודות. גם רישומי בנקייר בפשדבוז׳ מצביעים על אשכול ילדי שייע ורבקה; אין עדיין תעודת לידה לחנה או זיהוי ודאי של שם נעורי רבקה. נמצאו שלוש רשומות נישואין של ילדי שייע ורבקה: ליבה 1864, דוד יעקב 1866 ומירלה 1870. אינדקס 99/1850 של הרש אבא בן שייע ורבקה אברמוביץ׳, ואב עמנואל בתעודת 725/1913, מחזקים את ההשערה של קשר בין המשפחות. שם הנעורים של רבקה כאן נותר סותר. עץ Geni תואם לגיל חנה, בעלה וילדיה חיה ושייע; מציג גם את מירלה ומנדל ויגדור כאחות ואח למחצה, בהתאמה. מקור העץ עשוי להיות אותם אינדקסים.\n\nתעודה 246/1921 מזהה בת נוספת, יוכבד גולדברג, מאותם הורים ומאותה עיר.\nקטלוג מרשם בעלי המגורים הקבועים, כרך IV בתים 141–195, מציין Goldberg Frajda ו־Goldberg Moszek Berek באותו בית 175. זה חיזוק נסיבתי למגורים, לא הוכחת הורות כשלעצמה. יחידת תעודת 1881: 48/334/0/-/10, סרט 1713985.\n\n26.12.2026: שלושה מסמכים נפרדים (99/1850, 34/1864 ו־9/1866) מכנים את אם ילדי שייע בנקר רבקה אברמוביץ׳. זהו חיזוק משמעותי לזהות האישה באותם שלושה רישומים, אך שם נעוריה של אם חנה בנישואין 12/1881 עדיין נקרא SPEREN? בתמלול; ייתכן שיבוש או אישה אחרת. נדרשת קריאת תעודות המקור.\n\n26.12.2026: בבית 175 במרשם התושבים מופיעה גם Estera Łaja Goldberg, מועמדת לאסתר אם משה ברק. השם והבית מחזקים את ההשערה אך אינם מזהים אותה בוודאות.\n\n04:45: M24/1874 ו־M35/1886 נקראו חזותית בשתי תמציות. הינדה אחות משה כבר ב־Geni עם אותם הורים ובעל; חנה מועמדת לאחות, לא חנה בנקייר. שלוש קריאות שם אם נשמרות. אין לקבוע קרבה למשפחת דבורה ברנר לפי שם.",
+      "The spouses’ names, maiden surname and town match Frajda’s parents in marriage act 728/1913. Two transcriptions of one register are not independent records. Do not establish the uncertain maternal maiden names before reading the original. Candidate sisters of Mosiek Berek: Hinda Tauba (marriage 1874 #24) and Hana (birth 1866 #46, marriage 1886 #35), daughters of Michal and Ester/Ester Laja. Candidates pending original acts. Bankier entries in Przedbórz also show a cluster of Szaja and Rywka's children, but Hana's birth act and Rywka's maiden name remain unverified. Three marriage indexes identify children of Szaja and Rywka: Liba (1864), Dawid Jakob (1866), and Mirla (1870). Birth index 99/1850 for Hersz Aba son of Szyia and Rywka Abramowicz, and Emanuel’s father in act 725/1913, strengthen the proposed relationship. Rywka’s maiden name remains conflicting. Geni matches Hana’s age, spouse, Haja and Szyia children, and names Mirla as sister and Mendel Wigdor as half brother; the tree may use the same indexes.\n\nAct 246/1921 identifies an additional daughter, Juchweta Goldberg, of the same parents and birthplace.\nPermanent population register catalog, vol. IV houses 141–195, lists Goldberg Frajda and Goldberg Moszek Berek at house 175. This is circumstantial residence corroboration, not parentage proof. Original 1881 marriage unit 48/334/0/-/10, film 1713985.\n\n26 Dec 2026: Three separate acts (birth 99/1850 and marriages 34/1864, 9/1866) name Szaja Bankier's children’s mother as Rywka Abramowicz. This strongly supports the name across those records, but Hana's mother's maiden name in marriage 12/1881 is still transcribed SPEREN?; possible misreading or another woman. Original images remain necessary.\n\n26 Dec 2026: House 175 also indexes Estera Łaja Goldberg, a candidate for Ester, Mosiek Berek’s mother. Name and house reinforce the hypothesis but do not prove identity.\n\n04:45: M24/1874 and M35/1886 extracts visually checked. Hinda already in Geni as sister of Mosiek with matching parents/spouse; Hana candidate sister, not Hana Bankier. Maternal variants retained. Brener surname does not establish relation with Dwojra."
     ],
     "links": {
       "JRI-Poland – 1881 marriage index": "https://jri-poland.org/record?id=790693e4-d0f9-4fcb-afd5-3d9c547c042c",
@@ -7743,7 +7756,9 @@ const RECORDS = [
       "WA-1822-M20-Bankier",
       "WA-1823-B3-Bankier",
       "WA-1921-M246",
-      "WA-Przedborz-R179-Bankier"
+      "WA-Przedborz-R179-Bankier",
+      "WA-1874-M24-Gocialk-Goldberg",
+      "WA-1886-M35-Brener-Goldberg"
     ],
     "researchAssessment": {
       "delay": [
@@ -9777,7 +9792,8 @@ const RECORDS = [
       "WA-YV-Orbach-lea883437",
       "WA-YV-Orbach-yeshayahu6407091",
       "WA-YV-Orbach-moshe6407090",
-      "WA-YV-Orbach-sara1375482"
+      "WA-YV-Orbach-sara1375482",
+      "WA-L-Tomaszow-Wald-Orbach-Houses"
     ],
     "links": {
       "Monitor Polski · המקור הדיגיטלי, עמ׳ 4 / original gazette p. 4": "https://eli.gov.pl/api/acts/MP/1947/42/text.pdf#page=4",
@@ -9900,7 +9916,8 @@ const RECORDS = [
     "related": [
       "WA-1947-A19-Orbach",
       "WA-YV-Orbach-Jacob1845890",
-      "WA-YV-Orbach-Malka1845785"
+      "WA-YV-Orbach-Malka1845785",
+      "WA-L-Tomaszow-Wald-Orbach-Houses"
     ],
     "links": {
       "פרסום רשמי · עמ׳ 5 / official notice p. 5": "https://jbc.bj.uj.edu.pl/Content/431116/PDF/NDIGCZAS019313_67785327.pdf#page=5",
@@ -10726,7 +10743,8 @@ const RECORDS = [
       "WA-1921-B2712-Torner",
       "WA-YV-1183018",
       "WA-YV-1183017",
-      "WA-YV-1183016"
+      "WA-YV-1183016",
+      "WA-1919-M887-Torner"
     ],
     "title": [
       "דף עד · שלמה טורנר (יליד 1922)",
@@ -12465,7 +12483,8 @@ const RECORDS = [
       "WA-1913-M725",
       "WA-1913-M728",
       "WA-1920-B3401A-Bankier",
-      "WA-1921-B2581-Bankier"
+      "WA-1921-B2581-Bankier",
+      "WA-YV-Bankier-Szyja-Camp"
     ],
     "researchAssessment": {
       "delay": [
@@ -12547,7 +12566,9 @@ const RECORDS = [
       "WA-1858-D4",
       "WA-1824-B159",
       "WA-1824-D61",
-      "WA-1826-B21"
+      "WA-1826-B21",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1819-A32-Lutomiersk-Banns"
     ],
     "researchAssessment": {
       "delay": [
@@ -12635,7 +12656,9 @@ const RECORDS = [
       "WA-1846-A536-Wagowski",
       "WA-1847-A537-Wagowski",
       "WA-1829-B8-Blumsztajn-Extract",
-      "WA-1824-B159-Wagowski-Extract"
+      "WA-1824-B159-Wagowski-Extract",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1819-A32-Lutomiersk-Banns"
     ],
     "researchAssessment": {
       "delay": [
@@ -12717,7 +12740,9 @@ const RECORDS = [
       "WA-9880-R200",
       "WA-9893-R353",
       "WA-1822-B74",
-      "WA-1824-B159"
+      "WA-1824-B159",
+      "WA-1819-M32-Lutomiersk",
+      "WA-1819-A32-Lutomiersk-Banns"
     ],
     "researchAssessment": {
       "delay": [
@@ -13262,7 +13287,8 @@ const RECORDS = [
       "WA-YV-1183016",
       "WA-1934-A106819-Torner",
       "WA-1924-B973-Torner",
-      "WA-2005-Torner-FamilyDeath"
+      "WA-2005-Torner-FamilyDeath",
+      "WA-1943-A-Jonas-Torner-Legitimation61489"
     ]
   },
   {
@@ -13305,7 +13331,8 @@ const RECORDS = [
       "WA-1919-M887-Torner",
       "WA-1935-P14052-Torner",
       "WA-YV-Turner-Jonas1506332",
-      "WA-YV-Turner-Sara840116"
+      "WA-YV-Turner-Sara840116",
+      "WA-1924-P-TOERNER-directory"
     ],
     "scan": null,
     "signatures": null,
@@ -15163,7 +15190,8 @@ const RECORDS = [
       "WA-1911-M443",
       "WA-YV-LodzGhetto-Laja4655056",
       "WA-YV-Tobiyash-Izchak431644",
-      "WA-1944-T111"
+      "WA-1944-T111",
+      "WA-1941-D-Tobiasz-JOWBR"
     ],
     "transcript": null,
     "signatures": null,
@@ -15295,7 +15323,8 @@ const RECORDS = [
       "WA-YV-LodzGhetto-Icek4655017",
       "WA-YV-LodzGhetto-Laja4655056",
       "WA-1884-B81-Tobiasz",
-      "WA-1884-B82-Tobiasz"
+      "WA-1884-B82-Tobiasz",
+      "WA-1941-D-Tobiasz-JOWBR"
     ],
     "transcript": null,
     "signatures": null,
@@ -19361,7 +19390,10 @@ const RECORDS = [
       "WA-1927-M-Tockus-Munich",
       "WA-YV-Tobiasz-Grete1114770",
       "WA-1919-A-Tobiasch-Bundesarchiv",
-      "WA-1922-A-Tobiasch-Diary"
+      "WA-1922-A-Tobiasch-Diary",
+      "WA-1933-A-Sophie-LMU",
+      "WA-1939-A-Sophie-Doctorate",
+      "WA-1938-39-L-Gostinski-Bolzano"
     ],
     "researchAssessment": {
       "delay": [
@@ -19675,7 +19707,8 @@ const RECORDS = [
     "related": [
       "WA-1927-M-Tockus-Munich",
       "WA-1942-T17-Gostinski",
-      "WA-1943-T19-Tockus"
+      "WA-1943-T19-Tockus",
+      "WA-1940-44-A-Tockus-Belgium693"
     ],
     "researchAssessment": {
       "delay": [
@@ -20664,7 +20697,8 @@ const RECORDS = [
       "WA-YV-1183017",
       "WA-YV-1183016",
       "WA-YV-Turner-Sara840116",
-      "WA-2005-Torner-FamilyDeath"
+      "WA-2005-Torner-FamilyDeath",
+      "WA-1943-A-Jonas-Torner-Legitimation61489"
     ],
     "scan": null,
     "transcript": null,
@@ -21785,8 +21819,8 @@ const RECORDS = [
       "Łódź, 5 March 1925: two adult employees of the religious community, Hersza Cytrynowski and Hersz Benet (tentative readings), both residents of Łódź, appeared before the civil registrar and declared that yesterday at twelve at night Marjem-Masza Poznerson, aged 39, born in Zgierz, permanent resident of Łódź, of the Jewish faith, daughter of Lejba and Róża/Roja (mother’s name tentatively read), spouses Rozenberg, had died in Łódź. She left her widower Szlama Poznerson. After personal verification of the death, the act was read, accepted and signed. Cause of death unstated."
     ],
     "notes": [
-      "תעודת מקור זו מאששת ישירות את נישואין 667/1928 של שלמה וחנה דינה: שם אשתו הראשונה, שם נעוריה רוזנברג, שנת פטירתה ואלמנות שלמה. היא מוסיפה מקום לידה זגייז׳ ושמות הורים. גיל 39 משמעו לידה סביב 1885–1886; אין תאריך לידה מדויק. תאריך הפטירה לפי ״אתמול״ הוא 4 במרץ, אך שעה שתים עשרה בלילה מותירה עמימות לגבי גבול היום. המדווחים הם עובדי הקהילה ולא הבעל; נוכחות ההורים אינה מצוינת. שם אמה נקרא בקירוב Roży/Rojy; דרושה תעודת לידה או נישואין. הפרופיל הקיים של מרים ב־Geni עודכן וצורף מקור עם 12 שיוכים, וכן תועדה אלמנותו של שלמה. הורי מרים תועדו באתר, אך טרם נוספו ב־Geni עד בדיקת כפילויות. ניתן לצפות במקור באמצעות הקישור או לפנות לאביב מצא לצפייה.\n\n27.12.2026 — זוהתה במפתח מרשם התושבים של לודז׳ (1903–1931), יחידה 6208116, בתים 225–228, תחת שמה הכפול Mariem Masze Poznerson. השמות של שלמה, יוסף נפתלי ודבורה מרים מופיעים באותו ספר; אין בכך ראיה למגורים משותפים. נבדק קטלוג זגייז׳: פנקס לידות 1878–1887 (39/1750/0/-/130), ופנקסים שנתיים 1885, 1886, 1887 (121, 123, 125) קיימים, אך אינם נגישים כסריקות מקוונות. יש לבקש עותק וסריקת עמוד המרשם מהארכיון; טרם נמצאה תעודת הלידה. ספרי נישואין זגייז׳ 1908, 1910, 1911, 1913 ו־1913–1922 קיימים ללא סריקות; לא נמצאה רשומת נישואי שלמה הראשונה.",
-      "This original act directly corroborates Szlama and Chana Dina’s marriage 667/1928: first wife’s given and maiden names, year of death, and his widowhood. It newly supplies Zgierz birthplace and both parents. Reported age 39 implies birth circa 1885–86; no precise birth date established. 'Yesterday' means 4 March, but midnight leaves ambiguity at the day boundary. Informants were community employees, not her husband; parents’ presence not stated. Mother’s given name reads approximately Roży/Rojy; confirm with birth or marriage act. Existing Miriam Geni profile updated, source linked to 12 facts, and Szlama’s widowhood documented. Her parents are recorded on the archive site, not yet added to Geni pending duplicate search. Consult the linked original or contact Aviv Matsa for viewing.\n\n27 Dec 2026 — indexed under her full double name Mariem Masze Poznerson in the Łódź permanent residents register (1903–1931), unit 6208116, house numbers 225–228. Szlama, Josef Naftali and Dwojra Mariem are indexed in the same book, not evidence of a single household. Zgierz catalogue confirms births 1878–1887 (39/1750/0/-/130) and annual birth books for 1885, 1886, 1887 (121, 123, 125), not available as online scans. Request the birth act and household-register page from the archive; no birth record yet identified. Zgierz marriage books for 1908, 1910, 1911, 1913 and 1913–1922 exist without online scans; first marriage not located."
+      "תעודת מקור זו מאששת ישירות את נישואין 667/1928 של שלמה וחנה דינה: שם אשתו הראשונה, שם נעוריה רוזנברג, שנת פטירתה ואלמנות שלמה. היא מוסיפה מקום לידה זגייז׳ ושמות הורים. גיל 39 משמעו לידה סביב 1885–1886; אין תאריך לידה מדויק. תאריך הפטירה לפי ״אתמול״ הוא 4 במרץ, אך שעה שתים עשרה בלילה מותירה עמימות לגבי גבול היום. המדווחים הם עובדי הקהילה ולא הבעל; נוכחות ההורים אינה מצוינת. שם אמה נקרא בקירוב Roży/Rojy; דרושה תעודת לידה או נישואין. הפרופיל הקיים של מרים ב־Geni עודכן וצורף מקור עם 12 שיוכים, וכן תועדה אלמנותו של שלמה. הורי מרים תועדו באתר, אך טרם נוספו ב־Geni עד בדיקת כפילויות. ניתן לצפות במקור באמצעות הקישור או לפנות לאביב מצא לצפייה.\n\n27.12.2026 — זוהתה במפתח מרשם התושבים של לודז׳ (1903–1931), יחידה 6208116, בתים 225–228, תחת שמה הכפול Mariem Masze Poznerson. השמות של שלמה, יוסף נפתלי ודבורה מרים מופיעים באותו ספר; אין בכך ראיה למגורים משותפים. נבדק קטלוג זגייז׳: פנקס לידות 1878–1887 (39/1750/0/-/130), ופנקסים שנתיים 1885, 1886, 1887 (121, 123, 125) קיימים, אך אינם נגישים כסריקות מקוונות. יש לבקש עותק וסריקת עמוד המרשם מהארכיון; טרם נמצאה תעודת הלידה. ספרי נישואין זגייז׳ 1908, 1910, 1911, 1913 ו־1913–1922 קיימים ללא סריקות; לא נמצאה רשומת נישואי שלמה הראשונה. קטלוג AP Łódź 39/221/0/3.2.3/10049 כולל Mariem Masze הן תחת Rozenberg והן Poznerson, כיוון למשק בית מקורי. לא נקרא דף ולא שויכו שמות בנים.",
+      "This original act directly corroborates Szlama and Chana Dina’s marriage 667/1928: first wife’s given and maiden names, year of death, and his widowhood. It newly supplies Zgierz birthplace and both parents. Reported age 39 implies birth circa 1885–86; no precise birth date established. 'Yesterday' means 4 March, but midnight leaves ambiguity at the day boundary. Informants were community employees, not her husband; parents’ presence not stated. Mother’s given name reads approximately Roży/Rojy; confirm with birth or marriage act. Existing Miriam Geni profile updated, source linked to 12 facts, and Szlama’s widowhood documented. Her parents are recorded on the archive site, not yet added to Geni pending duplicate search. Consult the linked original or contact Aviv Matsa for viewing.\n\n27 Dec 2026 — indexed under her full double name Mariem Masze Poznerson in the Łódź permanent residents register (1903–1931), unit 6208116, house numbers 225–228. Szlama, Josef Naftali and Dwojra Mariem are indexed in the same book, not evidence of a single household. Zgierz catalogue confirms births 1878–1887 (39/1750/0/-/130) and annual birth books for 1885, 1886, 1887 (121, 123, 125), not available as online scans. Request the birth act and household-register page from the archive; no birth record yet identified. Zgierz marriage books for 1908, 1910, 1911, 1913 and 1913–1922 exist without online scans; first marriage not located. Archive catalogue 39/221/0/3.2.3/10049 tags Mariem Masze under Rozenberg and Poznerson, lead to original household. No page read or son's names assigned."
     ],
     "links": {
       "Metryki · original death act 288, upper right": "https://metryki.genealodzy.pl/index.php?op=pg&id=3860&sy=1925ca&kt=1&plik=286-289.jpg",
@@ -22168,8 +22202,8 @@ const RECORDS = [
     ],
     "transcript": "z zawodu krawieckiego — Cymerman Uszer lat 46, Lublin, Grodzka 30",
     "notes": [
-      "מסמך מנהלי בן הזמן. הכתיב Uszer, הגיל, המקצוע והעיר מתאימים היטב לאוריש שבדף העד 778396 ולמחקרים ההיסטוריים. המחקר של Radzik מציין תאריך לידה 1.7.1888 (במועד הבחירות טרם מלאו לו 46; סטייה קטנה בגיל המדווח) ומינוי ללשכה מ־1936; ההודעה המקורית מעידה על בחירה כבר ב־1934. אי אפשר להסיק אם כיהן ברצף. לצפייה בסריקה הרשמית בקישור.",
-      "Contemporary administrative document. Uszer, age, profession and city closely match Urisz in testimony 778396 and historical studies. Radzik gives 1 July 1888 as DOB (he would have been just under 46 at the election) and a council role from 1936; the original notice evidences election already in 1934. Continuous tenure is not established. See the linked original scan."
+      "מסמך מנהלי בן הזמן. הכתיב Uszer, הגיל, המקצוע והעיר מתאימים היטב לאוריש שבדף העד 778396 ולמחקרים ההיסטוריים. המחקר של Radzik מציין תאריך לידה 1.7.1888 (במועד הבחירות טרם מלאו לו 46; סטייה קטנה בגיל המדווח) ומינוי ללשכה מ־1936; ההודעה המקורית מעידה על בחירה כבר ב־1934. אי אפשר להסיק אם כיהן ברצף. לצפייה בסריקה הרשמית בקישור. תיק גרודזקה 30 מצטט חייט בשם Cymennan U. ב־1928; המחקר Chmielewski 1940 מחזק שם+כתובת. אין להסיק בעלות בבניין.",
+      "Contemporary administrative document. Uszer, age, profession and city closely match Urisz in testimony 778396 and historical studies. Radzik gives 1 July 1888 as DOB (he would have been just under 46 at the election) and a council role from 1936; the original notice evidences election already in 1934. Continuous tenure is not established. See the linked original scan. Grodzka 30 dossier quotes tailor Cymennan U. in 1928; Chmielewski study for 1940 supports name/address. Building ownership not established."
     ],
     "publication": {
       "journal": "Lubelski Dziennik Wojewódzki",
@@ -22184,7 +22218,8 @@ const RECORDS = [
     "related": [
       "WA-YV-Cymerman-Urisz",
       "WA-1940-A-Lublin-Judenrat-Urysz",
-      "WA-1934-Guild-Uszer"
+      "WA-1934-Guild-Uszer",
+      "WA-1928-L-Grodzka30-Urysz"
     ],
     "researchAssessment": {
       "delay": [
@@ -22240,8 +22275,8 @@ const RECORDS = [
     ],
     "transcript": "Urysz Cymerman, urodzony 1 lipca 1888 roku w Garwolinie",
     "notes": [
-      "דף העד 778396 מסר ב־1956 שנת לידה 1888 בגרבולין, מקצוע חייט ומגורים בלובלין, ללא יום לידה. זיהוי חזק מאוד; נדרש תיק המקור כדי לאמת את התאריך המדויק. המחקר מפנה למסמכי המועצה (APL, RŻL), ותיק 35/891/0/1/37 אותר בקטלוג אך הסריקות לא נקראו (גישה חסומה). לפי סקירת הרכב המועצה, ב־31.3.1942 אוריש אינו בין 12 חברי המועצה שנותרו, והחברים שהוצאו ממנה נועדים לגירוש. השערה חזקה בלבד: ייתכן שגורש באפריל 1942; אין רשומת שילוח אישית או תעודת פטירה ואין לקבוע מקום או יום פטירה. רשימת סתיו 1942 של מיידן טטרסקי מוגבלת בהיקפה ואינה מכילה התאמה מדויקת.",
-      "The 1956 testimony 778396 gives 1888, Garwolin, tailor, Lublin, without an exact day. Very strong identification, but the original dossier is required to confirm DOB. The work cites Council records (APL, RŻL); catalogue unit 35/891/0/1/37 located, scans not read (access blocked). In the study’s account of the Council reorganization, Urisz is not among the 12 members remaining on 31 March 1942; removed councillors were marked for deportation. Strong hypothesis only: he may have been deported in April 1942; no individual transport or death record, so no death place or date is assigned. The limited autumn 1942 Majdan Tatarski list does not show an exact match."
+      "דף העד 778396 מסר ב־1956 שנת לידה 1888 בגרבולין, מקצוע חייט ומגורים בלובלין, ללא יום לידה. זיהוי חזק מאוד; נדרש תיק המקור כדי לאמת את התאריך המדויק. המחקר מפנה למסמכי המועצה (APL, RŻL), ותיק 35/891/0/1/37 אותר בקטלוג אך הסריקות לא נקראו (גישה חסומה). לפי סקירת הרכב המועצה, ב־31.3.1942 אוריש אינו בין 12 חברי המועצה שנותרו, והחברים שהוצאו ממנה נועדים לגירוש. השערה חזקה בלבד: ייתכן שגורש באפריל 1942; אין רשומת שילוח אישית או תעודת פטירה ואין לקבוע מקום או יום פטירה. רשימת סתיו 1942 של מיידן טטרסקי מוגבלת בהיקפה ואינה מכילה התאמה מדויקת. מחקר Chmielewski (2012), עמ׳181 הערה17, מונה במפורש Cymerman Urysz (zam. Grodzka 30) בינואר 1940; כתובת תואמת 1934. הפניות APL RŻL יחידות 1,3,7,8,36,172,183; מסמכים עצמם לא נקראו.",
+      "The 1956 testimony 778396 gives 1888, Garwolin, tailor, Lublin, without an exact day. Very strong identification, but the original dossier is required to confirm DOB. The work cites Council records (APL, RŻL); catalogue unit 35/891/0/1/37 located, scans not read (access blocked). In the study’s account of the Council reorganization, Urisz is not among the 12 members remaining on 31 March 1942; removed councillors were marked for deportation. Strong hypothesis only: he may have been deported in April 1942; no individual transport or death record, so no death place or date is assigned. The limited autumn 1942 Majdan Tatarski list does not show an exact match. Chmielewski (2012), p181 n17, explicitly lists Cymerman Urysz (zam. Grodzka 30) in Jan 1940, matching 1934. Refers APL RŻL units 1,3,7,8,36,172,183; originals not read."
     ],
     "links": {
       "Radzik · PDF p.47": "https://biblioteka.teatrnn.pl/Content/8868/Lubelska_dzielnica_zamknieta.pdf#page=47",
@@ -22253,7 +22288,8 @@ const RECORDS = [
     "related": [
       "WA-YV-Cymerman-Urisz",
       "WA-1934-P130-Urysz",
-      "WA-1934-Guild-Uszer"
+      "WA-1934-Guild-Uszer",
+      "WA-1928-L-Grodzka30-Urysz"
     ],
     "milestones": [
       {
@@ -22461,8 +22497,8 @@ const RECORDS = [
     ],
     "transcript": "23. Jakob Tobiasch, 2 1/2 J.",
     "notes": [
-      "השערה חזקה: ספר הזיכרון במינכן מזכיר יעקב דוד טוביאש (יליד 14.7.1892 לודז׳) שהתגורר במינכן עד 1919 ונידון שוב בשנים 1925 ו־1935; מפתח יומני מיהזם מזהה יעקב טוביאש יליד 1892 שנידון ב־26.6.1919 לשנתיים וחצי. ההתאמה בשם, שנת לידה, מקום, תקופה והליך פוליטי מחזקת את השיוך. התצלום לא מציין הורים, ועדיין לא אותר תיק המכיל גם פרטי הורים. אין לבלבל עם יעקב טוביאש העד בתעודות משנות ה־1830. התצלום נשאר אצל הארכיון.",
-      "Strong hypothesis: Munich's memorial lists Jakob David Tobiasch (born 14 July 1892, Łódź), resident in Munich until 1919, later sentenced in 1925 and 1935; the Mühsam register gives Jakob Tobiasch born 1892 and a two-and-a-half-year sentence on 26 June 1919. Name, birth year, location, period and political proceedings support a close match. The photograph does not name parents; no archive file linking them directly has been examined. Distinct from the 1830s witness Jakob Tobiasz. Image remains at the archive."
+      "השערה חזקה: ספר הזיכרון במינכן מזכיר יעקב דוד טוביאש (יליד 14.7.1892 לודז׳) שהתגורר במינכן עד 1919 ונידון שוב בשנים 1925 ו־1935; מפתח יומני מיהזם מזהה יעקב טוביאש יליד 1892 שנידון ב־26.6.1919 לשנתיים וחצי. ההתאמה בשם, שנת לידה, מקום, תקופה והליך פוליטי מחזקת את השיוך. התצלום לא מציין הורים, ועדיין לא אותר תיק המכיל גם פרטי הורים. אין לבלבל עם יעקב טוביאש העד בתעודות משנות ה־1830. התצלום נשאר אצל הארכיון. Hoser 2005 עמ׳169/PDF23 מפנה לעדות Tobiasch 20.5.1919, StAMü Staatsanwaltschaften2241, ומציין מוצאו לודז׳. תיק מקור טרם נקרא; הורים לא ידועים. רשימה 1927 התגלתה ונקראה, עם תאריך לידה חלופי וילד אלמוני.",
+      "Strong hypothesis: Munich's memorial lists Jakob David Tobiasch (born 14 July 1892, Łódź), resident in Munich until 1919, later sentenced in 1925 and 1935; the Mühsam register gives Jakob Tobiasch born 1892 and a two-and-a-half-year sentence on 26 June 1919. Name, birth year, location, period and political proceedings support a close match. The photograph does not name parents; no archive file linking them directly has been examined. Distinct from the 1830s witness Jakob Tobiasz. Image remains at the archive. Hoser 2005 p169/PDF23 cites Tobiasch testimony 20 May 1919, StAMü Staatsanwaltschaften2241, gives Łódź origin. Original file unread, parents unknown. 1927 list located/read with conflicting DOB and unnamed child."
     ],
     "links": {
       "Bundesarchiv · photograph & caption, BildY 1-470-1222": "https://www.bild.bundesarchiv.de/dba/de/search/?query=118623230",
@@ -22471,7 +22507,8 @@ const RECORDS = [
     },
     "related": [
       "WA-1907-M-Gostinski-Munich",
-      "WA-1922-A-Tobiasch-Diary"
+      "WA-1922-A-Tobiasch-Diary",
+      "WA-1927-L-Tobiasch-Prisoners81"
     ],
     "researchAssessment": {
       "delay": [
@@ -22519,8 +22556,8 @@ const RECORDS = [
     ],
     "transcript": "Zugleich mit ihm ist Tobiasch entlassen",
     "notes": [
-      "עדות בת הזמן של כותב היומן שהיה אסיר במקום, אבל לא ידוע אם נכח ברגע השחרור או ראה את צו ההרחקה. שנת הלידה, שם המשפחה ומקום/תקופת הפעילות הפוליטית תואמים לספר הזיכרון במינכן ולכיתוב התצלום הארכיוני. אין ביומן שמות הורים; השיוך לאחיה של אידה נשאר השערה חזקה. אין לקבוע מסלול גירוש, תאריך פטירה, או פרטי ההליך שלא הוכחו.",
-      "Contemporary account by a prisoner at the same location; unknown if he personally witnessed the release or saw an expulsion order. Name, birth year, time and place align with the Munich memorial and archival photograph caption. Parents are not named; match to Ida’s brother remains a strong hypothesis. Do not infer a precise expulsion route, death or unverified court details."
+      "עדות בת הזמן של כותב היומן שהיה אסיר במקום, אבל לא ידוע אם נכח ברגע השחרור או ראה את צו ההרחקה. שנת הלידה, שם המשפחה ומקום/תקופת הפעילות הפוליטית תואמים לספר הזיכרון במינכן ולכיתוב התצלום הארכיוני. אין ביומן שמות הורים; השיוך לאחיה של אידה נשאר השערה חזקה. אין לקבוע מסלול גירוש, תאריך פטירה, או פרטי ההליך שלא הוכחו. רשימה מקורית 1927 מזהה יעקב טוביאש ממינכן, יליד7.8.1892, ילד ללא שם. סתירה לתאריך 14.7.1892; נדרש תיק מקור. לא ליצור פרופיל לילד.",
+      "Contemporary account by a prisoner at the same location; unknown if he personally witnessed the release or saw an expulsion order. Name, birth year, time and place align with the Munich memorial and archival photograph caption. Parents are not named; match to Ida’s brother remains a strong hypothesis. Do not infer a precise expulsion route, death or unverified court details. Original 1927 list names Jakob Tobiasch from Munich born 7 Aug1892, unnamed child; conflicts with 14 Jul1892; original court file needed. No child profile."
     ],
     "links": {
       "Mühsam · original facsimile viewer 3 Jan 1922": "https://www.muehsam-tagebuch.de/tb/hs.php?id=29&date=1922-01-03",
@@ -22530,7 +22567,8 @@ const RECORDS = [
     },
     "related": [
       "WA-1907-M-Gostinski-Munich",
-      "WA-1919-A-Tobiasch-Bundesarchiv"
+      "WA-1919-A-Tobiasch-Bundesarchiv",
+      "WA-1927-L-Tobiasch-Prisoners81"
     ],
     "researchAssessment": {
       "delay": [
@@ -22540,6 +22578,2349 @@ const RECORDS = [
       "evidence": [
         "יומן אישי ממקור ראשון על סביבת הכלא; דיווח על צו ההרחקה מסויג במפורש. התאמת מפתח היומן ותצלום המקור חזקה. פרטי ההורות נמסרו במקור עירוני מאוחר בלבד; קשר משפחתי משוער.",
         "Firsthand diary of prison context; the deportation-order account is expressly qualified. Register plus archive photo align strongly. Parentage comes solely from a later municipal source; family link provisional."
+      ]
+    }
+  },
+  {
+    "id": "WA-1819-M32-Lutomiersk",
+    "title": [
+      "יעקב ודובריש וגובסקי · נישואין בלוטומיירסק, 1819",
+      "Jakub and Dobrysz Wagowski · marriage in Lutomiersk, 1819"
+    ],
+    "type": "M",
+    "kind": "excerpt",
+    "number": "32",
+    "event": "1819-11-10",
+    "written": "1819-11-10",
+    "people": [
+      {
+        "person": "j",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "d",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "z",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "cy",
+        "role": "mGroom",
+        "probable": true
+      },
+      {
+        "person": "abram-leyzer-dobrysz",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "raya-leyzer-dobrysz",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "j",
+          "d"
+        ],
+        "children": [],
+        "probable": false
+      },
+      {
+        "pair": [
+          "z",
+          "cy"
+        ],
+        "children": [
+          "j"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "abram-leyzer-dobrysz",
+          "raya-leyzer-dobrysz"
+        ],
+        "children": [
+          "d"
+        ],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wagowski",
+      "Leyzer",
+      "Jakubowicz"
+    ],
+    "places": [
+      "Lutomiersk",
+      "Łódź"
+    ],
+    "scan": null,
+    "signatures": "Abram Leyzer; Lipman Moses; Eliasz Boruch; Berek B[?]; Wolf Abramowicz; registrar (some readings uncertain); Hebrew-script signatures alongside Latin names.",
+    "transcript": "Jakub Zelkowicz Kawaler, Mayster Professyi Krawieckiey, lat Dwadziescia trzy … Zelika i Cyrle Jakubowiczow, Rodziców już nieżyjących Syn … Abrama i Ray[y?] Leyzerow, Córka.",
+    "source": "Archiwum Państwowe w Łodzi · Lutomiersk mixed civil registers, 1546d, unit 1819b M-1819, act 32, pp.57–58, scans 33–34/42 · PTG/Skanoteka original images visually examined 28 Dec 2026 by two researchers",
+    "text": [
+      "ב־10.11.1819 בלוטומיירסק, בפני פקיד המעמד האזרחי של הגמינה, הופיע יעקב זלקוביץ׳ (Jakub Zelkowicz), יהודי רווק בן 23, חייט אומן תושב לודז׳; גילו לפי אישור הכרת גיל. הוא בן זליק וצירלה יעקובוביץ׳ (Zelika i Cyrle Jakubowiczow), שהמסמך מתאר את שניהם כהורים שכבר אינם חיים. הופיעה גם דובריש לייזרובנה (Dobrysz Leyzerowna), יהודייה רווקה בת 26, בת אברם וריה/רייזה לבית לייזר (קריאת שם האם מסויגת); שני הוריה היו נוכחים עמה, והיא גרה בביתם. לפי ההכרזות התגוררה בלוטומיירסק. ההכרזות פורסמו ב־31.10 וב־7.11 בצהריים ללא התנגדות. בני הזוג הסכימו לנישואין בנפרד, ופקיד המעמד האזרחי הכריז שהם נשואים. בין העדים תושבי לוטומיירסק: ליפמן משה 52, אליאש ברוך 48, ברק [שם משפחה לא בטוח] 32, וולף אברמוביץ׳ 26. ניכרות חתימות בכתב לטיני ובעברית, לרבות Abram Leyzer; לא כל שיוכי החתימות אומתו.",
+      "On 10 November 1819 in Lutomiersk, before the commune civil registrar, appeared the Jewish bachelor Jakub Zelkowicz, 23, master tailor residing in Łódź, age supported by an act of notoriety. He was the son of Zelik and Cyrla Jakubowiczow, described in the act as parents already deceased. Jewish unmarried Dobrysz Leyzerowna, 26, appeared as the daughter of Abram and Raya/Rayza Leyzer (maternal name tentatively read), accompanied by both parents, with whom she lived. The banns identify her residence as Lutomiersk. Banns 31 Oct and 7 Nov at noon drew no objection. Both separately consented and the registrar declared the marriage. Among Lutomiersk witnesses were Lipman Moses, 52; Eliasz Boruch, 48; Berek [surname uncertain], 32; and Wolf Abramowicz, 26. Latin and Hebrew-script signatures appear, including Abram Leyzer; not every signature-to-person attribution is verified."
+    ],
+    "notes": [
+      "התאמת שם פרטי ופטרונים (זלקוביץ׳), שם הכלה, מקצוע החייט, העיר ושמות שלושה הורים שכבר ידועים ממסמכים אחרים הופכת את זיהוי בני הזוג לחזק מאוד. גיל יעקב 23 מתיישב עם לידה סביב 1796, בדומה לגילו 29–30 ב־1824, ופחות עם 1786 במרשם המאוחר. גיל דובריש 26 מצביע על סביב 1793, לעומת סביב 1795–1798 במקורות מאוחרים. אין לקבוע שנת לידה מדויקת מאישורי גיל. סתירה מהותית: התעודה מ־1819 אומרת שהורי החתן אינם בחיים, בעוד יעקב עצמו דיווח ב־1839 על פטירת אמו צירלה. אין לקבוע שצירלה נפטרה לפני 1819, לשנות את תאריך פטירתה או להמציא אם נוספת. אין להוכיח סבים מהכינויים Jakubowiczow/Leyzerow. תעודה סמוכה 31 מתעדת נישואין יהודיים של שמול לבקוביץ׳ והינדה יעקובוביצ׳ובנה באותו יום; שעת הטקס וקשר משפחתי אינם ידועים. Geni: בדקנו במקורות ובמדיה של יעקב ודובריש; תעודה זו לא צורפה. אב הכלה אברם קיים בעץ; האם אינה רשומה שם.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Very strong match based on given name and patronymic, bride, tailor occupation, location, and three parental names independently reflected in later records. Groom age 23 suggests c1796, consistent with ages 29–30 in 1824 and unlike 1786 in the later register. Bride's age suggests c1793 vs c1795–1798 in later sources. Ages rely on age affidavits, not birth acts. Major contradiction: in 1819 the groom’s parents are said to be deceased, yet Jakub personally reported his mother Cyrla's death in 1839. Do not assert a pre-1819 death date, change the existing death date, or invent another mother. The bynames Jakubowiczow/Leyzerow do not prove grandparents. Adjacent act 31 records another Jewish civil marriage of Szmul Lewkowicz and Hinde Jakubowiczowna on the same date; hour and family relation are not known. Geni Sources and Media for both spouses checked; this act was not attached. Bride's father Abram exists in the tree, her mother is absent.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Skanoteka · act 32 start p.57": "https://metryki.genealodzy.pl/index.php?op=pg&id=535&sy=1819b&kt=1&plik=k56-57.jpg",
+      "Skanoteka · act 32 continuation p.58": "https://metryki.genealodzy.pl/index.php?op=pg&id=535&sy=1819b&kt=1&plik=k58-59.jpg",
+      "Skanoteka · Lutomiersk marriages 1819": "https://metryki.genealodzy.pl/id535-sy1819b"
+    },
+    "related": [
+      "WA-1819-A32-Lutomiersk-Banns",
+      "WA-9880-R200",
+      "WA-9893-R353",
+      "WA-1822-B74",
+      "WA-1824-B159",
+      "WA-1839-D6"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "יום הנישואין האזרחיים ויום הרישום זהים, 10.11.1819; המרווח אפס ימים. החתן, הכלה והורי הכלה התייצבו. שעה מדויקת ויום טקס דתי נוסף אינם מצוינים.",
+        "Civil marriage and registration were on 10 November 1819, zero days apart. Groom, bride and bride's parents appeared. Exact time and additional religious ceremony date not given."
+      ],
+      "evidence": [
+        "רישום מקורי בן הזמן, שנקרא פעמיים. ההכרזות מאותו הליך אינן ראיה עצמאית לחלוטין; רישומי לידת הילדים ושמות הורים במרשם מחזקים את הזיהוי בנפרד. סתירה ישירה בתאריך פטירה של צירלה מול 1839 מחייבת בירור. שמות הוריה של דובריש מתועדים, קריאת שם האם אינה ודאית לחלוטין.",
+        "Contemporary original read twice. Banns are from the same proceeding, not wholly independent. Children's birth acts and parental names in the later population register corroborate identity separately. Direct conflict concerning Cyrla's death versus 1839 requires resolution. Dobrysz's parents are recorded; mother's given-name reading is not wholly certain."
+      ]
+    }
+  },
+  {
+    "id": "WA-1819-A32-Lutomiersk-Banns",
+    "title": [
+      "יעקב ודובריש · הכרזות נישואין, לוטומיירסק 1819",
+      "Jakub and Dobrysz · marriage banns, Lutomiersk 1819"
+    ],
+    "type": "A",
+    "kind": "excerpt",
+    "number": "32",
+    "event": "1819-10-31",
+    "written": "1819-11-07",
+    "years": [
+      "1819"
+    ],
+    "people": [
+      {
+        "person": "j",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "d",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "z",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "cy",
+        "role": "mGroom",
+        "probable": true
+      },
+      {
+        "person": "abram-leyzer-dobrysz",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "raya-leyzer-dobrysz",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Wagowski",
+      "Leyzer",
+      "Jakubowicz"
+    ],
+    "places": [
+      "Lutomiersk",
+      "Łódź"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "w Mieście Lutomiersku przy Rodzicach dotąd zostającą",
+    "source": "AP Łódź · Lutomiersk mixed civil registers 1546d, unit 1819b, banns 32 pp.52–54; PTG/Skanoteka, images reviewed 28 Dec 2026",
+    "text": [
+      "הכרזת הנישואין הראשונה נערכה ביום ראשון 31.10.1819 בצהריים, והשנייה ב־7.11 בצהריים. נרשמו יעקב זלקוביץ׳, רווק בן 23, חייט אומן תושב לודז׳, בן זליק וצירלה יעקובוביץ׳ שנרשמו כנפטרים; ודובריש לייזרובנה רווקה בת 26, בת אברם וריה לייזר, שעד אז גרה עם הוריה בלוטומיירסק.",
+      "The first marriage bann was proclaimed Sunday, 31 October 1819, at noon; the second on 7 November at noon. It names unmarried master tailor Jakub Zelkowicz, 23, resident of Łódź, son of Zelik and Cyrla Jakubowiczow described as deceased; and unmarried Dobrysz Leyzerowna, 26, daughter of Abram and Raya Leyzer, who lived with her parents in Lutomiersk."
+    ],
+    "notes": [
+      "רישום נפרד של ההכרזות, מאותו הליך ומקור מידע של תעודת 32, אינו ראיה עצמאית לחלוטין. מחזק את מגורי דובריש עם הוריה בלוטומיירסק. לשמות ההורים ולסתירת פטירת צירלה ראו את תעודת הנישואין ואת תעודת 1839.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Separate entry from same marriage proceeding, not wholly independent. Confirms Dobrysz living with her parents in Lutomiersk. For parental names and conflict concerning Cyrla's death see marriage act and 1839 death.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "First bann, pp.52–53": "https://metryki.genealodzy.pl/index.php?op=pg&id=535&sy=1819b&kt=1&plik=k52-53.jpg",
+      "Second bann, p.54": "https://metryki.genealodzy.pl/index.php?op=pg&id=535&sy=1819b&kt=1&plik=k54-55.jpg"
+    },
+    "related": [
+      "WA-1819-M32-Lutomiersk",
+      "WA-1839-D6"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "ראשונה 31.10, שנייה 7.11, נישואין 10.11 – 10 ימים ו־3 ימים לפני הנישואין. רישום הכרזות בן הזמן; מועד מסירת נתוני הגילים אינו ידוע.",
+        "First 31 Oct, second 7 Nov, marriage 10 Nov, 10 and 3 days prior respectively. Contemporary entry; initial provision of ages unknown."
+      ],
+      "evidence": [
+        "אותו הליך אזרחי כמו תעודת הנישואין, אותו זוג ומידע משפחתי; מקור נוסף בתוך שרשרת אחת. אין להסיק תאריך לידה או פטירה ודאי.",
+        "Same civil proceeding, spouses and family statements as marriage record; another entry in a single information chain. No exact birth or death date inferred."
+      ]
+    }
+  },
+  {
+    "id": "WA-1821-L-Zolkiewicz-Tailor",
+    "title": [
+      "יעקב זולקייביץ׳ · חייט יהודי בלודז׳ 1821–1822",
+      "Jakub Zołkiewicz · Jewish tailor in Łódź, 1821–1822"
+    ],
+    "type": "L",
+    "kind": "book",
+    "event": "1821",
+    "written": "1998",
+    "people": [
+      {
+        "person": "j",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Wiesław Puś, Żydzi w Łodzi w latach zaborów 1793–1914 (1998), printed p.69/PDF p.78, section Rzemiosło; note 56 citing Aron Alperin pp.8–9, 28–32; page visually checked 28 Dec 2026",
+    "text": [
+      "ההיסטוריון מציין כי לפי נתוני 1821–1822, מתוך 58 משפחות יהודיות בלודז׳, תשע עסקו בחייטות, ובהן יעקב זולקייביץ׳ (Jakub Zołkiewicz).",
+      "The historian reports that according to 1821–1822 data, nine of Łódź's 58 Jewish families made their living from tailoring, including Jakub Zołkiewicz."
+    ],
+    "notes": [
+      "השם הפטרונימי, המקצוע, העיר והתקופה מתיישבים היטב עם יעקב זלקוביץ׳ בתעודת נישואין 32/1819. הזיהוי סביר מאוד, אך אין בשורה עצמה הורים או שם משפחה Wagowski. המחבר מפנה ל־Alperin, ולכן שני הספרים אינם מקורות עצמאיים של אותו המפקד. יחידת 39/221/0/2.1/374 (רשימות משפחות יהודיות 1809–1822) אותרה בקטלוג עם 110 סריקות; לא נקראה בשל חסימת גישה. רשימת דצמבר 1821 הקשורה לשמות משפחה קבועים עשויה לברר מתי אומץ Wagowski; זו השערת עבודה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Patronymic, profession, place and period closely fit Jakub Zelkowicz of marriage act 32/1819. Very likely identification, but the line does not give parents or surname Wagowski. Puś cites Alperin, so the two books are not independent evidence of the same census. Archival unit 39/221/0/2.1/374, 110 scans, Jewish family lists 1809–1822, was located in catalogue but access blocked. December 1821 list of fixed surnames may resolve adoption of Wagowski, currently a research hypothesis.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Puś · printed p.69 (PDF p.78)": "https://upload.wikimedia.org/wikipedia/commons/5/52/%C5%BBydzi_w_%C5%81odzi_w_latach_zabor%C3%B3w_1793-1914.pdf#page=78",
+      "AP Łódź · unit 374 (catalogue)": "https://www.szukajwarchiwach.gov.pl/pl/jednostka/-/jednostka/9928085",
+      "Alperin · volume catalogue": "https://bc.wbp.lodz.pl/dlibra/publication/77071/edition/73555?language=en"
+    },
+    "related": [
+      "WA-1819-M32-Lutomiersk",
+      "WA-9880-R200",
+      "WA-book-L207"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "פורסם 1998, כ־176–177 שנים אחרי נתוני 1821–22. תאריך המפקד המדויק ברשומה המלאה לא נקרא, נוכחות אינה ידועה.",
+        "Published 1998, about 176–177 years after 1821–22 data. Exact census entry date not read; presence unknown."
+      ],
+      "evidence": [
+        "מקור משני מבוסס רשימת תושבים; הזיהוי חזק אך לא מוכח בלי המקור. תעודת 1819 היא ראיה עצמאית מוקדמת.",
+        "Secondary source based on resident list; strong identity candidate but not proved without the original. 1819 marriage act independent."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "9 krawiectwem (... Jakub Zołkiewicz ...)",
+    "relations": [],
+    "number": "69",
+    "years": [
+      "1821",
+      "1822"
+    ]
+  },
+  {
+    "id": "WA-1931-P-Tobiasch-Wedding",
+    "title": [
+      "פנחס טוביאש ורעייתו · מודעת תודה לנישואין (מועמד)",
+      "Pinkus Tobiasch and wife · wedding thanks notice (probable match)"
+    ],
+    "type": "P",
+    "kind": "press",
+    "event": null,
+    "written": "1931-01-23",
+    "people": [
+      {
+        "person": "tobiasz-pinkus-paul-1893",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Tobiasz"
+    ],
+    "places": [
+      "Munich"
+    ],
+    "source": "Das Jüdische Echo, Munich, no.4, 23 Jan 1931, printed p.63/PDF p.15, bottom left; original page visually checked 28 Dec 2026",
+    "text": [
+      "פנחס טוביאש ורעייתו הודו לחבריהם ולמכריהם על תשומת הלב לרגל חתונתם, וחתמו בשמות Pinkus Tobiasch und Frau.",
+      "Pinkus Tobiasch and his wife thanked friends and acquaintances for their kindness on the occasion of their wedding, signed Pinkus Tobiasch und Frau."
+    ],
+    "notes": [
+      "זיהוי סביר מאוד עם פנחס פאול טוביאש יליד 1893, לפי השם הנדיר והקשר למינכן בספר הזיכרון; אין שם רעיה, הורים, גיל או תאריך חתונה במודעה. אין לקבוע נישואין ביום הפרסום. שתי מודעות עסקיות של P. Tobiasch במינכן (1919 ו־1936) הן כיוון נוסף בלבד, ללא זיהוי שם פרטי מלא. אין לקבוע את מקצועו של פנחס על בסיסן. קישור בלבד לסריקות. מודעות P. Tobiasch 1921 במינכן, מלאכת צבע, Aventinstraße8, טלפון22192 זהה ל־1919 Rumfordstraße28. המשכיות עסק סבירה, זיהוי פנחס לא מוכח; אין לקבוע מקצוע לפרופיל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Very likely match to Pinkus Paul Tobiasch born 1893, based on rare full name and Munich context in the municipal memorial; wife’s name, parents, age and wedding date absent. Do not assign publication date as wedding date. Two Munich advertisements of P. Tobiasch (1919, 1936) are leads only, lacking full given name. His profession remains unproved. Link to scans only. 1921 ads P. Tobiasch, Munich painting business, Aventinstraße8, phone22192 identical to 1919 Rumfordstraße28. Likely business continuity, Pinkus identity unproved; do not set occupation.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Frankfurt University Library · original p.63": "https://sammlungen.ub.uni-frankfurt.de/cm/download/pdf/9176156#page=15",
+      "Munich memorial 3962": "https://gedenkbuch.muenchen.de/index.php?id=gedenkbuch_link&gid=3962",
+      "1919 initials only · p.221": "https://sammlungen.ub.uni-frankfurt.de/cm/download/pdf/9139997#page=13",
+      "1936 initials only · p.323": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/2728064.pdf#page=14",
+      "1921 ad issue10 p132": "https://sammlungen.ub.uni-frankfurt.de/cm/download/pdf/9103024#page=134"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "פורסם 23.1.1931 לאחר החתונה; מועד החתונה והפרש אינם ידועים.",
+        "Published 23 Jan 1931 after the wedding; exact date and interval unknown."
+      ],
+      "evidence": [
+        "מקור בן הזמן שנחתם בשם בני הזוג. הזיהוי עם אחיה של אידה בעל תמיכה חזקה אך לא הוכח בפרטים נוספים. אין ליצור פרופיל כלה אנונימית.",
+        "Contemporary notice signed under the couple’s name. Match to Ida's brother strongly plausible, unproved by additional identifiers. No unnamed spouse profile created."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "PINKUS TOBIASCH und FRAU",
+    "relations": [],
+    "number": "",
+    "publication": {
+      "journal": "Das Jüdische Echo",
+      "issue": "4",
+      "page": "63 (PDF 15)",
+      "date": "1931-01-23"
+    }
+  },
+  {
+    "id": "WA-1933-A-Sophie-LMU",
+    "title": [
+      "סופי גוסטינסקי · רשימת תלמידי הרפואה באוניברסיטת מינכן",
+      "Sophie Gostinski · LMU medical student directory"
+    ],
+    "type": "A",
+    "kind": "ocr",
+    "event": "1933",
+    "written": "1933",
+    "people": [
+      {
+        "person": "gostinski-sophie",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Gostinski",
+      "Tobiasz"
+    ],
+    "places": [
+      "Munich"
+    ],
+    "source": "Ludwig-Maximilians-Universität Munich, official student directory, summer semester 1933, PDF p.104; text read 28 Dec 2026 (image not visually inspected)",
+    "text": [
+      "רשימת הסטודנטים הרשמית של אוניברסיטת מינכן לקיץ 1933 מציינת את סופי גוסטינסקי בפקולטה לרפואה (M.) בכתובת Pettenkoferstr. 10 a/1.",
+      "The official Munich university student directory, summer 1933, lists Sophie Gostinski in medicine (M.) at Pettenkoferstr. 10 a/1."
+    ],
+    "notes": [
+      "הכתובת תואמת בדיוק לכתובת הוריה אידה ושלמה מאז 15.9.1932 לפי רשומת מינכן. ברשימת 1935 מופיעה אותה כתובת; OCR של שם המשפחה עשוי להיות שגוי, אין להוסיף כתיב מפוקפק. מקור מוסדי בלתי תלוי ברשומת הזיכרון, סביר מאוד שזהו התיעוד המקורי של לימודיה. אין פרטים על קבלה ללימודים או תאריך סיום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Address exactly matches parents Ida and Samuel's residence from 15 Sep 1932 in Munich memorial. 1935 directory gives the same address with possible OCR surname error; no uncertain spelling added. Independent institutional record, very strong identification of her studies. Admission and graduation dates not stated.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "LMU · 1933 directory PDF p.104": "https://epub.ub.uni-muenchen.de/9711/1/pvz_lmu_1933_sose.pdf#page=104",
+      "LMU · 1935 directory PDF p.15": "https://epub.ub.uni-muenchen.de/9715/1/pvz_lmu_1935_sose.pdf#page=15",
+      "Munich memorial 3962": "https://gedenkbuch.muenchen.de/index.php?id=gedenkbuch_link&gid=3962"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1939-A-Sophie-Doctorate"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "רשימת סמסטר קיץ 1933; תאריך איסוף ונוכחות בעת הרישום לא ידועים.",
+        "Summer 1933 directory; collection date and attendance unknown."
+      ],
+      "evidence": [
+        "טקסט מקור מוסדי בן הזמן, לא בדיקה חזותית של התמונה. שם וכתובת מדויקת מחזקים זהות מול רשומה מאוחרת, בלי להניח שסיימה לימודים ב־1933.",
+        "Contemporary institutional text, not visual scan review. Name and exact address strongly corroborate identity; no inferred graduation in 1933."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "Gostinski Sophie, M., Pettenkoferstr. 10 a/1.",
+    "relations": [],
+    "number": "PDF 104"
+  },
+  {
+    "id": "WA-1939-A-Sophie-Doctorate",
+    "title": [
+      "סופי קראוטהמר לבית גוסטינסקי · דוקטורט ברפואה 1939",
+      "Sophie Krauthamer née Gostinski · medical doctorate, 1939"
+    ],
+    "type": "A",
+    "kind": "index",
+    "event": "1939",
+    "written": "1979",
+    "people": [
+      {
+        "person": "gostinski-sophie",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Gostinski",
+      "Krauthamer"
+    ],
+    "places": [
+      "Munich"
+    ],
+    "source": "LMU Munich, Doktoren und Dissertationen, vol.9 alphabetical register (1979), p.224 PDF; text examined 28 Dec 2026",
+    "text": [
+      "מפתח הדוקטורנטים של אוניברסיטת מינכן מונה את סופי קראוטהמר לבית גוסטינסקי ברפואה בשנת 1939.",
+      "The University of Munich doctoral index lists Sophie Krauthamer née Gostinski under medicine, 1939."
+    ],
+    "notes": [
+      "זהו מקור מוסדי מאוחר, עצמאי מספר הזיכרון; השם לפני ואחרי נישואין ורישום לימודיה במינכן מחזקים מאוד את הזיהוי. הכרך המפורט על דיסרטציות ברפואה 1916–1945 אותר אך לא נקרא. אין שם בעל, כותרת עבודה או יום ההסמכה באינדקס. מקור NLI עם שם דומה Trauthammer ושנת 1914 סותרת נותר כיוון פרטי, ללא שיוך.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Later institutional index independent of memorial; matching maiden and married names and Munich medical enrollment strongly support identity. Detailed medical dissertation volume for 1916–1945 located but not read. No husband's name, thesis title or exact degree date in the index. NLI metadata with variant Trauthammer and conflicting 1914 birth year remains an unassigned private lead.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "LMU doctoral register p.224": "https://epub.ub.uni-muenchen.de/2044/6/Doktoren_und_Dissertationen_ubm_9.pdf#page=224",
+      "LMU detailed catalogue of medicine 1916–1945": "https://epub.ub.uni-muenchen.de/2038/"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1933-A-Sophie-LMU"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "המפתח פורסם ב־1979, כ־40 שנים אחרי 1939; אין תאריך דיווח מקורי.",
+        "Index published 1979, about 40 years after 1939; original reporting date unknown."
+      ],
+      "evidence": [
+        "אינדקס מוסדי המחזק השכלה, שנת דוקטורט ושם נעורים; אין להסיק מידע משפחתי נוסף.",
+        "Institutional index corroborates education, degree year and maiden name; no further family information inferred."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "Krauthamer (geb. Gostinski), Sophie — Med. 1939",
+    "relations": [],
+    "number": "224"
+  },
+  {
+    "id": "WA-1940-44-A-Tockus-Belgium693",
+    "title": [
+      "ולטר טוקוס · תיק כלכלי בבלגיה בתקופת הכיבוש (קטלוג)",
+      "Walter Tockus · occupation-era Belgian financial file (catalogue)"
+    ],
+    "type": "A",
+    "kind": "index",
+    "event": null,
+    "written": "2014",
+    "people": [
+      {
+        "person": "tockus-walter",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Tockus",
+      "Gostinski"
+    ],
+    "places": [
+      "Belgium",
+      "Bruxelles"
+    ],
+    "source": "Belgian National Archives, inventory I25, Archives du Séquestre de la Brüsseler Treuhandgesellschaft, BE-A0545_007101_006943, publication 5369, item 693, printed pp.85–86/PDF p.87 (Strubbe & Franssen, 2014). Catalogue examined 28 Dec 2026.",
+    "text": [
+      "מפתח ארכיון הלאומי של בלגיה כולל בסעיף 693 את השם Walter Tockus בקבוצת תיקים כספיים והתכתבויות בענייני כספים בתקופת הכיבוש, בשנים 1940–1944. מקור הקטלוג אינו מסמך אישי שנקרא.",
+      "Belgian National Archives finding aid lists Walter Tockus under item 693 among financial files and correspondence from the 1940–44 occupation. The catalogue is not an inspected individual document."
+    ],
+    "notes": [
+      "שם מלא נדיר וקשר לבלגיה בתקופה המתאימה מחזקים את ההתאמה לבעלה של גרטה; רשומת השילוח מציינת שגורש מבלגיה ב־1942. עדיין אין בתיאור תאריך לידה או שם אשה. אין להסיק שהיה בעל סכום כסף מסוים, מה הוחרם, או מהי זכותו. יש לעיין בתיק המקורי בארכיון הלאומי 2 בבריסל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Rare full name and Belgium setting strongly suggest Grete's husband, deported from Belgium in 1942 per transport record. Catalogue does not give DOB or wife. No inference of sums, seizure or property rights; inspect original file at National Archives 2, Brussels.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Belgian National Archives · official inventory item 693": "https://agatha.arch.be/data/ead/BE-A0545_007101_006943/annexes/EP5369.pdf#page=87",
+      "Belgian National Archives · collection background": "https://www.arch.be/index.php?a=2014-05-04-35-metres-d-archives-relatives-a-la-persecution-des-juifs-transferees-aux-archives-generales-du-royaume-2-depot-joseph-cuvelier&l=fr&m=actualites&r=toutes-les-actualites"
+    },
+    "related": [
+      "WA-1927-M-Tockus-Munich",
+      "WA-1942-T12-Tockus"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מפתח 2014, כ־70–74 שנים לאחר תקופת התיקים. תאריכי מסמכים פנימיים לא ידועים.",
+        "Finding aid 2014, roughly 70–74 years after file period. Internal document dates unknown."
+      ],
+      "evidence": [
+        "קטלוג ארכיוני, זיהוי משוער בסבירות גבוהה; אין עדות ישירה לבעלות או פרטים אישיים עד עיון בתיק.",
+        "Archival catalogue, strongly plausible match; no direct property or personal particulars without file inspection."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "Walter Tockus",
+    "relations": [],
+    "number": "693",
+    "years": [
+      "1940",
+      "1941",
+      "1942",
+      "1943",
+      "1944"
+    ]
+  },
+  {
+    "id": "WA-1938-39-L-Gostinski-Bolzano",
+    "title": [
+      "אידה ושלמה גוסטינסקי · מגורים בבולצאנו 1938–1939",
+      "Ida and Samuel Gostinski · Bolzano residence, 1938–1939"
+    ],
+    "type": "L",
+    "kind": "book",
+    "event": "1938",
+    "written": "2014",
+    "people": [
+      {
+        "person": "tobiasz-ida-aidla",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "gostinski-samuel-elias",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Gostinski",
+      "Tobiasz"
+    ],
+    "places": [
+      "Bolzano",
+      "Italy"
+    ],
+    "source": "Sabine Mayr & Hannes Obermair, Jüdische Opfer des Holocaust in Bozen, Jan 2014, p.19, n.28; cites 1938/39 foreign Jewish resident list, ACS Rome PS A16 Ebrei stranieri b.9 fasc.15; researched 28 Dec 2026",
+    "text": [
+      "המחקר העירוני מציין שבני הזוג הגיעו לבולצאנו באוגוסט 1938, התגוררו ב־Viale Roma 17 ונאלצו לעזוב את המחוז בשנת 1939 בשל אזרחותם הפולנית. המקור מצטט מסמכי רישום תושבים זרים מארכיון המדינה ברומא.",
+      "The municipal study states the couple reached Bolzano in August 1938, lived at Viale Roma 17 and were forced to leave the province in 1939 because of Polish citizenship. It cites foreign Jewish resident records from the Central State Archive in Rome."
+    ],
+    "notes": [
+      "כתובת 17 במקור זה מול 7 בספר הזיכרון במינכן; ייתכן טעות העתקה או שינוי כתובת, לא הוכרע. מקור מוסדי נפרד המפנה לרשימת תושבים מקורית, שלא נקראה. אין לקבוע יום עזיבה או מסלול מעבר שלא תועד.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Address 17 here versus 7 in Munich memorial; copying discrepancy or change of address unresolved. Independent institutional study citing the original resident list, not itself read. No unverified departure day or migration itinerary inferred.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Bolzano study p.19, n.28": "https://www.stol.it/var/ezflow_site/storage/original/application/83d783d1f71612657cf1ab5a111b53fc.pdf#page=19",
+      "Munich memorial 3962": "https://gedenkbuch.muenchen.de/index.php?id=gedenkbuch_link&gid=3962"
+    },
+    "related": [
+      "WA-1907-M-Gostinski-Munich",
+      "WA-1942-T17-Gostinski"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מחקר 2014, כ־75–76 שנים לאחר מגורי 1938–39; תאריך הרישום המקורי המדויק לא ידוע.",
+        "Published 2014, about 75–76 years after 1938–39 residence; exact original registration date unknown."
+      ],
+      "evidence": [
+        "תיאור משני מבוסס רישום ארכיוני; מחזק את השהות באיטליה, אולם הכתובת הסותרת נדרשת לאימות מקורי.",
+        "Secondary description grounded in archival register; corroborates Italy residence but conflicting street number needs original verification."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "relations": [],
+    "number": "19/n.28",
+    "years": [
+      "1938",
+      "1939"
+    ]
+  },
+  {
+    "id": "WA-L-Tomaszow-Wald-Orbach-Houses",
+    "title": [
+      "בתי משפחות ולד ואורבך · היסטוריית נכסים בטומשוב",
+      "Wald and Orbach houses · property history in Tomaszów"
+    ],
+    "type": "L",
+    "kind": "book",
+    "event": "1922",
+    "written": null,
+    "people": [
+      {
+        "person": "orbach-jakub-aron",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "orbach-szajndla",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Orbach",
+      "Wald",
+      "Lachmanowicz"
+    ],
+    "places": [
+      "Tomaszów Mazowiecki"
+    ],
+    "source": "Marian Fronczkowski, museum publication on ulica Warszawska, Tomaszów Mazowiecki, part I, PDF pp.69,73–75,82,85–86; cites municipal records 49/7/0/-/III-474, III-748, 49/212/0/8/380, 49/5/0/-/588; read 28 Dec 2026; web PDF dated 2022 by path, publication date not independently checked",
+    "text": [
+      "בפרסום המוזיאון פרק בשם Dom Walda i Aurbachów מתאר נכס Warszawska 44 (מס׳ משטרתי 380, משכנתה 167), בעלי נכס מהמשפחות Wald ו־Aurbach בשנים 1922, 1925, 1938, ותכנית שיפוץ סביב 1930. בכתובת Warszawska 36 (לשעבר Wojciechowskiego) תועדה חנות בשר של Jakób Arenbach וחנות נוספת ברחוב Spalska 18. אחרי המלחמה מופיעה ההכרעה על העברה של חלק בנכס 44 ושל נכס 36 לאישה בשם Emma/Emme Orbach/Arenbach (איות Osbach באחד האזכורים); ההכרעה מצוטטת לפי 49/212/0/8/380. נכס 321 של לכמנוביץ׳ ולד ב־Warszawska 33/35 מתואר ברישומי בעלות ומסי נכסים 1925 ו־1939–40. המחבר גם מזכיר נכס 382 בבעלות הרש ולד במאה ה־19, אך המספור המודרני סותר בין העמודים.",
+      "The museum section Dom Walda i Aurbachów describes Warszawska 44 (police no.380, mortgage no.167), Wald and Aurbach owners in 1922, 1925 and 1938, and refurbishment around 1930. At Warszawska 36 (formerly Wojciechowskiego), a butcher's shop of Jakób Arenbach and another shop at Spalska 18 are described. Postwar property adjudication names Emma/Emme Orbach/Arenbach (Osbach in one mention), who received part of no.44 and no.36, citing 49/212/0/8/380. Property 321 of Lachmanowicz and Wald at Warszawska 33/35 is described in ownership/tax records 1925 and 1939–40. The author also mentions 382 owned by Hersz Wald in the nineteenth century, but modern numbering conflicts between pages."
+    ],
+    "notes": [
+      "הכתובת 36 והעיסוק בקצב מחזקים את פרסום 4330/1927 ואת הודעת הירושה מ־1947. שם נוסף Jakób Majer בתיאור החנויות שונה מיעקב אהרן; ייתכן אדם אחר, ואין למזג. שם אמה בנכסים הוא רמז חשוב להליך משפטי, אך לא מוכיח קרבה, הישרדות בתאריך מסוים או מעמד יורשת. יש לאתר את תיק 49/212/0/8/380. נכס 382 מופיע בעמ׳69 כ־30/32 ובעמ׳82 כ־40/42; אין להצמיד כתובת חדשה. אין הוכחה לקשר עם רבקה ולד אם יצחק טוביאש. כל התצלומים והתוכניות נשארו בקישור למוזיאון.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Address 36 and occupation of butcher corroborate notice 4330/1927 and the 1947 inheritance announcement. The name Jakób Majer in shop description differs from Jakub Aron; do not merge. Emma's association is an important clue to legal proceedings but does not demonstrate relationship, survival on a specific date or inheritance status. Locate file 49/212/0/8/380. No.382 is mapped to 30/32 on p.69 and 40/42 on p.82, so no modern address is assigned. No link to Rywka Wald, mother of Icek Tobiasz, established. Images and plans remain linked to museum.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Museum · pp.85–86": "https://www.muzeumtomaszow.pl/wp-content/uploads/2022/08/10-Ul.WARSZAWSKA-Cz.I.pdf#page=85",
+      "Museum · no.36 p.74": "https://www.muzeumtomaszow.pl/wp-content/uploads/2022/08/10-Ul.WARSZAWSKA-Cz.I.pdf#page=74",
+      "Museum · no.321 p.75": "https://www.muzeumtomaszow.pl/wp-content/uploads/2022/08/10-Ul.WARSZAWSKA-Cz.I.pdf#page=75",
+      "Museum · no.382 p.69": "https://www.muzeumtomaszow.pl/wp-content/uploads/2022/08/10-Ul.WARSZAWSKA-Cz.I.pdf#page=69",
+      "Museum · conflicting numbering p.82": "https://www.muzeumtomaszow.pl/wp-content/uploads/2022/08/10-Ul.WARSZAWSKA-Cz.I.pdf#page=82",
+      "AP unit 49/5/0/-/588": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10520425"
+    },
+    "related": [
+      "WA-1947-A19-Orbach",
+      "WA-1927-P4330-Orbach",
+      "WA-YV-Orbach-Jacob1845890"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מחקר מאוחר המסתמך על רישומי נכסים 1922–1947; תאריכי עריכת המקורות הפרטניים ונוכחות אינם ידועים.",
+        "Later study based on property records 1922–1947; exact underlying record dates and informant attendance unknown."
+      ],
+      "evidence": [
+        "מקור משני בלתי תלוי המבוסס על תיקי נכס, מחזק כתובת ומקצוע מול פרסום בן הזמן. קודי תיקים אינם תחליף לעיון במקור; זהות אמה ויעקב מאיר מסויגת.",
+        "Independent secondary study based on property files, corroborating address and profession against contemporary notice. File references not substitute for inspection; Emma and Jakub Majer identities provisional."
+      ]
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "Dom Walda i Aurbachów",
+    "relations": [],
+    "number": "85–86 / 73–75 / 69,82",
+    "years": [
+      "1922",
+      "1925",
+      "1938",
+      "1939",
+      "1940",
+      "1947"
+    ]
+  },
+  {
+    "id": "WA-1928-L-Grodzka30-Urysz",
+    "title": [
+      "חייט ברחוב גרודזקה 30, לובלין — מדריך 1928 (מועמד)",
+      "Tailor at Grodzka 30, Lublin — 1928 directory (candidate)"
+    ],
+    "type": "L",
+    "kind": "summary",
+    "event": "1928",
+    "written": null,
+    "people": [
+      {
+        "person": "urish-cymerman",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Cymerman"
+    ],
+    "places": [
+      "Lublin"
+    ],
+    "scan": null,
+    "source": "Teatr NN institutional property dossier Grodzka 30, p3, quoting Księga Adresowa 1928; underlying directory not read",
+    "text": [
+      "תיק הבניין מצטט מדריך 1928: 'Cymennan U. – krawcy (tailleurs)' בגרודזקה 30. השם עשוי להיות שיבוש תמלול של Cymerman. מדריך המקור קיים בספרייה הדיגיטלית שלזיה.",
+      "Building dossier quotes 1928 directory: 'Cymennan U. – krawcy (tailleurs)' at Grodzka 30. Surname may be a transcription/OCR error for Cymerman. Original directory catalogued at Silesian Digital Library."
+    ],
+    "notes": [
+      "כתובת, מקצוע וראשי תיבות תואמים לפרסום רשמי 1934 ולמחקר על היודנראט 1940. התאמה חזקה, אך לא קראנו את מדריך 1928 עצמו. התיק אינו מוכיח בעלות בבניין, מגורים של ילדיו או רציפות בכל השנים.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Address, occupation and initial align with 1934 official notice and 1940 council study. Strong candidate; original 1928 entry not read. Dossier does not prove building ownership, children’s residence or continuous occupancy.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Teatr NN p3": "https://biblioteka.teatrnn.pl/Content/25334/Grodzka%2030_dr.pdf#page=3",
+      "1928 directory catalogue": "https://sbc.org.pl/dlibra/publication/edition/1019517"
+    },
+    "related": [
+      "WA-1934-P130-Urysz",
+      "WA-1940-A-Lublin-Judenrat-Urysz"
+    ],
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "מדריך משנת 1928, תאריך איסוף ופרסום מסוים לא ידועים; הסיכום מאוחר.",
+        "1928 directory; compilation date and exact publication not known; later summary."
+      ],
+      "evidence": [
+        "תיק מוסדי, אינדוקס טקסט אומת אך המקור אינו מצולם בידינו. אין לשייך בני משפחה נוספים.",
+        "Institutional dossier text index checked, no original image read. Do not assign additional relatives."
+      ]
+    }
+  },
+  {
+    "id": "WA-1927-L-Tobiasch-Prisoners81",
+    "title": [
+      "יעקב טוביאש · רשימת אסירים פוליטיים 31.10.1927 (מועמד)",
+      "Jakob Tobiasch · list of political prisoners 31 Oct 1927 (candidate)"
+    ],
+    "type": "L",
+    "kind": "excerpt",
+    "event": "1927-10-31",
+    "written": "1927",
+    "people": [
+      {
+        "person": "tobiasz-jakob-david-1892",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Tobiasz"
+    ],
+    "places": [
+      "Munich",
+      "Brandenburg"
+    ],
+    "source": "Zentralvorstand der Roten Hilfe Deutschlands, Namentliche Liste der nicht amnestierten proletarischen politischen Gefangenen, as of 31 Oct 1927, p14 item81, Friedrich-Ebert-Stiftung digital library; original printed list visually checked twice",
+    "text": [
+      "הרשימה מס׳81 מתארת Jakob Tobiasch ממינכן, יליד 7.8.1892, רווק, אב לילד אחד ללא שם; נעצר 13.7.1925 ונידון ב־10.12.1925 לחמש שנות מאסר, תיק 13 J 721/24. עורך דינו Mayer; בעת הרשימה בבית הכלא Brandenburg; מועד סיום מאסר מתוכנן 10.9.1930.",
+      "List item 81 identifies Jakob Tobiasch from Munich, born 7 Aug 1892, unmarried, one unnamed child; arrested 13 Jul 1925, sentenced 10 Dec 1925 to five years, case 13 J 721/24. Counsel Mayer; at Brandenburg prison; projected end 10 Sep 1930."
+    ],
+    "notes": [
+      "מקור מודפס בן הזמן של ארגון סיוע לאסירים, ולא התיק המשפטי עצמו. תאריך הלידה מתנגש עם 14.7.1892 במאגר הזיכרון מינכן; לא הבדל יוליאני־גרגוריאני טיפוסי. שם, שנה, מקום ותקופת הליך מתאימים מאוד, ההורים אינם מופיעים; זיהוי האח של אידה עדיין מועמד. מקור מינכן מסתמך על הרשימה ולכן אינו עצמאי לעניין ההליך. הילד אנונימי, לא ליצור פרופיל או לזהות בן זוג. מודעות 1925 משתמשות Albin/Meyer, לא לקבוע ככינוי מוכח.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Contemporary printed list by prisoners’ relief organization, not court file itself. DOB conflicts with Munich memorial 14 Jul 1892, not typical Julian-Gregorian difference. Name/year/place/period strongly fit, parents absent, link to Ida’s brother still a candidate. Munich memorial derives conviction from list, not independent for it. Child unnamed; no profile/spouse inferred. 1925 press names Albin/Meyer are ambiguous; not confirmed aliases.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Contemporary list item81 p14": "https://library.fes.de/pdf-files/bibliothek/bestand/a10-00273.pdf#page=14",
+      "Munich memorial": "https://gedenkbuch.muenchen.de/index.php?id=gedenkbuch_link&gid=3962"
+    },
+    "related": [
+      "WA-1919-A-Tobiasch-Bundesarchiv",
+      "WA-1922-A-Tobiasch-Diary"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "כ־22 חודשים מגזר הדין לרשימת 31.10.1927, מועד פרסום 1927; לא ידוע אם אסיר מסר נתונים בעצמו.",
+        "About 22 months from judgment to list date; published 1927. Whether prisoner provided details personally unknown."
+      ],
+      "evidence": [
+        "תצלום שער ועמוד14 נקרא; ציטוט קצר 'geboren 7. 8. 1892 — ledig — 1 Kind'. זיהוי חזק מסויג, לא ראיה להורותו בענף.",
+        "Cover and p14 visually read; short quote records DOB, marital status and child. Strong qualified identification; no parentage proof."
+      ]
+    },
+    "transcript": "Jakob Tobiasch aus München (9/97) — geboren 7. 8. 1892 — ledig — 1 Kind"
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1851-M28-Wajsman-Kupferminc",
+    "type": "M",
+    "kind": "index",
+    "number": "28",
+    "year": "1851",
+    "event": null,
+    "written": null,
+    "title": [
+      "רובין וייסמן וסורה קופפרמינץ · נישואין 28/1851",
+      "Rubin Wajsman and Sora Kupferminc · marriage 28/1851"
+    ],
+    "source": "Kielce-Radom SIG Journal IV/2 Spring 2000, p67, Przedbórz extract; original register 21/563/0/-/25",
+    "people": [
+      {
+        "person": "rub",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "s",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "mosiek-wajsman",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "rywka-wajsman",
+        "role": "mGroom",
+        "probable": false
+      },
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "ruchla-kupferminc",
+        "role": "mBride",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wajsman",
+      "Kupferminc"
+    ],
+    "places": [
+      "Przedbórz",
+      "Przyrów"
+    ],
+    "text": [
+      "תמצית נישואין 28 משנת 1851: רובין וייסמן, בן 18, מפריז׳רוב, בן משה ורבקה; סורה קופפרמינץ, בת 16 מפשדבוז׳, בת ויגדור הרץ ורחל ארונוב? (קריאה מסויגת).",
+      "Marriage extract 28/1851: Rubin Wejsman, 18, from Przyrów, son of Mosiek and Rywka; Sora Kupfermintz, 16, from Przedbórz, daughter of Wigdor Hersz and Ruchla Aronow? (uncertain patronymic reading)."
+    ],
+    "notes": [
+      "התמצית נבדקה חזותית פעמיים. הורי שני בני הזוג כבר קיימים בעץ Geni, ופרטי שנת לידה, מקום ובן/בת זוג מתאימים. זה חיזוק ראייתי חדש בארכיון הפרטי ולא גילוי של דמויות חדשות ל־Geni. אין די ראיה לשם הנעורים Gocialk של רחל; אינו נשלל. במקור 1874 מופיעות שתי בנותיהם חוה וארלה. הפנקס המקורי לא נפתח בגלל תקלה זמנית בפורטל; אין לקבוע תאריך/חתימות או נוכחות.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Extract visually checked twice. Both sets of parents already exist in Geni; approximate DOBs, origin and spouses align. New evidence in private archive, not new Geni persons. Ruchla’s Gocialk maiden name is neither demonstrated nor contradicted by the uncertain patronymic. Entries 15 and 16/1874 name their daughters. Original book viewer unavailable; no exact date/signatures/attendance inferred.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Published extract p67": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-4-No-2_Spring-2000.pdf#page=67",
+      "Original book 21/563/0/-/25": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096121",
+      "Duplicate 1851–55": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043296"
+    },
+    "related": [
+      "WA-1874-M16",
+      "WA-1874-M15-Wajsman-Rozenblat",
+      "WA-78-R664",
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1859-M10-Kupferminc-Secemska",
+      "WA-1864-M32-Kupferminc-Zacharyasz",
+      "WA-1877-M17-Gocialk-Rozenblat"
+    ],
+    "transcript": "WEJSMAN Rubin · KUPFERMINTZ Sora",
+    "relations": [
+      {
+        "pair": [
+          "mosiek-wajsman",
+          "rywka-wajsman"
+        ],
+        "children": [
+          "rub"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "wigdor-hersz-kupferminc",
+          "ruchla-kupferminc"
+        ],
+        "children": [
+          "s"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "rub",
+          "s"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "שנה בלבד; אין לחשב עיכוב עד הרישום.",
+        "Year only; reporting delay unknown."
+      ],
+      "evidence": [
+        "התאמה חזקה למידע הקיים בעץ, תמצית עצמאית אך לא תעודה מקורית. גילי 18 ו־16 תואמים בקירוב 1833/1835.",
+        "Strong match to existing tree, archival extract but not original act. Ages 18 and 16 fit circa 1833/1835."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1874-M15-Wajsman-Rozenblat",
+    "type": "M",
+    "kind": "index",
+    "number": "15",
+    "year": "1874",
+    "event": null,
+    "written": null,
+    "title": [
+      "חוה פסלה וייסמן ומשה רוזנבלט · נישואין 15/1874",
+      "Hawa Pesla Wajsman and Mosiek Rozenblat · marriage 15/1874"
+    ],
+    "source": "Kielce-Radom SIG Journal V/2 Spring 2001 p51, Przedbórz marriage extracts; original 48/334/0/-/3",
+    "people": [
+      {
+        "person": "hawa-pesla-wajsman",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "mosiek-rozenblat",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "rub",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "s",
+        "role": "mBride",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Wajsman",
+      "Kupferminc",
+      "Rozenblat"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "text": [
+      "חוה פסלה וייסמן, בת 18, בת רובין וסורה קופפרמינץ, נישאה למשה רוזנבלט, בן 18, בן אברם ומטלה קרקובסקה? המנוחה (קריאה מסויגת). שניהם מפשדבוז׳.",
+      "Hawa Pesla Wajsman, 18, daughter of Rubin and Sora Kupferminc, married Mosiek Rozenblat, 18, son of Abram and the late Matla Krakowska? (uncertain reading). Both from Przedbórz."
+    ],
+    "notes": [
+      "רישום 15 קודם מיד לרישום 16 של נישואי אחותה ארלה מריה לפנחס מאיר וגובסקי. התאמת שני ההורים, היישוב, השנה ובן הזוג מחזקת את הזיהוי עם החוה הקיימת ב־Geni. ייתכן טקס סמוך אך טרם ידוע האם באותו יום או ערב; נדרשת השוואת שני המקוריים. שני גילים משוערים בלבד. הורי משה לא שויכו כדמויות נפרדות לפני בדיקת עץ ומקור.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Entry 15 immediately precedes entry 16, the marriage of her sister Erlia Maria to Pinkus Maier Wagowski. Matching parents, town, year and spouse strongly corroborate the existing Geni family. Adjacent registration does not prove a shared wedding day or evening; compare originals. Both ages approximate. Groom’s parents not added separately before checking tree and original.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Published extract p51": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51",
+      "Original 1874 unit": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043302",
+      "Duplicate register": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043299"
+    },
+    "related": [
+      "WA-1874-M16",
+      "WA-1851-M28-Wajsman-Kupferminc"
+    ],
+    "transcript": "ROZENBLAT Mosiek · WAJSMAN Hawa Pesla",
+    "relations": [
+      {
+        "pair": [
+          "rub",
+          "s"
+        ],
+        "children": [
+          "hawa-pesla-wajsman"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "mosiek-rozenblat",
+          "hawa-pesla-wajsman"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "אין יום רישום או טקס בתמצית.",
+        "No event or registration day in extract."
+      ],
+      "evidence": [
+        "תמצית חזותית; זהות חזקה מול Geni, הורות והזוג מתועדים בתמצית. לא נקראה התעודה עצמה.",
+        "Visually read extract; strong identification with Geni, parentage and spouse documented in extract. Original act not read."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1916-1921-R-Kiwa-Cymerman101",
+    "type": "R",
+    "kind": "primary",
+    "number": "101",
+    "year": null,
+    "event": null,
+    "written": null,
+    "title": [
+      "קיבא צימרמן ומשק ביתו · כרטיס מפקד לודז׳ 1916–1921",
+      "Kiwa Cymerman’s household · Łódź census card 1916–1921"
+    ],
+    "source": "Łódź State Archive 39/221/0/4.12/24519, [Spis ludności Łodzi] Cymera–Cynkier, card no.101, original photo linked on Geni (attached 4 Oct 2019)",
+    "people": [
+      {
+        "person": "kiwa-cymerman",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "rachmil-cymerman",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "chaya-cymerman",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "berl-cymerman",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "chana-cymerman",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "chaim-cymerman-1897",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "zalma-cymerman",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "mosiek-cymerman-1908",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Cymerman",
+      "Liebhaber"
+    ],
+    "places": [
+      "Łódź",
+      "Gniewoszów",
+      "Garwolin",
+      "Lublin"
+    ],
+    "text": [
+      "כרטיס דו־לשוני (גרמנית/פולנית) ממפקד לודז׳ המתמשך 1916–1921: קיבא צימרמן, בן רחמיל, סוחר, יליד 1853 בגנייבושוב, מקום רישום קבע גרבולין. כתובת לודז׳ הנראית כ־Żórawia 4. ברשימת המשפחה חיה לבית Liebhaber ילידת לובלין (השנה אינה קריאה), חיים 1897, ברק 15.7.1902 (קריאה מסויגת של התאריך), חנה 1905, משה־מושק 1908 ושלמה (שנה לא ברורה); ליד חמשת האחרונים נרשמה לודז׳. הערת כרטיס נפרד לצד חיים ושלמה, והערה צבאית משוערת לצד ברק 1920.",
+      "Bilingual German/Polish Łódź census card in the 1916–1921 ongoing register: Kiwa Cymerman, father Rachmil, dealer, born 1853 in Gniewoszów, permanent registration Garwolin. Łódź address appears Żórawia 4. Family list: Chaja née Liebhaber born Lublin (year unclear), Chaim 1897, Berek 15 Jul 1902 (date reading tentative), Chana 1905, Mosiek 1908, Szlama (year unclear), the latter five recorded as born Łódź. Notes indicating separate cards for Chaim and Szlama and a tentative military entry for Berek in 1920."
+    ],
+    "notes": [
+      "סריקת המקור כבר צורפה למדיה של קיבא ב־Geni ב־2019, נבדקה בידי שני חוקרים. מקור ראשוני ולא תגלית מסמך ב־Geni; חדש בארכיון הפרטי. חיזוק נפרד לשנת/עיר לידתו ולאביו (1253/1922). כתובת רישום קבע גרבולין בכרטיס שונה מגנייבושוב בפטירה; ייתכן שינוי או אי־דיוק, לא הכרעה. השם Liebhaber ברור כאן ומתיישב עם נישואי מוטל 728/1913. דפי העד 1956 נוקבים בשמות וגילים אחרים בחלק מהדמויות; משה 1908 לא משויך למשה 1898; אין לזהות חיים/שלמה אוטומטית או לקבוע כל ילידי הבית כבני חיה. צירופי שמות חנה וברק מועמדים מסויגים. תאריך איסוף פרטני לא מצוין; אין חתימה קריאה או מדווח מזוהה. הצילום אינו מועתק; קישור Geni למקור ויחידת ארכיון מדויקת.\n\nבדיקת Geni: חיים, יליד 1897 בלודז׳, כבר מופיע כבן קיבא וחיה; Sources ו־Media ריקים. שלמה זלמה, יליד 1882 בלודז׳ לפי Geni, מועמד חזק לשם שלמה בכרטיס אך הספרה האחרונה לא קריאה בו ודף העד שלו נותן גרסה שונה; לא לשנות גיל. חיה ילידת לובלין c.1866 בעץ; הכרטיס מאמת את העיר ולא את השנה. המקורות והמדיה שלה ושל רחמיל ריקים. אין להוסיף אותם ל־Geni מחדש.\n\n04:00: Geni מציג ברק 15.7.1902 וחנה 1905 ילידי לודז׳; התאמה חזקה לכרטיס, אולם המקור עשוי להיות הכרטיס עצמו. מושיק יליד 1908 פרופיל נפרד ממשה 1898; אין למזג. JRI 39 תוצאות לידות 1880–1910; Chana 406/1906 ילידת 1905 היא בת רחמיל ובלימה Fiszauf ונשללת. לא אותרו לידות ודאיות של האחרים; אין לפצות על כיסוי חסר בהשערה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Original scan already attached to Kiwa's Geni Media in 2019, read by two researchers; new to private archive, not a newly found Geni attachment. Independent corroboration of birth year/place and father (1922 act 1253). Permanent registration differs: Garwolin here, Gniewoszów at death; no resolution. Clear Liebhaber matches Motel's marriage 728/1913. 1956 testimony gives divergent names/years for several individuals; Mosiek 1908 not equated with Mosze 1898, no automatic identification of Chaim/Szlama or maternal parentage of household. Chana/Berek are qualified candidates. Exact entry date, signature and informant unknown. Link to Geni photograph and archive unit only; no copied scan.\n\nGeni check: Chaim, 1897 Łódź, already exists as Kiwa and Chaja's son; Sources and Media empty. Geni Szlama Zalma, 1882 Łódź, strong candidate for Szlama on card, but final digit unclear and PoT differs; no DOB change. Chaja's Geni Lublin birthplace corroborated, c.1866 not confirmed. Chaja and Rachmil Sources/Media empty. Do not duplicate Geni profiles.\n\n04:00: Geni Berek 15 Jul 1902 and Chana 1905 Łódź strongly match card, potentially derived from it. Mosiek 1908 is a separate existing Geni profile from Mosze 1898; do not merge. JRI 39 birth matches 1880–1910; Chana 406/1906 born 1905 has parents Rachmil and Blima Fiszauf, excluded. Other exact births not identified; incomplete coverage.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Geni · original photographed card": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000008434789219&photo_id=6000000108667875851&position=0",
+      "State Archive unit": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208907",
+      "Łódź archive · census context and dates": "https://www.lodz.ap.gov.pl/aktualnosci/aktualnosci/Zeskanowany-spis-ludnosci-dawnej-Lodzi-jest-dostepny-w-Internecie/idn%3A123"
+    },
+    "related": [
+      "WA-1922-D1253",
+      "WA-1913-M728",
+      "WA-YV-Cymerman-Berl",
+      "WA-YV-Cymerman-Chana",
+      "WA-YV-Cymerman-Mosze1898"
+    ],
+    "transcript": "1853 in Gniewoszowie · Cymerman Chaja ur. Liebhaber",
+    "researchAssessment": {
+      "delay": [
+        "1916–1921; כ־63–68 שנים מהלידה של קיבא. עדכון צבאי אפשרי ב־1920; אין יום רישום אישי.",
+        "1916–1921, about 63–68 years after Kiwa’s birth. Possible military notation in 1920; no exact individual registration day."
+      ],
+      "evidence": [
+        "מקור ראשוני מצולם, נפרד מתעודת הפטירה; פרטי לידה מדווחים באיחור, אך עצמאיים מדפי העד. סתירות גיל ומקום נשמרות ולא מוסקות זהויות חדשות. חיים מזוהה בחוזקה לפי Geni ושנת לידה; שלמה עדיין מועמד.",
+        "Original photographed register independent of death act and later PoTs; retrospective birth data. Ages/place conflicts preserved; no new identity assumed. Chaim strongly identified via Geni and birth year; Szlama remains a candidate."
+      ]
+    },
+    "relations": [
+      {
+        "pair": [
+          "kiwa-cymerman",
+          "chaya-cymerman"
+        ],
+        "children": [
+          "chaim-cymerman-1897"
+        ],
+        "probable": false
+      }
+    ],
+    "years": [
+      "1916",
+      "1917",
+      "1918",
+      "1919",
+      "1920",
+      "1921"
+    ]
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1924-P-TOERNER-directory",
+    "type": "P",
+    "kind": "ocr",
+    "event": "1924",
+    "written": "1924",
+    "title": [
+      "טורנר · מדריך מסחרי לודז׳ 1924 (מועמד)",
+      "Törner · Łódź commercial directory 1924 (candidate)"
+    ],
+    "source": "Kalendarz informator 1924, part 2, printed pIX / PDF p31",
+    "people": [
+      {
+        "person": "jonas-turner",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Torner",
+      "Turner"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "text": [
+      "במדריך המסחרי באזור מסחר הטקסטיל מופיע Törner I. ברחוב פולנוצנה 1.",
+      "In the textile-trade listings the directory names Törner I. at 1 Północna."
+    ],
+    "notes": [
+      "אותה כתובת כמו יונאס טורנר ב־1928 במס׳ 14052/A, וגם תחום הטקסטיל מתאים. האות I יכולה לציין שם אחר, ואין זהות ודאית. כתיב Törner נצפה במקור. תמלול אינדקס, לא סריקה שנקראה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Same address and textile trade as Jonas Torner’s business record 14052/A in 1928. Initial I may refer to another name; identity not established. Observed spelling Törner. Indexed OCR, not visually read original.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "1924 directory pIX": "https://bc.wbp.lodz.pl/Content/47364/Kalendarz_informator1924a_cz2.pdf#page=31"
+    },
+    "publication": {
+      "journal": "Kalendarz informator",
+      "issue": "1924 part 2",
+      "page": "IX / PDF31",
+      "date": "1924"
+    },
+    "related": [
+      "WA-1928-P14052-Torner"
+    ],
+    "transcript": "Törner I., Północna 1.",
+    "researchAssessment": {
+      "delay": [
+        "שנת פרסום בלבד; אין תאריך אירוע.",
+        "Publication year only; no event date."
+      ],
+      "evidence": [
+        "OCR אותר פעמיים בבדיקות נפרדות של אותו מקור. כתובת+ענף חיזוק, לא זהות בגלל האות הראשונה.",
+        "OCR retrieved twice independently of researcher, same underlying source. Address and trade support candidate only; differing initial."
+      ]
+    }
+  },
+  {
+    "id": "WA-1829-M2-Kupferminc-Rozenblat",
+    "year": "1829",
+    "number": "2",
+    "event": null,
+    "written": null,
+    "title": [
+      "ויגדור הרץ קופפרמינץ ורחל רוזנבלט · נישואין 2/1829",
+      "Wigdor Hersz Kupferminc and Ruchla Rozenblat · marriage 2/1829"
+    ],
+    "type": "M",
+    "kind": "index",
+    "people": [
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "ruchla-kupferminc",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "lewek-kupferminc",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "jerla-kupferminc",
+        "role": "mGroom",
+        "probable": true
+      },
+      {
+        "person": "aron-rozenblat",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "rajzla-rozenblat",
+        "role": "mBride",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Kupferminc",
+      "Rozenblat",
+      "Wajsman"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG Journal III/2 Spring1999 p37; original register 21/563/0/-/4",
+    "scan": null,
+    "signatures": null,
+    "text": [
+      "ויגדור הרץ קופרמינץ, בן 19 מפשדבוז׳, בן לייבק וירלה? ויגדורוביץ׳, נישא לרחל רוזנבלט, בת 16 מווידומה, בת אהרן ורייזה ארונוביץ׳.",
+      "Wigdor Hersz Kupermintz, age 19 of Przedbórz, son of Lewek and Erlia? Wigdorowicz, married Ruchla Rozenblat, 16 of Widoma, daughter of Aron and Rayza Aronowicz."
+    ],
+    "notes": [
+      "התמצית ונישואי 1851, 1859, 1864, 1877 מתאימים לזהות הזוג בעץ Geni; לייב דוד וירלה כבר בעץ (השם דוד אינו מופיע ב־1829). בתמצית נישואי רחל השניים 1877 האם רייזלה בת דוד; כאן רייזה ארונוביץ׳, אין להכריע. 1828 M25 מתאר ארון המנוח, לא בטוח אותו אדם. לא שונו שדות או קשרים ב־Geni.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Extract and 1851,1859,1864,1877 marriage extracts strongly support the Geni couple; Lewek Dawid and Jerla already in tree (Dawid not recorded in 1829). Mother is Rayza Aronowicz here versus Rajzla daughter of Dawid in 1877; unresolved. 1828 M25 names a deceased Aron, not established as same man. No Geni field/relationship changes.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "SIG extract p37": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=37",
+      "Original 21/563/0/-/4": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096137"
+    },
+    "related": [
+      "WA-1851-M28-Wajsman-Kupferminc",
+      "WA-1877-M17-Gocialk-Rozenblat",
+      "WA-1859-M10-Kupferminc-Secemska",
+      "WA-1864-M32-Kupferminc-Zacharyasz"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "lewek-kupferminc",
+          "jerla-kupferminc"
+        ],
+        "children": [
+          "wigdor-hersz-kupferminc"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "aron-rozenblat",
+          "rajzla-rozenblat"
+        ],
+        "children": [
+          "ruchla-kupferminc"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "wigdor-hersz-kupferminc",
+          "ruchla-kupferminc"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "transcript": "KUPERMINTZ Wigdor Hersz · ROZENBLAT Ruchla",
+    "researchAssessment": {
+      "delay": [
+        "בתמצית שנה בלבד, אין יום טקס/רישום או פרטי נוכחות וחתימה.",
+        "Year only in extract, no event or registration day, attendance or signatures."
+      ],
+      "evidence": [
+        "תמצית שנקראה חזותית פעמיים, התאמה חזקה להורים לפי העץ, שם האם מסויג ופרט סותר נשמר.",
+        "Extract visually verified twice; strong Geni match, maternal reading uncertain and conflict retained."
+      ]
+    }
+  },
+  {
+    "id": "WA-1859-M10-Kupferminc-Secemska",
+    "year": "1859",
+    "number": "10",
+    "event": null,
+    "written": null,
+    "title": [
+      "שעיה קופפרמינץ ומריה חנה סצמסקה · נישואין 10/1859",
+      "Szaja Kupfermintz and Marya Chana Secemska · marriage 10/1859"
+    ],
+    "type": "M",
+    "kind": "index",
+    "people": [
+      {
+        "person": "szaja-kupferminc",
+        "role": "g",
+        "probable": true
+      },
+      {
+        "person": "marya-chana-secemska",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "ruchla-kupferminc",
+        "role": "mGroom",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Kupferminc",
+      "Rozenblat",
+      "Wajsman"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG V/2 Spring2001 p34; original unit 21/563/0/-/33",
+    "scan": null,
+    "signatures": null,
+    "text": [
+      "שעיה קופפרמינץ, בן 18 בן ויגדור הרץ ורחל ארונוביץ׳, מווידומה, נישא למריה חנה סצמסקה, בת 16, בת מיכאל וטאובה [יוכבד] שלמוביץ׳, מקום וידומה?",
+      "Szaja Kupfermintz, 18, son of Wigdor Hersz and Ruchla Aronowicz, of Widoma, married Marya Chana Secemska, 16, daughter of Michal and Tauba [Jochwet] Szlamowicz, Widoma?"
+    ],
+    "notes": [
+      "שם כפול של האב ושם האם/פטרונים מחזקים את זיהוי שעיה השיל שכבר קיים ב־Geni; השם השיל לא מופיע בתמצית. הורי הכלה לא שויכו לדמויות נוספות. לא ידוע יום הנישואין.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Father's double name and maternal name/patronymic support the identification of existing Geni Szaja Haskiel, although Haskiel is absent from this extract. Bride's parents not added as profiles. Exact date unknown.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "SIG extract p34": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=34",
+      "Original 21/563/0/-/33": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096130"
+    },
+    "related": [
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1851-M28-Wajsman-Kupferminc",
+      "WA-1864-M32-Kupferminc-Zacharyasz"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "wigdor-hersz-kupferminc",
+          "ruchla-kupferminc"
+        ],
+        "children": [
+          "szaja-kupferminc"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "szaja-kupferminc",
+          "marya-chana-secemska"
+        ],
+        "children": [],
+        "probable": true
+      }
+    ],
+    "transcript": "KUPFERMINTZ Szaja · SECEMSKA Marya Chana",
+    "researchAssessment": {
+      "delay": [
+        "בתמצית שנה בלבד, אין יום טקס/רישום או פרטי נוכחות וחתימה.",
+        "Year only in extract, no event or registration day, attendance or signatures."
+      ],
+      "evidence": [
+        "תמצית בת הזמן שתומללה מאוחר; שני ההורים מחזקים זיהוי, שם כפול חסר.",
+        "Later extract of contemporary act; two parents strengthen identification; second given name absent."
+      ]
+    }
+  },
+  {
+    "id": "WA-1864-M32-Kupferminc-Zacharyasz",
+    "year": "1864",
+    "number": "32",
+    "event": null,
+    "written": null,
+    "title": [
+      "אלתר קופפרמינץ ופריידלה זכריאש · נישואין 32/1864",
+      "Alter Kupfermintz and Fraydla Zacharyasz · marriage 32/1864"
+    ],
+    "type": "M",
+    "kind": "index",
+    "people": [
+      {
+        "person": "alter-kupferminc",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "frajdla-zacharyasz",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "ruchla-kupferminc",
+        "role": "mGroom",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Kupferminc",
+      "Rozenblat",
+      "Wajsman"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG V/2 Spring2001 p42; original unit 21/563/0/-/38",
+    "scan": null,
+    "signatures": null,
+    "text": [
+      "אלתר קופפרמינץ בן 18, בן ויגדור הרץ ורחל לבית רוזנבלט, נישא לפריידלה זכריאש בת 17, בת הרש׳ליק וסורה פייגלה ליברמן. שניהם מווידומה.",
+      "Alter Kupfermintz, 18, son of Wigdor Hersz and Ruchla Rozenblat, married Fraydla Zacharyasz, 17, daughter of Herszlik and Sora Faygla Liberman. Both of Widoma."
+    ],
+    "notes": [
+      "התאמת שני ההורים והעיר מחזקת מאוד שהחתן אחיה של סורה, והשם רוזנבלט מאשר את שם נעורי האם. לא אומתו פרופילי הזוג ב־Geni; אין ליצור אותם ב־Geni לפני בדיקת כפל. מקורי טרם נקרא.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Matching both parents and town strongly supports Alter as Sora's brother; Rozenblat corroborates mother's maiden name. Geni profiles for the couple not yet verified; no Geni creation before duplicate check. Original act not read.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "SIG extract p42": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=42",
+      "Original 21/563/0/-/38": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096135"
+    },
+    "related": [
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1859-M10-Kupferminc-Secemska",
+      "WA-1877-M17-Gocialk-Rozenblat"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "wigdor-hersz-kupferminc",
+          "ruchla-kupferminc"
+        ],
+        "children": [
+          "alter-kupferminc"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "alter-kupferminc",
+          "frajdla-zacharyasz"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "transcript": "KUPFERMINTZ Alter · ZACHARYASZ Fraydla",
+    "researchAssessment": {
+      "delay": [
+        "בתמצית שנה בלבד, אין יום טקס/רישום או פרטי נוכחות וחתימה.",
+        "Year only in extract, no event or registration day, attendance or signatures."
+      ],
+      "evidence": [
+        "שני הורי החתן תואמים לנישואי 1829/1851; תמצית בלבד.",
+        "Both groom's parents match 1829/1851 marriage extracts; extract only."
+      ]
+    }
+  },
+  {
+    "id": "WA-1877-M17-Gocialk-Rozenblat",
+    "year": "1877",
+    "number": "17",
+    "event": null,
+    "written": null,
+    "title": [
+      "רחל רוזנבלט קופפרמינץ ורובין גוציאליק · נישואין 17/1877",
+      "Ruchla Rozenblat Kupferminc and Rubin Gocialk · marriage 17/1877"
+    ],
+    "type": "M",
+    "kind": "index",
+    "people": [
+      {
+        "person": "rubin-gocialk",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "ruchla-kupferminc",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "aron-rozenblat",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "rajzla-rozenblat",
+        "role": "mBride",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Kupferminc",
+      "Rozenblat",
+      "Wajsman"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG V/2 Spring2001 p54; original unit 48/334/0/-/6",
+    "scan": null,
+    "signatures": null,
+    "text": [
+      "רובין גוציאליק אלמן בן 65, בן גצל ורייזלה בת גצל, מפשדבוז׳, נישא לרחל קופפרמינץ האלמנה לבית רוזנבלט, בת 65, בת אהרן ורייזלה בת דוד, מווידומה.",
+      "Rubin Gocialk, widower, 65, son of Gecel and Rajzla daughter of Gecel, of Przedbórz, married widow Ruchla Kupferminc née Rozenblat, 65, daughter of Aron and Rajzla daughter of Dawid, of Widoma."
+    ],
+    "notes": [
+      "הזוג והוריה של רחל כבר מצויים ב־Geni. שם הנעורים רוזנבלט מתועד גם בתמצית 1829 M2 ו־1864 M32. שם האב של אמה שונה מ־1829, שבו Rayza Aronowicz. גילה 65 תומך בלידה circa 1812; אין יום לידה מוכח. אלמנות מעידה על מצב בשעת הנישואין אך אינה מוכיחה תאריך פטירה מדויק של בעלה הראשון.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Couple and Ruchla's parents already exist in Geni. Maiden name Rozenblat also documented in 1829 M2 and 1864 M32. Mother's patronymic differs from 1829 (Rayza Aronowicz); unresolved. Age 65 implies circa 1812, not a proven DOB. Widowhood establishes marital status, not exact first husband's death date.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "SIG extract p54": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=54",
+      "Original 48/334/0/-/6": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043335"
+    },
+    "related": [
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1864-M32-Kupferminc-Zacharyasz",
+      "WA-1851-M28-Wajsman-Kupferminc"
+    ],
+    "relations": [
+      {
+        "pair": [
+          "rubin-gocialk",
+          "ruchla-kupferminc"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "transcript": "GOCIALK Rubin (wid.) · KUPFERMINC Ruchla (wid.) · ROZENBLAT (mn)",
+    "researchAssessment": {
+      "delay": [
+        "בתמצית שנה בלבד, אין יום טקס/רישום או פרטי נוכחות וחתימה.",
+        "Year only in extract, no event or registration day, attendance or signatures."
+      ],
+      "evidence": [
+        "התמצית מאששת שני הבעלים בעץ, הורות ושם נעורים; סתירה בייחוס אם נשמרה.",
+        "Extract corroborates two existing marriages, parentage and maiden name; mother's patronymic conflict retained."
+      ]
+    }
+  },
+  {
+    "id": "WA-1944-A-Daniel-Galster-26508",
+    "title": [
+      "דניאל גלסטר · כרטיס חפצים במחנה, 10.9.1944",
+      "Daniel Galster · camp property card, 10 Sep 1944"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "event": "1944-09-10",
+    "written": null,
+    "number": "26508",
+    "people": [
+      {
+        "person": "daniel-galster",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Tobiasz"
+    ],
+    "places": [
+      "Poland",
+      "Germany"
+    ],
+    "source": "Original camp property card photo on Daniel's Geni Media, uploaded 29 Sep 2020; destination camp not labeled in visible image",
+    "scan": null,
+    "signatures": "Signature of property official visible; name not transcribed",
+    "text": [
+      "כרטיס הפקדת חפצים מציין דניאל גלסטר, פועל עזר, נולד 24.4.1914, מס׳ 26508, התקבל ב־10.9.1944, מעבר מ־KL-Au. (כנראה קיצור אושוויץ). שם המחנה המקבל אינו כתוב בצילום.",
+      "Camp property card names Daniel Galster, auxiliary worker, born 24 Apr 1914, prisoner no.26508, admitted 10 Sep 1944, transferred from KL-Au. (likely Auschwitz abbreviation). Receiving camp not identified on visible card."
+    ],
+    "notes": [
+      "הצילום כבר ב־Geni; תוכנו נקרא פעמיים. תאריך הלידה מאוחר ביום לעומת הרשומות בגטו לודז׳ והעץ (23.4.1914). מקור YV 7236654 מציין פלוסנבירג ואותו תאריך לידה; ייתכן מאותו כרטיס ולכן אינו ראיה עצמאית. יש לברר במרשם אסירים 8088400 וברשימות מעבר 8000600. לא לשנות את תאריך הלידה לפני תעודת לידה. גורל משפחה קודמת אינו נלמד מהכרטיס.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Photo already in Geni; image read twice. DOB differs by one day from Łódź ghetto register and Geni (23 Apr 1914). YV7236654 gives Flossenbürg and same DOB; may derive from same card and not independent. Confirm in registration books 8088400 and transport list 8000600. Do not override DOB without birth act. Card does not document first family fate.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Geni photograph": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000008452970385&photo_id=6000000153411111833&position=0",
+      "YV 7236654": "https://collections.yadvashem.org/en/names/7236654",
+      "Arolsen registration books": "https://collections.arolsen-archives.org/en/archive/1-1-8-1_8088400",
+      "Transfer files": "https://collections.arolsen-archives.org/en/archive/1-1-2-1_8000600"
+    },
+    "related": [
+      "WA-1989-G-Daniel-Galster",
+      "WA-YV-Galster-Daniel-Ghetto14932936"
+    ],
+    "transcript": "Galster Daniel · Hilfsarbeiter · geb. 24.4.14 · 26 508 · Eingel. am 10.9.44 Über von KL-Au.",
+    "researchAssessment": {
+      "delay": [
+        "כרטיס קבלה 10.9.1944, זמן עריכתו המדויק אינו מופיע; כ־30 שנה אחרי הלידה.",
+        "Admission 10 Sep 1944, exact entry date unknown; about 30 years after birth."
+      ],
+      "evidence": [
+        "מקור ראשוני מצולם, זיהוי חזק בשם ובתאריך קרוב. יעד המחנה אינו מזוהה במפורש בצילום; לא להסיק פרטים נוספים.",
+        "Original card photographed; strong identification by name and near DOB. Receiving camp not explicit on image."
+      ]
+    }
+  },
+  {
+    "id": "WA-1989-G-Daniel-Galster",
+    "title": [
+      "מצבת דניאל גלסטר · פטירה 25.2.1989",
+      "Daniel Galster headstone · death 25 Feb 1989"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "event": "1989-02-25",
+    "written": null,
+    "people": [
+      {
+        "person": "daniel-galster",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "chil-berek-galster",
+        "role": "f",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Tobiasz"
+    ],
+    "places": [
+      "Holon",
+      "Israel"
+    ],
+    "source": "Headstone photo in Geni Media, uploaded 29 Sep 2020; Holon Cemetery per Geni",
+    "scan": null,
+    "signatures": null,
+    "text": [
+      "על המצבה נכתב דניאל גלסטר בן ברק ז״ל, נפטר כ׳ באדר א׳ תשמ״ט, 25.2.1989. העץ מציין קבורה בחולון.",
+      "Headstone names Daniel Galster son of Berek, deceased 20 Adar I 5749 (25 Feb 1989). Geni lists Holon Cemetery."
+    ],
+    "notes": [
+      "צילום המקור נבדק פעמיים. התאריך העברי הומר ל־25.2.1989, תואם לעץ. שם האב ברק מתיישב עם חיל ברק בגלוית Geni; השם חיל אינו מופיע במצבה. Geni מציג את דניאל כבעלה של רעייתו לאחר השואה לאחר השואה; המצבה אינה מעידה על טקס נישואין או משפחה ראשונה. לא הועתק הצילום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Original photograph checked twice; Hebrew date converts to 25 Feb 1989, matching Geni. Berek matches Chil Berek in tree, but Chil not inscribed. Geni shows Daniel as postwar spouse of his postwar wife; marker does not prove a wedding or first family. Photo not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Geni photo": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000008452970385&photo_id=6000000153410961821&position=1"
+    },
+    "related": [
+      "WA-1944-A-Daniel-Galster-26508",
+      "WA-YV-Galster-Daniel-Ghetto14932936",
+      "WA-YV-Galster-Ajdla13445771",
+      "WA-YV-Galster-Breine13445772",
+      "WA-1941-BI-Galster-Breine-W714"
+    ],
+    "transcript": "דניאל גלסטר בן ברק ז״ל · כ׳ אדר א׳ תשמ״ט",
+    "relations": [
+      {
+        "pair": [
+          "chil-berek-galster"
+        ],
+        "children": [
+          "daniel-galster"
+        ],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מועד הצבת המצבה לא ידוע; הצילום הועלה 2020, כ־31 שנה מהפטירה.",
+        "Date of monument unknown; photo uploaded 2020, about 31 years after death."
+      ],
+      "evidence": [
+        "מצבה מקורית בתצלום, מאששת את שם האב ותאריך הפטירה; קשר נישואין עם רעייתו לאחר השואה לפי Geni בלבד.",
+        "Original monument photo corroborates father-name and death; postwar wife marriage shown by Geni only."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": "Holder and department manager signed, stamp and photo visible; exact signatures not transcribed",
+    "id": "WA-1943-A-Jonas-Torner-Legitimation61489",
+    "title": [
+      "יונאס טורנר · כרטיס עובד בגטו לודז׳ מס׳ 61489",
+      "Jonas Torner · Łódź ghetto labour identity card 61489"
+    ],
+    "type": "A",
+    "kind": "primary",
+    "year": "1943?",
+    "event": null,
+    "written": null,
+    "number": "61489",
+    "people": [
+      {
+        "person": "jonas-turner",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Torner",
+      "Perel"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Arbeitsamt-Getto Legitimations-Karte, worker no.61489, original photographed card in Geni Media uploaded 11 Feb 2019; dated 12 Nov 194[3?]",
+    "text": [
+      "כרטיס עבודה רשמי בגטו: עובד 61489, Torner Jonas, נולד 20.7.1899, כתובת Hohensteiner 9/17, מפעל 39 מחלקה אלקטרוטכנית, חשמלאי (Elektromonteur). צילום, חתימת המחזיק, חתימת מנהל וחותמת. תאריך 12 בנובמבר 194[3?], הספרה האחרונה מוסתרת חלקית; שם הקובץ מציין 1943.",
+      "Ghetto labour identity card: worker 61489, Torner Jonas, born 20 July 1899, Hohensteiner 9/17, factory 39 electrical department, electrical fitter. Photograph, holder and manager signatures, stamp. Date 12 November 194[3?], last digit partly obscured; attached filename 1943."
+    ],
+    "notes": [
+      "נבדק חזותית פעמיים, צילום שכבר היה ב־Geni. שם ומקצוע מאששים באופן חזק את תעודת נישואי 887/1919 (טכנאי חשמל); מציג מגורים ועבודה בגטו באותה תקופה. תאריך הלידה 20.7.1899 סותר 25.8.1899 בעץ ואת 1896/1900 בדפי העד. מסמך בנוכחות המחזיק וחתימתו עדיף לעניין העיסוק, אך אין להכריע תאריך לידה ללא תעודה. אינו ראיה לגורלו לאחר הרישום. לא הועתק הצילום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Visually checked twice; photo already in Geni. Name and occupation strongly corroborate marriage act 887/1919 (electrical technician); documents ghetto address and work at time of issue. DOB 20 Jul 1899 conflicts with Geni 25 Aug 1899 and 1896/1900 testimony. Signed holder's card preferable for occupation, but a birth act is needed to resolve DOB. Not proof of ultimate fate. Photo not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Geni · original card": "https://www.geni.com/photo/view?album_type=photos_of_me&id=6000000080084858284&photo_id=6000000087460380848&position=0"
+    },
+    "related": [
+      "WA-1919-M887-Torner",
+      "WA-1924-B973-Torner",
+      "WA-1928-P14052-Torner",
+      "WA-YV-Turner-Jonas1506332"
+    ],
+    "transcript": "Torner Jonas · 20/7 1899 · Hohensteiner 9/17 · Elektromonteur",
+    "researchAssessment": {
+      "delay": [
+        "מועד ההנפקה כנראה 12.11.1943, כ־44 שנים מהלידה; שנת הנפקה אינה קריאה במלואה.",
+        "Issue probably 12 Nov 1943, about 44 years post birth; last numeral not fully legible."
+      ],
+      "evidence": [
+        "מקור ראשוני עם חתימת האדם והצילום, חזק לפרטים שהצהיר, לא תעודת לידה; סתירות מפורשות.",
+        "Original with holder signature and photo, strong for reported details, not a birth act; conflicts explicit."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1874-M24-Gocialk-Goldberg",
+    "type": "M",
+    "kind": "index",
+    "year": "1874",
+    "number": "24",
+    "event": null,
+    "written": null,
+    "title": [
+      "הינדה טאובה גולדברג וברק גוציאליק · נישואין 24/1874",
+      "Hinda Tauba Goldberg and Berek Gocialk · marriage 24/1874"
+    ],
+    "people": [
+      {
+        "person": "hinda-tauba-goldberg",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "berek-gocialk",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "michal-goldberg",
+        "role": "fBride",
+        "probable": false
+      },
+      {
+        "person": "ester-goldberg",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Gocialk"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Kielce-Radom SIG Journal V/2 Spring2001 p51, Przedbórz 1874 M24; LDS film1713985",
+    "text": [
+      "הינדה טאובה גולדברג בת 23, בת מיכאל ואסתר ארונוביץ׳, נישאה לברק גוציאליק בן 21, בן ישראל המנוח וביילה לבית רוזנבלט. שניהם מפשדבוז׳.",
+      "Hinda Tauba Goldberg, 23, daughter of Michal and Ester Aronowicz, married Berek Gocialk, 21, son of the late Izrael and Bayla Rozenblat. Both Przedbórz."
+    ],
+    "notes": [
+      "נבדקה תמצית חזותית, לא תעודה מקורית. Geni כבר מציין את הינדה כאחות משה ברק, בת אותם הורים ורעיית ברק, ילידת 1851. שילוב שני ההורים והעיר חיזוק חזק; אסתר ארונוביץ׳ מול TANUR? ב־1881 ואסתר לאה ב־1886. ארונוביץ׳ עשוי פטרונים; לא לקבוע שם נעורים. לא נוספו הורי הבעל כדמויות ללא בדיקת כפל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Visually verified archival extract, not original act. Geni already gives Hinda as Mosiek Berek's sister, same parents and spouse, born1851. Matching parents and town strong; Ester Aronowicz versus TANUR? in 1881 and Ester Laia in 1886. Aronowicz may be patronymic, not established maiden surname. Groom’s parents not added without duplicate check.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Published extract p51": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51",
+      "JRI record": "https://jri-poland.org/record?id=4fce1b1a-4302-411d-856b-59daf88f89bb",
+      "Original unit 48/334/0/-/3": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043302"
+    },
+    "related": [
+      "WA-1881-M12-Goldberg",
+      "WA-1886-M35-Brener-Goldberg"
+    ],
+    "transcript": "GOCIALK Berek · GOLDBERG Hinda Tauba · Michal · Ester Aronowicz",
+    "relations": [
+      {
+        "pair": [
+          "michal-goldberg",
+          "ester-goldberg"
+        ],
+        "children": [
+          "hinda-tauba-goldberg"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "berek-gocialk",
+          "hinda-tauba-goldberg"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "שנה בלבד; עיכוב ודיווח/חתימות לא ידועים.",
+        "Year only; delay, attendance/signatures unknown."
+      ],
+      "evidence": [
+        "תמצית נפרדת של נישואין התומכת בזוג ובהורים המוכרים בעץ. שם האם לא הוכרע.",
+        "Separate marriage extract corroborates existing Geni couple and parents. Maternal name unresolved."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1886-M35-Brener-Goldberg",
+    "type": "M",
+    "kind": "index",
+    "year": "1886",
+    "number": "35",
+    "event": null,
+    "written": null,
+    "title": [
+      "חנה גולדברג וחיים גרש ברנר · נישואין 35/1886 (מועמדת לאחות משה)",
+      "Hana Goldberg and Haim Gersz Brener · marriage 35/1886 (candidate sister of Mosiek)"
+    ],
+    "people": [
+      {
+        "person": "hana-goldberg-brener",
+        "role": "b",
+        "probable": false
+      },
+      {
+        "person": "haim-gersz-brener",
+        "role": "g",
+        "probable": false
+      },
+      {
+        "person": "michal-goldberg",
+        "role": "fBride",
+        "probable": true
+      },
+      {
+        "person": "ester-goldberg",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Goldberg",
+      "Brener"
+    ],
+    "places": [
+      "Przedbórz",
+      "Gorzkowice"
+    ],
+    "source": "Kielce-Radom SIG Journal V/2 Spring2001 p62, Przedbórz 1886 M35; LDS film1713986",
+    "text": [
+      "חיים גרש ברנר בן 22, בן שלמה וחנה דבורה גלוזובסקה? מגורזקוביצה? נישא לחנה גולדברג בת 19, בת מיכאל ואסתר לאה, מפשדבוז׳.",
+      "Haim Gersz Brener, 22, son of Szlama and Hana Dwojra Gluzowska? of Gorzkowice?, married Hana Goldberg, 19, daughter of Michal and Ester Laia of Przedbórz."
+    ],
+    "notes": [
+      "נבדקה תמצית חזותית פעמיים. שם שני ההורים והעיר מחזקים השערת אחות למשה, אך עדיין לא אומתה תעודת הלידה 46/1866 ולא מוכרת כבת בעץ שנבדק. אסתר לאה מול ארונוביץ׳ ו־TANUR?; ייתכן שם כפול, לא להחליט. אין לשייך את חנה זו לחנה בנקייר אשת משה. שם משפחת הבעל ברנר אינו ראיה לקשר לדבורה לבית ברנר בלודז׳. קריאות Gluzowska/Gorzkowice מסויגות.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Extract visually checked twice. Both parental names and town support candidate sister of Mosiek, but birth act46/1866 not read and not listed as daughter on tree reviewed. Ester Laia could be double name, versus Aronowicz and TANUR?; unresolved. Not Hana née Bankier (Mosiek’s spouse). Shared Brener surname does not establish relation to Dwojra Brener in Łódź. Gluzowska/Gorzkowice readings tentative.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Published extract p62": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=62",
+      "JRI marriage index": "https://jri-poland.org/record?id=61763966-99b3-4344-9cee-4c01dee84e5f",
+      "JRI birth index 46/1866 (candidate)": "https://jri-poland.org/record?id=ebc5e3e5-8959-4295-bb62-d2b8a9b5ca77"
+    },
+    "related": [
+      "WA-1874-M24-Gocialk-Goldberg",
+      "WA-1881-M12-Goldberg"
+    ],
+    "transcript": "BRENER Haim Gersz · GOLDBERG Hana · Michal · Ester Laia",
+    "relations": [
+      {
+        "pair": [
+          "michal-goldberg",
+          "ester-goldberg"
+        ],
+        "children": [
+          "hana-goldberg-brener"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "haim-gersz-brener",
+          "hana-goldberg-brener"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "שנה בלבד; יום רישום וחתימות חסרים.",
+        "Year only, no registration date/signatures."
+      ],
+      "evidence": [
+        "תמצית נישואין עצמאית, מועמדת לאחות; עדיין אין מקור שמכריע את זהות שני ההורים או שם האם.",
+        "Separate marriage extract, candidate sister; parents' identity and maternal name unconfirmed."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-YV-Galster-Daniel-Ghetto14932936",
+    "type": "R",
+    "kind": "index",
+    "event": null,
+    "written": null,
+    "title": [
+      "דניאל גלסטר · שתי רשומות תושבי גטו לודז׳",
+      "Daniel Galster · two Łódź ghetto resident entries"
+    ],
+    "number": "4505433/4505434",
+    "people": [
+      {
+        "person": "daniel-galster",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "ajdla-wendel-galster",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Wendel",
+      "Tobiasz"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Yad Vashem group14932936, compiled Łódź Names 1994, records4505433 and4505434",
+    "text": [
+      "שתי רשומות באותו מפתח מציינות Daniel Galster, יליד 23.4.1914, Ackerweg (ul. Lewa Kielma) 1, דירה 18 ו־16 בהתאמה. ב־16 רשומה גם איידלה גלסטר.",
+      "Two entries in the same compilation name Daniel Galster, born 23 Apr 1914, Ackerweg (ul. Lewa Kielma) 1, flats18 and16 respectively. Ajdla Galster is separately listed at flat16."
+    ],
+    "notes": [
+      "אותו מפתח ולא שני מקורות עצמאיים. התאמת דירה 16 מחזקת עדות איידלה על קשר הנישואין, לא הוכחה לנישואין כשלעצמה. סיווג ״presumably murdered״ במאגר שגוי ביחס לדניאל, שנפטר ב־1989 לפי המצבה. 23.4 לעומת 24.4 בכרטיס המחנה. שנת לידה/יום נותרו להכרעה באמצעות תעודת לידה.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "One compilation, not two independent sources. Flat16 matches Ajdla's testimony and ghetto entry, corroborating household (not marriage alone). 'Presumably murdered' label disproved by Daniel’s 1989 gravestone. DOB23 Apr versus 24 Apr on camp card; birth act required.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "4505434": "https://collections.yadvashem.org/en/names/4505434",
+      "YV digital group": "https://collections.yadvashem.org/en/names/14932936",
+      "Individual records 4505433": "https://collections.yadvashem.org/en/names/4505433"
+    },
+    "related": [
+      "WA-1944-A-Daniel-Galster-26508",
+      "WA-1989-G-Daniel-Galster",
+      "WA-YV-Galster-Ajdla4505424",
+      "WA-YV-Galster-Ajdla13445771"
+    ],
+    "transcript": "Daniel Galster · 23/04/1914 · ACKER WEG 1 FLAT 18 / 16",
+    "researchAssessment": {
+      "delay": [
+        "מרשם 1940–1944, מועד רישום אישי אינו ידוע; אינדקס 1994.",
+        "Ghetto register 1940–44, personal entry date unknown; 1994 index."
+      ],
+      "evidence": [
+        "שני פריטים נקראו בפועל; כתובת תואמת לאיידלה, לא ראיית נישואין או פטירה.",
+        "Both entries read; address corroborates Ajdla, not marriage or death alone."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-YV-Galster-Ajdla13445771",
+    "type": "D",
+    "kind": "testimony",
+    "number": "13445771",
+    "event": null,
+    "written": null,
+    "title": [
+      "איידלה גלסטר לבית ונדל · דף עד",
+      "Ajdla Galster née Wendel · Page of Testimony"
+    ],
+    "people": [
+      {
+        "person": "ajdla-wendel-galster",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "daniel-galster",
+        "role": "a",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Wendel",
+      "Tobiasz"
+    ],
+    "places": [
+      "Bełchatów",
+      "Łódź",
+      "Auschwitz",
+      "Stutthof"
+    ],
+    "source": "Yad Vashem group14775046, Item13445771, digitally signed Page of Testimony",
+    "text": [
+      "איידלה (Ajdla/Eidle) לבית ונדל (Wendel/Vandel), נולדה 14.6.1919 בבלחטוב, בת חיים ורחל, נשואה לדניאל. כתובת גטו Ackerweg 1 דירה16. דף העד מוסר שגורשה לאושוויץ ופטירתה בשטוטהוף בגיל25; אין יום פטירה. העדות נמסרה מפי עד משפחתי.",
+      "Ajdla/Eidle Galster née Wendel/Vandel, born 14 June 1919 Bełchatów, daughter of Khaim and Rakhel, married Daniel. Ghetto address Ackerweg 1 flat16. PoT reports deportation to Auschwitz and death in Stutthof aged25; no exact death date. Family testimony."
+    ],
+    "notes": [
+      "קשר הנישואין נתמך בדף עד וכתובת משותפת במרשם הגטו הנפרד 4505424/4505434. דף העד על הבת מאותו מוסר ולכן אינו עצמאית. טרם נמצאו תעודת נישואין או תעודת פטירה; תאריך הנישואין לפני פרוץ המלחמה לא הוכח. מקום/גיל הפטירה לפי העדות בלבד; נדרש שילוח או מקור שטוטהוף. לא שונו יחסי Geni ולא נוצרו פרופילים חדשים.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Marriage strongly supported by PoT and shared address in independent ghetto record4505424/4505434. Daughter's PoT from same submitter, not independent. Marriage act and death act not found; prewar ceremony date unproved. Stutthof and age at death are testimonial, require archival confirmation. No new Geni profile or relations.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Yad Vashem record group": "https://collections.yadvashem.org/en/names/14775046",
+      "Individual PoT": "https://collections.yadvashem.org/en/names/13445771"
+    },
+    "related": [
+      "WA-YV-Galster-Daniel-Ghetto14932936",
+      "WA-YV-Galster-Ajdla4505424",
+      "WA-YV-Galster-Breine13445772",
+      "WA-1941-BI-Galster-Breine-W714"
+    ],
+    "transcript": "Ajdla Galster · Wendel/Vandel",
+    "relations": [
+      {
+        "pair": [
+          "daniel-galster",
+          "ajdla-wendel-galster"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "עדות מאוחרת, תאריך חתימה לא אומת; פטירה מדויקת אינה מצוינת.",
+        "Later testimony; signature date not established; precise death date absent."
+      ],
+      "evidence": [
+        "עדות מזוהה של בן הבעל, כתובת ולידה מוצלבות ברשומת גטו; גורל עדיין לא מאומת במקור ראשוני.",
+        "Identified family testimony, address and DOB independently corroborated by ghetto entry; fate not confirmed by primary record."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-YV-Galster-Ajdla4505424",
+    "type": "R",
+    "kind": "index",
+    "number": "4505424",
+    "event": null,
+    "written": null,
+    "title": [
+      "איידלה גלסטר · רשומת מרשם גטו לודז׳",
+      "Ajdla Galster · Łódź ghetto register entry"
+    ],
+    "people": [
+      {
+        "person": "ajdla-wendel-galster",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "daniel-galster",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Wendel",
+      "Tobiasz"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Yad Vashem group14775046, Record2 item4505424, Łódź Names compilation (1994)",
+    "text": [
+      "רשומה 4505424 מציינת Ajdla Galster, נולדה 14.6.1919, רחוב Acker Weg (ul. Lewa Kielma) 1 דירה16. אסירה בגטו, ללא פירוט פטירה.",
+      "Entry 4505424: Ajdla Galster born 14 June 1919, ACKER WEG (ul. Lewa Kielma) 1 flat16; ghetto prisoner, no death details."
+    ],
+    "notes": [
+      "שם, תאריך לידה וכתובת תואמים לדף עד 13445771. דירה 16 תואמת לרשומה נפרדת של דניאל 4505434. לא נרשמו הורים/שם נעורים או פטירה. זו ראיה עצמאית מהעדות אך אינה הוכחת גורל.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Name, DOB and address match PoT13445771; flat16 matches Daniel's separate ghetto index4505434. No parents, maiden name or death details. Evidence independent of PoT, not proof of fate.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "YV group": "https://collections.yadvashem.org/en/names/14775046",
+      "Individual record": "https://collections.yadvashem.org/en/names/4505424"
+    },
+    "related": [
+      "WA-YV-Galster-Ajdla13445771",
+      "WA-YV-Galster-Daniel-Ghetto14932936",
+      "WA-YV-Galster-Breine13445772"
+    ],
+    "transcript": "Ajdla Galster · 14.06.1919 · ACKER WEG 1 FLAT 16",
+    "researchAssessment": {
+      "delay": [
+        "1940–1944 מרשם, 1994 תמצית; יום רישום לא ידוע.",
+        "1940–44 register, 1994 index; exact entry date unknown."
+      ],
+      "evidence": [
+        "שם ודירה זהים לעדות ומשק בית; לא תעודת פטירה.",
+        "Matching name and flat independent support; not death record."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-YV-Galster-Breine13445772",
+    "type": "D",
+    "kind": "testimony",
+    "event": null,
+    "written": null,
+    "number": "13445772",
+    "title": [
+      "בריינה רויזה גלסטר · דף עד על מות ילדה בגטו",
+      "Breine Rojze Galster · Page of Testimony of child's death in ghetto"
+    ],
+    "people": [
+      {
+        "person": "breine-rojze-galster",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "daniel-galster",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "ajdla-wendel-galster",
+        "role": "m",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Wendel",
+      "Tobiasz"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Yad Vashem digitally signed Page of Testimony 13445772",
+    "text": [
+      "בריינה רויזה גלסטר, נולדה לפי העדות ב־27.9.1941 בגטו לודז׳, בת דניאל ואיידלה לבית ונדל. כתובת Ackerweg 1 דירה16. פטירה מדווחת 26.8.1942 בגטו, טרם יום הולדתה הראשון. עדות משפחתית.",
+      "Breine Rojze Galster, born per testimony 27 Sep 1941 in Łódź ghetto, daughter of Daniel and Ajdla née Wendel. Address Ackerweg1 flat16. Reported death 26 Aug 1942 in ghetto before first birthday. Family testimony."
+    ],
+    "notes": [
+      "שם הילדה מופיע במפתח הלידות המקורי 1941 W-714, התומך בקיומה אך אינו מציין הורים או תאריכים מדויקים. דפי העד של הילדה ואמה מאותו מוסר — אינם עצמאיים. אין תעודת פטירה; Metryki register 1942dt נסגר 30.6.1942, לפני האירוע המדווח; נדרש ספר הפטירות של הגטו 39/278/0/13.2/958 או רשימות יומיות 962. לא נוצר פרופיל Geni.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Child's name occurs in original 1941 W-714 birth index, corroborating existence but not exact DOB or parents. Child and mother's PoTs same informant, not independent. No death certificate; digitized Jewish death register 1942dt closes 30 Jun 1942, before reported death. Seek ghetto death register fonds39/278/0/13.2/958 or daily lists962. No Geni profile created.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "YV PoT": "https://collections.yadvashem.org/en/names/13445772",
+      "Birth index": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1940az&kt=1&plik=SkU-25.jpg",
+      "Ghetto death registry": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2798146",
+      "Daily death list": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2796703"
+    },
+    "related": [
+      "WA-YV-Galster-Ajdla13445771",
+      "WA-YV-Galster-Ajdla4505424",
+      "WA-YV-Galster-Daniel-Ghetto14932936",
+      "WA-1941-BI-Galster-Breine-W714"
+    ],
+    "transcript": "Breine Rojze · Daniel · Ajdla",
+    "relations": [
+      {
+        "pair": [
+          "daniel-galster",
+          "ajdla-wendel-galster"
+        ],
+        "children": [
+          "breine-rojze-galster"
+        ],
+        "probable": false
+      }
+    ],
+    "milestones": [
+      {
+        "person": "breine-rojze-galster",
+        "date": "1941-09-27",
+        "label": [
+          "לידה לפי דף עד",
+          "Birth per PoT"
+        ]
+      },
+      {
+        "person": "breine-rojze-galster",
+        "date": "1942-08-26",
+        "label": [
+          "פטירה לפי דף עד",
+          "Death per PoT"
+        ]
+      }
+    ],
+    "researchAssessment": {
+      "delay": [
+        "עדות מאוחרת, יום חתימה לא אומת; תאריכי אירוע נטענים בלבד.",
+        "Later testimony; signature date unverified; exact event dates reported only."
+      ],
+      "evidence": [
+        "מפתח לידה בן הזמן תומך בקיום הילדה; שמות ההורים ופטירה בעדות בלבד, כתובת תואמת.",
+        "Contemporary birth index corroborates existence; parentage and death rely on testimony, matching address."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1941-BI-Galster-Breine-W714",
+    "type": "B",
+    "kind": "index",
+    "year": "1941",
+    "event": null,
+    "written": null,
+    "number": "W-714",
+    "title": [
+      "בריינה רויזה גלסטר · מפתח לידות מקורי 1941 W-714",
+      "Breine Rojze Galster · original 1941 birth index W-714"
+    ],
+    "people": [
+      {
+        "person": "breine-rojze-galster",
+        "role": "child",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Galster",
+      "Wendel",
+      "Tobiasz"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "Łódź State Archive USC fonds2736, Jewish 1940az/SkU-1940–1942, SkU-25 scan26/89, p41 right, 1941 section",
+    "text": [
+      "שורת מפתח הלידות 1941 בספר מפתח: Galster, Breine Rauße/Roiße (הקריאה השנייה מסויגת), מספר ספר W-714. אין תאריך לידה או שם הורה בשורה.",
+      "1941 birth-index entry: Galster, Breine Rauße/Roiße (second name reading uncertain), book number W-714. No birth date or parent names in entry."
+    ],
+    "notes": [
+      "צילום המפתח המקורי נקרא בפועל בידי שני חוקרים. התאמה בשם הנדיר, עיר ושנה לדף העד 13445772, ראיה בלתי תלויה לקיום הילדה אך לא לתאריך/הורות. הקטלוג 4852 אינו כולל מעשה לידה פרטני W-714; לפנות לארכיון לאחר אישור. לא הועתק הצילום.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Original index image read by two researchers. Rare name, town and year strongly match PoT13445772; independent evidence of child’s registration, not parentage or date. Catalogue4852 lacks individual birth act W-714; request after approval. Scan not copied.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "Original index scan": "https://metryki.genealodzy.pl/index.php?op=pg&id=4852&sy=1940az&kt=1&plik=SkU-25.jpg",
+      "USC fond catalogue": "https://metryki.genealodzy.pl/id4852"
+    },
+    "related": [
+      "WA-YV-Galster-Breine13445772",
+      "WA-YV-Galster-Ajdla13445771",
+      "WA-YV-Galster-Daniel-Ghetto14932936"
+    ],
+    "transcript": "Galster · Breine Rauße? · W-714",
+    "researchAssessment": {
+      "delay": [
+        "שנת המפתח 1941; אין יום לידה או רישום, אין לחשב עיכוב.",
+        "Index year1941; no dates, delay unknown."
+      ],
+      "evidence": [
+        "מפתח מקורי מצולם, לא תעודת לידה מלאה; אימות השם והלידה הרשומה ב־1941 בלבד.",
+        "Original photographed index, not full birth act; corroborates name and 1941 registration only."
+      ]
+    }
+  },
+  {
+    "scan": null,
+    "signatures": null,
+    "id": "WA-1941-D-Tobiasz-JOWBR",
+    "type": "D",
+    "kind": "index",
+    "event": "1941-04-28",
+    "written": null,
+    "title": [
+      "יצחק אייזיק טוביאש · אינדקס קבורה לודז׳ 28.4.1941",
+      "Icek Ajzyk Tobiasz · Łódź burial index 28 Apr 1941"
+    ],
+    "people": [
+      {
+        "person": "it",
+        "role": "deceased",
+        "probable": false
+      },
+      {
+        "person": "ben",
+        "role": "f",
+        "probable": false
+      }
+    ],
+    "families": [
+      "Tobiasz",
+      "Wagowski"
+    ],
+    "places": [
+      "Łódź"
+    ],
+    "source": "JewishGen JOWBR via MyHeritage/Geni source match confirmed 20/21 March 2024, not original burial act",
+    "text": [
+      "רשומת אינדקס הקבורה מציינת Icek Ajzyk Tobiasz, לידה סביב1886, נפטר28.4.1941, בית העלמין החדש בלודז׳, אביו Benjamin Mojsze Tobiasz.",
+      "Burial index names Icek Ajzyk Tobiasz, birth circa1886, death28 Apr1941, Łódź New Cemetery, father Benjamin Mojsze Tobiasz."
+    ],
+    "notes": [
+      "מקור JOWBR המצורף ל־Geni נבדק בפועל; שם כפול של הנפטר ושל האב תואמים במובהק לנישואי 443/1911. מועד הפטירה מחזק את דף העד על מוות בגטו אך אינו תעודה מקורית. לידה1886 משוערת, מול 1885 בעץ/מרשם ו־1880 בדף העד. בדקנו 70 תעודות פטירה 4212–4281, רובן 28–29.4.1941, נרשמו 8.7.1941; לא נמצא טוביאש. שתי תעודות מקור חסרות בסריקות 4210–4211; אין ודאות שאחת שלו, נדרש בירור. רשימת בית העלמין החלקית לא הוכיחה היעדר.\n\nהצילום לא פורסם. ניתן לצפות במקור באמצעות הקישורים, או לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Actual Geni JOWBR source match examined; double names of deceased and father match 1911 marriage, supporting very strong identification. Date corroborates ghetto death testimony, not original act. Birth circa1886 vs 1885 Geni/register, 1880 PoT. Reviewed 70 death acts4212–4281, mostly deaths Apr28–29, registered Jul8; no Tobiasz. Missing scans4210–4211 could be relevant but no certainty. Partial cemetery list cannot exclude him.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+    ],
+    "links": {
+      "1941 death register": "https://metryki.genealodzy.pl/id4852-sy1941dh"
+    },
+    "related": [
+      "WA-1911-M443",
+      "WA-YV-LodzGhetto-Icek4655017",
+      "WA-YV-Tobiyash-Izchak431644"
+    ],
+    "transcript": "Icek Ajzyk Tobiasz · Apr 28 1941 · Benjamin Mojsze Tobiasz",
+    "researchAssessment": {
+      "delay": [
+        "תאריך פטירה מתועד באינדקס; מועד רישום/קבורה לא נמסרו. סביב הפטירה ספר 1941 מתעד עיכוב של כ־71 ימים אך אין התעודה שלו.",
+        "Death date in index; registration/burial date unknown. Surrounding 1941 register has ~71-day delays, not his act."
+      ],
+      "evidence": [
+        "אינדקס מצורף, התאמת האב ושם כפול חזקה; דרוש מקור רשמי או מצבה.",
+        "Attached burial index, strong double-name and father match; official act or marker needed."
       ]
     }
   }
