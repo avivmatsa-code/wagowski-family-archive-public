@@ -977,10 +977,10 @@ const PEOPLE = {
   },
   "ester-goldberg": {
     "name": [
-      "אסתר גולדברג",
-      "Ester Goldberg"
+      "אסתר לאה גולדברג לבית תנור",
+      "Estera Lea Goldberg née Tanur"
     ],
-    "aliases": "Esther Tanur?",
+    "aliases": "Esther Tanur? Ester Aronowicz (1874), Ester Laia (1886; candidate); Эстера Лая Тануръ Зельмановичъ (patronymic)",
     "geni": null
   },
   "szaja-bankier": {
@@ -993,19 +993,19 @@ const PEOPLE = {
   },
   "rywka-bankier": {
     "name": [
-      "רבקה בנקייר",
-      "Rywka Bankier"
+      "רבקה בנקר לבית שטרן",
+      "Rywka Bankier née Stern"
     ],
-    "aliases": "Rivka Ryfka",
+    "aliases": "Rivka Ryfka; Sztern Stern Штернъ Abramowicz (patronymic according to register)",
     "geni": null
   },
   "chaja-goldberg-1882": {
     "name": [
-      "חיה גולדברג (1882)",
-      "Chaja Goldberg (1882)"
+      "חיה שרה גולדברג (1882)",
+      "Chaja Sura Goldberg (1882)"
     ],
-    "aliases": "Haja Chaya",
-    "geni": "https://www.geni.com/people/Haja-Goldberg/6000000109834355935"
+    "aliases": "Haja Chaya; Хая Сура",
+    "geni": null
   },
   "szyia-goldberg-1885": {
     "name": [
@@ -1025,10 +1025,10 @@ const PEOPLE = {
   },
   "frimet-gutman-bankier": {
     "name": [
-      "פרימט בנקר לבית גוטמן (?)",
-      "Frimet Bankier née Gutman (?)"
+      "פרימטה בנקר לבית גוטמן",
+      "Frimeta Bankier née Gutman"
     ],
-    "aliases": "Frimet Frymet Gutman Guttman",
+    "aliases": "Frimet Frymet Gutman Guttman; Фримета Гутманъ",
     "geni": null
   },
   "emanuel-bankier": {
@@ -2361,10 +2361,10 @@ const PEOPLE = {
   },
   "hana-goldberg-brener": {
     "name": [
-      "חנה ברנר לבית גולדברג (מועמדת)",
-      "Hana Brener née Goldberg (candidate)"
+      "חנה ברנר לבית גולדברג",
+      "Hana Brener née Goldberg"
     ],
-    "aliases": "Hana Goldberg",
+    "aliases": "Hana Goldberg Chaim Hersz Brener marriage annotation",
     "geni": null
   },
   "haim-gersz-brener": {
@@ -2429,6 +2429,150 @@ const PEOPLE = {
       "Artur Wagowski"
     ],
     "aliases": "Arthur Wagowski",
+    "geni": null
+  },
+  "abram-father-rywka-stern": {
+    "name": [
+      "אברם, אב רבקה שטרן",
+      "Abram, father of Rywka Stern"
+    ],
+    "aliases": "Абрамъ Abram Abramowicz (patronymic; surname unproved)",
+    "geni": null
+  },
+  "sura-mother-rywka-stern": {
+    "name": [
+      "שרה, אם רבקה שטרן",
+      "Sura, mother of Rywka Stern"
+    ],
+    "aliases": "Сура Sura Sara",
+    "geni": null
+  },
+  "izka-bankier-1853": {
+    "name": [
+      "איצקה בנקר",
+      "Izka Bankier"
+    ],
+    "aliases": "Изка Idka Izka (reading tentative)",
+    "geni": null
+  },
+  "frajda-bankier-1863": {
+    "name": [
+      "פריידה בנקר",
+      "Frajda Bankier"
+    ],
+    "aliases": "Фрайда",
+    "geni": null
+  },
+  "zelik-father-frimeta-gutman": {
+    "name": [
+      "זליג, אב פרימטה גוטמן",
+      "Zelik, father of Frimeta Gutman"
+    ],
+    "aliases": "Зеликъ Zelik Zelig",
+    "geni": null
+  },
+  "frajda-lea-mother-frimeta": {
+    "name": [
+      "פריידה לאה, אם פרימטה גוטמן (קריאה מסויגת)",
+      "Frajda Lea, mother of Frimeta Gutman (tentative reading)"
+    ],
+    "aliases": "Фрайда Леа? Fajga Lea? Nachman? surname tentative",
+    "geni": null
+  },
+  "manes-bankier": {
+    "name": [
+      "מנש בנקר",
+      "Manes Bankier"
+    ],
+    "aliases": "Манесъ",
+    "geni": null
+  },
+  "aron-mendel-bankier-1882": {
+    "name": [
+      "אהרן מנדל בנקר",
+      "Aron Mendel Bankier"
+    ],
+    "aliases": "Аронъ Мендель",
+    "geni": null
+  },
+  "dwojra-lea-bankier-1882": {
+    "name": [
+      "דבורה לאה בנקר",
+      "Dwojra Lea Bankier"
+    ],
+    "aliases": "Двойра Лея",
+    "geni": null
+  },
+  "malka-rywka-bankier-1888": {
+    "name": [
+      "מלכה רבקה בנקר",
+      "Malka Rywka Bankier"
+    ],
+    "aliases": "Малка Рывка",
+    "geni": null
+  },
+  "bankier-child-1894": {
+    "name": [
+      "שבסיה בנקר (קריאה מסויגת)",
+      "Shabsa Bankier (tentative reading)"
+    ],
+    "aliases": "Шабся? Szabsia 5 Jun1894",
+    "geni": null
+  },
+  "wulf-father-michal-goldberg": {
+    "name": [
+      "וולף, אב מיכאל גולדברג",
+      "Wulf, father of Michal Goldberg"
+    ],
+    "aliases": "Вульфъ Wolf Wulf",
+    "geni": null
+  },
+  "chaja-mother-michal-goldberg": {
+    "name": [
+      "חיה, אם מיכאל גולדברג",
+      "Chaja, mother of Michal Goldberg"
+    ],
+    "aliases": "Хая Haja Chaya",
+    "geni": null
+  },
+  "zelman-father-estera-tanur": {
+    "name": [
+      "זלמן, אב אסתר לאה תנור",
+      "Zelman, father of Estera Lea Tanur"
+    ],
+    "aliases": "Зельманъ Zalman Zelman",
+    "geni": null
+  },
+  "chaja-mother-estera-tanur": {
+    "name": [
+      "חיה, אם אסתר לאה תנור",
+      "Chaja, mother of Estera Lea Tanur"
+    ],
+    "aliases": "Хая Chaya Haja",
+    "geni": null
+  },
+  "ezriel-goldberg": {
+    "name": [
+      "עזריאל גולדברג (קריאה מסויגת)",
+      "Ezriel Goldberg (tentative reading)"
+    ],
+    "aliases": "Эзриель?",
+    "geni": null
+  },
+  "zalman-wulf-goldberg-1886": {
+    "name": [
+      "זלמן וולף גולדברג",
+      "Zalman Wulf Goldberg"
+    ],
+    "aliases": "Залманъ Вульфъ?",
+    "geni": null
+  },
+  "michal-goldberg-1897": {
+    "name": [
+      "מיכאל גולדברג (יליד1897)",
+      "Michal Goldberg (born1897)"
+    ],
+    "aliases": "Михаилъ",
     "geni": null
   }
 };
