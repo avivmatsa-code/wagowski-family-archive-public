@@ -2174,5 +2174,221 @@ const PEOPLE = {
     ],
     "aliases": "Chiel Heinrich Tobiasz Tobiash Yechiel",
     "geni": null
+  },
+  "abram-leyzer-dobrysz": {
+    "name": [
+      "אברם לייזר (אבי דובריש)",
+      "Abram Leyzer (father of Dobrysz)"
+    ],
+    "aliases": "Abrama Leyzer Abramow Leyzerow",
+    "geni": null
+  },
+  "raya-leyzer-dobrysz": {
+    "name": [
+      "ריה / רייזה לייזר (אם דובריש)",
+      "Raya / Rayza Leyzer (mother of Dobrysz)"
+    ],
+    "aliases": "Ray Rayza Raysa Leyzerow",
+    "geni": null
+  },
+  "mosiek-wajsman": {
+    "name": [
+      "משה וייסמן",
+      "Mosiek Wajsman"
+    ],
+    "aliases": "Moisek Wejsman",
+    "geni": null
+  },
+  "rywka-wajsman": {
+    "name": [
+      "רבקה וייסמן",
+      "Rywka Wajsman"
+    ],
+    "aliases": "Rivka Wejsman",
+    "geni": null
+  },
+  "wigdor-hersz-kupferminc": {
+    "name": [
+      "ויגדור הרץ קופפרמינץ",
+      "Wigdor Hersz Kupferminc"
+    ],
+    "aliases": "Kupfermintz",
+    "geni": null
+  },
+  "ruchla-kupferminc": {
+    "name": [
+      "רחל קופפרמינץ לבית רוזנבלט",
+      "Ruchla Kupferminc née Rozenblat"
+    ],
+    "aliases": "Gocialk (second husband), Rozenblat (maiden), Aronowicz (patronymic)",
+    "geni": null
+  },
+  "hawa-pesla-wajsman": {
+    "name": [
+      "חוה פסלה רוזנבלט לבית וייסמן",
+      "Hawa Pesla Rozenblat née Wajsman"
+    ],
+    "aliases": "Hava Pesla Wajsman",
+    "geni": null
+  },
+  "mosiek-rozenblat": {
+    "name": [
+      "משה רוזנבלט",
+      "Mosiek Rozenblat"
+    ],
+    "aliases": "Moshe Rozenblat",
+    "geni": null
+  },
+  "chaim-cymerman-1897": {
+    "name": [
+      "חיים צימרמן",
+      "Chaim Cymerman"
+    ],
+    "aliases": "Chajm Chaim; born 1897 according to census and Geni",
+    "geni": null
+  },
+  "mosiek-cymerman-1908": {
+    "name": [
+      "מושיק צימרמן (1908)",
+      "Mosiek Cymerman (1908)"
+    ],
+    "aliases": "Mosiek; distinct from Mosze 1898 pending further evidence",
+    "geni": null
+  },
+  "lewek-kupferminc": {
+    "name": [
+      "לייב דוד קופפרמינץ",
+      "Lewek Dawid Kupferminc"
+    ],
+    "aliases": "Lewek (1829); Dawid from Geni",
+    "geni": null
+  },
+  "jerla-kupferminc": {
+    "name": [
+      "ירלה קופפרמינץ",
+      "Jerla Kupferminc"
+    ],
+    "aliases": "Erlia? Wigdorowicz (1829 extract)",
+    "geni": null
+  },
+  "aron-rozenblat": {
+    "name": [
+      "אהרן רוזנבלט",
+      "Aron Rozenblat"
+    ],
+    "aliases": "Aron",
+    "geni": null
+  },
+  "rajzla-rozenblat": {
+    "name": [
+      "רייזלה רוזנבלט",
+      "Rajzla Rozenblat"
+    ],
+    "aliases": "Rayza Aronowicz / Rajzla z Dawid (conflicting extracts)",
+    "geni": null
+  },
+  "szaja-kupferminc": {
+    "name": [
+      "שעיה השיל קופפרמינץ",
+      "Szaja Haskiel Kupferminc"
+    ],
+    "aliases": "Szaja Kupfermintz (1859)",
+    "geni": null
+  },
+  "marya-chana-secemska": {
+    "name": [
+      "מריה חנה סצמסקה",
+      "Marya Chana Secemska"
+    ],
+    "aliases": "Secemska",
+    "geni": null
+  },
+  "alter-kupferminc": {
+    "name": [
+      "אלתר קופפרמינץ",
+      "Alter Kupfermintz"
+    ],
+    "aliases": "Kupferminc",
+    "geni": null
+  },
+  "frajdla-zacharyasz": {
+    "name": [
+      "פריידלה זכריאש",
+      "Fraydla Zacharyasz"
+    ],
+    "aliases": "Frajdla Zacharyasz",
+    "geni": null
+  },
+  "rubin-gocialk": {
+    "name": [
+      "רובין גוציאליק",
+      "Rubin Gocialk"
+    ],
+    "aliases": "Gocialk",
+    "geni": null
+  },
+  "daniel-galster": {
+    "name": [
+      "דניאל גוב (גלסטר)",
+      "Daniel Galster (Gov)"
+    ],
+    "aliases": "Daniel Galster Gelsher Gow גוב גלסטר",
+    "geni": null
+  },
+  "chil-berek-galster": {
+    "name": [
+      "חיל ברק גלסטר",
+      "Chil Berek Galster"
+    ],
+    "aliases": "Berek / Berak (headstone)",
+    "geni": null
+  },
+  "hinda-tauba-goldberg": {
+    "name": [
+      "הינדה טאובה גוציאליק לבית גולדברג",
+      "Hinda Tauba Gocialk née Goldberg"
+    ],
+    "aliases": "Hinda Tauba Goldberg",
+    "geni": null
+  },
+  "berek-gocialk": {
+    "name": [
+      "ברק גוציאליק",
+      "Berek Gocialk"
+    ],
+    "aliases": "Berek",
+    "geni": null
+  },
+  "hana-goldberg-brener": {
+    "name": [
+      "חנה ברנר לבית גולדברג (מועמדת)",
+      "Hana Brener née Goldberg (candidate)"
+    ],
+    "aliases": "Hana Goldberg",
+    "geni": null
+  },
+  "haim-gersz-brener": {
+    "name": [
+      "חיים גרש ברנר",
+      "Haim Gersz Brener"
+    ],
+    "aliases": "Chaim Hersz Brener",
+    "geni": null
+  },
+  "ajdla-wendel-galster": {
+    "name": [
+      "איידלה גלסטר לבית ונדל",
+      "Ajdla (Eidle) Galster née Wendel"
+    ],
+    "aliases": "Aidla Eidle Wendel Vandel",
+    "geni": null
+  },
+  "breine-rojze-galster": {
+    "name": [
+      "בריינה רויזה גלסטר",
+      "Breine Rojze Galster"
+    ],
+    "aliases": "Breina Roiza Rauße? Roiße?",
+    "geni": null
   }
 };
