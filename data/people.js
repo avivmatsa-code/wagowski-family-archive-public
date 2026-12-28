@@ -2390,5 +2390,45 @@ const PEOPLE = {
     ],
     "aliases": "Breina Roiza Rauße? Roiße?",
     "geni": null
+  },
+  "erich-wagowski": {
+    "name": [
+      "אריך וגובסקי",
+      "Erich Wagowski"
+    ],
+    "aliases": "Erich Wagowski",
+    "geni": null
+  },
+  "max-moska-wagowski": {
+    "name": [
+      "מקס מושקה וגובסקי",
+      "Max Moska Wagowski"
+    ],
+    "aliases": "Max Moska Wagowski",
+    "geni": null
+  },
+  "zelig-ber-wagowski": {
+    "name": [
+      "זליג בער וגובסקי",
+      "Zelig Ber Wagowski"
+    ],
+    "aliases": "Zelig Berek Wagocki",
+    "geni": null
+  },
+  "ruchla-aijenszmid": {
+    "name": [
+      "רוחלה לאה אייזנשמיד",
+      "Ruchla Laja Aijenszmid"
+    ],
+    "aliases": "Rucha Aijenszmid",
+    "geni": null
+  },
+  "artur-wagowski": {
+    "name": [
+      "ארתור וגובסקי",
+      "Artur Wagowski"
+    ],
+    "aliases": "Arthur Wagowski",
+    "geni": null
   }
 };
