@@ -4637,7 +4637,7 @@ const RECORDS = [
     "type": "P",
     "number": "230",
     "event": "1926-07-01",
-    "written": null,
+    "written": "1926-11-05",
     "people": [
       {
         "person": "dp",
@@ -4658,7 +4658,7 @@ const RECORDS = [
       "Łódź"
     ],
     "scan": null,
-    "source": "Kurjer Łódzki · 304 / 11 · A 3580",
+    "source": "Kurjer Łódzki · 304 / 11 · A 3580 · issue304 dated 5 Nov1926, original image visually checked; binding obscures left margin",
     "kind": "pressSummary",
     "text": [
       "לפי רישום 3580/A, שותפות פרל ושולמייסטר למסחר בסינרים, מטפחות וטקסטיל פורקה החל מ־1 ביולי 1926 על יסוד שטר נוטריוני של א׳ קרנוואלסקי. התאריך המדויק של השטר מוסתר.",
@@ -4692,8 +4692,8 @@ const RECORDS = [
     },
     "researchAssessment": {
       "delay": [
-        "127 ימים לאחר האירוע ועד הפרסום.",
-        "127 days from event to publication."
+        "127 ימים מאז מועד חיסול החברה המדווח ועד הפרסום.",
+        "127 days from reported dissolution to publication."
       ],
       "evidence": [
         "26.12.2026: אותר מפתח חוזה השותפות 423/1921, המזכיר את אותו דוד יוסף פרל ואברהם איצק שולמייסטר, ובנוסף חנה פרל (אפשר שזו חנה דינה). הוא מוכיח קשר עסקי כבר ב־1921, ולא רק ב־1926. תוכן החוזה המלא טרם אותר.\n\nהודעת פירוק עוסקת בפעולה משפטית קודמת, לא בעסק שנסגר בהכרח. 231 מתעדת שותפות חדשה ו־341 ו־67/1927 מחזקות את ההמשכיות לפי שמות וסחורה. הכתובת כאן מסופקת; אין להעדיף OCR על הנוטריון או מרשם המסחר המקורי.",
@@ -4711,7 +4711,7 @@ const RECORDS = [
     "type": "P",
     "number": "231",
     "event": "1926-08-06",
-    "written": null,
+    "written": "1926-11-06",
     "people": [
       {
         "person": "dp",
@@ -4732,7 +4732,7 @@ const RECORDS = [
       "Łódź"
     ],
     "scan": null,
-    "source": "Kurjer Łódzki · 305 / 11 · 10484/A",
+    "source": "Kurjer Łódzki · 305 / 11 · 10484/A · issue305 dated 6 Nov1926, original image visually checked",
     "kind": "pressSummary",
     "text": [
       "הודעה 231, רישום 10484/A. דוד יוסף פרל ואברהם איצק שולמייסטר, שניהם מפולנוצנה 5 בלודז׳, הקימו ב־6 באוגוסט 1926 עסק לייצור ומכירה של מטפחות. השותפות לא הוגבלה בזמן. כל שותף הוסמך לחתום, לקבל כספים ודואר ולייצג את העסק לבדו או עם שותפו. צוין שלא נערכו הסכמי ממון.",
@@ -4785,8 +4785,8 @@ const RECORDS = [
     },
     "researchAssessment": {
       "delay": [
-        "92 ימים לאחר האירוע ועד הפרסום.",
-        "92 days from event to publication."
+        "92 ימים מראשית פעילות החברה המדווחת עד הפרסום.",
+        "92 days from reported start of business to publication."
       ],
       "evidence": [
         "26.12.2026: אותר מפתח חוזה השותפות 423/1921, המזכיר את אותו דוד יוסף פרל ואברהם איצק שולמייסטר, ובנוסף חנה פרל (אפשר שזו חנה דינה). הוא מוכיח קשר עסקי כבר ב־1921, ולא רק ב־1926. תוכן החוזה המלא טרם אותר.\n\n26.12.2026 — גילוי מכריע ועדכון המסקנה: בתעודת לידה 46/1885 מטומשוב הופיעה אישית ביילה ברנר לבית הופמן, אלמנה בת 30, והציגה את דבורה, ילידת 1881 מבעלה המנוח משה ברנר. בקריאה חוזרת של 319/1882 שם נעורי האם נראה גם שם הופמן (ולא ברמן כפי שנקרא קודם); האב משה ברנר דיווח בעצמו ושני העדים דומים מאוד (משה אלטמן ולייבוש בונגארט, קריאה מסויגת). שני רישומי לידה מאוחרים של אותה ילדה הם השערה חזקה, אך מועדי הלידה המדויקים סותרים: 15/27 בפברואר מול 10/22 במרץ 1881 (קריאה מסויגת). תעודת נישואין 247/1921 של דוד יוסק פרל מזהה את אשתו השנייה כבת 64 לבית הופמן, אלמנת משה ברנר/ברויאר שנפטר בטומשוב ב־1883. התיארוך, השמות, האלמנות ומקום רישום הקבע תואמים היטב. לפי רשומות הגטו 15776979 ו־15779975, ביילה ודבורה חולקות כתובת Gnieźnieńska 17; גם דפי העד מציינים כתובת לפני המלחמה Piłsudskiego 17. מכאן שדבורה שולמייסטר הייתה ככל הנראה בתה של אשתו השנייה של דוד יוסק, מנישואיה הראשונים, ולא בתו הביולוגית של דוד יוסק. החיבור נוצר רשמית ב־1921, לאחר פטירת משה פרל, וכששרה לאה הייתה ילדה. אין ראיה לאימוץ או לגידול במשק בית פרל לפני הנישואין. עד שתימצא תעודת נישואי דבורה ואברהם או רישום משק בית מקשר, הייחוס מסומן כסביר מאוד, לא ודאי. אין לשנות את עץ GENI ללא אישור נפרד.\n\nהודעה רשמית שמוסיפה את שמות השותפים והכתובת, לעומת ראשי תיבות בלבד במודעות. 230 מוסיפה פירוק קודם; 341 ו־67/1927 מאששות שם וענף, וכרטיסי מפקד 224 ו־333 (סביב 1916, תיארוך משוער) נותנים הקשר. אין הוכחה שחנה דינה הייתה שותפה או שדוד הוא בהכרח האב; מסמכי רישום עסקי עדיפים לכך.\n\n26.12.2026, בדיקה נוספת: תעודת הלידה המקורית 968/1912 של שרה מלכה, בת אברהם איצק שולמייסטר ודבורה, מציינת במפורש דבורה לבית ברנר, כשהאב עצמו נכח וחתם. התעודה מאששת את שם הנעורים שבתעודות 680/1932 ו־3198/1942, ומחזקת משמעותית את הזיהוי עם ילידת טומשוב 1881 (319/1882). דף עד 800743, מ־1956, מציין דוד יוסף וביילה כהוריה, אך אינו כותב את שם המשפחה של האב. דפי העד של בני המשפחה, השותפות והכתובת המשותפת תומכים בקשר משפחתי ממשי, אך אינם מוכיחים הורות ביולוגית. מאזן הראיות נוטה כעת למשה ברנר כאב הביולוגי; אפשרות לקשר דרך גידול במשפחה או קרבה אחרת היא השערה לא מוכחת. נדרשת תעודת נישואי דבורה ואברהם; אין לשנות את ייחוסה בעץ GENI ללא בירור.\n\n26.12.2026, הבהרת מקור העדות מפי אביב מצא: שרה לאה פרל עצמה סיפרה שדבורה הייתה דודתה וילדיה בני דודיה, והיא גם מסרה למשה צמיר את המידע ששימש אותו למילוי דפי העד. השיוך בעץ GENI מקורו באותה עדות. לכן אין לשקלל את דפי העד, העץ והמסורת המשפחתית כמקורות בלתי תלויים להורות. עדות שרה לאה מחזקת את ההכרה בדבורה כדודה בחיי המשפחה, אך לא בהכרח את היותה בתו הביולוגית של דוד יוסק. שלוש התעודות האזרחיות (968/1912, 680/1932 ו־3198/1942) והזיהוי הסביר מאוד עם הילדה מתעודת הלידה 319/1882 נושאות משקל רב יותר בעניין שם נעוריה והוריה. עדיין לא ידוע מדוע התקיים הקשר למשק הבית של משפחת פרל; אין לקבוע אימוץ, אחאות או היעדר קשר ביולוגי ללא מסמכים נוספים.\n\n26.12.2026, סבב 3: נמצאו שלושה כיווני חיפוש חדשים באותה כתובת מסחרית, פולנוצנה 5: מודעת Republika מ־1924 לגיוס תופרות מטעם G. Szulmajster i Rasz; מודעת Ilustrowana Republika מס׳ 209 בשנת 1932 על אובדן חמישה שטרות של חברת האחים שולמייסטר; הודעה רשמית מס׳ 72a, 1933, רישום 20241/A על סגירת עסק של טוביה שולמייסטר בפולנוצנה 5. ב־12.7.1939 הודעת Głos Poranny מציינת את טוביה וטייבל/ישראל שולמייסטר ב־Nowomiejska 26 בהקשר מכירת מיטלטלין לתשלום חובות. השמות, הכתובת והעיסוק בטקסטיל הם כיוון חיפוש, לא ראיה שאחד מהם אח או בן של אברהם איצק. נשארו בהערות ולא הוספנו אנשים לעץ. פרסום רשמי 1922 על דרכון גרמני שאבד לאברם שולמייסטר הוא מועמד נוסף, אך חסר שם כפול או כתובת.",
@@ -5425,14 +5425,14 @@ const RECORDS = [
       "Izrael, also called Ezriel Józef Wagowski, and wife Gitla née Wołkowicz agreed to separate existing assets and share acquisitions. Jeżewski deed 1600. Business at 50 Piotrkowska."
     ],
     "notes": [
-      "התאמה חזקה לשני שמות בדף 3. יום הפרסום לא הוכרע. ההודעה נפרדת מהחוזה.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
-      "Strong match to both names on folio 3. Publication day unknown. Notice distinct from deed.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
+      "התאמה חזקה לשני שמות בדף 3. תאריך הפרסום אומת: 6.10.1926 (105 ימים לאחר ההסכם). ההודעה נפרדת מהחוזה.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
+      "Strong match to both names on folio 3. Publication date verified: 6 Oct1926 (105 days after agreement). Notice distinct from deed.\n\n25 Dec 2026: Original marriage act 469/1926 confirms Ezriel Józef and Gitla and same deed 1600 before Jeżewski as notice 3511/A. Gitla’s parents Hersz and Fajgel Ludka née Morgensztejn; born Osięciny."
     ],
     "links": {
       "Obwieszczenia publiczne": "https://jbc.bj.uj.edu.pl/Content/430624/PDF/NDIGCZAS019313_67776878.pdf#page=18",
       "Jeżewski · 1600": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4508&se=&sy=63&kt=&plik=084.jpg"
     },
-    "source": "Obwieszczenia publiczne · 80a / 18",
+    "source": "Obwieszczenia Publiczne no80a, 6 Oct1926, p18, entry3511/A · original visually checked 29 Dec 2026",
     "people": [
       {
         "person": "az",
@@ -5446,7 +5446,7 @@ const RECORDS = [
       }
     ],
     "event": "1926-06-23",
-    "written": null,
+    "written": "1926-10-06",
     "publication": {
       "journal": "Obwieszczenia publiczne",
       "issue": "80a",
@@ -5466,7 +5466,7 @@ const RECORDS = [
       "WA-1926-M469"
     ],
     "scan": null,
-    "kind": "ocr",
+    "kind": "press",
     "signatures": null,
     "transcript": null,
     "relations": [
@@ -5481,8 +5481,8 @@ const RECORDS = [
     ],
     "researchAssessment": {
       "delay": [
-        "הסכם מתוארך 23.6.1926; יום הפרסום לא אומת, אין לחשב פער מדויק.",
-        "Agreement dated 23 June 1926; publication day unverified, exact interval unknown."
+        "105 ימים בין ההסכם לפרסום.",
+        "105 days from agreement to publication."
       ],
       "evidence": [
         "דף 3 נותן את עזריאל יוסף וגיטלה לבית וולקוביץ׳, ושני שמותיהם בהסכם מחזקים את הזוגיות יותר מאשר סמיכות שורות במרשם. ההודעה אינה החוזה עצמו. 005 אינה הוכחה לאותו עסק בגלל כתובת אחרת.\n\n25.12.2026: תעודת הנישואין 469/1926 מאשרת במקור את זהות עזריאל יוסף וגיטלה, ומספר 1600 של ההסכם אצל יז׳בסקי זהה למודעת 3511/A. הורי גיטלה הרש ופייגל לודקה לבית מורגנשטיין; היא נולדה באושנציני.",
@@ -13514,15 +13514,15 @@ const RECORDS = [
   {
     "id": "WA-1923-P-Torner-Szmul",
     "type": "P",
-    "kind": "ocr",
+    "kind": "press",
     "number": "",
     "title": [
       "שמואל יצחק טורנר · מפעל לשרוכי נעליים",
       "Szmul Icek Torner · mechanical shoelace factory"
     ],
     "event": "1900-01-01",
-    "written": null,
-    "source": "Obwieszczenia Publiczne · c. 1923 (issue date unconfirmed) · PDF p. 25 · OCR",
+    "written": "1923-11-17",
+    "source": "Obwieszczenia Publiczne no92a, 17 Nov1923, p25, entry6112 · original visually checked 29 Dec 2026",
     "people": [
       {
         "person": "torner-szmul-icek",
@@ -13535,8 +13535,8 @@ const RECORDS = [
       "A commercial notice names a mechanical shoelace factory under Szmul Icek Torner, reportedly operating since 1 January 1900, at 6 Bazarna in Łódź. The owner is listed as Szmul Icek Torner, 19 Nowomiejska in Łódź; address transcription requires image verification."
     ],
     "notes": [
-      "שם כפול זהה ויישוב זהה לאבי יונאס בנישואי 887/1919. השערה חזקה אך אין בהודעה שם בת זוג או גיל. קטלוג מרשם הקבע 1903–1931, יחידה 6208118, כולל תג שם זהה. ייתכן שהנתון משנת 1900 הוא ראשית פעילות העסק ולא תאריך הרישום. תמצית OCR בלבד; גיליון מדויק ותצלום טרם אומתו.\n\nשם כפול מדויק, העיר וסוג המפעל זהים להודעת המסחר סביב 1923, לפיה המפעל החל לפעול ב־1900 ברחוב באזארנה 6. זו ראיה נוספת לכך שאותו בעל עסק המשיך בפעילות, אולי בכתובת חדשה. זיהויו כאבי יונאס נתמך בשם הכפול ובעיר בתעודת הנישואין 887/1919 אך אין בקטלוג פרטי הורות, גיל או כתובת מגורים. להשוואה, לאיחוד ודאי נדרש התיק עצמו.",
-      "Same double given name and town as Jonas's father in 887/1919, a strong hypothesis though the notice lacks spouse or age. The 1903–1931 permanent population register catalogue, unit 6208118, has an exact name tag. The year 1900 represents the reported start of operation, not the registration date. OCR summary only; exact issue date and image not verified.\n\nExact double name, city and factory type match the circa-1923 trade notice, which reported operation from 1900 at 6 Bazarna. This corroborates continuation of the enterprise, possibly at a new address. Identification as Jonas’s father is supported by the matching double name and city on marriage act 887/1919, but the catalogue contains no age, family or residential address. Obtain the full file before treating the identification as conclusive."
+      "שם כפול זהה ויישוב זהה לאבי יונאס בנישואי 887/1919. השערה חזקה אך אין בהודעה שם בת זוג או גיל. קטלוג מרשם הקבע 1903–1931, יחידה 6208118, כולל תג שם זהה. ייתכן שהנתון משנת 1900 הוא ראשית פעילות העסק ולא תאריך הרישום. הגיליון והתצלום אומתו: 17.11.1923, מס׳6112; מען המפעל באזארנה6 ומען הבעלים נובומייסקה19.\n\nשם כפול מדויק, העיר וסוג המפעל זהים להודעת המסחר סביב 1923, לפיה המפעל החל לפעול ב־1900 ברחוב באזארנה 6. זו ראיה נוספת לכך שאותו בעל עסק המשיך בפעילות, אולי בכתובת חדשה. זיהויו כאבי יונאס נתמך בשם הכפול ובעיר בתעודת הנישואין 887/1919 אך אין בקטלוג פרטי הורות, גיל או כתובת מגורים. להשוואה, לאיחוד ודאי נדרש התיק עצמו.",
+      "Same double given name and town as Jonas's father in 887/1919, a strong hypothesis though the notice lacks spouse or age. The 1903–1931 permanent population register catalogue, unit 6208118, has an exact name tag. The year 1900 represents the reported start of operation, not the registration date. Exact issue and image verified:17 Nov1923 entry6112; factory Bazarna6 and proprietor Nowomiejska19.\n\nExact double name, city and factory type match the circa-1923 trade notice, which reported operation from 1900 at 6 Bazarna. This corroborates continuation of the enterprise, possibly at a new address. Identification as Jonas’s father is supported by the matching double name and city on marriage act 887/1919, but the catalogue contains no age, family or residential address. Obtain the full file before treating the identification as conclusive."
     ],
     "links": {
       "Obwieszczenia Publiczne · PDF p.25": "https://jbc.bj.uj.edu.pl/Content/430492/PDF/NDIGCZAS019313_67776357.pdf#page=25",
@@ -13566,8 +13566,8 @@ const RECORDS = [
     ],
     "researchAssessment": {
       "delay": [
-        "תחילת פעילות 1.1.1900; יום הפרסום המדויק טרם אומת.",
-        "Reported commencement 1 Jan 1900; exact publication date not yet verified."
+        "כ־23 שנים ו־10 חודשים מתחילת הפעילות המדווחת עד הפרסום, לא מועד רישום.",
+        "About23 years10 months from stated start of operations to publication, not registration date."
       ],
       "evidence": [
         "שם כפול ועיר תואמים לאבי יונאס בתעודה 887/1919; השערה חזקה בלבד עד אימות פרטי משפחה/מרשם.",
