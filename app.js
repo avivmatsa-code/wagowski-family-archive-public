@@ -146,7 +146,7 @@ function sequentialReader(r,origin){
 
 /* Keep native selects as the source of truth; enhance them with a keyboard-accessible searchable list. */
 function enhanceSelects(){
- for(const sel of main.querySelectorAll('select:not([data-search-combo])')){
+ for(const sel of main.querySelectorAll('select:not([data-search-combo], [data-native-select])')){
   // A place/person/year list benefits from typing even when only a few entries exist.
   sel.dataset.searchCombo='1';
   const label=sel.closest('label'),labelText=Array.from(label?.childNodes||[]).filter(n=>n.nodeType===3).map(n=>n.textContent.trim()).join(' ')||sel.id;
@@ -199,7 +199,20 @@ function render(){
  if(route==='doc'&&Object.hasOwn(byId,slug))documentPage(byId[slug]);
  else if(route==='person'&&Object.hasOwn(PEOPLE,slug))profile(slug);
  else if(route==='research')research();
- else if(route==='tree')tree();
+ else if(route==='tree'&&location.hash.split('/')[2]==='archive')tree();
+ else if(route==='tree'){
+  const mode=location.hash.split('/')[2]||'continuous',root=Object.hasOwn(PEOPLE,slug)?slug:'sl';
+  const show=(id,view)=>{location.hash='tree/'+encodeURIComponent(id)+'/'+view};
+  ArchiveFanChart.mount(main,{data:archiveTreeData,root,mode,english:!!lang,depth:archiveTreeDepth,
+   showSiblings:archiveTreeShowSiblings,
+   changeDepth:value=>{archiveTreeDepth=value},
+   changeSiblings:value=>{archiveTreeShowSiblings=value},
+   treeHref:id=>'#tree/'+encodeURIComponent(id)+'/archive',
+   personHref:id=>'#person/'+encodeURIComponent(id),
+   recordHref:id=>'#doc/'+encodeURIComponent(id),
+   selectMode:(view,id)=>show(id,view),
+   selectRoot:show});
+ }
  else if(route==='map')renderGeography(slug);
  else {if(!Object.hasOwn(filters,route)){route='people';main.dataset.route=route}catalog()}
  enhanceSelects();
@@ -358,15 +371,10 @@ function openScan(r){
  img.ondragstart=()=>false;box.onpointerdown=e=>{if(e.pointerType==='mouse'){box.setPointerCapture(e.pointerId);box.onpointermove=ev=>{box.scrollLeft-=ev.movementX;box.scrollTop-=ev.movementY}}};box.onlostpointercapture=()=>box.onpointermove=null;
 }
 
-const families=[];
-for(const a of RECORDS)for(const rel of a.relations||[]){
- const pairKey=[...rel.pair].sort().join('\u001f');
- let f=families.find(x=>[...x.pair].sort().join('\u001f')===pairKey&&x.probable===rel.probable);
- if(!f){f={pair:rel.pair,children:[],sources:[],probable:rel.probable};families.push(f)}
- f.children.push(...rel.children.filter(k=>!f.children.includes(k)));
- if(!f.sources.includes(a.id))f.sources.push(a.id);
-}
-const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children))));
+let archiveTreeDepth=3,archiveTreeShowSiblings=false;
+const archiveTreeData=ArchiveFanData.build(PEOPLE,RECORDS,wagowskiFanRoles,wagowskiFanReviews);
+const families=archiveTreeData.families;
+const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children.map(child=>child.id)))));
 function profile(k){
  const a=PEOPLE[k],origin=returnOrigins.get('#person/'+k),back=origin?.from||'#people',docs=entries(k).sort((a,b)=>(keyDate(a)||'z').localeCompare(keyDate(b)||'z'));
  const timeline=docs.flatMap(d=>[{date:keyDate(d),html:row(d,d.people.find(p=>p.person===k))},...(d.milestones||[]).filter(m=>m.person===k).map(m=>({date:m.date,html:'<a class="milestone" href="#doc/'+d.id+'">'+date(m.date)+' <span>'+esc(t(m.label))+'</span> '+code(d)+'</a>'}))]).sort((x,y)=>(x.date||'z').localeCompare(y.date||'z'));
@@ -378,15 +386,21 @@ function tree(){
  const linked=treeKeys(),focused=!!slug&&Object.hasOwn(PEOPLE,slug),k=focused?slug:linked.includes('p')?'p':linked[0]||Object.keys(PEOPLE)[0];
  const keys=listNames(uniq([...linked,...(focused?[k]:[]),...(!linked.length?Object.keys(PEOPLE):[])]));
  const node=(id,rel)=>'<div class="node '+(k===id?'active':'')+'"><span class="node-icon" aria-hidden="true">♙</span><small class="node-role">'+t(rel)+'</small>'+person(id)+(id!==k?'<a class="branch" href="#tree/'+esc(id)+'">'+t('לענף|Explore branch')+' ↗</a>':'<small class="node-focus">'+t('במוקד|In focus')+'</small>')+'</div>';
- const branch=(f,ancestor)=>'<section class="unit '+(f.probable?'doubt':'')+'"><div class="tree-unit-head"><span class="tree-relation-status">'+(f.probable?t('קשר משוער|Tentative link'):t('קשר מתועד|Documented relationship'))+'</span><details class="tree-sources"><summary>'+t('מקורות|Sources')+' · '+f.sources.length+'</summary><div class="evidence">'+f.sources.filter(id=>byId[id]).map(id=>'<a href="#doc/'+esc(id)+'">'+code(byId[id])+'</a>').join(' ')+'</div></details></div><div class="tree-diagram"><div class="tree-canvas"><div class="couple">'+f.pair.filter(id=>Object.hasOwn(PEOPLE,id)).map(id=>node(id,ancestor?'הורה|Parent':id===k?'אדם במוקד|Focused person':'בן/בת זוג|Partner')).join('<i aria-hidden="true"></i>')+'</div>'+(f.children.length?'<div class="down" aria-hidden="true"></div><div class="kids">'+f.children.filter(id=>Object.hasOwn(PEOPLE,id)).map(id=>'<div>'+node(id,ancestor?(id===k?'אדם במוקד|Focused person':'אח/אחות|Sibling'):'ילד/ה|Child')+'</div>').join('')+'</div>':'')+'</div></div></section>';
- const ancestors=families.filter(f=>f.children.includes(k)),unions=families.filter(f=>f.pair.includes(k));
+ const branch=(f,ancestor)=>{
+  const focusChild=f.children.find(child=>child.id===k);
+  const status=ancestor?focusChild?.status:f.status;
+  const relSources=ancestor?focusChild?.sources||[]:f.sources;
+  return '<section class="unit '+(status==='tentative'?'doubt':'')+'"><div class="tree-unit-head"><span class="tree-relation-status">'+(status==='tentative'?t('קבוצה משוערת|Tentative family group'):t('קבוצת משפחה|Family group'))+'</span><details class="tree-sources"><summary>'+t('מקורות לקבוצה|Group sources')+' · '+relSources.length+'</summary><div class="evidence">'+relSources.filter(id=>byId[id]).map(id=>'<a href="#doc/'+esc(id)+'">'+code(byId[id])+'</a>').join(' ')+'</div></details></div><div class="tree-diagram"><div class="tree-canvas"><div class="couple">'+f.pair.map(id=>node(id,ancestor?'הורה|Parent':id===k?'אדם במוקד|Focused person':'בן/בת זוג או הורה משותף|Partner or co-parent')).join('<i aria-hidden="true"></i>')+'</div>'+
+   (f.children.length?'<div class="down" aria-hidden="true"></div><div class="kids">'+f.children.map(child=>'<div>'+node(child.id, ancestor?(child.id===k?'אדם במוקד|Focused person':'אח/אחות|Sibling'):'ילד/ה|Child')+(child.status==='tentative'?'<small class="person-category category-pending">'+t('קשר משוער|Tentative link')+'</small>':'')+'</div>').join('')+'</div>':'')+'</div></div></section>';
+ };
+ const ancestors=families.filter(f=>f.children.some(child=>child.id===k)),unions=families.filter(f=>f.pair.includes(k));
  main.innerHTML='<h1>'+t('עץ המשפחה|Family tree')+'</h1><p class="tree-intro">'+t('בחרו אדם או הקלידו את שמו כדי לעבור בין ענפי המשפחה. לחיצה על שם פותחת את תיק האדם.|Choose a person or type a name to explore family branches. Selecting a name opens their dossier.')+'</p>'+
  '<div class="tree-toolbar"><div class="line controls">'+select('focus',t('ענף משפחה|Family branch'),keys,name,k,false)+'<div class="tree-zoom"><button id="less" aria-label="'+t('הקטנה|Zoom out')+'">−</button><button id="actual"></button><button id="more" aria-label="'+t('הגדלה|Zoom in')+'">+</button></div>'+btnPrint()+'</div><div class="tree-legend"><span><i></i>'+t('קשר מתועד|Documented')+'</span><span><i class="tentative"></i>'+t('קשר משוער|Tentative')+'</span></div></div>'+
  (k?'<div class="tree-focus-banner"><span class="tree-emblem" aria-hidden="true">♧</span><div><small>'+t('האדם במוקד|Focused person')+'</small><h2>'+person(k)+'</h2><small>'+esc(PEOPLE[k].name[1-lang])+'</small></div><a class="ext" href="#person/'+esc(k)+'">'+t('לתיק האדם|View dossier')+' ↗</a></div>':'')+
  '<div class="tree">'+(ancestors.length?'<h2 class="generation-heading">'+t('משפחת המוצא|Family of origin')+'</h2>'+ancestors.map(f=>branch(f,true)).join(''):'')+
  (unions.length?'<h2 class="generation-heading">'+t('זוגות וילדים|Partners and children')+'</h2>'+unions.map(f=>branch(f,false)).join(''):'')+
  (!ancestors.length&&!unions.length?'<section class="unit tree-isolated"><p>'+t('טרם תועד קשר משפחתי לאדם זה. אין להסיק מכך שלא היו קרובים.|No family relationships have been documented for this person yet. This does not mean they had no relatives.')+'</p>'+(k?node(k,'אדם במוקד|Focused person'):'')+'</section>':'')+'</div>';
- $('#focus').onchange=e=>location.hash='tree/'+e.target.value;
+ $('#focus').onchange=e=>location.hash='tree/'+e.target.value+'/archive';
  const scale=n=>{zoom=Math.max(.65,Math.min(1.5,n));$('#actual').textContent=Math.round(zoom*100)+'%';main.querySelectorAll('.tree-canvas').forEach(c=>c.style.zoom=zoom)};
  $('#more').onclick=()=>scale(zoom+.1);$('#less').onclick=()=>scale(zoom-.1);$('#actual').onclick=()=>scale(1);scale(zoom);
  requestAnimationFrame(()=>{if(route!=='tree')return;for(const box of main.querySelectorAll('.tree-diagram')){const active=box.querySelector('.node.active');if(!active)continue;const b=box.getBoundingClientRect(),a=active.getBoundingClientRect();if(a.left<b.left||a.right>b.right)box.scrollLeft+=a.left+a.width/2-b.left-b.width/2}});
@@ -400,7 +414,7 @@ function research(){
 try{lang=localStorage.getItem('wagLang')==='1'?1:0}catch{}
 // Keep the originating list, filters and exact row position on return.
 const returnOrigins=new Map();
-const viewHash=()=> '#'+route+(slug?'/'+slug:'');
+const viewHash=()=> route==='tree'?(location.hash||'#tree'):'#'+route+(slug?'/'+slug:'');
 const rowLinks=href=>Array.from(main.querySelectorAll('#results a[href],.timeline a[href]')).filter(a=>a.getAttribute('href')===href);
 try{history.scrollRestoration='manual'}catch{}
 document.addEventListener('click',e=>{
@@ -412,7 +426,7 @@ document.addEventListener('click',e=>{
  if(previous?.from===to)return;
  if(route==='person'&&to==='#tree/'+slug){
   returnOrigins.set(to,{from,href:to,index:0,offset:0,y:scrollY});
- }else if(a.closest('#results,.timeline')&&(/^#(?:doc|person)\//).test(to)){
+ }else if(a.closest('#results,.timeline,.ancestor-fan')&&(/^#(?:doc|person)\//).test(to)){
   returnOrigins.set(to,{from,href:to,index:rowLinks(to).indexOf(a),offset:a.getBoundingClientRect().top,y:scrollY,...((route==='records'||route==='press')&&to.startsWith('#doc/')?{order:[...catalogueOrder]}:{})});
  }else if(route==='doc'&&to.startsWith('#doc/')&&previous){
   returnOrigins.set(to,previous);
