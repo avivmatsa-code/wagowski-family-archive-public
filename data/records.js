@@ -4804,7 +4804,7 @@ const RECORDS = [
     "type": "P",
     "number": "341",
     "event": null,
-    "written": null,
+    "written": "1926-12-12",
     "people": [
       {
         "person": "cd",
@@ -4839,8 +4839,8 @@ const RECORDS = [
     ],
     "signatures": "A. Jasiński",
     "notes": [
-      "לפי סדר הרשימה, מכירות מתוכננות ל־16 ול־17 בדצמבר. חנה דינה מופיעה בנפרד בשם פרל אחרי הטקס ולפני הרישום. השם והכתובת מחזקים זיהוי. אין ראיה שהמכירה התקיימה. ראשי התיבות נקראו גם D.J. מועדי המכירה טעונים אימות. לגבי חנה דינה המועד המיועד הוא 17 בדצמבר. ההשוואה מבוססת על תקריב הקטע וטקסט מאונדקס.",
-      "Sales scheduled for 16 and 17 December. Chana Dina appears separately as Perel between ceremony and registration. Name and address support the match. Sale not confirmed. Initials also read D.J. Sale dates need checking. Chana Dina’s proposed sale date is 17 December. Compared using the supplied clipping and indexed text."
+      "לפי סדר הרשימה, מכירות מתוכננות ל־16 ול־17 בדצמבר. חנה דינה מופיעה בנפרד בשם פרל אחרי הטקס ולפני הרישום. השם והכתובת מחזקים זיהוי. אין ראיה שהמכירה התקיימה. ראשי התיבות נקראו גם D.J. מועדי המכירה המיועדת אומתו בצילום המקור. לגבי חנה דינה המועד המיועד הוא 17 בדצמבר. עמוד העיתון המקורי נקרא חזותית.",
+      "Sales scheduled for 16 and 17 December. Chana Dina appears separately as Perel between ceremony and registration. Name and address support the match. Sale not confirmed. Initials also read D.J. The original page confirms the scheduled dates. Chana Dina’s proposed sale date is 17 December. Original printed page visually checked."
     ],
     "related": [
       "WA-lodz-C224",
@@ -13394,8 +13394,8 @@ const RECORDS = [
       "Jonas Torner · cotton thread trade and sweater manufacture"
     ],
     "event": "1928-06-19",
-    "written": null,
-    "source": "Prawda, no. 44, 28 Oct 1928, p. 11 · Łódź commercial register 14052/A · OCR",
+    "written": "1928-10-28",
+    "source": "Prawda, no. 44, 28 Oct 1928, p. 11 · Łódź commercial register 14052/A · original printed notice, visually verified",
     "people": [
       {
         "person": "jonas-turner",
@@ -13408,8 +13408,8 @@ const RECORDS = [
       "Commercial register notice 14052/A names Jonas Torner and Szmul Finkel as partners. The business operated from 19 June 1928 at 6 Nowomiejska, Łódź, selling cotton thread and manufacturing sweaters. Jonas lived at 1 Północna and his partner at 19 Północna. Both managed the business and jointly signed financial obligations; nonbinding correspondence could be signed individually. The notice reports no matrimonial property agreements for the partners."
     ],
     "notes": [
-      "שם מלא וכתובת זהה לדף העד של יונאס ואשתו, ולכן זיהוי חזק מאוד. תעודה 887/1919 מתארת אותו כאיש מקצוע בתחום החשמל; הודעה 1935 מספר 14052/A מאמתת פירוק אותו עסק. זו תמצית OCR; צילום הדף לא אומת עצמאית.",
-      "Exact full name and identical address to the Pages of Testimony for Jonas and his wife make identification very strong. Act 887/1919 describes an electrical technician; 1935 notice with no. 14052/A confirms liquidation of this business. OCR summary, not an independently read page image."
+      "שם מלא וכתובת זהה לדף העד של יונאס ואשתו, ולכן זיהוי חזק מאוד. תעודה 887/1919 מתארת אותו כאיש מקצוע בתחום החשמל; הודעה 1935 מספר 14052/A מאמתת פירוק אותו עסק. הודעת המקור המודפסת אומתה חזותית; התיק המסחרי טרם נבדק.",
+      "Exact full name and identical address to the Pages of Testimony for Jonas and his wife make identification very strong. Act 887/1919 describes an electrical technician; 1935 notice with no. 14052/A confirms liquidation of this business. Original printed notice visually verified; full commercial file not inspected."
     ],
     "links": {
       "Prawda · p. 11": "https://bc.wbp.lodz.pl/Content/46445/Tygodnik_Prawda1928_nr44a.pdf#page=11"
@@ -13443,8 +13443,8 @@ const RECORDS = [
         "131 days from reported commencement on 19 Jun 1928 to publication on 28 Oct; registration date unknown."
       ],
       "evidence": [
-        "שם מלא וכתובת פולנוצנה 1 תואמים לדפי העד. תמצית OCR בלבד; נדרשת קריאת צילום ותיק מסחרי.",
-        "Exact full name and 1 Północna address match Pages of Testimony. OCR summary only; underlying image and commercial file needed."
+        "שם מלא וכתובת פולנוצנה 1 תואמים לדפי העד; העמוד המקורי אומת חזותית. התיק המסחרי עדיין נדרש.",
+        "Full name and 1 Północna address match Pages of Testimony; original page visually verified. Commercial file still needed."
       ]
     },
     "relations": []
@@ -14778,14 +14778,14 @@ const RECORDS = [
       "Motel Cymerman · National Defence Fund donation"
     ],
     "written": "1939-04-26",
-    "source": "Ilustrowana Republika, no. 114, 26 Apr 1939, PDF p. 10, list entry 32 · indexed text; accessed 26 Dec 2026",
+    "source": "Ilustrowana Republika, no. 114, 26 Apr 1939, PDF p. 10, list entry 32 · original entry visually verified 29 Dec 2026",
     "text": [
       "ברשימת תרומות לקרן ההגנה הלאומית (FON) נרשם מוטל צימרמן, רחוב פיוטרקובסקה 46 בלודז׳, עם תרומה בסך 25 זלוטי.",
       "The National Defence Fund (FON) donor list records Motel Cymerman, 46 Piotrkowska Street, Łódź, with a donation of 25 złoty."
     ],
     "notes": [
-      "השם והכתובת זהים לדף העד שמסר בנו ב־1956. זהו חיזוק חיצוני משמעותי לכתובת לפני המלחמה. הפרסום המקביל ב־27.4 עשוי לשקף אותה רשימת תרומות, לא תרומה שנייה. הטקסט זמין באינדקס העיתון; הסריקה לא נקראה חזותית עקב שגיאת גישה.",
-      "Both name and address match the 1956 testimony by his son, independent corroboration of the prewar address. The parallel notice on 27 April may reproduce the same list, not a second donation. Indexed newspaper text was read; the scan could not be visually inspected because of an access error."
+      "השם והכתובת זהים לדף העד שמסר בנו ב־1956. זהו חיזוק חיצוני משמעותי לכתובת לפני המלחמה. הפרסום המקביל ב־27.4 עשוי לשקף אותה רשימת תרומות, לא תרומה שנייה. הרישום המודפס המקורי אומת חזותית.",
+      "Both name and address match the 1956 testimony by his son, independent corroboration of the prewar address. The parallel notice on 27 April may reproduce the same list, not a second donation. The original printed entry was visually verified."
     ],
     "links": {
       "Ilustrowana Republika · PDF p.10": "https://bc.wbp.lodz.pl/Content/30890/IlustrowanaRepublika1939kwIINr114.pdf#page=10",
@@ -25394,8 +25394,8 @@ const RECORDS = [
       "Row20 Jakob Zołkiewicz, household5 including servants; arrived1816 on certificate of Stryków mayor, Rynek55, tenant, tailor, assets60 zł. Adopted surname Goltberg(?) with question mark in transcription."
     ],
     "notes": [
-      "שם ופטרונים, מקצוע ועיר מוצא מתאימים באופן מעניין ליעקב זלקוביץ׳ החייט בנישואי1819, אבל שם המשפחה החדש Goltberg(?) אינו וגובסקי. מספר בני הבית אינו הוכחת זהות, וצריך להצליב עם כתובת, אישור מעבר1816, רישומים1822–24. לא להסיק קשר לגולדברג או לווגובסקי רק מכוח דמיון. קריאה חזותית של צילום התעתיק1928, לא המרשם המקורי; המקור old catalogue3883. באותו מרשם מופיע Mendel Moszkowicz→Orbach שורה28, לא משויך למשפחה.\n\nתעודת לידה1824/159 מציינת בית26 ולא55; ייתכן מעבר, לא ראיה. 1809 רשימת שמות בתעתיק עמ׳ PDF167–171 נבדקה במניפת Zelk/Zołk/Zylk/Zelig/Cyrl/Pinkusowicz/Wag/Golt; לא זוהה אדם מתאים, בקרה חיובית Pinkus Sonenberg, Pinkus Zaydler, Szmul Jakubowicz. מפקד1821 58 ראשי משפחה ללא Wagowski/דומה בקריאה. מספר5 כולל משרתים, לא רק משפחה ביולוגית.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Name/patronymic, occupation and town of origin interestingly fit Jakob Zelkowicz tailor in 1819 marriage, but adopted surname Goltberg(?) is not Wagowski. Household size does not prove identity; compare address, 1816 certificate and 1822–24 acts. Do not infer Goldberg or Wagowski kinship from similarities. 1928 transcription visually read, original register not inspected (old catalogue3883). Row28 Mendel Moszkowicz→Orbach is unlinked.\n\n1824 birth159 gives house26, not55; possible move, not proof. Named 1809 list transcription PDF167–171 searched variant fan; no identifiable match; positive controls Pinkus Sonenberg, Pinkus Zaydler and Szmul Jakubowicz present. 58 family heads in 1821, no Wagowski/near spelling in reading. Household5 includes servants.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "שם ופטרונים, מקצוע ועיר מוצא מתאימים באופן מעניין ליעקב זלקוביץ׳ החייט בנישואי1819, אבל שם המשפחה החדש Goltberg(?) אינו וגובסקי. מספר בני הבית אינו הוכחת זהות, וצריך להצליב עם כתובת, אישור מעבר1816, רישומים1822–24. לא להסיק קשר לגולדברג או לווגובסקי רק מכוח דמיון. קריאה חזותית של צילום התעתיק1928, לא המרשם המקורי; המקור old catalogue3883. באותו מרשם מופיע Mendel Moszkowicz→Orbach שורה28, לא משויך למשפחה.\n\nתעודת לידה1824/159 מציינת בית26 ולא55; ייתכן מעבר, לא ראיה. 1809 רשימת שמות בתעתיק עמ׳ PDF167–171 נבדקה במניפת Zelk/Zołk/Zylk/Zelig/Cyrl/Pinkusowicz/Wag/Golt; לא זוהה אדם מתאים, בקרה חיובית Pinkus Sonenberg, Pinkus Zaydler, Szmul Jakubowicz. מפקד1821 58 ראשי משפחה ללא Wagowski/דומה בקריאה. מספר5 כולל משרתים, לא רק משפחה ביולוגית.\n\n29.12.2026 — מוצג תצלום שורה20 וכותרות העמודות מהתעתיק1928 שבנחלת הכלל, לא מהמפקד המקורי.",
+      "Name/patronymic, occupation and town of origin interestingly fit Jakob Zelkowicz tailor in 1819 marriage, but adopted surname Goltberg(?) is not Wagowski. Household size does not prove identity; compare address, 1816 certificate and 1822–24 acts. Do not infer Goldberg or Wagowski kinship from similarities. 1928 transcription visually read, original register not inspected (old catalogue3883). Row28 Mendel Moszkowicz→Orbach is unlinked.\n\n1824 birth159 gives house26, not55; possible move, not proof. Named 1809 list transcription PDF167–171 searched variant fan; no identifiable match; positive controls Pinkus Sonenberg, Pinkus Zaydler and Szmul Jakubowicz present. 58 family heads in 1821, no Wagowski/near spelling in reading. Household5 includes servants.\n\n29 Dec 2026 — A crop of row20 and its column headings is shown, from the public-domain 1928 transcription; not the original census."
     ],
     "links": {
       "Transcription row20 p173/PDF185": "https://bc.wbp.lodz.pl/Content/73555/Rocznik_Lodzki1928a.pdf#page=185",
