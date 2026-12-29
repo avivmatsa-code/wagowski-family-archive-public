@@ -13452,7 +13452,7 @@ const RECORDS = [
   {
     "id": "WA-1935-P14052-Torner",
     "type": "P",
-    "kind": "ocr",
+    "kind": "press",
     "number": "14052/A",
     "title": [
       "יונאס טורנר · חיסול השותפות העסקית",
@@ -13460,7 +13460,7 @@ const RECORDS = [
     ],
     "event": "1935-11-06",
     "written": "1935-11-06",
-    "source": "Monitor Polski, no. 271, 26 Nov 1935, p. 3 · Łódź commercial register 14052/A · OCR",
+    "source": "Monitor Polski, no. 271, 26 Nov 1935, p. 3 · Łódź commercial register 14052/A · original gazette image visually checked 29 Dec 2026",
     "people": [
       {
         "person": "jonas-turner",
@@ -13473,8 +13473,8 @@ const RECORDS = [
       "The Łódź district court's commercial register entry 14052/A recorded on 6 November 1935 that the Jonas Torner and Szmul Finkel business was liquidated."
     ],
     "notes": [
-      "מספר הרישום, שם השותפות והעיר תואמים בדיוק לפרסום מ־1928. חיסול העסק אינו כשלעצמו הוכחה לפשיטת רגל, פטירה או סיבת החיסול. תמצית OCR, צילום לא אומת עצמאית.",
-      "The registration number, partnership name and city match the 1928 notice exactly. Liquidation is not itself proof of bankruptcy, death or the reason for closure. OCR summary; image not independently checked."
+      "מספר הרישום, שם השותפות והעיר תואמים בדיוק לפרסום מ־1928. חיסול העסק אינו כשלעצמו הוכחה לפשיטת רגל, פטירה או סיבת החיסול. תמצית שנבדקה מול צילום המקור ב־29.12.2026.",
+      "The registration number, partnership name and city match the 1928 notice exactly. Liquidation is not itself proof of bankruptcy, death or the reason for closure. Summary visually checked against the original scan on 29 Dec 2026."
     ],
     "links": {
       "Monitor Polski · p.3": "https://dziennikustaw.gov.pl/M1935271000000.pdf#page=3"
