@@ -243,5 +243,5 @@ const credits=[
 ];
 if(typeof RECORDS==="undefined"||!Array.isArray(RECORDS))return;
 for(const {id,...fields} of credits){const matches=RECORDS.filter(x=>x.id===id);if(matches.length===1&&matches[0].scan&&!matches[0].scanCredit&&!matches[0].withheld)Object.assign(matches[0],fields);}
-const t=RECORDS.find(x=>x.id==="WA-1919-M887-Torner");if(t&&Array.isArray(t.notes))t.notes=t.notes.map(s=>s.replace("בניהול נועם פינגר","בניהול אחר").replace("managed by Noam Finger","managed by another profile manager"));
+// Existing manager-name removal now lives in the source record data.
 })();
