@@ -1,4 +1,4 @@
-// Public attachment-only overlay, 29 Dec 2026. Official source rights: https://eli.gov.pl/api/acts/DU/2022/2509/text.html#art_4; JBC public-domain edition: https://jbc.bj.uj.edu.pl/dlibra/publication/edition/431116.
+// Public attachment-only overlay, 29 Dec 2026. Official source rights: https://eli.gov.pl/api/acts/DU/2022/2509/text.html#art_4; JBC public-domain edition: https://jbc.bj.uj.edu.pl/dlibra/publication/edition/431116; https://jbc.bj.uj.edu.pl/dlibra/publication/edition/430211.
 // Existing approved public records only. No replacement of record, relationship or research content.
 (() => {
   const attachments = [
@@ -49,6 +49,19 @@
       "Obwieszczenia Publiczne, No. 35a, 30 April 1927, p. 5, entry 4330. Digital source: Jagiellonian Library/JBC (NDIGCZAS019313), Public Domain. Downloaded 29 December 2026. Deskewed and cropped; adjacent entries omitted."
     ],
     "scanCreditUrl": "https://jbc.bj.uj.edu.pl/Content/431116/PDF/NDIGCZAS019313_67785327.pdf#page=5",
+    "scanCreditLabel": [
+      "סריקת המקור",
+      "Original scan"
+    ]
+  },
+  {
+    "id": "WA-1929-P15970A-Poznerson-Candidate",
+    "scan": "scans/WA-1929-P15970A-Poznerson-Candidate.png",
+    "scanCredit": [
+      "Obwieszczenia Publiczne מס׳ 17a, 21.2.1929, עמ׳ 15, רישום 15970/A. מקור דיגיטלי: הספרייה היגיילונית/JBC (NDIGCZAS019313), נחלת הכלל. הורד ב־29.12.2026. קטע סריקה; רשומות סמוכות הושמטו. הזיהוי המשפחתי עדיין מסויג.",
+      "Obwieszczenia Publiczne, No. 17a, 21 February 1929, p. 15, entry 15970/A. Digital source: Jagiellonian Library/JBC (NDIGCZAS019313), Public Domain. Downloaded 29 December 2026. Cropped excerpt; adjacent entries omitted. Family identification remains tentative."
+    ],
+    "scanCreditUrl": "https://jbc.bj.uj.edu.pl/Content/430211/PDF/NDIGCZAS019313_67775836.pdf#page=15",
     "scanCreditLabel": [
       "סריקת המקור",
       "Original scan"
