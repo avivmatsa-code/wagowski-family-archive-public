@@ -24,10 +24,35 @@ window.ArchiveFanChart = (() => {
 
   function model(data, root, depth) {
     const levels = [[{id: root, status: 'root', path: ''}]];
-    const extra = [];
+    const outside = new Map();
+    let deepest = 0;
+    const parentEdges = child => data.parents[child] || [];
+    const at = (edge, child, generation, inherited) => ({
+      ...edge, child, generation, edgeStatus: edge.status, status: inherited ? 'tentative' : edge.status
+    });
+
+    function followOutside(child, edge, generation, seen, inherited, reason) {
+      if (seen.has(edge.id)) return;
+      const item = {...at(edge, child, generation, inherited), reason};
+      const key = JSON.stringify([generation, child, edge.id]);
+      const previous = outside.get(key);
+      if (!previous || (previous.reason === 'branch' && reason !== 'branch')
+        || (previous.reason === reason && previous.status === 'tentative' && item.status === 'documented')) {
+        outside.set(key, item);
+      }
+      deepest = Math.max(deepest, generation);
+      if (generation === depth) return;
+      const nextSeen = new Set([...seen, edge.id]);
+      for (const parent of parentEdges(edge.id)) {
+        followOutside(edge.id, parent, generation + 1, nextSeen, item.status === 'tentative',
+          parent.side === null ? 'side' : 'branch');
+      }
+    }
+
     function descend(child, path, seen, inherited) {
       if (path.length === depth) return;
-      const edges = data.parents[child] || [];
+      const generation = path.length + 1;
+      const edges = parentEdges(child);
       const unplaced = edges.filter(edge => edge.side === null);
       for (const side of [0, 1]) {
         const nextPath = path + side;
@@ -37,20 +62,21 @@ window.ArchiveFanChart = (() => {
         const edge = preferred.length === 1 ? preferred[0] : null;
         const cycle = edge && seen.has(edge.id);
         const node = edge && !cycle
-          ? {...edge, child, path: nextPath, edgeStatus: edge.status, status: inherited ? 'tentative' : edge.status}
+          ? {...at(edge, child, generation, inherited), path: nextPath}
           : {child, path: nextPath, status: cycle ? 'cycle' : preferred.length > 1 ? 'conflict' : unplaced.length ? 'unplaced' : child ? 'missing' : 'blank'};
-        (levels[nextPath.length] ||= []).push(node);
-        if (child) {
-          const alternatives = candidates.filter(candidate => candidate !== edge || cycle);
-          if (alternatives.length) extra.push({child, edges: alternatives});
+        (levels[generation] ||= []).push(node);
+        for (const candidate of candidates) {
+          if (candidate !== edge) followOutside(child, candidate, generation, seen, inherited, edge ? 'alternative' : 'conflict');
         }
+        if (node.id) deepest = Math.max(deepest, generation);
         const nextSeen = node.id ? new Set([...seen, node.id]) : seen;
         descend(node.id, nextPath, nextSeen, node.status === 'tentative');
       }
-      if (unplaced.length) extra.push({child, edges: unplaced});
+      for (const edge of unplaced) followOutside(child, edge, generation, seen, inherited, 'side');
     }
+
     descend(root, '', new Set([root]), false);
-    return {levels, extra};
+    return {levels, outside: [...outside.values()].sort((a, b) => a.generation - b.generation), deepest};
   }
 
   function svg(tag, attributes = {}, contents) {
@@ -208,6 +234,7 @@ window.ArchiveFanChart = (() => {
     stage.append(diagram);
     const viewport = ArchiveTreeViewport(diagram, value => { zoomValue.textContent = value + '%'; });
     const info = html('div', '', 'fan-info', layout);
+    const outsidePanel = html('section', '', 'fan-outside', info);
     const details = html('section', '', 'fan-details', info);
     details.setAttribute('aria-live', 'polite');
     const legend = html('ul', '', 'fan-legend', info);
@@ -409,15 +436,40 @@ window.ArchiveFanChart = (() => {
       return [0, 0, fanWidth, fanHeight];
     }
 
+    function renderOutside(target, parents) {
+      html('h2', t('קשרים המוצגים לצד המניפה', 'Relationships shown beside the fan'), '', target);
+      const reasons = {
+        side: t('צד ההורה אינו מזוהה', 'Parent side unassigned'),
+        branch: t('מיקום הענף אינו מזוהה', 'Branch position unassigned'),
+        alternative: t('קשר חלופי', 'Alternative link'),
+        conflict: t('כמה מועמדים לאותו צד', 'Multiple candidates for this side')
+      };
+      const content = html('div', '', 'fan-outside-rows', target);
+      let lastGeneration;
+      for (const parent of parents) {
+        if (parent.generation !== lastGeneration) {
+          html('h3', generation(parent.generation), '', content);
+          lastGeneration = parent.generation;
+        }
+        const row = html('div', '', 'fan-outside-link', content);
+        row.dataset.child = parent.child;
+        row.dataset.parent = parent.id;
+        link(names(parent.id), personHref(parent.id), row);
+        const certainty = parent.status === parent.edgeStatus ? status[parent.status]
+          : t('קשר רשום בענף משוער', 'Catalogued link on a tentative branch');
+        html('small', [t('הורה של ', 'Parent of ') + names(parent.child), reasons[parent.reason], certainty].join(' · '), '', row);
+        if (recordHref) evidenceList(parent.evidence, row);
+      }
+    }
+
     function draw() {
       const fullModel = model(data, root, 7);
-      const deepest = fullModel.levels.reduce((count, level, n) => level.some(node => node.id) ? n : count, 0);
-      const maxDepth = Math.max(1, deepest);
+      const maxDepth = Math.max(1, fullModel.deepest);
       const activeDepth = Math.min(depth, maxDepth);
       select.replaceChildren();
       for (let n = 1; n <= maxDepth; n++) html('option', String(n), '', select).value = n;
       select.value = activeDepth;
-      const {levels, extra} = model(data, root, activeDepth);
+      const {levels, outside} = activeDepth === 7 ? fullModel : model(data, root, activeDepth);
       panel.dataset.mode = mode;
       for (const choice of tabs.children) choice.setAttribute('aria-pressed', String(choice.dataset.view === mode));
       depthControl.hidden = mode === 'continuous';
@@ -425,6 +477,8 @@ window.ArchiveFanChart = (() => {
       layout.hidden = mode === 'generations';
       output.hidden = mode === 'generations';
       roster.replaceChildren();
+      outsidePanel.replaceChildren();
+      outsidePanel.hidden = mode !== 'fan' || !outside.length;
       diagram.replaceChildren();
       printable?.remove();
       if (mode === 'continuous') {
@@ -442,6 +496,7 @@ window.ArchiveFanChart = (() => {
         return;
       }
       if (mode === 'fan') {
+        if (outside.length) renderOutside(outsidePanel, outside);
         bounds = renderFan(levels, activeDepth);
         viewport.setup(bounds);
         legend.replaceChildren();
@@ -469,24 +524,9 @@ window.ArchiveFanChart = (() => {
           html('small', [node.path && side(node.path[0]), date(node.id), node.id && status[node.status]].filter(Boolean).join(' · '), '', row);
         }
       }
-      if (extra.length) {
-        const others = html('details', '', 'fan-disclosure', roster);
-        html('summary', t('קשרים נוספים ומיקומים לא ודאיים', 'Other links and unplaced parents'), '', others);
-        const rows = html('ul', '', '', others);
-        const seen = new Set();
-        for (const {child, edges} of extra) for (const edge of edges) {
-          const key = child + '/' + edge.id;
-          if (seen.has(key)) continue;
-          seen.add(key);
-          const row = html('li', '', '', rows);
-          link(names(edge.id), personHref(edge.id), row);
-          html('small', t('הורה של ', 'Parent of ') + names(child) + ' · ' + status[edge.status], '', row);
-          if (recordHref) {
-            const evidence = html('details', '', 'fan-alternative-evidence', row);
-            html('summary', t('ראיות', 'Evidence'), '', evidence);
-            evidenceList(edge.evidence, evidence);
-          }
-        }
+      if (mode === 'generations' && outside.length) {
+        const others = html('section', '', 'fan-disclosure fan-outside', roster);
+        renderOutside(others, outside);
       }
       if (mode === 'generations') {
         const tree = ArchiveContinuousTree.model(data, root);
