@@ -5509,7 +5509,7 @@ const RECORDS = [
     "links": {
       "Monitor Polski": "https://www.dziennikustaw.gov.pl/M1930116000000.pdf#page=4"
     },
-    "source": "Monitor Polski · 116 / 4",
+    "source": "Monitor Polski · 116 / 4 · original gazette image visually checked 29 Dec 2026",
     "people": [],
     "event": "1930-05-06",
     "written": null,
@@ -5532,7 +5532,7 @@ const RECORDS = [
       "WA-press-010"
     ],
     "scan": null,
-    "kind": "ocr",
+    "kind": "press",
     "signatures": null,
     "transcript": null,
     "researchAssessment": {
@@ -5682,7 +5682,7 @@ const RECORDS = [
     "links": {
       "Monitor Polski": "https://dziennikustaw.gov.pl/M1938122000000.pdf#page=5"
     },
-    "source": "Monitor Polski · 122 / 5",
+    "source": "Monitor Polski · 122 / 5 · original gazette image visually checked 29 Dec 2026",
     "people": [
       {
         "person": "az",
@@ -5712,7 +5712,7 @@ const RECORDS = [
       "WA-1926-M469"
     ],
     "scan": null,
-    "kind": "ocr",
+    "kind": "press",
     "signatures": null,
     "transcript": null,
     "researchAssessment": {
@@ -5747,7 +5747,7 @@ const RECORDS = [
       "Monitor Polski": "https://dziennikustaw.gov.pl/M1939147000000.pdf#page=6",
       "Pomorska · 24": "https://mbc.cyfrowemazowsze.pl/Content/12058/PDF/12058.pdf#page=24"
     },
-    "source": "Monitor Polski · 147 / 6",
+    "source": "Monitor Polski · 147 / 6 · original gazette image visually checked 29 Dec 2026",
     "people": [
       {
         "person": "cal",
@@ -5774,7 +5774,7 @@ const RECORDS = [
       "WA-press-012"
     ],
     "scan": null,
-    "kind": "ocr",
+    "kind": "press",
     "signatures": null,
     "transcript": null,
     "researchAssessment": {
@@ -22100,7 +22100,7 @@ const RECORDS = [
       "Chaja Rywka Poznerson · tailoring accessories business registration (candidate)"
     ],
     "type": "P",
-    "kind": "ocr",
+    "kind": "press",
     "number": "15970/A",
     "event": null,
     "written": "1929-02-21",
@@ -22118,19 +22118,20 @@ const RECORDS = [
     "places": [
       "Łódź"
     ],
-    "source": "Obwieszczenia Publiczne, supplement to the Ministry of Justice official journal, issue 17a, 21 February 1929, p. 15, commercial register Łódź district court entry 15970/A · OCR/indexed text, accessed 27 Dec 2026",
+    "source": "Obwieszczenia Publiczne, supplement to the Ministry of Justice official journal, issue 17a, 21 February 1929, p. 15, commercial register Łódź district court entry 15970/A · original official gazette image visually checked 29 Dec 2026",
     "text": [
       "ברשימת הודעות המרשם המסחרי נמסר כי העסק בשם ״Chaja Rywka Poznerson״ מוכר אביזרים לחייטות ברחוב סטארי רינק (Stary Rynek) 2 בלודז׳. שם בעלת העסק נכתב בקיצור Chaja Rywka Pozner; מענה באותה כתובת.",
       "The commercial-register notice lists a tailoring-supplies business trading as Chaja Rywka Poznerson at 2 Stary Rynek, Łódź. The proprietor’s name is shortened to Chaja Rywka Pozner, resident at the same address."
     ],
     "notes": [
-      "השם הכפול ושם המשפחה (בשם העסק) תואמים לחיה רבקה אשת חיים מרדכי, אך הכתובת טרם אומתה במרשם המשפחתי ואין פרטי בעל, הורים או גיל. ייתכן שמדובר באישה זו שנודעה בדף העד כעקרת בית, אך אין די ראיות לזיהוי ודאי. אין לשנות את עיסוקה ב־Geni על בסיס הודעה זו. מפתח מרשם תושבי הקבע 6208116 בשנים 1903–1931 כולל שמות Chaim Mordka ו־Chaja Rywka באותו כרך (לא בהכרח באותה כתובת). הטקסט המאונדקס אומת; צילום העמוד טרם נקרא חזותית. ניתן לעיין בסריקה בקישור או לפנות לאביב מצא.",
-      "Her double given name and business surname match Chaim Mordchai’s wife; however, this address is not yet confirmed in the family register, and the notice does not name her husband, parents or age. She could be the woman described as a housewife in the Page of Testimony, but identification remains unconfirmed. Do not change her occupation in Geni based on this notice. Permanent-resident register index 6208116 for 1903–1931 includes Chaim Mordka and Chaja Rywka in the same volume, not necessarily the same address. Indexed text verified; page image not visually examined. Use the linked scan or contact Aviv Matsa."
+      "השם הכפול ושם המשפחה (בשם העסק) תואמים לחיה רבקה אשת חיים מרדכי, אך הכתובת טרם אומתה במרשם המשפחתי ואין פרטי בעל, הורים או גיל. ייתכן שמדובר באישה זו שנודעה בדף העד כעקרת בית, אך אין די ראיות לזיהוי ודאי. אין לשנות את עיסוקה ב־Geni על בסיס הודעה זו. מפתח מרשם תושבי הקבע 6208116 בשנים 1903–1931 כולל שמות Chaim Mordka ו־Chaja Rywka באותו כרך (לא בהכרח באותה כתובת). הטקסט אומת בקריאה חזותית מול צילום המקור ב־29.12.2026. תצלום הרשומה מותר לפרסום לפי סימון נחלת הכלל במאגר JBC; הזיהוי עדיין מסויג.",
+      "Her double given name and business surname match Chaim Mordchai’s wife; however, this address is not yet confirmed in the family register, and the notice does not name her husband, parents or age. She could be the woman described as a housewife in the Page of Testimony, but identification remains unconfirmed. Do not change her occupation in Geni based on this notice. Permanent-resident register index 6208116 for 1903–1931 includes Chaim Mordka and Chaja Rywka in the same volume, not necessarily the same address. Text visually verified against the original scan on 29 Dec 2026. The specific JBC edition is marked public domain; person identification remains tentative."
     ],
     "links": {
       "Jagiellonian Digital Library · original journal, p.15": "https://jbc.bj.uj.edu.pl/Content/430211/PDF/NDIGCZAS019313_67775836.pdf#page=15",
       "Łódź archive · permanent residents register index": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6208116?refererPlid=20136",
-      "Yad Vashem · testimony 1988578": "https://collections.yadvashem.org/en/names/1988578"
+      "Yad Vashem · testimony 1988578": "https://collections.yadvashem.org/en/names/1988578",
+      "JBC edition · public domain": "https://jbc.bj.uj.edu.pl/dlibra/publication/edition/430211"
     },
     "publication": {
       "journal": "Obwieszczenia Publiczne",
@@ -22145,7 +22146,7 @@ const RECORDS = [
     "scan": null,
     "transcript": null,
     "signatures": null,
-    "withheld": true,
+    "withheld": false,
     "researchAssessment": {
       "delay": [
         "פורסם 21.2.1929; מועד פתיחת העסק/הכניסה למרשם לא מצוין בהודעה.",
