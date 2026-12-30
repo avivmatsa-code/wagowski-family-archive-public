@@ -2574,5 +2574,37 @@ const PEOPLE = {
     ],
     "aliases": "Михаилъ",
     "geni": null
+  },
+  "jerla-father-wigdor-candidate": {
+    "name": [
+      "ויגדור (אב ירלה, מועמד)",
+      "Wigdor (Jerla's father, candidate)"
+    ],
+    "aliases": "Wigdor",
+    "geni": null
+  },
+  "jerla-mother-ester-candidate": {
+    "name": [
+      "אסתר (אם ירלה, מועמדת)",
+      "Ester (Jerla's mother, candidate)"
+    ],
+    "aliases": "Ester",
+    "geni": null
+  },
+  "lewek-father-mosiek-candidate": {
+    "name": [
+      "משה (אב לייב, מועמד)",
+      "Mosiek (Lewek's father, candidate)"
+    ],
+    "aliases": "Moskowicz patronymic",
+    "geni": null
+  },
+  "lewek-mother-sora-candidate": {
+    "name": [
+      "סורה (אם לייב, מועמדת)",
+      "Sora (Lewek's mother, candidate)"
+    ],
+    "aliases": "",
+    "geni": null
   }
 };

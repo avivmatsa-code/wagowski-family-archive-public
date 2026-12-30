@@ -5857,15 +5857,14 @@ const RECORDS = [
       "Pinkus Majer and Erlya Maria"
     ],
     "type": "M",
+    "kind": "primary",
     "number": "16",
-    "text": [
-      "תמצית נישואין בפשדבוז׳, 1874. שם נעורי האם סורה נמסר כקופפרמינץ.",
-      "Marriage abstract, Przedbórz, 1874. Mother Sura’s maiden name is given as Kupferminc."
-    ],
-    "source": "Kielce-Radom Journal V/2 · 51",
-    "event": null,
-    "written": null,
+    "event": "1874-03-20",
+    "written": "1874-03-20",
     "year": "1874",
+    "years": [
+      "1874"
+    ],
     "people": [
       {
         "person": "p",
@@ -5881,6 +5880,21 @@ const RECORDS = [
         "person": "s",
         "role": "mBride",
         "probable": false
+      },
+      {
+        "person": "ey",
+        "role": "fGroom",
+        "probable": false
+      },
+      {
+        "person": "fm",
+        "role": "mGroom",
+        "probable": false
+      },
+      {
+        "person": "rub",
+        "role": "fBride",
+        "probable": false
       }
     ],
     "families": [
@@ -5890,34 +5904,39 @@ const RECORDS = [
     "places": [
       "Przedbórz"
     ],
-    "scan": null,
-    "kind": "index",
-    "signatures": null,
+    "source": "Szukaj w Archiwach · AP Piotrków 48/334/0/-/3 · scan 98, p96, image 13452044, act M16/1874. Original duplicate register, mid-resolution image read 30.12.2026.",
+    "text": [
+      "פשדבוז׳, 8/20 במרץ 1874, בשעה שתיים אחר הצהריים. נרשמו נישואי פנחס מאיר וגובסקי, רווק בן 19, בן אייזיק ופייגלה מחלה לבית בלומנשטיין [קריאה סבירה], וארלה מריה וייסמן, בתולה בת 21, בת רובין וסורה לבית קופפרמינץ. הורי בני הזוג נתנו הסכמה בעל פה בנוכחותם; בשורות החתימות נראים אייזיק וגובסקי ורובין וייסמן וכן החתן, הכלה והעדים. הרב יוסל צוקר [קריאה סבירה] ערך את הטקס; אין חוזה נישואין. המגורים בפשדבוז׳, לא בהכרח מקום הלידה. תרגום חלקי; שמות העדים ומלוא פרטי ההכרזה דורשים צילום חד.",
+      "Przedbórz, 8/20 March 1874, 2 p.m. Marriage of Pinkus Maier Wagowski, bachelor 19, son of Ejzyk and Fajgla Machela née Blumenstein [probable reading], and Erlja Maria Wajsman, maiden 21, daughter of Rubin and Sura née Kupferminc. Parents gave oral consent in attendance; signature/mark lines include Ejzyk Wagowski and Rubin Wajsman, bride, groom and witnesses. Rabbi Josel Cukier [probable] officiated; no marriage contract. Residence in Przedbórz is not necessarily birthplace. Partial translation; witness names and full bann details require clearer copy."
+    ],
     "notes": [
-      "הפניה מחקרית בלבד. הסריקה המקורית לא נבדקה.\n\n28.12.2026: בתמצית הקודמת מס׳ 15 נרשמו נישואי חוה פסלה, אחות ארלה לפי שני ההורים ו־Geni. טרם נבדקו תאריכי הטקסים; אין להסיק שהתקיימו יחד.",
-      "Research reference only. Original scan not examined.\n\n28 Dec 2026: immediately preceding extract 15 records marriage of Hawa Pesla, sister of Erlia per both parents and Geni. Dates of ceremonies not read; no shared wedding inferred."
+      "רישום מס׳ 15 הוא נישואי אחות הכלה, חוה פסלה, יום קודם ב־19 במרץ בשעה 15:00. אין מדובר בטקסים באותו הערב. האב רובין מופיע בשורות החתימות בשני הרישומים. קריאת בלומנשטיין מתיישבת עם לידת החתן מס׳ 63/1855, שבה התייצב אביו; תמצית האינדקס נוקבת ב־BLUMENZON. גם רישומים 14 ו־17 נבדקו, אך אינם מאותו יום; כלל הפנקס לא נסרק.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Entry 15 records the wedding of the bride's sister, Hawa Pesla, on the previous day, 19 March at 3 p.m., not the same evening. Father Rubin appears among the signers in both entries. Blumenstein agrees with the groom's birth act 63/1855, at which his father appeared; the index instead reads BLUMENZON. Entries 14 and 17 bear different dates; the entire register was not surveyed.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
     ],
     "links": {
-      "JRI-Poland": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51"
+      "JRI-Poland": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51",
+      "Original 1874 unit": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043302",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/dcc95d9c5064bf04154e74d4716e2d7eb78ca8670480d9092af3376cd499ebe6_mid",
+      "Adjacent M17 control": "https://photos.szukajwarchiwach.gov.pl/8f5bacd6d493735d188fca755ad73aa7057c68799dd1ceebcaf59138ee814e2b_mid"
     },
-    "transcript": null,
     "related": [
       "WA-78-R664",
       "WA-1855-B63",
       "WA-1851-M28-Wajsman-Kupferminc",
-      "WA-1874-M15-Wajsman-Rozenblat"
+      "WA-1874-M15-Wajsman-Rozenblat",
+      "WA-9893-R353"
     ],
-    "years": [
-      "1874"
-    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Пинкусом Маером Ваговским … Эрлею Мариею Вайсман … Рубина и Суры",
     "researchAssessment": {
       "delay": [
-        "שנת 1874 בלבד; אינדקס ללא יום ומועד רישום.",
-        "1874 only; index lacks event and registration day."
+        "טקס ורישום באותו יום לפי נוסח המעשה; שעה 14:00.",
+        "Ceremony and registration same day by act wording; 2 p.m.."
       ],
       "evidence": [
-        "תמצית אינדקס בלבד, לא סריקה; 63/1855 ודפים 353, 664 תומכים בהורים ובזוג. שם נעורי סורה קופפרמינץ עשוי להבהיר את קריאת קופרשמיטץ במרשם; אין לקבוע העדפה סופית עד עיון במקור ובנוכחים.",
-        "Index abstract only, not a scan. Birth 63/1855 and pages 353, 664 support parentage and the couple. Sura’s maiden name Kupferminc may clarify the register’s Kuperschmitz reading; no definitive preference before seeing the original and attendees."
+        "שני קוראים בלתי תלויים קראו את שמות בני הזוג וההורים. השורה של אם החתן נקראת בלומנשטיין, ולא BLUMENZON שבתמצית; תואמת גם את תעודת הלידה 63/1855, בה האב עצמו התייצב. M28/1851 מקורית מוכיחה את נישואי הורי הכלה ואת דור הסבים; M15/1874 המקורית מוכיחה שהאחות נישאה יום קודם, שני רישומים עצמאיים באותו פנקס ובהם האב רובין. זיהוי חזק מאוד, תאריך בן הזמן עדיף על תמצית חסרת תאריך. M14 ו-M17 סמוכות אך תאריכיהן שונים; לא נמצאה חתונה נוספת באותו ערב בין ארבע הרשומות, לא נסרק כלל הפנקס.",
+        "Two independent readers read couple and parents. Groom's mother appears Blumenstein, not BLUMENZON in the extract, consistent with B63/1855 where father appeared in person. Original M28/1851 establishes bride's parents and grandparents; original M15/1874 proves the sister married the previous day, separate acts within same register with father Rubin. Strong identification. M14/M17 adjacent but different dates; no same-evening ceremony identified among four entries, not whole book."
       ]
     },
     "relations": []
@@ -23573,20 +23592,17 @@ const RECORDS = [
     "relations": []
   },
   {
-    "scan": null,
-    "signatures": null,
     "id": "WA-1851-M28-Wajsman-Kupferminc",
-    "type": "M",
-    "kind": "index",
-    "number": "28",
-    "year": "1851",
-    "event": null,
-    "written": null,
     "title": [
       "רובין וייסמן וסורה קופפרמינץ · נישואין 28/1851",
       "Rubin Wajsman and Sora Kupferminc · marriage 28/1851"
     ],
-    "source": "Kielce-Radom SIG Journal IV/2 Spring 2000, p67, Przedbórz extract; original register 21/563/0/-/25",
+    "type": "M",
+    "kind": "primary",
+    "number": "28",
+    "event": "1851-10-03",
+    "written": "1851-10-03",
+    "year": "1851",
     "people": [
       {
         "person": "rub",
@@ -23627,18 +23643,22 @@ const RECORDS = [
       "Przedbórz",
       "Przyrów"
     ],
+    "source": "Szukaj w Archiwach — 21/563/0/-/25, scan42, left p48, M28/1851, image 7475307 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
     "text": [
-      "תמצית נישואין 28 משנת 1851: רובין וייסמן, בן 18, מפריז׳רוב, בן משה ורבקה; סורה קופפרמינץ, בת 16 מפשדבוז׳, בת ויגדור הרץ ורחל ארונוב? (קריאה מסויגת).",
-      "Marriage extract 28/1851: Rubin Wejsman, 18, from Przyrów, son of Mosiek and Rywka; Sora Kupfermintz, 16, from Przedbórz, daughter of Wigdor Hersz and Ruchla Aronow? (uncertain patronymic reading)."
+      "21 בספטמבר/3 באוקטובר 1851, פשדבוז׳. רובין וייסמן בן 18, מפריז׳רוב, בן משה ורבקה; סורה קופפרמינץ בת 16, בת ויגדור הרץ ורחל לבית ארונוביץ׳ (כתיב מסויג). שמות ארבעת ההורים מופיעים בשורות החתימות/סימנים, לצד בני הזוג והעדים, וניתנה הסכמת הורים. תרגום חלקי.",
+      "21 September/3 October1851, Przedbórz. Rubin Wajsman,18, from Przyrów, son of Mosiek and Rywka; Sora Kupferminc,16, daughter of Wigdor Hersz and Ruchla née Aronowicz (spelling cautious). Both sets of parents appear among signatures/marks alongside bride, groom and witnesses; consent recorded. Partial translation."
     ],
     "notes": [
-      "התמצית נבדקה חזותית פעמיים. הורי שני בני הזוג כבר קיימים בעץ Geni, ופרטי שנת לידה, מקום ובן/בת זוג מתאימים. זה חיזוק ראייתי חדש בארכיון הפרטי ולא גילוי של דמויות חדשות ל־Geni. אין די ראיה לשם הנעורים Gocialk של רחל; אינו נשלל. במקור 1874 מופיעות שתי בנותיהם חוה וארלה. הפנקס המקורי לא נפתח בגלל תקלה זמנית בפורטל; אין לקבוע תאריך/חתימות או נוכחות.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
-      "Extract visually checked twice. Both sets of parents already exist in Geni; approximate DOBs, origin and spouses align. New evidence in private archive, not new Geni persons. Ruchla’s Gocialk maiden name is neither demonstrated nor contradicted by the uncertain patronymic. Entries 15 and 16/1874 name their daughters. Original book viewer unavailable; no exact date/signatures/attendance inferred.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+      "שתי בנות הזוג נישאו בימים עוקבים במרץ 1874, והאב רובין מופיע בשני הרישומים. רחל נולדה לבית רוזנבלט; גוציאליק הוא שם נישואיה השניים (17/1877), לא שם נעוריה. הפטרונים של האם ב־1829 וב־1877 סותרים זה את זה, ואין להכריע ביניהם על סמך תעודה אחת.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "The couple's daughters married on consecutive days in March 1874, with Rubin appearing in both acts. Ruchla was née Rozenblat; Gocialk is her second married surname (17/1877), not her maiden name. The maternal patronymics in 1829 and 1877 conflict and remain unresolved.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
     ],
     "links": {
       "Published extract p67": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-4-No-2_Spring-2000.pdf#page=67",
       "Original book 21/563/0/-/25": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096121",
-      "Duplicate 1851–55": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043296"
+      "Duplicate 1851–55": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043296",
+      "Widoma 1874–1902 catalogue (tags only)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10046737",
+      "Widoma 1903–1932 catalogue (tags only)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10046746",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/d080e15e7b35fb512e1c3353cdb8386f75195bfc6c18b178aa43829ea68fd5df_mid"
     },
     "related": [
       "WA-1874-M16",
@@ -23647,9 +23667,23 @@ const RECORDS = [
       "WA-1829-M2-Kupferminc-Rozenblat",
       "WA-1859-M10-Kupferminc-Secemska",
       "WA-1864-M32-Kupferminc-Zacharyasz",
-      "WA-1877-M17-Gocialk-Rozenblat"
+      "WA-1877-M17-Gocialk-Rozenblat",
+      "WA-1877-D19-Kupferminc-Wigdor-Hersz-index",
+      "WA-1850-D67-Kupfermintz-Jerla-index"
     ],
-    "transcript": "WEJSMAN Rubin · KUPFERMINTZ Sora",
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Rubin Wajsman”; „Mosiek i Rywka”; „Wygdor Hersz i Ruchla z Aronowiczów”",
+    "researchAssessment": {
+      "delay": [
+        "אותו יום לפי נוסח הטקס והמעשה; תאריך כפול תואם 12 ימים.",
+        "Same day per wording of ceremony and act; dual dates have 12-day offset."
+      ],
+      "evidence": [
+        "תעודת מקור A נבדקה בידי שני קוראים. הורי סורה נקראים במפורש, מחזקת M2/1829; תמציות נישואי בנות 1874 ונתוני Geni קודמים מתיישבים. אין הכרעה בעקבות הרישום לגבי פטרונים האם מול מקור 1877.\n\nR46: M15 ו־M16/1874 מקוריות נקראו. שתיהן מציינות רובין וסורה לבית קופפרמינץ; רובין נוכח בשני הרישומים. בנותיו נישאו 19 ו־20 במרץ, בהתאמה. מחזק מאוד את המשך ההורות לענף וגובסקי.",
+        "Grade A original double-read. Sora’s parents explicitly recorded, corroborating M2/1829; daughters’1874 extracts and prior Geni information fit. Maternal patronymic conflict remains.\n\nR46: original M15 and M16/1874 read; both name Rubin and Sura née Kupferminc, Rubin in both signature/mark lists. Daughters married March19 and20 respectively. Strong corroboration of the link to Wagowski branch."
+      ]
+    },
     "relations": [
       {
         "pair": [
@@ -23679,33 +23713,20 @@ const RECORDS = [
         "children": [],
         "probable": false
       }
-    ],
-    "researchAssessment": {
-      "delay": [
-        "שנה בלבד; אין לחשב עיכוב עד הרישום.",
-        "Year only; reporting delay unknown."
-      ],
-      "evidence": [
-        "התאמה חזקה למידע הקיים בעץ, תמצית עצמאית אך לא תעודה מקורית. גילי 18 ו־16 תואמים בקירוב 1833/1835.",
-        "Strong match to existing tree, archival extract but not original act. Ages 18 and 16 fit circa 1833/1835."
-      ]
-    }
+    ]
   },
   {
-    "scan": null,
-    "signatures": null,
     "id": "WA-1874-M15-Wajsman-Rozenblat",
-    "type": "M",
-    "kind": "index",
-    "number": "15",
-    "year": "1874",
-    "event": null,
-    "written": null,
     "title": [
       "חוה פסלה וייסמן ומשה רוזנבלט · נישואין 15/1874",
       "Hawa Pesla Wajsman and Mosiek Rozenblat · marriage 15/1874"
     ],
-    "source": "Kielce-Radom SIG Journal V/2 Spring 2001 p51, Przedbórz marriage extracts; original 48/334/0/-/3",
+    "type": "M",
+    "kind": "primary",
+    "number": "15",
+    "event": "1874-03-19",
+    "written": "1874-03-19",
+    "year": "1874",
     "people": [
       {
         "person": "hawa-pesla-wajsman",
@@ -23736,24 +23757,39 @@ const RECORDS = [
     "places": [
       "Przedbórz"
     ],
+    "source": "Szukaj w Archiwach · AP Piotrków 48/334/0/-/3 · scan 97, p95, image 13452034, act M15/1874. Original duplicate register, mid-resolution image read 30.12.2026.",
     "text": [
-      "חוה פסלה וייסמן, בת 18, בת רובין וסורה קופפרמינץ, נישאה למשה רוזנבלט, בן 18, בן אברם ומטלה קרקובסקה? המנוחה (קריאה מסויגת). שניהם מפשדבוז׳.",
-      "Hawa Pesla Wajsman, 18, daughter of Rubin and Sora Kupferminc, married Mosiek Rozenblat, 18, son of Abram and the late Matla Krakowska? (uncertain reading). Both from Przedbórz."
+      "פשדבוז׳, 7/19 במרץ 1874, בשעה שלוש אחר הצהריים. משה רוזנבלט, רווק בן 18 [קריאה סבירה], בן אברם ומטלה המנוחה לבית קרקובסקה; חוה פסלה וייסמן, בתולה בת 18, בת רובין וסורה לבית קופפרמינץ, תושבי פשדבוז׳. הסכמת ההורים בעל פה, ללא חוזה נישואין; רובין וייסמן ואברם רוזנבלט בשורות החתימות/סימנים. הטקס נערך בידי הרב יוסל צוקר [קריאה סבירה]. תרגום חלקי.",
+      "Przedbórz, 7/19 March 1874, 3 p.m. Marriage of Mosiek Rozenblat, bachelor 18 [probable reading], son of Abram and late Matla née Krakowska, and Hawa Pesla Wajsman, maiden 18, daughter of Rubin and Sura née Kupferminc. Residents of Przedbórz; oral parental consent, no marriage contract; Rubin Wajsman and Abram Rozenblat among signature/mark lines. Rabbi Josel Cukier [probable] officiated. Partial translation."
     ],
     "notes": [
-      "רישום 15 קודם מיד לרישום 16 של נישואי אחותה ארלה מריה לפנחס מאיר וגובסקי. התאמת שני ההורים, היישוב, השנה ובן הזוג מחזקת את הזיהוי עם החוה הקיימת ב־Geni. ייתכן טקס סמוך אך טרם ידוע האם באותו יום או ערב; נדרשת השוואת שני המקוריים. שני גילים משוערים בלבד. הורי משה לא שויכו כדמויות נפרדות לפני בדיקת עץ ומקור.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.",
-      "Entry 15 immediately precedes entry 16, the marriage of her sister Erlia Maria to Pinkus Maier Wagowski. Matching parents, town, year and spouse strongly corroborate the existing Geni family. Adjacent registration does not prove a shared wedding day or evening; compare originals. Both ages approximate. Groom’s parents not added separately before checking tree and original.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights."
+      "אחות הכלה ארלה מריה נישאה לפנחס מאיר וגובסקי למחרת, ב־20 במרץ בשעה 14:00. האב רובין מופיע בשני הרישומים. תעודת 28/1851 מאששת את שמות הורי הכלה. הורי החתן נקראו אך לא חוברו כפרופילים נפרדים.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "The bride's sister Erlja Maria married Pinkus Maier Wagowski the following day, 20 March at 2 p.m. Rubin appears in both acts. Act 28/1851 corroborates the bride's parentage. The groom's parents were read but not assigned separate profiles.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
     ],
     "links": {
       "Published extract p51": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=51",
       "Original 1874 unit": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043302",
-      "Duplicate register": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043299"
+      "Duplicate register": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043299",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/1d2126fc757f26a75c0cfab090ade7a008056d182ebb2c05aab8a0a00e1204b5_mid",
+      "Adjacent M17 control": "https://photos.szukajwarchiwach.gov.pl/8f5bacd6d493735d188fca755ad73aa7057c68799dd1ceebcaf59138ee814e2b_mid"
     },
     "related": [
       "WA-1874-M16",
       "WA-1851-M28-Wajsman-Kupferminc"
     ],
-    "transcript": "ROZENBLAT Mosiek · WAJSMAN Hawa Pesla",
+    "scan": null,
+    "signatures": null,
+    "transcript": "Хавою Песлею Вайсман … Рубина и Суры",
+    "researchAssessment": {
+      "delay": [
+        "טקס ורישום באותו יום לפי נוסח המעשה; שעה 15:00.",
+        "Ceremony and registration same day by act wording; 3 p.m.."
+      ],
+      "evidence": [
+        "שני קוראים זיהו את שני ההורים. היום הבא, M16/1874, נישואי אחותה ארלה מריה. לא טקס משותף ולא אותו ערב. M28/1851 מחזק את שמות ההורים. M14 ו-M17 סמוכות אך תאריכיהן שונים; עד כה לא הוכח טקס נוסף באותו ערב. לא צורפו הורי החתן כפרופילים לפני בדיקת Geni.",
+        "Two readers identified both parents. M16/1874 the following day is sister Erlja Maria's wedding, not a joint ceremony or the same evening. M28/1851 supports parents. Adjacent M14/M17 bear different dates; no same-evening ceremony established. Groom’s parents not added as profiles before Geni check."
+      ]
+    },
     "relations": [
       {
         "pair": [
@@ -23773,17 +23809,7 @@ const RECORDS = [
         "children": [],
         "probable": false
       }
-    ],
-    "researchAssessment": {
-      "delay": [
-        "אין יום רישום או טקס בתמצית.",
-        "No event or registration day in extract."
-      ],
-      "evidence": [
-        "תמצית חזותית; זהות חזקה מול Geni, הורות והזוג מתועדים בתמצית. לא נקראה התעודה עצמה.",
-        "Visually read extract; strong identification with Geni, parentage and spouse documented in extract. Original act not read."
-      ]
-    }
+    ]
   },
   {
     "scan": null,
@@ -23965,16 +23991,16 @@ const RECORDS = [
   },
   {
     "id": "WA-1829-M2-Kupferminc-Rozenblat",
-    "year": "1829",
-    "number": "2",
-    "event": null,
-    "written": null,
     "title": [
       "ויגדור הרץ קופפרמינץ ורחל רוזנבלט · נישואין 2/1829",
       "Wigdor Hersz Kupferminc and Ruchla Rozenblat · marriage 2/1829"
     ],
     "type": "M",
-    "kind": "index",
+    "kind": "primary",
+    "number": "2",
+    "event": "1829-04-08",
+    "written": "1829-04-08",
+    "year": "1829",
     "people": [
       {
         "person": "wigdor-hersz-kupferminc",
@@ -24015,27 +24041,45 @@ const RECORDS = [
     "places": [
       "Przedbórz"
     ],
-    "source": "Kielce-Radom SIG Journal III/2 Spring1999 p37; original register 21/563/0/-/4",
-    "scan": null,
-    "signatures": null,
+    "source": "Szukaj w Archiwach — 21/563/0/-/4, scan 41, p122, act M2/1829; image 7475055 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
     "text": [
-      "ויגדור הרץ קופרמינץ, בן 19 מפשדבוז׳, בן לייבק וירלה? ויגדורוביץ׳, נישא לרחל רוזנבלט, בת 16 מווידומה, בת אהרן ורייזה ארונוביץ׳.",
-      "Wigdor Hersz Kupermintz, age 19 of Przedbórz, son of Lewek and Erlia? Wigdorowicz, married Ruchla Rozenblat, 16 of Widoma, daughter of Aron and Rayza Aronowicz."
+      "ב־8 באפריל 1829 בפשדבוז׳ נרשמו נישואי ויגדור הרץ קופרמינץ, רווק בן 19, בן לייבק וארלי לבית ויגדורוביץ׳, ורחל רוזנבלט, בת 16, בת אהרן ורייזה לבית ארונוביץ׳. האב לייבק ואב הכלה אהרן נוכחים לפי הנוסח. בתחתית רישום חתימות בכתב עברי. תרגום חלקי בלבד.",
+      "On 8 April 1829 Przedbórz registered the marriage of Wigdor Hersz Kuperminc, bachelor19, son of Lewek and Erla née Wigdorowicz, and Ruchla Rozenblat,16, daughter of Aron and Rayza née Aronowicz. The act names both fathers as present and Hebrew-script signatures appear. Partial translation only."
     ],
     "notes": [
-      "התמצית ונישואי 1851, 1859, 1864, 1877 מתאימים לזהות הזוג בעץ Geni; לייב דוד וירלה כבר בעץ (השם דוד אינו מופיע ב־1829). בתמצית נישואי רחל השניים 1877 האם רייזלה בת דוד; כאן רייזה ארונוביץ׳, אין להכריע. 1828 M25 מתאר ארון המנוח, לא בטוח אותו אדם. לא שונו שדות או קשרים ב־Geni.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
-      "Extract and 1851,1859,1864,1877 marriage extracts strongly support the Geni couple; Lewek Dawid and Jerla already in tree (Dawid not recorded in 1829). Mother is Rayza Aronowicz here versus Rajzla daughter of Dawid in 1877; unresolved. 1828 M25 names a deceased Aron, not established as same man. No Geni field/relationship changes.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Rechecked sources: tentative parental identifications explicitly marked; original readings and conflicts retained."
+      "שמות הורי ויגדור הרץ מתיישבים עם תעודות הפטירה 67/1850 ו־14/1858 ונישואי ישראל 9/1834. נישואי דינה רבקה ב־1824 מספקים חיזוק מוקדם לשם הזוג קופפרמינץ. שמה של אם רחל מתועד בפטרונים ארונוביץ׳ כאן, אך כבת דוד ב־1877; אין לנרמל. גיל החתן 19 סותר במקצת את הגיל בתעודת פטירתו.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Wigdor Hersz's parents agree with death acts 67/1850 and 14/1858 and Israel's marriage 9/1834. Dyna Ryfka's 1824 act corroborates the earlier Kupferminc household. Ruchla's mother's patronymic Aronowicz here versus daughter of Dawid in 1877 remains unresolved. The groom's age 19 conflicts with the age at death.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
     ],
     "links": {
       "SIG extract p37": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=37",
-      "Original 21/563/0/-/4": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096137"
+      "Original 21/563/0/-/4": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096137",
+      "Widoma 1874–1902 catalogue (tags only)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10046737",
+      "Widoma 1903–1932 catalogue (tags only)": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10046746",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/cecc09a7a5709bbbe9cfec5bdde236592ce1c3c4acbed85363ef736595fb574c_mid"
     },
     "related": [
       "WA-1851-M28-Wajsman-Kupferminc",
       "WA-1877-M17-Gocialk-Rozenblat",
       "WA-1859-M10-Kupferminc-Secemska",
-      "WA-1864-M32-Kupferminc-Zacharyasz"
+      "WA-1864-M32-Kupferminc-Zacharyasz",
+      "WA-1877-D19-Kupferminc-Wigdor-Hersz-index",
+      "WA-1850-D67-Kupfermintz-Jerla-index",
+      "WA-1834-M9-Kupfermintz-Lichtensztein-index",
+      "WA-1824-M27-Rozenblaum-Kupermintz-PTG"
     ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„syna Lewka i Erli z Wigdorowiczów Kuperminców”; „Ruchlą Rozenblat”",
+    "researchAssessment": {
+      "delay": [
+        "הטקס והרישום באותו יום על פי הנוסח; יש חתימות; השעה המדויקת לא אומתה.",
+        "Ceremony and registration same day by wording; signatures present; exact hour not verified."
+      ],
+      "evidence": [
+        "שני קוראים בדקו מקור מצולם, הורי החתן מתועדים. D67/1850 ו-D14/1858 שמות בן ובן זוג, ו-M9/1834 בן נוסף. אם הכלה ארונוביץ׳ מול בת דוד ב-1877, סתירה נשמרת.",
+        "Two readers checked the original image. Groom’s parents documented; D67/1850, D14/1858 and M9/1834 provide independent events. Bride’s mother Aronowicz vs daughter of Dawid in1877 remains unresolved."
+      ]
+    },
     "relations": [
       {
         "pair": [
@@ -24065,18 +24109,7 @@ const RECORDS = [
         "children": [],
         "probable": false
       }
-    ],
-    "transcript": "KUPERMINTZ Wigdor Hersz · ROZENBLAT Ruchla",
-    "researchAssessment": {
-      "delay": [
-        "בתמצית שנה בלבד, אין יום טקס/רישום או פרטי נוכחות וחתימה.",
-        "Year only in extract, no event or registration day, attendance or signatures."
-      ],
-      "evidence": [
-        "תמצית שנקראה חזותית פעמיים, התאמה חזקה להורים לפי העץ, שם האם מסויג ופרט סותר נשמר.",
-        "Extract visually verified twice; strong Geni match, maternal reading uncertain and conflict retained."
-      ]
-    }
+    ]
   },
   {
     "id": "WA-1859-M10-Kupferminc-Secemska",
@@ -24268,16 +24301,16 @@ const RECORDS = [
   },
   {
     "id": "WA-1877-M17-Gocialk-Rozenblat",
-    "year": "1877",
-    "number": "17",
-    "event": null,
-    "written": null,
     "title": [
       "רחל רוזנבלט קופפרמינץ ורובין גוציאליק · נישואין 17/1877",
       "Ruchla Rozenblat Kupferminc and Rubin Gocialk · marriage 17/1877"
     ],
     "type": "M",
-    "kind": "index",
+    "kind": "primary",
+    "number": "17",
+    "event": null,
+    "written": null,
+    "year": "1877",
     "people": [
       {
         "person": "rubin-gocialk",
@@ -24308,26 +24341,39 @@ const RECORDS = [
     "places": [
       "Przedbórz"
     ],
-    "source": "Kielce-Radom SIG V/2 Spring2001 p54; original unit 48/334/0/-/6",
-    "scan": null,
-    "signatures": null,
+    "source": "Szukaj w Archiwach — 48/334/0/-/6, scan91 M17/1877, image 13450031 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
     "text": [
-      "רובין גוציאליק אלמן בן 65, בן גצל ורייזלה בת גצל, מפשדבוז׳, נישא לרחל קופפרמינץ האלמנה לבית רוזנבלט, בת 65, בת אהרן ורייזלה בת דוד, מווידומה.",
-      "Rubin Gocialk, widower, 65, son of Gecel and Rajzla daughter of Gecel, of Przedbórz, married widow Ruchla Kupferminc née Rozenblat, 65, daughter of Aron and Rajzla daughter of Dawid, of Widoma."
+      "1877, פשדבוז׳: רובין גוציאליק, אלמן בן 65, בן גצל ורייזלה, נישא לרחל קופפרמינץ, אלמנה בת 65, בת אהרן ורייזלה. הפטרונים של רייזלה נקרא דוד במקור זה, בשונה מארונוביץ׳ ב־1829. רישום חתימות/סימנים מופיע. התאריך הכפול 5/17, החודש נראה ספטמבר אך קורא נוסף הציע אוקטובר; טרם הוכרע.",
+      "1877 Przedbórz: Rubin Gocialk,65, widower, son of Gecel and Rajzla, married Ruchla Kupferminc,65, widow, daughter of Aron and Rajzla. Her mother's patronymic reads Dawid here vs Aronowicz in1829. Signatures/marks present. Dual date 5/17; month looks September, another reader suggested October; not fixed."
     ],
     "notes": [
-      "הזוג והוריה של רחל כבר מצויים ב־Geni. שם הנעורים רוזנבלט מתועד גם בתמצית 1829 M2 ו־1864 M32. שם האב של אמה שונה מ־1829, שבו Rayza Aronowicz. גילה 65 תומך בלידה circa 1812; אין יום לידה מוכח. אלמנות מעידה על מצב בשעת הנישואין אך אינה מוכיחה תאריך פטירה מדויק של בעלה הראשון.\n\nהצילום אינו מוצג כאן; ניתן לעיין בקישורים או לפנות לאביב מצא לבירור אפשרות צפייה בכפוף לזכויות המקור.\n\n28.12.2026 — בקרת מקור חוזרת: זיהוי ההורות המסויג סומן במפורש; שמות וסתירות המקור נשמרו.",
-      "Couple and Ruchla's parents already exist in Geni. Maiden name Rozenblat also documented in 1829 M2 and 1864 M32. Mother's patronymic differs from 1829 (Rayza Aronowicz); unresolved. Age 65 implies circa 1812, not a proven DOB. Widowhood establishes marital status, not exact first husband's death date.\n\nNo image republished. Consult linked sources or contact Aviv Matsa for viewing, subject to source rights.\n\n28 Dec 2026 — Rechecked sources: tentative parental identifications explicitly marked; original readings and conflicts retained."
+      "שם נעוריה רוזנבלט מופיע גם בנישואין 2/1829 ובתמצית 32/1864. הנישואין השניים מאששים אלמנות, אך לא את יום פטירת בעלה הראשון; תעודת 19/1877 מחזקת את ההקשר. הפטרונים של האם שונה מ־1829 וטעון בירור. יום וחודש אינם ודאיים.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Her maiden name Rozenblat appears in 2/1829 and the 32/1864 extract. Remarriage confirms widowhood but not the exact date of her first husband's death; 19/1877 supports the context. Her mother's patronymic differs from 1829. Exact day and month remain uncertain.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
     ],
     "links": {
       "SIG extract p54": "https://www.jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-5-No-2_Spring-2001.pdf#page=54",
-      "Original 48/334/0/-/6": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043335"
+      "Original 48/334/0/-/6": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043335",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/251017b01e7e11d067cf6427a93ba5303c61645099bb2fb74f5ae77f25969b9d_mid"
     },
     "related": [
       "WA-1829-M2-Kupferminc-Rozenblat",
       "WA-1864-M32-Kupferminc-Zacharyasz",
-      "WA-1851-M28-Wajsman-Kupferminc"
+      "WA-1851-M28-Wajsman-Kupferminc",
+      "WA-1877-D19-Kupferminc-Wigdor-Hersz-index"
     ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Рухлею Купферминцъ, вдовою ... дочерью Арона и Райзлы ... Давид...”",
+    "researchAssessment": {
+      "delay": [
+        "טקס ורישום באותו יום לפי הנוסח; החודש דורש בדיקה נוספת.",
+        "Same-day ceremony and registration per wording; month requires further reading."
+      ],
+      "evidence": [
+        "מקור A נבדק חזותית; מאשש אלמנות וקשר זוגי. סתירת הפטרונים של אם הכלה נשמרת, אין נרמול או שינוי קשר.",
+        "Grade A source visually checked; corroborates widowhood and marriage. Maternal patronymic discrepancy retained, no relationship changes."
+      ]
+    },
     "relations": [
       {
         "pair": [
@@ -24337,18 +24383,7 @@ const RECORDS = [
         "children": [],
         "probable": false
       }
-    ],
-    "transcript": "GOCIALK Rubin (wid.) · KUPFERMINC Ruchla (wid.) · ROZENBLAT (mn)",
-    "researchAssessment": {
-      "delay": [
-        "בתמצית שנה בלבד, אין יום טקס/רישום או פרטי נוכחות וחתימה.",
-        "Year only in extract, no event or registration day, attendance or signatures."
-      ],
-      "evidence": [
-        "התמצית מאששת שני הבעלים בעץ, הורות ושם נעורים; סתירה בייחוס אם נשמרה.",
-        "Extract corroborates two existing marriages, parentage and maiden name; mother's patronymic conflict retained."
-      ]
-    }
+    ]
   },
   {
     "id": "WA-1944-A-Daniel-Galster-26508",
@@ -26958,5 +26993,480 @@ const RECORDS = [
         "Contemporary legal source; no named Jewish individuals or family linkage."
       ]
     }
+  },
+  {
+    "id": "WA-1877-D19-Kupferminc-Wigdor-Hersz-index",
+    "title": [
+      "פטירת ויגדור הרץ קופפרמינץ, 1877 · תעודת מקור",
+      "Wigdor Hersz Kupferminc death1877 · original act"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": "19",
+    "event": "1877",
+    "written": null,
+    "people": [
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "deceased",
+        "probable": true
+      },
+      {
+        "person": "ruchla-kupferminc",
+        "role": "spouse",
+        "probable": true
+      },
+      {
+        "person": "lewek-kupferminc",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "jerla-kupferminc",
+        "role": "m",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Kupferminc",
+      "Rozenblat"
+    ],
+    "places": [
+      "Przedbórz",
+      "Widoma"
+    ],
+    "source": "Szukaj w Archiwach — 48/334/0/-/6, scan110 D19/1877, image 13449929 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
+    "text": [
+      "לפי קריאה מסויגת של התאריכים, ב־29 במרץ/10 באפריל 1877 נפטר ויגדור הרץ קופפרמינץ בווידומה, בן 72, בן לייבק וארלה. הותיר את רחל ובנים ובנות; קריאה חלקית של רשימת הילדים. הרישום בפשדבוז׳ 30 במרץ/11 באפריל. התאריכים נראים כך במקור ומחייבים אימות צילום חד לפני קביעה פומבית.",
+      "Tentative reading of dates: On29 March/10 April1877 Wigdor Hersz Kupferminc died in Widoma,72, son of Lewek and Erla. Left wife Ruchla and children; names partly legible. Recorded in Przedbórz30 March/11 April. Dates read this way; higher-res confirmation required before public use."
+    ],
+    "notes": [
+      "גיל 72 בעת הפטירה אינו תואם במדויק גיל 19 בנישואין 1829 (פער של כחמש שנים). שמות ההורים והאלמנה מחזקים את הזיהוי. גיל שנמסר בנישואין כאשר החתן ואביו נוכחים עדיף בדרך כלל על אומדן גיל בפטירה, אך אינו יום לידה מוכח. שמות ילדים נוספים לא חוברו לעץ ללא ראיות נפרדות.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Age 72 at death differs by roughly five years from age 19 at marriage in 1829. The parents and widow support identification. The marriage age, with the groom and father present, generally carries more weight than a death age estimate, but is not an exact birth date. Additional children are not linked without separate evidence.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
+    ],
+    "links": {
+      "JRI legacy private personal research": "https://legacy.jri-poland.org/jriplweb-legacy.htm",
+      "Original unit locator": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10043335",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/85bee10ce7bfd126fe6977691d22dd5b0394cf3c87246bc370e4a336d3e45501_mid"
+    },
+    "related": [
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1851-M28-Wajsman-Kupferminc",
+      "WA-1859-M10-Kupferminc-Secemska",
+      "WA-1877-M17-Gocialk-Rozenblat",
+      "WA-1850-D67-Kupfermintz-Jerla-index"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Вигдоръ Герцъ Купферминцъ”; „сынъ Левки и Эрлы”; „жену Рухлю”",
+    "researchAssessment": {
+      "delay": [
+        "יום אחד לפי קריאת התאריכים הכפולים; שני מודיעים, קריאה חוזרת נדרשת.",
+        "One day per dual-date reading; two informants; clearer re-read needed."
+      ],
+      "evidence": [
+        "קוראים עצמאיים קראו את שמות ההורים, גיל72 והאלמנה; פטירתו נפרדת מנישואי M2/1829 ומחזקת אותם. גיל19 ב־1829 מול72 ב־1877, פער כ־5 שנים; אין DOB מוחלט.",
+        "Two readers checked parent names, age72 and widow. Separate death evidence corroborates M2/1829. Age19 in1829 vs72 in1877 differs by c5 years; no fixed DOB."
+      ]
+    },
+    "relations": [
+      {
+        "pair": [
+          "lewek-kupferminc",
+          "jerla-kupferminc"
+        ],
+        "children": [
+          "wigdor-hersz-kupferminc"
+        ],
+        "probable": true
+      }
+    ]
+  },
+  {
+    "id": "WA-1850-D67-Kupfermintz-Jerla-index",
+    "title": [
+      "פטירת ירלה קופפרמינץ, 1850 · תעודת מקור",
+      "Jerla Kupferminc death1850 · original act"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": "67",
+    "event": "1850",
+    "written": null,
+    "people": [
+      {
+        "person": "jerla-kupferminc",
+        "role": "deceased",
+        "probable": true
+      },
+      {
+        "person": "lewek-kupferminc",
+        "role": "spouse",
+        "probable": true
+      },
+      {
+        "person": "jerla-father-wigdor-candidate",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "jerla-mother-ester-candidate",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "child",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Kupferminc",
+      "Rozenblat"
+    ],
+    "places": [
+      "Przedbórz",
+      "Widoma"
+    ],
+    "source": "Szukaj w Archiwach — 21/563/0/-/24, scan62, right p77 act D67/1850, image 7473547 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
+    "text": [
+      "פטירת ירלה קופפרמינץ ב־1850 בפשדבוז׳, בת ויגדור ואסתר (קריאת שם המשפחה של ההורים מסויגת); הותירה בעל אלמן לייבק, בנים ובנות. ברשימת הבנים מופיע ויגדור, וכן ישראל ולייזר (קריאות מסויגות). גיל בתמצית 73, מתיישב עם לידה בסביבות 1776–77; אין יום לידה. נוסח המקור קריא חלקית, רשימת כל הילדים ויום מדויק טעונים הגדלה.",
+      "Death of Jerla Kupferminc in1850 Przedbórz, daughter of Wigdor and Ester (parents’ surname uncertain); survived by widower Lewek, sons and daughters. Wigdor appears among sons, Izrael and Leyzor tentative. Indexed age73 implies c1776–77, not a birth date. Original partly readable; full children list and exact date require clearer image."
+    ],
+    "notes": [
+      "שם האב ויגדור מתיישב עם הפטרונים ויגדורוביץ׳ ב־1829 וב־1824; גיל 73 בתמצית מתאים בקירוב ללידה ב־1776–1777. ההורים נקראים ויגדור ואסתר, אך שם המשפחה וגילם לא אומתו. ההשתייכות לענף מסומנת כסבירה, לא כזיהוי ודאי; מקור B80/1821 מחזק את הפטרונים ואת הגילים המשוערים.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Father Wigdor agrees with Wigdorowicz in 1829 and 1824; age 73 in the extract suggests birth about 1776–1777. Parents read Wigdor and Ester, but surname and ages are not established. The branch identification remains probable; B80/1821 corroborates patronymics and approximate ages.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
+    ],
+    "links": {
+      "JRI legacy private personal research": "https://legacy.jri-poland.org/jriplweb-legacy.htm",
+      "Kielce official fonds inventory": "https://www.szukajwarchiwach.gov.pl/de/web/guest/zespol?_Zespol_id_zespolu=112033&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&p_p_id=Zespol&p_p_lifecycle=1&p_p_mode=view&p_p_state=normal&refererPlid=2144199",
+      "Alternate original register catalogue": "https://zeydele.com/towns/pl/przedborz?conf=J&from=1850&to=1859&type=D",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/2f2e19cc8acae36a797d5ddb27594561d1ad8326ba7f77c8facef33262e19afc_mid"
+    },
+    "related": [
+      "WA-1877-D19-Kupferminc-Wigdor-Hersz-index",
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1851-M28-Wajsman-Kupferminc",
+      "WA-1834-M9-Kupfermintz-Lichtensztein-index",
+      "WA-1824-M27-Rozenblaum-Kupermintz-PTG"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Wigdora i Estery”; „owdowiałego Męża Lewka Kupferminc”",
+    "researchAssessment": {
+      "delay": [
+        "הדיווח אחרי הפטירה, שני מדווחים; התאריכים המדויקים לא נקראו ברזולוציה זו, אין לחשב מרווח.",
+        "Death reported by two persons after event; exact days not legible at this resolution; no interval calculated."
+      ],
+      "evidence": [
+        "מקור A חלקי מאשש את ירלה–לייבק והוריה ויגדור ואסתר, ובן ויגדור; M2/1829 ו־M9/1834 הן ראיות נפרדות לנישואי בנים. שרשרת חזקה לדור המאה18, אך אין לקבוע שם נעורים או גיל מדויק לפי צילום בינוני.\n\nR46: B80/1821 מציין לייב מוסקוביץ׳ וגירה ויגדורוביץ׳; פטרונים בני הזמן מחזקים את שמות האבות משה וויגדור. גילי ההורים כ־49 ו־45 מסויגים.",
+        "Partly legible Grade A document corroborates Jerla–Lewek, her parents Wigdor/Ester and son Wigdor. M2/1829 and M9/1834 are separate events. Strong 18th-century ancestral chain; maiden/family name and precise age not fixed from mid-resolution.\n\nR46: B80/1821 names Lewek Moskowicz and Giera Wigdorowicz; contemporary patronymics corroborate fathers Mosiek and Wigdor. Approximate ages49/45 cautious."
+      ]
+    },
+    "relations": [
+      {
+        "pair": [
+          "jerla-father-wigdor-candidate",
+          "jerla-mother-ester-candidate"
+        ],
+        "children": [
+          "jerla-kupferminc"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "lewek-kupferminc",
+          "jerla-kupferminc"
+        ],
+        "children": [
+          "wigdor-hersz-kupferminc"
+        ],
+        "probable": true
+      }
+    ]
+  },
+  {
+    "id": "WA-1858-D14-Kupfermintz-Lewek-index",
+    "title": [
+      "פטירת לייב קופפרמינץ, 1858 · תעודת מקור",
+      "Lewek Kupferminc death1858 · original act"
+    ],
+    "type": "D",
+    "kind": "primary",
+    "number": "14",
+    "event": "1858",
+    "written": null,
+    "people": [
+      {
+        "person": "lewek-kupferminc",
+        "role": "deceased",
+        "probable": true
+      },
+      {
+        "person": "lewek-father-mosiek-candidate",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "lewek-mother-sora-candidate",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "wigdor-hersz-kupferminc",
+        "role": "child",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Kupferminc"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Szukaj w Archiwach — 21/563/0/-/32, scan51, right p135 act D14/1858, image 7475366 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
+    "text": [
+      "לייב קופפרמינץ, אלמן, נפטר ב־1858 בפשדבוז׳. בתעודה נקראים הוריו משה וסורה, ובין בניו ויגדור הרץ. גיל 85 לפי התמצית; הקריאה המקורית 85/86 מסויגת. לפי ההשוואה יש לצפות לעוד בנים ובנות ששמותיהם טעונים קריאת צילום גדול; אין לקבוע יום או שם נעורי האם.",
+      "Lewek Kupferminc, widower, died in1858 Przedbórz. Original names parents Mosiek and Sora, and son Wigdor Hersz. Index gives85; reading of original 85/86 uncertain. Further sons/daughters await larger image; no exact date or mother's maiden surname fixed."
+    ],
+    "notes": [
+      "המקור קורא משה וסורה כהוריו של לייבק, והפטרונים מוסקוביץ׳ ברישום לידה 80/1821 מספק חיזוק עצמאי לשם האב. גילו המשוער מצביע על לידה במאה ה־18; אין תאריך לידה ודאי או שם נעורי האם. נישואי 1824, 1829 ו־1834 מחזקים את זיהוי המשפחה. קשרי ההורים נשארים מסומנים כסבירים.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "The act reads Mosiek and Sora as Lewek's parents; the patronymic Moskowicz in birth act 80/1821 independently corroborates his father's name. Approximate age points to an eighteenth-century birth; no exact DOB or mother's maiden name. The 1824, 1829 and 1834 marriages corroborate the family. Parental links remain probable.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
+    ],
+    "links": {
+      "JRI personal research": "https://legacy.jri-poland.org/jriplweb-legacy.htm",
+      "Alternate original register catalogue": "https://zeydele.com/towns/pl/przedborz?conf=J&from=1850&to=1859&type=D",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/2411ad2e7d8a54465656f32ecc52c23a27ff94becda3d57936cb911f788eb69e_mid",
+      "Official State Archive inventory (catalogue)": "https://www.szukajwarchiwach.gov.pl/de/web/guest/zespol?_Zespol_id_zespolu=112033&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&p_p_id=Zespol&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal&refererPlid=2144199"
+    },
+    "related": [
+      "WA-1850-D67-Kupfermintz-Jerla-index",
+      "WA-1821-M21-Buchsrejber-Moskowicz-PTG",
+      "WA-1824-M27-Rozenblaum-Kupermintz-PTG",
+      "WA-1834-M9-Kupfermintz-Lichtensztein-index"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Lewko Kupferminc, syn Starozakonnych Mośka i Sory”; „Wygdor Hersz”",
+    "researchAssessment": {
+      "delay": [
+        "רישום לאחר הפטירה עם שני מודיעים; יום ומשך הדיווח לא נקראו בוודאות.",
+        "Recorded after death with two informants; exact day and lag not reliably legible."
+      ],
+      "evidence": [
+        "מקור A חלקית קריא, הורות משה וסורה מתועדת ומחזקת M2/1829 ואחיו M9/1834; אישור נוסף במקורות 1816–24. גיל משוער מצביע על לידה במאה18; אין תאריך לידה ואין מיזוג.\n\nR46: B80/1821 מציין לייב מוסקוביץ׳ וגירה ויגדורוביץ׳; פטרונים בני הזמן מחזקים את שמות האבות משה וויגדור. גילי ההורים כ־49 ו־45 מסויגים.",
+        "Partly legible Grade A source, Mosiek/Sora parentage and Wigdor directly named; M2/1829, M9/1834 and 1816–24 sources corroborate. Approximate age indicates 18c birth; no exact DOB or merge.\n\nR46: B80/1821 names Lewek Moskowicz and Giera Wigdorowicz; contemporary patronymics corroborate fathers Mosiek and Wigdor. Approximate ages49/45 cautious."
+      ]
+    },
+    "relations": [
+      {
+        "pair": [
+          "lewek-father-mosiek-candidate",
+          "lewek-mother-sora-candidate"
+        ],
+        "children": [
+          "lewek-kupferminc"
+        ],
+        "probable": true
+      }
+    ]
+  },
+  {
+    "id": "WA-1834-M9-Kupfermintz-Lichtensztein-index",
+    "title": [
+      "ישראל קופפרמינץ ורבקה ליכטנשטיין · נישואין 9/1834",
+      "Izrael Kupferminc and Rywka Lichtenstein · marriage9/1834"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "number": "9",
+    "event": "1834-04-01",
+    "written": "1834-04-01",
+    "people": [
+      {
+        "person": "lewek-kupferminc",
+        "role": "fGroom",
+        "probable": true
+      },
+      {
+        "person": "jerla-kupferminc",
+        "role": "mGroom",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Kupferminc"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "Szukaj w Archiwach — 21/563/0/-/8, scan 30, p73, M9/1834, image 7475196 (original register, public mid-resolution facsimile; read 30.12.2026). Earlier index retained in notes.",
+    "text": [
+      "1 באפריל 1834, פשדבוז׳: ישראל קופפרמינץ בן 18, בן לייבק וירלי לבית ויגדורוביץ׳, נישא לרבקה ליכטנשטיין בת 16, בת חסקל ופראדלה; שם נעורי האם נראה גליטמן אך הקריאה מסויגת. שניהם בפרשדבוז׳; המקור כולל הסכמת הורים וחתימות/סימני חתימה. תרגום חלקי.",
+      "1 Apr1834 Przedbórz: Izrael Kupferminc,18, son of Lewek and Irla née Wigdorowicz, married Rywka Lichtenstein,16, daughter of Chaskiel and Frajdla; mother's maiden name appears Glitman, uncertain. Both in Przedbórz; parental consent and signatures/marks. Partial translation."
+    ],
+    "notes": [
+      "מרשם בית 164 בפשדבוז׳ מחזק את זיהוי רבקה ליכטנשטיין, גילה ושמות הוריה. זיקת ישראל למשפחה נתמכת גם בנישואי 2/1829 ובפטירות 67/1850 ו־14/1858, אך אין לקבוע התאמה סופית או למזג אנשים בעלי אותו שם. בני הזוג נותרו מועמדים, לא פרופילים חדשים בעץ.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Przedbórz household 164 supports Rywka Lichtenstein's identity, age and parental names. Israel's connection to the family is supported by marriage 2/1829 and deaths 67/1850 and 14/1858, but no final identity or namesake merger is assumed. The couple remains a candidate, not new tree profiles.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
+    ],
+    "links": {
+      "SIG extract p40": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=40",
+      "Original scan (mid-resolution)": "https://photos.szukajwarchiwach.gov.pl/2bde02a9785d906c987a81ca4ab84b5eb72ad5c4c946f08dc6f510964d100f97_mid",
+      "AP Kielce original locator (catalogue)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096181",
+      "Duplicate register locator (catalogue)": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15096146"
+    },
+    "related": [
+      "WA-1850-D67-Kupfermintz-Jerla-index",
+      "WA-1858-D14-Kupfermintz-Lewek-index",
+      "WA-1829-M2-Kupferminc-Rozenblat"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Izraelem Kupferminc ... synem ... Lewka y Irli z Wigdorowiczów”; „Rywką Lichtenstein”",
+    "researchAssessment": {
+      "delay": [
+        "טקס ורישום באותו יום לפי הנוסח; רישומי הכרזות קודמות, שעה לא אומתה.",
+        "Same-day ceremony and registration per wording, earlier banns recorded; exact hour unverified."
+      ],
+      "evidence": [
+        "מקור A קריא בליבת השמות; מרשם בית164 מחזק באופן עצמאי את רבקה וגילה. נישואי ויגדור M2/1829 ופטירות ההורים D67/D14 מחזקים משפחה משותפת. אין שייכות לישראל לסוצקי.",
+        "Grade A image readable for key names; household164 independently supports Rywka and age. M2/1829 and D67/D14 support the same family; no linkage to Israel Lasocki."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "WA-1824-M27-Rozenblaum-Kupermintz-PTG",
+    "title": [
+      "נישואי אברהם רוזנבלום ודינה רבקה קופפרמינץ · 27/1824",
+      "Marriage Abram Rozenblaum and Dyna Ryfka Kupermintz · 27/1824"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "number": "27",
+    "event": "1824-12-30",
+    "written": "1824-12-30",
+    "people": [
+      {
+        "person": "lewek-kupferminc",
+        "role": "fBride",
+        "probable": true
+      },
+      {
+        "person": "jerla-kupferminc",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Kupferminc"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "AP Kielce 21/562/0/-/31, unit15095435, scan35 p73 (opening), scan36 p74 (continuation), scan37 p76 (index), M27/1824. Original read 30.12.2026.",
+    "text": [
+      "30 בדצמבר 1824, פשדבוז׳: אברהם רוזנבלום, בן יודקה וחנה לבית נוסוביץ׳ [קריאה סבירה], מגורי גורי מוקרֶה, נישא לדינה רבקה קופפרמינץ, בתולה בת18, בת לייב וירלה/גירלה לבית ויגדורוביץ׳, זוג סוחרים, שעמהם התגוררה בפשדבוז׳. שם החתן והכלה מופיעים שוב בהצהרת הנישואין. תרגום חלקי; יתר השעות, עדים והכרזות טרם פוענחו במלואם.",
+      "30 December 1824, Przedbórz. Abram Rozenblaum, son of Judka and Hana née Nosowicz [probable reading], of Góry Mokre, married Dyna Ryfka Kupermintz, maiden 18, daughter of Lewek and Jerla/Gierla née Wigdorowicz, dealers, with whom she resided in Przedbórz. Couple named again in marriage declaration. Partial translation; full time, witnesses and banns not fully deciphered."
+    ],
+    "notes": [
+      "זו ראיה מוקדמת לשם קופפרמינץ ולפטרונים של ירלה. שמות אם החתן בתמציות אינם אחידים (נוסוביץ׳/מוסקוביץ׳), והקריאה במקור מסויגת. שני דפי המקור נבדקו ומפתח הכרך מסייע בניווט, אך איננו ראיה עצמאית. ההשתייכות לענף נשארת מועמדת.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Early evidence of the Kupferminc surname and Jerla's patronymic. The groom's mother's surname differs across extracts (Nosowicz/Moskowicz), and the original reading is tentative. Both act pages were checked; the volume index aids navigation but is not independent evidence. Family identification remains provisional.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
+    ],
+    "links": {
+      "PTG Geneteka query": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=S&w=05ld&rid=7545&search_lastname=Wigdorowicz&from_date=1810&to_date=1825",
+      "SIG alternative reading p34": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-3-No-2_Spring-1999.pdf#page=34",
+      "Original register": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15095435",
+      "Original beginning scan35": "https://photos.szukajwarchiwach.gov.pl/8969a3803adf7b4cbb10ed25e30ef840348bc38bf4116e3c086e50ad4f5d8a3c_mid",
+      "Original continuation scan36": "https://photos.szukajwarchiwach.gov.pl/fc130479ad86a885299aaf2a89b679e985f81f7a6eb344a44e8bdf71df225e53_mid",
+      "Register index control scan37": "https://photos.szukajwarchiwach.gov.pl/17d36a6a07d7632b43dc7850a3d07e882b84a83ff94822ffedc783e699195176_mid"
+    },
+    "related": [
+      "WA-1850-D67-Kupfermintz-Jerla-index",
+      "WA-1877-D19-Kupferminc-Wigdor-Hersz-index",
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1834-M9-Kupfermintz-Lichtensztein-index",
+      "WA-1858-D14-Kupfermintz-Lewek-index"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„Dyna Ryfka ... córka ... Lewka i [Gierli] Wigdorowiczów Kupermintzów handlarzów” [partial reading]; „Abram Rozenblaum i Dyna Ryfka Kupermintz”",
+    "researchAssessment": {
+      "delay": [
+        "לפי נוסח המעשה, טקס ורישום באותו יום, 30.12.1824; השעה לא אומתה.",
+        "By act wording, ceremony and registration same day 30 Dec1824; hour unverified."
+      ],
+      "evidence": [
+        "מקור ראשוני קריא בחלקו, שני קוראים. מחזק את M2/1829, M9/1834, D67/1850 ו-D14/1858: לייב וגירלה/ירלה בשם קופפרמינץ כבר ב־1824, פטרונים ויגדורוביץ׳ מתיישב עם שם האב ויגדור בפטירה. אינדקס הכרך (scan37) אינו מקור עצמאי. אין הכרעה על תאריכי לידה או שם אם החתן, אין קשר חדש ודאי.",
+        "Partially legible original, double-read. Supports M2/1829, M9/1834, D67/1850 and D14/1858: Lewek and Gierla/Jerla bearing Kupermintz as early as1824, patronymic Wigdorowicz fits father Wigdor in death act. Book's index (scan37) not independent. Birth dates/groom’s mother unresolved; no new certain relationship."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "WA-1821-M21-Buchsrejber-Moskowicz-PTG",
+    "title": [
+      "נישואי שלמה בוכשרייבר ובסיה מוסקוביץ׳",
+      "Marriage Szlama Buchsrejber and Basie Moskowicz"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "number": "21",
+    "event": null,
+    "written": "1821-08-24",
+    "people": [
+      {
+        "person": "lewek-kupferminc",
+        "role": "fBride",
+        "probable": true
+      },
+      {
+        "person": "jerla-kupferminc",
+        "role": "mBride",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Kupferminc"
+    ],
+    "places": [
+      "Przedbórz"
+    ],
+    "source": "AP Kielce 21/562/0/-/24, unit15095427, scan28 p57 image43552948 M21/1821 opening only, original partial read 30.12.2026.",
+    "text": [
+      "24 באוגוסט 1821, פשדבוז׳: שלמה בוכשרייבר בן21, בן סנל והודס לבית אברמוביץ׳ [חלק מהקריאה מסויג], ובסיה בת18, בת לייב וגירלה ויגדורוביץ׳. תחילת מסמך נישואין, צילומי המשך לא נפתחו. שם הכלה מופיע גם במפתח בסיה לבקוביץ׳.",
+      "24 Aug1821, Przedbórz: Szlama Buchsrejber,21, son Sanel and Hudes née Abramowicz [partly uncertain], and Basia18, daughter Lewek and Gierla Wigdorowicz. Opening of marriage act only; continuation could not be opened. Index also names bride Basia Lewkowicz."
+    ],
+    "notes": [
+      "נבדקה רק תחילת הרישום ומפתח הכרך. דף ההמשך לא היה זמין; אין לקבוע שהטקס התקיים בתאריך שבראש הרישום. נישואי 27/1824 ורישום הלידה 80/1821 מספקים ראיות נפרדות לשמות ההורים. זיהוי המשפחה מסויג.\n\nהמקור נקרא בתצלום ב־30.12.2026. התמונה נשמרה בארכיון הפרטי; אפשר לעיין בקישור הישיר לסריקה או לפנות לאביב מצא לצפייה, בכפוף לזכויות המקור. Geni לא נבדק מחדש עקב חסימת גישה קודמת.",
+      "Only the opening and the volume index were examined. The continuation was unavailable; the date at the head cannot be confirmed as the ceremony date. Marriage 27/1824 and birth 80/1821 provide separate evidence of parental names. Family identification remains provisional.\n\nOriginal facsimile consulted 30 Dec 2026. The image is preserved privately; see the direct scan link or contact Aviv Matsa for viewing subject to source rights. Geni was not rechecked because of a prior access block."
+    ],
+    "links": {
+      "PTG Geneteka query": "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=S&w=05ld&rid=7545&search_lastname=Wigdorowicz&from_date=1810&to_date=1825",
+      "Original register": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15095427",
+      "Original image": "https://photos.szukajwarchiwach.gov.pl/f2eceb93d8dabca82902284c1210e2da1b2fa55444a5ad9431e47c5aacec8cf2_mid",
+      "Register alphabetical index scan30": "https://photos.szukajwarchiwach.gov.pl/086bd5140f35cdeea95733f8dd19c0de0dc266623f5ac80852e4a2ed39334436_mid"
+    },
+    "related": [
+      "WA-1850-D67-Kupfermintz-Jerla-index",
+      "WA-1877-D19-Kupferminc-Wigdor-Hersz-index",
+      "WA-1829-M2-Kupferminc-Rozenblat"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "„lat 21”; „lat 18”; „Lewka i [Gierli] Wigdorowiczów” [partial]",
+    "researchAssessment": {
+      "delay": [
+        "תאריך בראש הרשומה 24.8.1821; מועד הטקס והפער המדויק טרם נקראו, ההמשך לא נפתח.",
+        "Date at start 24 Aug1821; ceremony and exact delay not confirmed because continuation unavailable."
+      ],
+      "evidence": [
+        "התחלת מקור ומפתח זוהו בידי שני קוראים; אין טענה שקראנו את כלל המסמך. מאשש את זיקת ההורים; M27/1824 ומקור B80/1821 נותנים ראיות נפרדות. שם האב הפטרונימי מוסקוביץ׳ נותר מהאינדקס כאן, אך נקרא ב-B80. קשר מועמד נותר.",
+        "Opening and index checked by two readers, not entire act. Supports parents; M27/1824 and B80/1821 are separate evidence. Father's patronymic Moskowicz remains index-based here but read in B80. Candidate relation retained."
+      ]
+    },
+    "relations": [],
+    "year": "1821"
   }
 ];
