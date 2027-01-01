@@ -27709,5 +27709,62 @@ const RECORDS = [
     },
     "scanCredit": "WBP Łódź · Domena publiczna",
     "scanCreditUrl": "https://bc.wbp.lodz.pl/dlibra/publication/35515/edition/33877"
+  },
+  {
+    "id": "WA-18C-R-AGAD-Popiel203-Amelin",
+    "title": [
+      "ויגדורוביץ׳ מפייטרקוב · התחייבות להתיישבות יהודית במאה ה־18 (כיוון מחקר)",
+      "Wigdorowicz of Piotrków · 18th-century Jewish settlement undertaking (research lead)"
+    ],
+    "type": "R",
+    "number": "353–357",
+    "event": null,
+    "written": null,
+    "people": [],
+    "families": [
+      "Kupferminc",
+      "Wajsman"
+    ],
+    "places": [
+      "Warszawa",
+      "Piotrków Trybunalski",
+      "Przedbórz"
+    ],
+    "scan": null,
+    "kind": "primary",
+    "source": "AGAD, Zbiór Popielów, 1/12/0/-/203, scans 353–357; catalogue range 1781–1785 (not document date). German manuscript and contemporary Polish translation, images inspected 1 Jan 2027.",
+    "text": [
+      "תרגום תמציתי: היהודים המבקשים להתיישב במקום יזכו בזכויות בכפוף להחלטות המלך והמועצה הקבועה: בחירת זקני הקהילה, רכישת קרקעות, בניית בתים ובית כנסת, הקצאת מקום לקבורה ועיסוק במסחר. כניסה לוורשה בהתאם להיתר ותשלום. ברשימת ההתחייבות נכתב כי החתומים מתחייבים להתיישב ולסחור ב־Nowy Amelin בלבד, בתחום השיפוט של הנסיך אוגוסט סולקובסקי. החותמים מקבלים את החלטות נציגיהם. ורשה, 25 במרץ; שנה לא צוינה בקטע שנקרא.",
+      "Summary translation: Jews settling in the area would receive privileges under the decisions of the King and Permanent Council: choosing communal elders, buying land, building houses and a synagogue, a burial ground and trade. Entry to Warsaw subject to a permit and payment. The undersigned undertake to reside and trade in Nowy Amelin under Prince August Sułkowski’s jurisdiction, accepting decisions of their representatives. Warsaw, 25 March; no year stated in the portion read."
+    ],
+    "transcript": "Wigdorowicz Rabin · [Wigdorowicz] z Piotrkowa · Jacob Samuel aus Przedbor · Isaac Sender aus Przedbor",
+    "notes": [
+      "מתועד: רשימת השמות כוללת ויגדורוביץ׳ מפייטרקוב (קריאת השם הפרטי אינה ודאית), רב בשם ויגדורוביץ׳, יעקב שמואל ויצחק סנדר מפרזדבורז׳. השערה בלבד: קשר אפשרי לגירלה ויגדורוביץ׳, רעיית לייבק קופרמינץ, שנולדה לפי גיל מדווח סביב 1776. השם עשוי להיות פטרונים, ולא שם משפחה קבוע. אין תיעוד לקרבה, ולא נוספו אנשים לעץ. שתי הגרסאות של ההתחייבות אינן מקורות עצמאיים; לא הוכח שהשמות הם חתימות מקוריות. דף דו״ח המשטרה שמאחורי המסמך נושא תאריך נפרד ואינו קובע את שנת ההתחייבות. סריקות נשמרו לשימוש פרטי בלבד; אפשר לפנות לאביב מצא לגבי אפשרות צפייה בכפוף לזכויות.",
+      "Documented: the names include a Wigdorowicz of Piotrków (given name uncertain), Wigdorowicz the rabbi, Jacob Samuel and Isaac Sender of Przedbórz. Hypothesis only: possible connection to Gierla Wigdorowicz, wife of Lewek Kupferminc, born approximately 1776 according to a reported age. The name may be patronymic, not a fixed surname. No kinship established; no people added to the tree. The two language versions are not independent evidence; autograph signatures not established. The police report behind the sheet has a separate date, not proof of the undertaking’s year. Scans retained for private use only; contact Aviv Matsa about possible viewing subject to rights."
+    ],
+    "links": {
+      "Archive catalogue": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17716012",
+      "Polish translation · scan 353": "https://zrodlacyfrowe.pl/popielow/?ksiega=12-203&skan=353",
+      "Polish names · scan 354": "https://zrodlacyfrowe.pl/popielow/?ksiega=12-203&skan=354",
+      "German text · scan 355": "https://zrodlacyfrowe.pl/popielow/?ksiega=12-203&skan=355",
+      "German text · scan 356": "https://zrodlacyfrowe.pl/popielow/?ksiega=12-203&skan=356",
+      "German names · scan 357": "https://zrodlacyfrowe.pl/popielow/?ksiega=12-203&skan=357",
+      "Archive reuse policy": "https://www.szukajwarchiwach.gov.pl/ponowne-wykorzystanie"
+    },
+    "related": [
+      "WA-1829-M2-Kupferminc-Rozenblat",
+      "WA-1834-M9-Kupfermintz-Lichtensztein-index",
+      "WA-1850-D67-Kupfermintz-Jerla-index"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "נכתב 25 במרץ, השנה ומועד ההעתקה אינם ידועים. אין לחשב פער.",
+        "Dated 25 March; year and copying date unknown. No calculable delay."
+      ],
+      "evidence": [
+        "מסמך בן התקופה, זיהוי שמות חזותי בשני נוסחים. קשר משפחתי לא הוכח; נוכחות בעת הרישום וחתימות מקוריות לא אומתו.",
+        "Historical manuscript, names visually read in two versions. Kinship unproved; attendance and autograph signatures unverified."
+      ]
+    }
   }
 ];
