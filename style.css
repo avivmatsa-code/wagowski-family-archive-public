@@ -290,7 +290,7 @@ main[data-route=people] .filters label{font-size:0}main[data-route=people] .filt
 @media(max-width:760px){
  html{scroll-padding-top:64px}header{position:sticky;top:0}.bar{min-height:54px;gap:8px}.brand{font-size:14px}.brand .brand-mark{display:grid;flex-basis:25px;width:25px;height:25px;font-size:17px}
  .header-actions button{font-size:13px;min-height:36px}
- nav{position:fixed;inset-inline:0;bottom:0;z-index:22;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;width:100%;padding:5px 3px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);border-radius:0;background:var(--white);box-shadow:0 -4px 18px #122a2715;box-sizing:border-box}
+ nav{position:fixed;inset-inline:0;bottom:0;z-index:22;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;width:100%;padding:5px 3px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);border-radius:0;background:var(--white);box-shadow:0 -4px 18px #122a2715;box-sizing:border-box}
  nav a{display:flex;flex-direction:column;gap:3px;min-width:0;min-height:50px;line-height:1.12;padding:5px 2px;font-size:10px;white-space:normal}
  nav a[aria-current=page]{box-shadow:none}.nav-icon svg{width:19px;height:19px}
  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
@@ -417,3 +417,6 @@ main[data-route=tree]{max-width:1250px}
 
 .notes>p,.research-assessment>p,.dossier-notes details>p{white-space:pre-line;margin-block:0 1em;line-height:1.65;overflow-wrap:anywhere}
 .notes .identical-evidence{font-size:.88em;color:var(--soft);font-style:italic}
+
+/* Additional approved family stories navigation, keeping the mobile bar on one row. */
+@media(min-width:761px) and (max-width:1080px){html{scroll-padding-top:120px}.bar{flex-wrap:wrap}.bar nav{order:3;flex:1 0 100%;justify-content:space-between}.bar nav a{flex:1 1 0;white-space:normal}}
