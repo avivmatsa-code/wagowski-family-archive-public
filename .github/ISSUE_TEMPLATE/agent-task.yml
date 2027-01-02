@@ -1,13 +1,12 @@
 name: משימה לסוכן (Claude / Codex)
-description: משימה אחת לסוכן אחד. הכל כאן ציבורי, בלי מידע משפחתי פרטי.
+description: משימה אחת לסוכן אחד. לא חובה, משימה ישירה מאביב תקפה גם בלי Issue. הכל כאן ציבורי, בלי מידע משפחתי פרטי.
 title: "[משימה] "
-labels: ["status:ready"]
 body:
   - type: dropdown
     id: agent
     attributes:
       label: סוכן אחראי
-      description: אביב מוסיף גם את התווית agent:claude או agent:codex.
+      description: הכותב. הבודק הוא הסוכן השני.
       options:
         - Claude
         - Codex
@@ -41,4 +40,6 @@ body:
         - label: אין במשימה מידע פרטי, פרטי אנשים חיים או סודות
           required: true
         - label: הסוכן עובד בענף נפרד, פותח PR, ואביב בלבד ממזג
+          required: true
+        - label: אישור המשימה אינו אישור לפרסום; פרסום דורש אישור נפרד לחבילה המדויקת
           required: true

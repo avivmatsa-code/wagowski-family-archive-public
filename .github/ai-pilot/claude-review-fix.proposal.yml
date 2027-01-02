@@ -1,14 +1,20 @@
 # PROPOSAL ONLY · NOT ACTIVE.
 # GitHub runs workflows only from .github/workflows/, so this file does nothing where it is.
-# Activating it needs Aviv's explicit approval and the setup steps in AUTOMATION.md
-# (subscription token secret, labels). It uses the Claude subscription (Pro) through
+# Activating it needs Aviv's separate, explicit approval and the setup in AUTOMATION.md
+# (subscription token secret, labels, billing choice). It uses the Claude subscription through
 # CLAUDE_CODE_OAUTH_TOKEN, never an API key, and runs on free public-repo runners.
 #
-# What it does: when someone with write access writes "@claude" in a PR review or PR comment,
-# Claude applies the requested fixes on the PR branch. Limits: at most two fix rounds per PR
-# (labels claude-fix-round-1/2), one run per PR at a time, 15 turns and 20 minutes per run.
-# Bots cannot trigger it (claude-code-action rejects bot actors unless allowed_bots lists them),
-# so Claude's own replies never start another run.
+# Flow: a read-only "guard" job checks everything first. Only if every check passes does the
+# "fix" job (the only job with write permissions) record the round and run Claude.
+# Guard checks, all before any write:
+#   - the actor is on an exact allowlist AND has OWNER/MEMBER/COLLABORATOR association
+#   - the comment or review text contains @claude (read from the event file, never interpolated)
+#   - the PR is open, carries the ai-pilot label, comes from this repo (no fork),
+#     and its head branch starts with agent/claude/
+#   - the same review/comment ID was not handled before (dedupe)
+#   - the current head SHA was not already handled in an earlier round (no loop on an unchanged SHA)
+#   - fewer than two rounds were used on this PR (round markers: review ID + SHA)
+# Bots cannot trigger it: they are not on the allowlist, and claude-code-action also rejects bot actors.
 name: claude-review-fix
 on:
   pull_request_review:
@@ -20,11 +26,73 @@ on:
 concurrency:
   group: claude-fix-${{ github.event.pull_request.number || github.event.issue.number }}
   cancel-in-progress: false
+env:
+  ALLOWED_ACTORS: "avivmatsa-code"   # exact GitHub logins, space separated. Add Codex's bot only after Aviv approves.
+  PILOT_LABEL: "ai-pilot"
+  HEAD_PREFIX: "agent/claude/"
+  MAX_ROUNDS: "2"
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+      capped: ${{ steps.check.outputs.capped }}
+      round: ${{ steps.check.outputs.round }}
+      pr: ${{ steps.check.outputs.pr }}
+      event_id: ${{ steps.check.outputs.event_id }}
+      sha: ${{ steps.check.outputs.sha }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          out() { echo "$1=$2" >> "$GITHUB_OUTPUT"; }
+          stop() { echo "skip: $1"; out go false; out capped false; exit 0; }
+          ev="$GITHUB_EVENT_PATH"
+          actor="$GITHUB_ACTOR"
+          case " $ALLOWED_ACTORS " in *" $actor "*) ;; *) stop "actor not on allowlist" ;; esac
+          assoc=$(jq -r '.comment.author_association // .review.author_association // ""' "$ev")
+          case "$assoc" in OWNER|MEMBER|COLLABORATOR) ;; *) stop "author association $assoc" ;; esac
+          body=$(jq -r '.comment.body // .review.body // ""' "$ev")
+          printf '%s' "$body" | grep -q '@claude' || stop "no @claude mention"
+          pr=$(jq -r '.pull_request.number // (if .issue.pull_request then .issue.number else empty end) // empty' "$ev")
+          [ -n "$pr" ] || stop "not a pull request"
+          event_id=$(jq -r '.review.id // .comment.id' "$ev")
+          info=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr")
+          [ "$(jq -r .state <<<"$info")" = open ] || stop "PR not open"
+          [ "$(jq -r .head.repo.full_name <<<"$info")" = "$GITHUB_REPOSITORY" ] || stop "PR from a fork"
+          case "$(jq -r .head.ref <<<"$info")" in "$HEAD_PREFIX"*) ;; *) stop "unexpected head branch" ;; esac
+          jq -e --arg l "$PILOT_LABEL" '[.labels[].name] | index($l)' <<<"$info" >/dev/null || stop "missing pilot label"
+          sha=$(jq -r .head.sha <<<"$info")
+          markers=$(gh api "repos/$GITHUB_REPOSITORY/issues/$pr/comments?per_page=100" \
+            --jq '.[] | select(.user.login == "github-actions[bot]") | .body' | grep -o 'claude-fix-round: [0-9]* review=[0-9]* sha=[0-9a-f]*' || true)
+          printf '%s\n' "$markers" | grep -q "review=$event_id " && stop "event already handled"
+          printf '%s\n' "$markers" | grep -q "sha=$sha" && stop "head SHA already handled in an earlier round"
+          used=$(printf '%s\n' "$markers" | grep -c 'claude-fix-round:' || true)
+          out pr "$pr"; out event_id "$event_id"; out sha "$sha"; out round "$((used + 1))"
+          if [ "$used" -ge "$MAX_ROUNDS" ]; then out go false; out capped true; else out go true; out capped false; fi
+  capped:
+    needs: guard
+    if: needs.guard.outputs.capped == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      pull-requests: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ needs.guard.outputs.pr }}
+        run: |
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Claude: this PR already used its two automatic fix rounds. Final review and Aviv's decision are next (status:blocked or status:ready-for-owner-approval)."
   fix:
-    if: >-
-      (github.event.pull_request || github.event.issue.pull_request) &&
-      contains(github.event.comment.body || github.event.review.body || '', '@claude')
+    needs: guard
+    if: needs.guard.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -34,33 +102,20 @@ jobs:
       id-token: write
       actions: read
     steps:
-      - name: Allow at most two fix rounds per PR
-        id: round
+      - name: Record the round (review ID + head SHA) before running
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.pull_request.number || github.event.issue.number }}
+          PR: ${{ needs.guard.outputs.pr }}
+          ROUND: ${{ needs.guard.outputs.round }}
+          EVENT_ID: ${{ needs.guard.outputs.event_id }}
+          SHA: ${{ needs.guard.outputs.sha }}
         run: |
-          labels=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json labels --jq '.labels[].name')
-          if printf '%s\n' "$labels" | grep -qx 'claude-fix-round-2'; then
-            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label 'status:blocked'
-            gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Claude: this PR already used its two automatic fix rounds. Stopping here for Aviv's decision."
-            echo "go=false" >> "$GITHUB_OUTPUT"
-          elif printf '%s\n' "$labels" | grep -qx 'claude-fix-round-1'; then
-            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label 'claude-fix-round-2'
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
-            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label 'claude-fix-round-1'
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          fi
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Claude fix round $ROUND of 2 started for review $EVENT_ID on $SHA.
+          <!-- claude-fix-round: $ROUND review=$EVENT_ID sha=$SHA -->"
       - uses: actions/checkout@v4
-        if: steps.round.outputs.go == 'true'
         with:
           fetch-depth: 1
       - uses: anthropics/claude-code-action@v1
-        if: steps.round.outputs.go == 'true'
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          # To let Codex's review bot trigger runs directly, list its exact login here
-          # after confirming it on a real review. Until then only people with write access can.
-          # allowed_bots: ""
           claude_args: "--max-turns 15"
