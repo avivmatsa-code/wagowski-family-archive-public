@@ -1,0 +1,25 @@
+# Basic checks on every pull request and on main. Node only: no secrets, no API key,
+# no paid service. Standard GitHub-hosted runners are free in public repositories.
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Agent checks
+        run: node tests/agent-checks.js
+      - name: Agent checks self-test (broken fixtures must fail)
+        run: node tests/agent-checks.selftest.js
