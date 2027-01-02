@@ -1,0 +1,66 @@
+# PROPOSAL ONLY · NOT ACTIVE.
+# GitHub runs workflows only from .github/workflows/, so this file does nothing where it is.
+# Activating it needs Aviv's explicit approval and the setup steps in AUTOMATION.md
+# (subscription token secret, labels). It uses the Claude subscription (Pro) through
+# CLAUDE_CODE_OAUTH_TOKEN, never an API key, and runs on free public-repo runners.
+#
+# What it does: when someone with write access writes "@claude" in a PR review or PR comment,
+# Claude applies the requested fixes on the PR branch. Limits: at most two fix rounds per PR
+# (labels claude-fix-round-1/2), one run per PR at a time, 15 turns and 20 minutes per run.
+# Bots cannot trigger it (claude-code-action rejects bot actors unless allowed_bots lists them),
+# so Claude's own replies never start another run.
+name: claude-review-fix
+on:
+  pull_request_review:
+    types: [submitted]
+  pull_request_review_comment:
+    types: [created]
+  issue_comment:
+    types: [created]
+concurrency:
+  group: claude-fix-${{ github.event.pull_request.number || github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  fix:
+    if: >-
+      (github.event.pull_request || github.event.issue.pull_request) &&
+      contains(github.event.comment.body || github.event.review.body || '', '@claude')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+      actions: read
+    steps:
+      - name: Allow at most two fix rounds per PR
+        id: round
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number || github.event.issue.number }}
+        run: |
+          labels=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json labels --jq '.labels[].name')
+          if printf '%s\n' "$labels" | grep -qx 'claude-fix-round-2'; then
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label 'status:blocked'
+            gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Claude: this PR already used its two automatic fix rounds. Stopping here for Aviv's decision."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          elif printf '%s\n' "$labels" | grep -qx 'claude-fix-round-1'; then
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label 'claude-fix-round-2'
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label 'claude-fix-round-1'
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.round.outputs.go == 'true'
+        with:
+          fetch-depth: 1
+      - uses: anthropics/claude-code-action@v1
+        if: steps.round.outputs.go == 'true'
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # To let Codex's review bot trigger runs directly, list its exact login here
+          # after confirming it on a real review. Until then only people with write access can.
+          # allowed_bots: ""
+          claude_args: "--max-turns 15"

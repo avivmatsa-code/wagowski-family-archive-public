@@ -1,0 +1,44 @@
+name: משימה לסוכן (Claude / Codex)
+description: משימה אחת לסוכן אחד. הכל כאן ציבורי, בלי מידע משפחתי פרטי.
+title: "[משימה] "
+labels: ["status:ready"]
+body:
+  - type: dropdown
+    id: agent
+    attributes:
+      label: סוכן אחראי
+      description: אביב מוסיף גם את התווית agent:claude או agent:codex.
+      options:
+        - Claude
+        - Codex
+        - לא נקבע
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: מטרה
+      description: מה צריך להיות נכון כשהמשימה גמורה.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: היקף וגבולות
+      description: אילו קבצים מותר לשנות. האם מותר לגעת ב־data/ או בתוכן מחקר (ברירת מחדל לא).
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: איך בודקים שזה גמור
+      description: בדיקות, מסכים, דפדפנים.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: כללים
+      options:
+        - label: אין במשימה מידע פרטי, פרטי אנשים חיים או סודות
+          required: true
+        - label: הסוכן עובד בענף נפרד, פותח PR, ואביב בלבד ממזג
+          required: true
