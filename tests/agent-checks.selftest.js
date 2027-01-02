@@ -60,4 +60,4 @@ for (const [name, mutate, expected] of cases) {
   }
 }
 if (failed) { console.error(failed + ' self-test case(s) failed'); process.exit(1); }
-console.log('agent-checks self-test: OK (' + cases.length + ' cases)');
+console.log('agent-checks self-test: OK (1 healthy fixture + ' + (cases.length - 1) + ' broken cases)');

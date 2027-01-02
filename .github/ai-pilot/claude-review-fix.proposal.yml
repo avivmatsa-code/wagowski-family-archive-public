@@ -1,19 +1,26 @@
-# PROPOSAL ONLY · NOT ACTIVE.
+# PROPOSAL ONLY · NOT ACTIVE · NOT READY FOR ACTIVATION.
 # GitHub runs workflows only from .github/workflows/, so this file does nothing where it is.
-# Activating it needs Aviv's separate, explicit approval and the setup in AUTOMATION.md
-# (subscription token secret, labels, billing choice). It uses the Claude subscription through
-# CLAUDE_CODE_OAUTH_TOKEN, never an API key, and runs on free public-repo runners.
+# "Not ready" (not just "awaiting approval"): the guards below were checked only in a local
+# simulation. They have not been verified on GitHub, and it is not verified how
+# claude-code-action behaves when the job checks out an exact head SHA. Until a safe,
+# approved test proves otherwise, the pilot uses the manual procedure in AGENTS.md and the
+# limited Auto-fix session. Do not activate it in this pilot. Activation, permissions,
+# labels, the CLAUDE_CODE_OAUTH_TOKEN secret and the billing choice each need Aviv's
+# separate, explicit approval.
 #
 # Flow: a read-only "guard" job checks everything first. Only if every check passes does the
-# "fix" job (the only job with write permissions) record the round and run Claude.
+# "fix" job (the only job that writes) re-check the PR, record the round, and run Claude.
 # Guard checks, all before any write:
 #   - the actor is on an exact allowlist AND has OWNER/MEMBER/COLLABORATOR association
-#   - the comment or review text contains @claude (read from the event file, never interpolated)
+#   - the text contains @claude (read from the event file, never interpolated into the shell)
 #   - the PR is open, carries the ai-pilot label, comes from this repo (no fork),
 #     and its head branch starts with agent/claude/
-#   - the same review/comment ID was not handled before (dedupe)
-#   - the current head SHA was not already handled in an earlier round (no loop on an unchanged SHA)
-#   - fewer than two rounds were used on this PR (round markers: review ID + SHA)
+#   - the event refers to the current head SHA: review.commit_id or comment.commit_id must equal
+#     the head; a general PR comment must name the head explicitly as "sha=<40 hex>", otherwise skip
+#   - dedupe by event type + ID (review:<id>, review_comment:<id>, comment:<id>), over ALL pages
+#   - the head SHA was not already handled in an earlier round (no loop on an unchanged SHA)
+#   - fewer than two rounds were used on this PR, counted over ALL pages of comments
+# Runs for one PR are serialized by the concurrency group, so a second event waits for the first.
 # Bots cannot trigger it: they are not on the allowlist, and claude-code-action also rejects bot actors.
 name: claude-review-fix
 on:
@@ -44,8 +51,9 @@ jobs:
       capped: ${{ steps.check.outputs.capped }}
       round: ${{ steps.check.outputs.round }}
       pr: ${{ steps.check.outputs.pr }}
-      event_id: ${{ steps.check.outputs.event_id }}
+      event_key: ${{ steps.check.outputs.event_key }}
       sha: ${{ steps.check.outputs.sha }}
+      ref: ${{ steps.check.outputs.ref }}
     steps:
       - id: check
         env:
@@ -55,27 +63,44 @@ jobs:
           out() { echo "$1=$2" >> "$GITHUB_OUTPUT"; }
           stop() { echo "skip: $1"; out go false; out capped false; exit 0; }
           ev="$GITHUB_EVENT_PATH"
-          actor="$GITHUB_ACTOR"
-          case " $ALLOWED_ACTORS " in *" $actor "*) ;; *) stop "actor not on allowlist" ;; esac
-          assoc=$(jq -r '.comment.author_association // .review.author_association // ""' "$ev")
+          case " $ALLOWED_ACTORS " in *" $GITHUB_ACTOR "*) ;; *) stop "actor not on allowlist" ;; esac
+          case "$GITHUB_EVENT_NAME" in
+            pull_request_review) kind=review; id=$(jq -r .review.id "$ev"); body=$(jq -r '.review.body // ""' "$ev")
+              assoc=$(jq -r .review.author_association "$ev"); event_sha=$(jq -r '.review.commit_id // ""' "$ev"); pr=$(jq -r .pull_request.number "$ev") ;;
+            pull_request_review_comment) kind=review_comment; id=$(jq -r .comment.id "$ev"); body=$(jq -r '.comment.body // ""' "$ev")
+              assoc=$(jq -r .comment.author_association "$ev"); event_sha=$(jq -r '.comment.commit_id // ""' "$ev"); pr=$(jq -r .pull_request.number "$ev") ;;
+            issue_comment) kind=comment; id=$(jq -r .comment.id "$ev"); body=$(jq -r '.comment.body // ""' "$ev")
+              assoc=$(jq -r .comment.author_association "$ev")
+              jq -e '.issue.pull_request' "$ev" >/dev/null || stop "not a pull request"
+              pr=$(jq -r .issue.number "$ev")
+              event_sha=$(printf '%s' "$body" | grep -oE 'sha=[0-9a-f]{40}' | head -1 | cut -d= -f2 || true) ;;
+            *) stop "unsupported event" ;;
+          esac
           case "$assoc" in OWNER|MEMBER|COLLABORATOR) ;; *) stop "author association $assoc" ;; esac
-          body=$(jq -r '.comment.body // .review.body // ""' "$ev")
           printf '%s' "$body" | grep -q '@claude' || stop "no @claude mention"
-          pr=$(jq -r '.pull_request.number // (if .issue.pull_request then .issue.number else empty end) // empty' "$ev")
-          [ -n "$pr" ] || stop "not a pull request"
-          event_id=$(jq -r '.review.id // .comment.id' "$ev")
+          event_key="$kind:$id"
           info=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr")
           [ "$(jq -r .state <<<"$info")" = open ] || stop "PR not open"
           [ "$(jq -r .head.repo.full_name <<<"$info")" = "$GITHUB_REPOSITORY" ] || stop "PR from a fork"
-          case "$(jq -r .head.ref <<<"$info")" in "$HEAD_PREFIX"*) ;; *) stop "unexpected head branch" ;; esac
+          ref=$(jq -r .head.ref <<<"$info")
+          case "$ref" in "$HEAD_PREFIX"*) ;; *) stop "unexpected head branch" ;; esac
           jq -e --arg l "$PILOT_LABEL" '[.labels[].name] | index($l)' <<<"$info" >/dev/null || stop "missing pilot label"
           sha=$(jq -r .head.sha <<<"$info")
-          markers=$(gh api "repos/$GITHUB_REPOSITORY/issues/$pr/comments?per_page=100" \
-            --jq '.[] | select(.user.login == "github-actions[bot]") | .body' | grep -o 'claude-fix-round: [0-9]* review=[0-9]* sha=[0-9a-f]*' || true)
-          printf '%s\n' "$markers" | grep -q "review=$event_id " && stop "event already handled"
-          printf '%s\n' "$markers" | grep -q "sha=$sha" && stop "head SHA already handled in an earlier round"
-          used=$(printf '%s\n' "$markers" | grep -c 'claude-fix-round:' || true)
-          out pr "$pr"; out event_id "$event_id"; out sha "$sha"; out round "$((used + 1))"
+          [ -n "$event_sha" ] || stop "event names no SHA (a general comment must include sha=<head>)"
+          [ "$event_sha" = "$sha" ] || stop "event refers to $event_sha, not the current head"
+          markers=""; page=1
+          while :; do
+            chunk=$(gh api "repos/$GITHUB_REPOSITORY/issues/$pr/comments?per_page=100&page=$page" \
+              --jq '.[] | select(.user.login == "github-actions[bot]") | .body')
+            n=$(gh api "repos/$GITHUB_REPOSITORY/issues/$pr/comments?per_page=100&page=$page" --jq 'length')
+            markers="$markers"$'\n'"$(printf '%s\n' "$chunk" | grep -oE 'claude-fix-round: [0-9]+ event=[a-z_]+:[0-9]+ sha=[0-9a-f]{40}' || true)"
+            [ "$n" -lt 100 ] && break
+            page=$((page + 1))
+          done
+          printf '%s\n' "$markers" | grep -q " event=$event_key " && stop "event $event_key already handled"
+          printf '%s\n' "$markers" | grep -q " sha=$sha\$" && stop "head SHA already handled in an earlier round"
+          used=$(printf '%s\n' "$markers" | grep -c '^claude-fix-round:' || true)
+          out pr "$pr"; out event_key "$event_key"; out sha "$sha"; out ref "$ref"; out round "$((used + 1))"
           if [ "$used" -ge "$MAX_ROUNDS" ]; then out go false; out capped true; else out go true; out capped false; fi
   capped:
     needs: guard
@@ -102,18 +127,32 @@ jobs:
       id-token: write
       actions: read
     steps:
-      - name: Record the round (review ID + head SHA) before running
+      - name: Re-check the PR immediately before any write
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ needs.guard.outputs.pr }}
+          SHA: ${{ needs.guard.outputs.sha }}
+          REF: ${{ needs.guard.outputs.ref }}
+        run: |
+          set -euo pipefail
+          info=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR")
+          [ "$(jq -r .state <<<"$info")" = open ] || { echo "PR no longer open"; exit 1; }
+          [ "$(jq -r .head.sha <<<"$info")" = "$SHA" ] || { echo "head moved since the guard ran"; exit 1; }
+          [ "$(jq -r .head.ref <<<"$info")" = "$REF" ] || { echo "head branch changed"; exit 1; }
+          jq -e --arg l "$PILOT_LABEL" '[.labels[].name] | index($l)' <<<"$info" >/dev/null || { echo "pilot label removed"; exit 1; }
+      - name: Record the round (event type + ID + head SHA)
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ needs.guard.outputs.pr }}
           ROUND: ${{ needs.guard.outputs.round }}
-          EVENT_ID: ${{ needs.guard.outputs.event_id }}
+          EVENT_KEY: ${{ needs.guard.outputs.event_key }}
           SHA: ${{ needs.guard.outputs.sha }}
         run: |
-          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Claude fix round $ROUND of 2 started for review $EVENT_ID on $SHA.
-          <!-- claude-fix-round: $ROUND review=$EVENT_ID sha=$SHA -->"
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Claude fix round $ROUND of 2 started for $EVENT_KEY on $SHA.
+          <!-- claude-fix-round: $ROUND event=$EVENT_KEY sha=$SHA -->"
       - uses: actions/checkout@v4
         with:
+          ref: ${{ needs.guard.outputs.sha }}
           fetch-depth: 1
       - uses: anthropics/claude-code-action@v1
         with:
